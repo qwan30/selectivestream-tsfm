@@ -1,0 +1,22 @@
+oracle OK
+target_anchor OK
+full OK
+fixed_cap OK
+centered OK
+1 bins OK
+2 bins OK
+4 bins OK
+8 bins OK
+16 bins OK
+REJECTED posterior (0.225060796324223, -1, 1e-08)
+oracle OK
+target_anchor OK
+full OK
+fixed_cap OK
+centered OK
+1 bins OK
+2 bins OK
+4 bins OK
+8 bins OK
+16 bins OK
+REJECTED refits cannot unpack non-iterable NoneType object

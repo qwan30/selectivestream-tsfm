@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-12-08",
+  "final_pdf_sha256": "5d5ee540d85b6238879f6d229330c69bed97bac1ae01782d05e909dfa61d4596",
+  "final_zip_sha256": "88898c3e04000a72e7143f660f94b6318bec26a3d0a0f25e0f6869e4b5c35b5f",
+  "metrics_sha256": "3516c0a270e47fbee95efd7b20fbc23964bbdbba2f4fe76bbf96ee7d988e2f3f",
+  "clean_cpu_metrics_byte_identical": true,
+  "clean_tectonic_pdf_byte_identical": true,
+  "pdf_pages": 15,
+  "historical_results_checked_in_final_pdf": 35,
+  "new_source_table_rows": 6,
+  "release_zip_members": 88,
+  "raw_cloud_manifest_files_verified": 17,
+  "distinct_return_prefixes": 1024,
+  "student_checkpoints_rescored_on_cpu": 6,
+  "max_cpu_gpu_difference": 1.4185905456542969E-05,
+  "final_calibration_policy": "pointwise empirical upper limits on source; fixed before disjoint readout",
+  "confirmation_scope": "source development pilot; no target-family evaluation"
+}

@@ -1,0 +1,16 @@
+{
+  "k": 3,
+  "totals": {
+    "1": 2626.9061062894975,
+    "3": 2015.038637466145
+  },
+  "hashes": {
+    "replay\\scenario\\run.py": "1a7933e31432606489805358594eb2ee20f4afcb78cf958a081e6b3193766efa",
+    "replay\\scenario\\planner.py": "3b9aa35b1c016497e85daf5bb91e8a3f39fbef36a190f245955f7df9b007a4a4",
+    "replay\\scenario\\protocol.md": "5e83d5677aa304df7d2952d2998a1a22181ff2cbe8e6e49204643f1312e17fa5",
+    "replay\\engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "replay\\pilot_data.py": "60187fd6289257e96aa986091ec4a811e4d1083c9babc8a7e770429d1f0fe9af",
+    "b0\\pilot\\metadata.tsv": "8e98f6d43564d309756d17f160f3da235ebdf99d62d34fe6ce91924fa2e657c0"
+  },
+  "anchors": 1333
+}

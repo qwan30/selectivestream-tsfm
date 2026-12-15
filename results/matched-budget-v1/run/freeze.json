@@ -1,0 +1,90 @@
+{
+  "protocol_sha256": "4b5c94c7a2e8f32fea8455856e72ac3ae8207194b7904285c735de0fc80c1f38",
+  "design": {
+    "protocol": "4b5c94c7a2e8f32fea8455856e72ac3ae8207194b7904285c735de0fc80c1f38",
+    "lineage": "0856b5b1df4de78bf1302b5745632a9dbcb459a7face2192b49849b20197cff0",
+    "design_receipt": "e7bf5ca2a7a0461755139eb1109d2b155396a28af966b4ecad9fd8d3c9935b19"
+  },
+  "sources": {
+    "evaluation/matched_budget.py": "9fd49a15e39eaeff46587712447f1f67428f03086dfcb1c37fd6c5fdd68f0fbf",
+    "evaluation/score_first_return_pilot.py": "e311145503336f1337f1f40c00ca55f7afd9d936560a0efd21266f3ca9280b47",
+    "colab/matched_budget_train.py": "8456560301b25c7437a2abf15ef24f02dd888ef5cf474ee1587126abb9212481",
+    "colab/run_colab_ultra_v1.py": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5",
+    "colab/first_return_pilot.py": "b4b02787c4c10b373cd06f3ba3842e06ee943bcd82407ab368a77a36e0160d1f"
+  },
+  "fit": {
+    "receipt_sha256": "e17990fefebc5a4a94c58ed7a6bfcafe6a73c0796fec8a54dc4ef5e7ecabca96",
+    "checkpoints": {
+      "short/students/kd-401.pt": "5866443c317ff39c6d68bac7ecfb878d667b826431feefa0e6322580007b6056",
+      "short/students/kd-402.pt": "260060dc524e0cbc416607dbeb144c4e7a44f81573827127db032f03c33825d1",
+      "short/students/kd-403.pt": "964bba808f775320c6036f857bf19d730385d0d69d8b8cac5037359e6453c82d",
+      "short/students/kd-404.pt": "5eb0683430c774e37b38c70fbcbeb21d88c0bb2a18c37012179f12f0672f9c7a",
+      "short/students/kd-405.pt": "f3f54c9146aa27ecc7c1300a3224c0813653d3e494236baaff735c40ae62f790",
+      "long/students/kd-401.pt": "44b554112330ee258801fa689dadd3a5b23af0fee1f6767a9b497316ef120108",
+      "long/students/kd-402.pt": "5578d47c8177cbb9a16053c848faeb2dc3cadb14528a358cc6bad46a67616c47",
+      "long/students/kd-403.pt": "f5f72e7bee2a43dea64b8b3897a0a2fab89d0f84b2a0326e922df36c3d6af083",
+      "long/students/kd-404.pt": "fbd245521856e82a15d3a7b940431cbfa04592694194f8569fb4beff3f81df6a",
+      "long/students/kd-405.pt": "1392a58f59efbb89acd343364a6f50ef9367e41b32313bb622c7553f5c57324b"
+    }
+  },
+  "blocks_start_start_count": {
+    "tune": [
+      3130000,
+      3140000,
+      512
+    ],
+    "verify": [
+      3150000,
+      3160000,
+      512
+    ],
+    "eval": [
+      3170000,
+      3180000,
+      1024
+    ]
+  },
+  "student_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405
+  ],
+  "policies": {
+    "sign": {
+      "selected_scale": 0.5,
+      "tune_abc_upper99": 0.032508815581868473,
+      "scale": 0.5,
+      "verify_abc_upper99": 0.029783172584635424,
+      "fallback": false
+    },
+    "mean": {
+      "selected_scale": 0.225,
+      "tune_abc_upper99": 0.031851692247553486,
+      "scale": 0.225,
+      "verify_abc_upper99": 0.028620509170237226,
+      "fallback": false
+    },
+    "short": {
+      "selected_scale": 0.2,
+      "tune_abc_upper99": 0.03455718388627307,
+      "scale": 0.2,
+      "verify_abc_upper99": 0.03445343384651721,
+      "fallback": false
+    },
+    "long": {
+      "selected_scale": 0.125,
+      "tune_abc_upper99": 0.029640121163572793,
+      "scale": 0.125,
+      "verify_abc_upper99": 0.02696523794726277,
+      "fallback": false
+    }
+  },
+  "files_sha256": {
+    "tune.csv": "ec1ceb630960f5b076e4120cd4834311ba9a078762140e035a93fa91500fb052",
+    "verify.csv": "ced374b0e3abe2d1566e172be977a7b928743df3d21424b65bbf8f5494558f73",
+    "tuning_curves.csv": "e84417be52001873241f19bed032424b227d0bf4820e27380dcb3167b613cba3"
+  },
+  "eval_keys_sha256": "9cf16a7de650ca20e95fee8eee4fee7a0aa27b02a7196c24747b20b85d74b123"
+}

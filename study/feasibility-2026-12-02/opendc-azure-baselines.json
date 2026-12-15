@@ -1,0 +1,35 @@
+{
+  "scope": "Development only, no fitting. Chronological per-function replay. Three simple baselines predict the total in five minutes following the observed trigger. Median uses up to three completed event targets (zero if none); persistence repeats the trigger count for five minutes. Macro MAE weights the 94 functions with eligible origins equally. Micro MAE weights all events equally. All raw member MD5 and SHA256 hashes and per-file event/target counts rechecked.",
+  "source": "https://doi.org/10.5281/zenodo.4044401",
+  "all_calls": 98328,
+  "trigger_minute_calls": 12163,
+  "following_five_minute_calls": 1932,
+  "share_of_all_calls_in_following_windows": 0.019648523309738833,
+  "eligible_origins": 6887,
+  "fraction_with_followup": 0.12835777551909394,
+  "at_least_one_prior_event": 6793,
+  "pooled_MAE": {
+    "zero": 0.2805285320168433,
+    "five_times_trigger": 8.63641643676492,
+    "same_function_previous_three_median_with_zero_fallback": 0.3028895019602149
+  },
+  "macro_MAE": {
+    "zero": 0.2137360398657382,
+    "five_times_trigger": 8.091701816163832,
+    "same_function_previous_three_median_with_zero_fallback": 0.19967645904806586
+  },
+  "top_three_functions_by_nonempty_followups": [
+    [
+      "39.csv",
+      132
+    ],
+    [
+      "137.csv",
+      125
+    ],
+    [
+      "24.csv",
+      118
+    ]
+  ]
+}

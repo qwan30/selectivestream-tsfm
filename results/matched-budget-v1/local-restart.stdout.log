@@ -1,0 +1,13 @@
+short: start teacher fit over 6400 labels, 200 steps
+short: KD seed 401, 12 epochs
+short: KD seed 402, 12 epochs
+short: KD seed 403, 12 epochs
+short: KD seed 404, 12 epochs
+short: KD seed 405, 12 epochs
+long: start teacher fit over 6400 labels, 800 steps
+long: KD seed 401, 80 epochs
+long: KD seed 402, 80 epochs
+long: KD seed 403, 80 epochs
+long: KD seed 404, 80 epochs
+long: KD seed 405, 80 epochs
+Both arms complete; training receipt written to results\matched-budget-v1\fit

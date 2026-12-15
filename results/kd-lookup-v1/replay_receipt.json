@@ -1,0 +1,17 @@
+{
+  "independent_new_run_directory": true,
+  "regenerated_byte_identical": [
+    "fresh_dev/inputs.jsonl",
+    "fresh_dev/targets.csv",
+    "kd_101.csv",
+    "kd_202.csv",
+    "kd_303.csv",
+    "lookup.csv",
+    "lookup_selection.csv"
+  ],
+  "decision_exact_match": true,
+  "tampered_lookup_rejected": true,
+  "source_lock": "a39be8bcf139760c466766f6bd9a465b1940bdfbefafaa804849fde88688174d",
+  "result_sha256": "297476d7c7847911179f0baeb784ab5a650eba93638cc7dba38c23ef220782a3",
+  "protected_path_attempts": []
+}

@@ -1,0 +1,27 @@
+{
+  "after_A3": {
+    "n_predictions": 96,
+    "n_groups": 48,
+    "mae": 0.05680480191389716
+  },
+  "after_C3": {
+    "n_predictions": 96,
+    "n_groups": 48,
+    "mae": 0.05588100020821893
+  },
+  "during_B": {
+    "n_predictions": 96,
+    "n_groups": 48,
+    "mae": 0.24708098715972904
+  },
+  "first_ABA": {
+    "n_predictions": 96,
+    "n_groups": 48,
+    "mae": 3.7920648698495225
+  },
+  "first_ABC": {
+    "n_predictions": 96,
+    "n_groups": 48,
+    "mae": 2.8545225513032277
+  }
+}

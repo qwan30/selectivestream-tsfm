@@ -1,0 +1,8 @@
+{
+  "run_id": "amplitude-v1",
+  "manifest_sha256": "d6f50d9b48971a585da690e7b96ef6dec0131d4bdae2404f0b2a0e0a596b15ea",
+  "reviewer_session": "codex-fresh-method-review-subagent",
+  "verdict": "pass",
+  "review_independence": "same model family, separate session",
+  "scope": "Pre-evaluation review of frozen files, split lineage and calibration from independent calculations. Manually verified pinned Hub call in unused historical training code and absence of Hub calls in the CPU route. Predictions and outcomes were absent at review. Estimates apply to policies with fallback."
+}

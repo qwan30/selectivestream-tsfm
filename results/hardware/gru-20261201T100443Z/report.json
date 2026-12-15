@@ -1,0 +1,23 @@
+{
+  "scope": "hardware timing only, direct GRU with linear head",
+  "split": "train_dev",
+  "seed": 101,
+  "batch": 16,
+  "hidden": 64,
+  "horizon": 1,
+  "epochs_seconds": [
+    0.17469319999872823,
+    0.11839179999878979,
+    0.0990929999970831
+  ],
+  "median_epoch_seconds": 0.11839179999878979,
+  "origins_per_epoch": 320,
+  "warmup_optimizer_steps": 1,
+  "params": 12929,
+  "peak_torch_allocated_MiB": 49.87939453125,
+  "peak_torch_reserved_MiB": 76.0,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "float32",
+  "optimizer": "AdamW",
+  "torch": "2.9.1+cu126"
+}

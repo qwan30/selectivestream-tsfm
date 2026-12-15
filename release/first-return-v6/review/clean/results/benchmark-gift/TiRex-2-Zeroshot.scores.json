@@ -1,0 +1,29 @@
+{
+  "model": "TiRex-2-Zeroshot",
+  "official_gluonts_mase": 1.0624141561369647,
+  "published_mase": 1.0672482531133942,
+  "signed_difference": -0.004834096976429558,
+  "independent_float64_mase": 1.0624141520095223,
+  "offered": 240000,
+  "eligible_scored": 228002,
+  "by_origin": [
+    {
+      "origin": 625,
+      "offered": 120000,
+      "eligible": 114048,
+      "finite_truth": 116680,
+      "scaled_error_sum": 68900.70534583693,
+      "mase": 0.6041377783550517
+    },
+    {
+      "origin": 673,
+      "offered": 120000,
+      "eligible": 113954,
+      "finite_truth": 116738,
+      "scaled_error_sum": 173331.84614063817,
+      "mase": 1.521068555212087
+    }
+  ],
+  "prediction_sha256": "1a97b67b572bc74d0b0e5fd6ed830940410d7c2686a479552cee5bbb8978ba85",
+  "public_reference_sha256": "29f560caaedc57aeddabaa2d79fc4622336a1e9ae9abf50331082f0c08e2caba"
+}

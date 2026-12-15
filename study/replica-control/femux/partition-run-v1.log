@@ -1,0 +1,38 @@
+Processing train 000481d975e1672df56b11adc7957d13836870d14a1a5e0ab82a6970284b736a
+finished conc transform for chunk 13:08:26
+120
+Initializing forecasting simulator with AR and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 10_min_keepalive and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 5_min_keepalive and parameter None for concurrency forecasts
+Processing train 000b058a70dedf75e66071d3fe6f8701e31fed235942f4ae734e5d7737a3707f
+finished conc transform for chunk 13:09:07
+120
+Initializing forecasting simulator with AR and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 10_min_keepalive and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 5_min_keepalive and parameter None for concurrency forecasts
+Processing train 0019d10aa8d3ef382c31a7b35d88b487d937d08dcdbdcd3867386807a4f8a8b0
+finished conc transform for chunk 13:10:04
+120
+Initializing forecasting simulator with AR and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 10_min_keepalive and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 5_min_keepalive and parameter None for concurrency forecasts
+Locked router 0a99bc412d21fc305f8553c345299c5a2f0e935d456d1ecf1e4f906797c6c1fe
+Processing dev b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7

@@ -1,0 +1,48 @@
+{
+  "raw_sha256": "d56368ef194baa8d418304bd2f87cca67668ced0d117bd89ad4ef3cf836457d2",
+  "raw_records": 1980951,
+  "unrar_sampled_peak_bytes": 560594944,
+  "started_utc": "2026-12-02T17:24:52.401656+00:00",
+  "ended_utc": "2026-12-02T17:34:21.938055+00:00",
+  "registration": {
+    "registered_utc": "2026-12-02T17:21:18.3258164Z",
+    "protocol_sha256": "9bd5976d2a4e631bd0f65d99c3098ca255d32e3e5798d19a68af94ec59a32252",
+    "stage": "before synthetic search and development scoring"
+  },
+  "compressed_sha256": "8bb5d1c82e89e467062b6582996232df24edfebadbaf3287a8c985ca178ba92d",
+  "code_sha256": {
+    "d02/femux-pilot/protocol.md": "9bd5976d2a4e631bd0f65d99c3098ca255d32e3e5798d19a68af94ec59a32252",
+    "d02/femux-pilot/registration.json": "5b9a87f33fa8df1a1a54133de34bfeaea3075edbdac71b3b717d3e0d7670d761",
+    "d02/femux-pilot/pilot_policy.py": "056c4094f183b51ddfbc801dbcedda3d593eadaa790ce4d5eb1e714949c03ed4",
+    "d02/femux-pilot/run.py": "82eae9b757e6ab9127ecf433ff2ef42916df74920e714c1393dff5ffc37df3c0",
+    "replay/engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "d02/sensitivity.py": "a3b480c0e292dd22686e70ab2a13d0949cdb02a2b74d81148a51b7fd4d039d60",
+    "d02/d02-sensitivity-001/cohort.tsv": "71dc4178815747db6b108395dc46619b69b9bf08346aaf301a3014bfe283be95",
+    "d02/d02-sensitivity-001/receipt.json": "fa57f5fab777268f104d8bba8a33539492e437ddd4b1f1bf59702e41d673563a",
+    "replay/prepare_b2.py": "ae7136ccfb89d373bc4d625877dfd6d996d8ddfd53a3a7b641e39f2c3bac2884",
+    "replay/pilot_data.py": "60187fd6289257e96aa986091ec4a811e4d1083c9babc8a7e770429d1f0fe9af",
+    "femux/partition_models.py": "db3fa3cd124e93db1b8b085505fbf4c0dec2ae2e4068de8cad6ab7d956506e3e",
+    "femux/b2-router-aligned.json": "023aa8383c50c066667e94130f76e8b20cc5744f27a0cadd06f6885f073a33a1",
+    "femux/requirements-lock.txt": "713da654bdddf392730cdc2ff38c47140c76f1fa2b95f4b13b04d4c87cf7de88"
+  },
+  "upstream_commit": "5c5909b7d1ec92a98c792fef1be4d1b4ed15cea6",
+  "run_id": "run-001",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "elapsed_s": 569.5717646000003,
+  "cpu_s": 552.609375,
+  "input_read_s": 11.01616439999998,
+  "parent_peak_working_set_bytes": 277430272,
+  "free_before_bytes": 17933508608,
+  "free_after_bytes": 17926373376,
+  "decompressed_disk_bytes": 0,
+  "selected_pairs": 115,
+  "selected_apps": 42,
+  "policy_episodes": 2760,
+  "output_sha256": {
+    "actions.npz": "20f2e56dbd547bc6efcd29f234bffc0c0b7aa55184d43e0d97432df28f265639",
+    "by-function.tsv": "346a0118140b99eb2c9fa37305316df47f29330e3e8bbd7eedeb6304acb96ebf",
+    "forecaster.log": "98e174565a5476e8dc0f1ed0d519c227839a09f9a37a59e2766e3d99fbf5eee3",
+    "functions.tsv": "874555697653cf001217ad37498088e8e1589c39bd69a13ac69604f41cde454e"
+  }
+}

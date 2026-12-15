@@ -1,0 +1,60 @@
+{
+  "role": "source development pilot",
+  "started_utc": "2026-12-07T17:16:03.572740+00:00",
+  "blocks_start_count": {
+    "train": {
+      "aligned": [
+        2010000,
+        320
+      ],
+      "phase_jitter": [
+        2020000,
+        320
+      ]
+    },
+    "dev": {
+      "aligned": [
+        2030000,
+        256
+      ],
+      "phase_jitter": [
+        2040000,
+        256
+      ]
+    }
+  },
+  "teacher_seed": 173,
+  "teacher_steps": 200,
+  "teacher_batch_size": 64,
+  "teacher_lr": 0.0001,
+  "student_seeds": [
+    401,
+    402,
+    403
+  ],
+  "student_epochs": 12,
+  "student_batch_size": 128,
+  "student_stride": 4,
+  "student_device": "cuda",
+  "teacher_device": "cuda",
+  "packages": {
+    "chronos-forecasting": "2.3.2",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "accelerate": "1.16.0"
+  },
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "torch_cuda": "13.0",
+  "chronos_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "chronos_repository": "amazon/chronos-2",
+  "runner_sha256": "b4b02787c4c10b373cd06f3ba3842e06ee943bcd82407ab368a77a36e0160d1f",
+  "generator_sha256": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5",
+  "direct_control": "ABA target minus prefix mean over last 12 at return; same loss weights, teacher-free local auxiliary target = mean of last 12 at every prefix."
+}

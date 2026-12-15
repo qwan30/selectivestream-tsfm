@@ -1,0 +1,29 @@
+{
+  "scope": "Local same-family AI code and pilot evidence review; provisional scientific interpretation",
+  "independent_recomputation": {
+    "procedure": "Separate standard-library scorer in isolated Python subprocess, reading the frozen calibration key and forecast CSVs",
+    "forecast_ids_per_method": 384,
+    "first_return_members": 96,
+    "pairs": 48,
+    "artifact_hashes_checked": 66,
+    "pilot_lock_digest_checked": true,
+    "mean_delta": 0.045956010619799294,
+    "paired_ci95": [
+      0.03137199911806319,
+      0.06061907112598419
+    ],
+    "lookup_mae": 0.1137638891381779,
+    "result": "matched locked stop decision within 1e-12"
+  },
+  "findings_resolved": [
+    "Added genuine mid-maintenance and cue-removed return interventions at matched slow-update phase before calibration.",
+    "Bound every calibration evidence file and independent scorer sources for clean replay.",
+    "Bound the report headline to the verified replay archive, including in the workflow without external verifiers.",
+    "Documented layer and batch dimensions for batch-one online inference."
+  ],
+  "separate_retraining_receipt": "retraining_receipt.json",
+  "limits": [
+    "This review is neither human peer review nor cross-vendor validation.",
+    "Only synthetic pilot calibration was scored. Main-study golden evaluation was not performed."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "split": "train_dev",
+  "targets_sha256": "49cae3a67a88f5579a5846c648b996d2bda1da37c969d906a16d2050956309b5",
+  "predictions_sha256": "796ffff801debaf86f9ca8c6411b058b803d2df2f5bcdf5a2c6446c0a5723a5f",
+  "scorer_sha256": "363f85d296d683aab546eefc4e2087e2cf342974924d0fd70e947d51e4603b2d",
+  "scores": {
+    "after_A3": {
+      "n_predictions": 320,
+      "n_groups": 160,
+      "mae": 1.7417452937499998
+    },
+    "after_C3": {
+      "n_predictions": 320,
+      "n_groups": 160,
+      "mae": 1.78913340625
+    },
+    "during_B": {
+      "n_predictions": 320,
+      "n_groups": 160,
+      "mae": 0.29261960625
+    },
+    "first_ABA": {
+      "n_predictions": 320,
+      "n_groups": 160,
+      "mae": 0.14169950859374997
+    },
+    "first_ABC": {
+      "n_predictions": 320,
+      "n_groups": 160,
+      "mae": 2.94219966171875
+    }
+  }
+}

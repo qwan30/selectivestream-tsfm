@@ -1,0 +1,31 @@
+\subsection{A single reversal as return noise increases}\label{sec:crossing}
+
+The comparison between clipping and linear shrinkage has a sharp answer when the old amplitude is known. Keep the true baseline and the independent uniform novel load on \([-6,6]\). Add independent \(sN\) only to the returning target, with \(N\) standard normal. Thus the cost remains \(\mathbb E d^2/12\) as \(s\) changes. This separates the effect of return noise from changes in the price of a correction.
+
+\paragraph{Proposition.}
+Let \(0\le M\le6\) with at least two distinct positive values in its support. Fix \(0<c<\operatorname{ess\,sup}M\). In the known direction compare
+\[
+ d_C=\min(M,c),\qquad d_L=\alpha M,\qquad
+ \alpha=\sqrt{\mathbb E d_C^2/\mathbb E M^2}.
+\]
+There is exactly one \(s_*>0\) where their return MAEs agree. Clipping has smaller MAE below \(s_*\) and linear shrinkage has smaller MAE above it. The statement compares these two actions only.
+
+\emph{Proof.}
+Write \(r_j=M-d_j\) and let \(\Delta(s)\) denote linear minus clipping MAE. Since \(0<\alpha<1\), the actions differ with positive probability. At \(s=0\) clipping is strictly better by the first inequality in~\eqref{eq:two}, whose proof uses only the common second moment. On the other hand, Cauchy--Schwarz gives
+\[
+ \mathbb E[M d_C]<\sqrt{\mathbb E M^2\,\mathbb E d_C^2}=\mathbb E[M d_L],
+ \qquad \mathbb E r_L^2<\mathbb E r_C^2 .
+\]
+Strictness follows because clipping is not proportional to \(M\) on its positive support.
+
+For \(t\ge0\), let \(q(t)=\Pr(r_L>t)-\Pr(r_C>t)\). The two probabilities are the survival function of \(M\) at \(t/(1-\alpha)\) and \(c+t\), respectively. Thus \(q\) is nonnegative up to \(c(1-\alpha)/\alpha\) and nonpositive thereafter. Put \(J(u)=\int_u^6 q(t)\,dt\). It starts at \(\Delta(0)>0\), decreases weakly and then increases weakly to zero. It must become negative because
+\(\int_0^6 J(u)\,du=(\mathbb E r_L^2-\mathbb E r_C^2)/2<0\).
+
+For \(s>0\), the derivative of \(\mathbb E|t+sN|\) in \(t\) is \(2\Phi(t/s)-1\). Integrating first against the residual survival functions and then exchanging the two bounded integrals gives
+\[
+ \Delta(s)=\int_0^6 q(t)\{2\Phi(t/s)-1\}\,dt
+ =\frac{\sqrt{2/\pi}}{s}\int_0^6 J(u)e^{-u^2/(2s^2)}\,du .
+\]
+The last integral tends to the negative integral of \(J\) as \(s\to\infty\), so continuity gives a root. For \(s_2>s_1>0\) the ratio of the exponential weights at \(s_2\) and \(s_1\) increases strictly in \(u>0\). Relative to its value at a sign change of \(J\), this ratio downweights the positive part and upweights the negative part. Hence once the integral is nonpositive it is strictly negative at every larger \(s\). This proves uniqueness. \hfill\(\square\)
+
+With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign and the survival comparison need not hold. We treat that case numerically.

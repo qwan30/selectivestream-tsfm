@@ -1,0 +1,960 @@
+{
+  "utc": "2026-12-04T01:59:16.787798+00:00",
+  "passed": true,
+  "sha256": {
+    "registration.json": "c8a744bc0aa4b68d9c5a1a2f50eb1d92a8ceaae75d0600c3ba6db43d6af24e23",
+    "registration.md": "eb608e577c035912d8d77eb1f4d7577ed24a4942010afeec5316eb986a29bd9f",
+    "split.tsv": "600515f9104a07db4d31aec7acec644c6a920aa10f7b8d912ba542323406ecf0",
+    "inputs.py": "5fd5120a113e2b00584bbadf501b60611d4280de023e4d71cb03f7c49c553799",
+    "pilot.py": "e7fbc6da3d40eadc6b1ce8bd2d02fa8822c69b32410a9729bbcd5c119a352d67",
+    "oracle.py": "1b40ab8810147770944ae36efd10ab019eabd09926bfe898a834baebb8591c8e",
+    "baseline.py": "a434d978854cc8905a0474dd593d2792c21e71693769cffae61dcc48dae7ba1c",
+    "numeric.py": "7e36ea70615f8dac3fcc5002e0f48757014fd0fbc8e60ab27956bdd7a0eeb63c",
+    "candidate.py": "3b8393ff212bbaa2710c94a98fc41989119a71cf5ca48f92d1061c98bde7bc6f",
+    "fixtures-120.json": "8f52b35d6ef8814cac63fd2584e853f9afbc5c4a8b98ca42dafb22a97c0214c3",
+    "controls.json": "7aef2abea21294f85a1075dfcda6342f9cc04ff904adcf7573d0db023c433690"
+  },
+  "resources": {
+    "cpu_s": 0.109375,
+    "wall_s": 0.11768940000001749,
+    "peak_working_set_bytes": 26243072,
+    "finished_utc": "2026-12-04T01:59:16.787798+00:00"
+  },
+  "oracle_summary": {
+    "cases": {
+      "cases": 120,
+      "assignments": 22431,
+      "status_counts": {
+        "tie": 14,
+        "r>5": 70,
+        "r=3": 4,
+        "r=1": 19,
+        "r=2": 10,
+        "r=4": 2,
+        "r=5": 1
+      }
+    },
+    "controls": {
+      "cases": 10,
+      "assignments": 86,
+      "status_counts": {
+        "r=1": 3,
+        "r=2": 1,
+        "r>5": 3,
+        "tie": 3
+      }
+    }
+  },
+  "rows": [
+    {
+      "group": "cases",
+      "name": "case-000",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-001",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-002",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-003",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-004",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-005",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-006",
+      "expected": "r=3",
+      "baseline": "r=3",
+      "candidate": "r=3"
+    },
+    {
+      "group": "cases",
+      "name": "case-007",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-008",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-009",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-010",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-011",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-012",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-013",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-014",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-015",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-016",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-017",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-018",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-019",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-020",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-021",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-022",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-023",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-024",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-025",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-026",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-027",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-028",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-029",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-030",
+      "expected": "r=3",
+      "baseline": "r=3",
+      "candidate": "r=3"
+    },
+    {
+      "group": "cases",
+      "name": "case-031",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-032",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-033",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-034",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-035",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-036",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-037",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-038",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-039",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-040",
+      "expected": "r=4",
+      "baseline": "r=4",
+      "candidate": "r=4"
+    },
+    {
+      "group": "cases",
+      "name": "case-041",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-042",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-043",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-044",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-045",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-046",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-047",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-048",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-049",
+      "expected": "r=3",
+      "baseline": "r=3",
+      "candidate": "r=3"
+    },
+    {
+      "group": "cases",
+      "name": "case-050",
+      "expected": "r=5",
+      "baseline": "r=5",
+      "candidate": "r=5"
+    },
+    {
+      "group": "cases",
+      "name": "case-051",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-052",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-053",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-054",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-055",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-056",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-057",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-058",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-059",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-060",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-061",
+      "expected": "r=4",
+      "baseline": "r=4",
+      "candidate": "r=4"
+    },
+    {
+      "group": "cases",
+      "name": "case-062",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-063",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-064",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-065",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-066",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-067",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-068",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-069",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-070",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-071",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-072",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-073",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-074",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-075",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-076",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-077",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-078",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-079",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-080",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-081",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-082",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-083",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-084",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-085",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-086",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-087",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-088",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-089",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-090",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-091",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-092",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-093",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-094",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-095",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-096",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-097",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-098",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-099",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-100",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-101",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-102",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-103",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-104",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-105",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-106",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-107",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "cases",
+      "name": "case-108",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-109",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-110",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-111",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-112",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-113",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-114",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "cases",
+      "name": "case-115",
+      "expected": "r=3",
+      "baseline": "r=3",
+      "candidate": "r=3"
+    },
+    {
+      "group": "cases",
+      "name": "case-116",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "cases",
+      "name": "case-117",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-118",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "cases",
+      "name": "case-119",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "controls",
+      "name": "outside_top10_changes_macro_winner",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "controls",
+      "name": "exact_two_edits",
+      "expected": "r=2",
+      "baseline": "r=2",
+      "candidate": "r=2"
+    },
+    {
+      "group": "controls",
+      "name": "cannot_stack_two_grades_on_one_cell",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "controls",
+      "name": "zero_ideal_and_tied_order",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "controls",
+      "name": "same_ranking",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "controls",
+      "name": "after_edit_only_tie",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "controls",
+      "name": "budget_six_not_five",
+      "expected": "r>5",
+      "baseline": "r>5",
+      "candidate": "r>5"
+    },
+    {
+      "group": "controls",
+      "name": "same_document_id_different_topics",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    },
+    {
+      "group": "controls",
+      "name": "mirrored_topic_exact_cancellation",
+      "expected": "tie",
+      "baseline": "tie",
+      "candidate": "tie"
+    },
+    {
+      "group": "controls",
+      "name": "negative_initial_gap",
+      "expected": "r=1",
+      "baseline": "r=1",
+      "candidate": "r=1"
+    }
+  ]
+}

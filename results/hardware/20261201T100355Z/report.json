@@ -1,0 +1,73 @@
+{
+  "split": "train_dev",
+  "model": "amazon/chronos-2",
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "config_sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+  "script_sha256": "dd781685451d12d2dbdaefacf0ab2ca0ff0d4af542c609df9d728e6035c52946",
+  "inputs_sha256": "a024bdbf7762d50101782e71bf4361b499110f8031e00437ed623b2a44b69bca",
+  "targets_sha256": "49cae3a67a88f5579a5846c648b996d2bda1da37c969d906a16d2050956309b5",
+  "forecasts_sha256": "ece69901dd110e5f21e18fa8b130d23fd80b606547451fd895c53e96a42c6577",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+cu126",
+  "cuda": "12.6",
+  "chronos": "2.3.2",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "torch.float32",
+  "device": "cuda:0",
+  "forecast_horizon": 1,
+  "batch_origins": 16,
+  "unique_dev_origins": 1280,
+  "history_length_range": [
+    95,
+    243
+  ],
+  "load_seconds": 0.7092663000003085,
+  "first_single_seconds": 0.8185367000005499,
+  "warm_single_median_ms": 65.9581000018079,
+  "timing": {
+    "long": {
+      "seconds": 5.490579799999978,
+      "origins_per_second": 233.1265634277832,
+      "batches": 80,
+      "median_batch_ms": 67.14410000131465,
+      "p95_batch_ms": 79.980379999688
+    },
+    "recent48": {
+      "seconds": 5.467915700002777,
+      "origins_per_second": 234.09285552799395,
+      "batches": 80,
+      "median_batch_ms": 65.94810000024154,
+      "p95_batch_ms": 81.11676000244188
+    }
+  },
+  "peak_torch_allocated_MiB": 487.68505859375,
+  "peak_torch_reserved_MiB": 506.0,
+  "board_initial_used_MiB": 401,
+  "board_total_MiB": 6141,
+  "max_sampled_board_used_MiB": null,
+  "board_samples": 0,
+  "dev_endpoint_mae": {
+    "after_C3": {
+      "long": 0.9472261706990004,
+      "recent48": 2.4875796877377034
+    },
+    "first_ABC": {
+      "long": 5.078814610176015,
+      "recent48": 5.22326497481041
+    },
+    "during_B": {
+      "long": 0.23205579610965252,
+      "recent48": 0.21878485079517365
+    },
+    "after_A3": {
+      "long": 0.3732918628958225,
+      "recent48": 2.3671956346477985
+    },
+    "first_ABA": {
+      "long": 4.889262025801015,
+      "recent48": 5.03371239043541
+    }
+  }
+}

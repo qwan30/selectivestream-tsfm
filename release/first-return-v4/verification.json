@@ -1,0 +1,20 @@
+{
+  "pdf_sha256": "6b1a3091b75ebf196864886744e4bf7a91d12dbcd85b4a26ff832a8d341ab2e0",
+  "zip_sha256": "8d097567f59e7343efa143613721f2fd730d1f8ab595f942761114435182423f",
+  "overleaf_source_sha256": "2f308a321dd90535f7886ad3fd97edca9969132d360e743a975eec5aa3d9bda6",
+  "analysis_receipt_sha256": "e9869a90c0fc7bb708fa90864b0e2eb25ec21fa8900c5bd11d8cb1a63abb0c63",
+  "archive_members_verified": 202,
+  "pages": 20,
+  "clean_rebuild_pdf_matches": true,
+  "overleaf_sources_local_rebuild_matches": true,
+  "clipping_cpu_replay_exact": true,
+  "archived_scoring_replays_exit_zero": true,
+  "independent_clipping_rescore_matches": true,
+  "displayed_author": "Anonymous authors",
+  "author_metadata_empty": true,
+  "release_urls_verified": true,
+  "final_review_sha256": "cf2f3215461e4703d468f5585667e373968f567ca897e2905c418a3d49ecd79c",
+  "bound_release_verifier_passed": true,
+  "alternate_model_review_scope": "Abstract and primary clipping section, PDF and ZIP parity, and PDF author metadata",
+  "alternate_model_abc_check": "review/final-v4-abc-check.txt"
+}

@@ -1,0 +1,17 @@
+oracle OK
+target_anchor OK
+full OK
+fixed_cap OK
+centered OK
+1 bins OK
+2 bins OK
+4 bins OK
+8 bins OK
+16 bins OK
+Posterior, 64 refits, six budgets and independent checks passed
+Original files unchanged 93
+Finite-bin costs and conditional derivatives independently verified
+Tables 4 to 6, 13 references and TeX inputs OK
+Scientific source order and all rendered line counts match, 16 pages, font and bounds OK
+replay 4768190a2c4b541361ab0e8c904952866d54661179f0b67271b22f3170c2d2bb
+overleaf 49335e88557b4b654fc1f5ffa13a16b8e0bf2f15ca56ccc4450615e6a89b407d

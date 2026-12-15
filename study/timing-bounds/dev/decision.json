@@ -1,0 +1,72 @@
+{
+  "started_utc": "2026-12-03T01:02:12.041957+00:00",
+  "elapsed_s": 144.96081780000003,
+  "cpu_s": 140.828125,
+  "peak_working_set_bytes": 63737856,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "z3": "4.13.4",
+  "cases": 32,
+  "methods": {
+    "placements": {
+      "resolved": 24,
+      "within": 0,
+      "above": 24,
+      "p50_wall_s": 0.0005816999999979089,
+      "p95_wall_s": 0.01105149999995092,
+      "cpu_s": 0.09375,
+      "by_family": {
+        "sparse": 4,
+        "regular": 8,
+        "burst": 5,
+        "change_drain": 7
+      }
+    },
+    "enumeration": {
+      "resolved": 27,
+      "within": 3,
+      "above": 24,
+      "p50_wall_s": 0.00047000000000707587,
+      "p95_wall_s": 19.99378360000003,
+      "cpu_s": 97.234375,
+      "by_family": {
+        "sparse": 6,
+        "regular": 8,
+        "burst": 6,
+        "change_drain": 7
+      }
+    },
+    "event_smt": {
+      "resolved": 31,
+      "within": 6,
+      "above": 25,
+      "p50_wall_s": 0.0005798999999910848,
+      "p95_wall_s": 0.8882699999999772,
+      "cpu_s": 21.3125,
+      "by_family": {
+        "sparse": 8,
+        "regular": 8,
+        "burst": 8,
+        "change_drain": 7
+      }
+    },
+    "timing_rules_smt": {
+      "resolved": 31,
+      "within": 6,
+      "above": 25,
+      "p50_wall_s": 0.0006178499999691667,
+      "p95_wall_s": 1.6327789000000053,
+      "cpu_s": 22.171875,
+      "by_family": {
+        "sparse": 8,
+        "regular": 8,
+        "burst": 8,
+        "change_drain": 7
+      }
+    }
+  },
+  "baseline": "event_smt",
+  "absolute_coverage_gain": 0.0,
+  "improved_families": [],
+  "numerical_gate": false,
+  "classifications_sha256": "4e5c60f921daca740c9c4473dfa3c1824de23dbf70a0fd093f0f5d49baab7d20"
+}

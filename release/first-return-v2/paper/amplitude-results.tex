@@ -1,0 +1,23 @@
+The primary condition draws each tag's magnitude as either $0.1$ or $2$, with equal probability, independently for each member and tag. On the same IDs a control replaces $0.1$ by $3$ and keeps $2$. Both conditions share sign, tag, phase, maintenance history, noise and novel workload. We balanced aligned and phase-jittered cosine sources. The common anchor is the mean of the last 12 maintenance observations. For the announced tag, let $z$ be the mean of its 48 past observations minus the known center 8. The two primary policies add a scaled $\mathrm{sign}(z)$ or a scaled $z$ to the anchor. The cosine filter and the five frozen long students are descriptive comparisons.
+
+Using only the near-zero condition, we divided each raw shift by its mean absolute value on 1,024 tune pairs. We chose the lowest ABA MAE among scales from 0 to 2 in steps of 0.005 whose pointwise 99\% upper bound on ABC harm was at most 0.035, preferring the smaller scale on an exact tie. A single candidate per method faced a separate 1,024-pair risk check; an upper 99\% bound above 0.045 triggered a zero correction. Both conditions used the resulting policies. The verification bound exceeded 0.045 for the tag mean, cosine filter and long student. Each used its prescribed zero correction.
+
+The registered precision calculation on 256 development pairs set the evaluation sample to 2,944 independent base pairs, with 1,472 distinct IDs per cosine regime. Each pair contributes two members in each condition, giving 11,776 forecasts. Each forecast is scored on both branches. We committed forecasts before joining outcomes. The bootstrap resampled whole base pairs within each regime 10,000 times, keeping members, branches and conditions together. Student losses were averaged over five fixed checkpoints before resampling. Intervals condition on the selected policies.
+
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Policy & Tuned & Verif.\ $U_{99}$ & Final & ABA (N) & ABC (N) & ABA (C) & ABC (C) \\
+\midrule
+Maintenance mean & --- & --- & --- & 1.0700 & 2.9977 & 2.5073 & 2.9977 \\
+Tag sign & 0.590 & 0.0354 & 0.590 & 0.9483 & 3.0254 & 1.9173 & 3.0270 \\
+Tag mean & 0.420 & 0.0548 & 0.000 & 1.0700 & 2.9977 & 2.5073 & 2.9977 \\
+Cosine filter & 0.425 & 0.0600 & 0.000 & 1.0700 & 2.9977 & 2.5073 & 2.9977 \\
+Long student & 0.445 & 0.0554 & 0.000 & 1.0700 & 2.9977 & 2.5073 & 2.9977 \\
+\bottomrule\end{tabular}
+\caption{Locked policies on near-zero (N, magnitudes 0.1 and 2) and control (C, 3 and 2) streams. The four rightmost columns are absolute MAEs in simulator units. Tuned and final scales are in units of mean absolute correction on tune prefixes. Verification reports the upper 99\% bound on ABC harm against the common anchor. A zero final scale deploys the anchor. The student row averages losses across five frozen checkpoints.\label{tab:amplitude}}
+\end{table}
+
+The primary contrast (near-zero tag mean minus sign) was +0.1217 [+0.1088, +0.1341] on ABA and -0.0277 [-0.0321, -0.0235] on ABC. A win required upper 95\% bounds at most $-0.05$ on ABA and $+0.01$ on ABC, with each policy's upper 95\% ABC harm bound at most $+0.05$ relative to the common anchor. The ABC harms relative to the anchor were +0.0000 [+0.0000, +0.0000] for mean and +0.0277 [+0.0235, +0.0321] for sign. The interval ruled out the prespecified 0.05 ABA improvement for the deployed magnitude policy. The tag-mean forecast equaled the anchor for every held-out prefix. The primary contrast therefore compares this fallback with the verified sign forecast. Held-out performance of the rejected nonzero tag-mean scale remains unmeasured.
+
+For the paired control the mean-minus-sign contrast was +0.5900 [+0.5900, +0.5900] on ABA and -0.0294 [-0.0332, -0.0257] on ABC. The descriptive difference in that contrast (near-zero minus control) was -0.4683 [-0.4812, -0.4559] on ABA and +0.0016 [-0.0004, +0.0037] on ABC. The accompanying score file gives the source-specific estimates and individual checkpoint losses.

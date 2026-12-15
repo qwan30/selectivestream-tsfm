@@ -1,0 +1,48 @@
+{
+  "run_id": "b2-cpu-001",
+  "verified_at_utc": "2026-12-02T11:43:37.5966936Z",
+  "scope": "CPU development pilot core only",
+  "cpu_model": "AMD Ryzen 5 7535HS",
+  "physical_cores": 6,
+  "logical_processors": 12,
+  "visible_ram_kib": 15930392,
+  "cpu_library_threads": 1,
+  "gpu_count_used": 0,
+  "label_seconds_excluding_load": 2.478,
+  "forecast_seconds_excluding_load_including_suffix_control": 658.186,
+  "score_seconds_excluding_load_by_shard": [
+    3.77,
+    17.07
+  ],
+  "score_apps_by_shard": [
+    3,
+    9
+  ],
+  "forecast_process_peak_working_set_kib_observed_lower_bound": 284704,
+  "ram_note": "Read Win32_Process.PeakWorkingSetSize during the run. A process-tree peak was not continuously sampled.",
+  "core_data_and_score_output_bytes": 848911,
+  "projected_npz_and_metadata_bytes": 91082,
+  "femux_venv_bytes": 490249476,
+  "femux_sparse_checkout_bytes_including_git": 619261413,
+  "drive_D_free_bytes_snapshot": 18197946368,
+  "optimizer": "CPU decision tree and KDTree",
+  "seed_tree": 101,
+  "seed_analysis": 20261202,
+  "hashes": {
+    "replay/B2_PILOT.md": "daf1a8f63c402cbe4b45d851d1bd282eb999568b95a4b847298f2dab00ee5d21",
+    "replay/engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "replay/pilot_data.py": "60187fd6289257e96aa986091ec4a811e4d1083c9babc8a7e770429d1f0fe9af",
+    "replay/prepare_b2.py": "ae7136ccfb89d373bc4d625877dfd6d996d8ddfd53a3a7b641e39f2c3bac2884",
+    "replay/score_b2.py": "e180bb6df8f2139b52aefef26efee555a37b86413f84e416cd459e8d723c7239",
+    "replay/summarize_b2.py": "3392396941b1b01606379ee2852cc8b9baac738a5eeeab7295b0eff4bfecff10",
+    "replay/cost_audit.py": "4c852ec7ac6fd692e78484070ccf6ae3c0750027a0cbca9f4ce86c5ff40c0f7b",
+    "replay/switch_control.py": "3873964f45e792ede85d21e4f79a9bc0b3f9339ff80f256981a563d6f8e206a3",
+    "replay/runs/b2-cpu-001/train.npz": "36772e51f967bfc45b181725009746f0d513163807f34c2a14c1183c1516140e",
+    "replay/runs/b2-cpu-001/calibration.json": "04f32a6c1c6aef4568f0ab39a08a2530d5cff9d59e00d71da24609efd9853ae3",
+    "replay/runs/b2-cpu-001/audit.json": "4feca5a2d67c939d15389e110e80a6f1866a64bb6493785c26219a5274ed42b5",
+    "replay/runs/b2-cpu-001/switch-control-nonconstant.json": "7dedc37e7c362cfadecdcc40d49f464b50e9d5e3978f350354ae12433ff73f92",
+    "b0/pilot/metadata.tsv": "8e98f6d43564d309756d17f160f3da235ebdf99d62d34fe6ce91924fa2e657c0",
+    "femux/b2-router.json": "810ee13698373c2f432455004ff8fbdf998e425a9e1862912a66922e514570a4",
+    "femux/b2-router-aligned.json": "023aa8383c50c066667e94130f76e8b20cc5744f27a0cadd06f6885f073a33a1"
+  }
+}

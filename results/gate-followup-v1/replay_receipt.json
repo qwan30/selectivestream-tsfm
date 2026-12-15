@@ -1,0 +1,9 @@
+{
+  "stdout": "PASS exact fresh-dev statistical replay",
+  "altered_csv_detected": true,
+  "result_sha256": "c267e3f33de66bceffe19d570ab38e1c0654a1c989f7fa9571458257e1831258",
+  "lock_sha256": "2813fd023451946b5062e7d5f96f80c35bc15e7c72cb2d88529bd7df0a62f49b",
+  "receipt_sha256": "7d2b1f707f24fc64a394fa1d9d18408fc5c51f8696f195eba54f63f25b49c263",
+  "files_checked": 26,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

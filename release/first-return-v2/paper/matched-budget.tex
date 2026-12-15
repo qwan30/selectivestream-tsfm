@@ -1,0 +1,19 @@
+The development pilot used a shorter training schedule than the earlier within-shape studies. We therefore specified a follow-up on the same two cosine source families before fitting. Both recipes ran on the same local RTX 4050 Laptop GPU. Each recipe used identical 320-pair training samples from each source, one mixed-source Chronos-2 teacher and five stride-4 students with paired initialization seeds (401--405). The short and long recipes used 200 and 800 LoRA steps and 12 and 80 student epochs, respectively. Both teachers started from the same base revision and adapter initialization. The optimizer's learning-rate schedule was indexed to the total steps in each recipe. The comparison estimates the combined effect of the training budget and subsequent calibration. Both tag rules center the observed history at the simulator baseline of 8, also used in the student's input normalization. Every method adds its correction to the mean of the last 12 maintenance observations.
+
+For each training recipe (pooling its five seeds) and each deterministic rule we tuned one scale over the same 81 candidates on 1,024 pairs, minimizing ABA MAE subject to a pointwise 99\% upper bound of 0.035 on ABC harm relative to the shared maintenance mean. We checked the single candidate on 1,024 separate verification pairs and prescribed scale zero if the one-sided 99\% upper bound exceeded 0.045. After fixing the scales, we committed the forecasts on a fresh balanced sample before scoring the two outcomes. All four candidate scales passed the independent risk check.
+
+\begin{table}[tbp]\centering\footnotesize\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & Tuned scale & Verif.\ $U_{99}$ & Final scale & ABA & ABC & Eval.\ $U_{95}$ \\
+\midrule
+Maintenance mean & --- & --- & --- & 3.986 & 2.949 & --- \\
+Tag sign & 0.500 & +0.030 & 0.500 & 3.486 & 2.968 & +0.023 \\
+Tag mean & 0.225 & +0.029 & 0.225 & 3.538 & 2.963 & +0.019 \\
+Short student (200/12) & 0.200 & +0.034 & 0.200 & 3.652 & 2.968 & +0.024 \\
+Long student (800/80) & 0.125 & +0.027 & 0.125 & 3.544 & 2.962 & +0.018 \\
+\bottomrule\end{tabular}
+\caption{Matched training budgets with a common maintenance anchor. ABA and ABC are MAEs on 2,048 fresh evaluation pairs. Verif.\ $U_{99}$ is the one-sided 99\% upper bound on excess ABC MAE for the tuned scale on the independent verification split. Eval.\ $U_{95}$ is the upper endpoint of the two-sided 95\% interval for excess ABC MAE of the deployed scale, relative to the anchor.\label{tab:matched-budget}}
+\end{table}
+
+We defined a practically useful win as an upper 95\% interval endpoint at most $-0.05$ on long-student minus sign-rule ABA MAE and at most $+0.01$ on their ABC difference, with upper bounds on excess ABC MAE relative to the common anchor at most $+0.05$ for both methods. The primary contrasts were +0.058 [+0.054, +0.061] for ABA and -0.006 [-0.009, -0.003] for ABC. The longer student did not meet the joint superiority criterion. In the preplanned descriptive contrasts, long minus short was -0.108 [-0.125, -0.092] on ABA and -0.005 [-0.009, -0.002] on ABC. Long minus tag mean was +0.006 [+0.005, +0.007] and -0.001 [-0.002, +0.000], respectively. Intervals resample base pairs within source (10,000 draws) after averaging losses within pair and across the five student seeds; they condition on the fitted checkpoints.

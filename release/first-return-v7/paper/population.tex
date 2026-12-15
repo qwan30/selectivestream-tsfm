@@ -1,0 +1,52 @@
+\section{What changes when the forecast is noisy?}\label{sec:population}
+
+We now leave the seven evaluation blocks. All results in this section are exploratory population calculations under the unrounded simulator law (Appendix~\ref{app:numerics}). They use no new outcomes. We study the continuous source unless stated otherwise. The earlier tag-mean rule in Appendix~\ref{app:history} is proportional to \(x\), but its near-zero verification selected the anchor fallback. Its other operating point used magnitudes in \([2,6]\). Neither experiment tested nonzero linear shrinkage here.
+
+\subsection{Same information, different correction}
+
+Consider \(b+D(x)\), where \(x=A+\xi\), \(A\) is uniform on \([-1.5,1.5]\) and \(\xi\) has standard deviation \(\sigma_x=0.30/\sqrt{48}\). Both rules use the same historical measurement. Clipping takes the smaller of \(|x|\) and \(c\) in the observed direction. Linear shrinkage takes \(\alpha x\). We bound both shifts in absolute value by 2. At the budgets below the bound affects only negligible Gaussian tails. We choose each parameter to match the same population ABC harm relative to \(b\), integrating over the random anchor as well as the targets. This uses knowledge of the simulator law beyond the calibration prefixes available in the locked test.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrr}\toprule
+Information and noise & ABC harm & Clipping MAE & Linear MAE\\\midrule
+Exact amplitude, no noise & 0.035000 & 0.15864 & 0.18875\\
+Exact amplitude, noisy target and anchor & 0.035000 & 0.23961 & 0.22526\\
+Noisy history, target and anchor & 0.035000 & 0.24200 & 0.22718\\
+Noisy history and target, anchor fixed at 8 & 0.035000 & 0.23342 & 0.22044\\
+Noisy history, target and anchor, fitted cap & 0.035074 & 0.24156 & 0.22671\\
+\bottomrule\end{tabular}
+\caption{Return MAE at matched population harm within each row. The fourth row measures harm relative to the fixed center. The last retains the experimental cap and matches the linear rule to its implied harm.}\label{tab:noise}
+\end{table}
+
+At \(h=0.035\) with all noise sources, \(c=0.81013\) and \(\alpha=0.74740\). Linear shrinkage has 6.12\% lower return MAE (Table~\ref{tab:noise}). The ranking already reverses with exact history. To see why, let \(s\) denote the combined standard deviation of target and anchor noise. With known \(M\), the marginal reduction in expected return loss at step \(d\) is \(2\Phi((M-d)/s)-1\), where \(\Phi\) is the standard normal CDF. Without noise the marginal gain is one until the step reaches \(M\). With noise the gain approaches zero as the step approaches \(M\), while the marginal cost stays positive for \(d>0\). Shrinking small steps frees budget for larger ones. With exact history we find a numerical crossing at \(s\simeq0.08747\). Figure~\ref{fig:noise} shows this change. The ranking also depends on the budget (Table~\ref{tab:budgets}). Neither rule dominates across the settings we examined.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\linewidth]{noise.pdf}
+\caption{Exploratory population comparison at mean harm 0.035. Left, corrections with noisy history. Right, linear minus clipping return MAE with exact historical amplitude as the combined target and anchor noise increases. The dot marks equality.}\label{fig:noise}
+\end{figure}
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Mean ABC harm & 0.010 & 0.020 & 0.030 & 0.035 & 0.040 & 0.050\\\midrule
+Clipping & 0.46215 & 0.35163 & 0.27366 & 0.24200 & 0.21416 & 0.16889\\
+Linear & 0.46592 & 0.34796 & 0.26195 & 0.22718 & 0.19763 & 0.15546\\
+\bottomrule\end{tabular}
+\caption{Population return MAE with all three noise sources. Both rules are rematched at each budget. Clipping wins at the tightest budget shown.}\label{tab:budgets}
+\end{table}
+
+\subsection{Same objective, different information}
+
+Keep the sign of \(x\) and reveal only which of \(K\) bins contains \(|x|\). The internal cuts are \(1.5j/K\) for \(j=1,\ldots,K-1\), with an unbounded last bin. For each bin choose a magnitude in \([0,2]\) to minimize expected return MAE under the same mean harm constraint. A continuous reference observes \(x\) exactly. Each policy uses the known distribution and may use \(b\) only as an additive anchor. This comparison fixes the objective and varies a nested partition. It does not optimize the cut locations.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Magnitude bins & 1 & 2 & 4 & 8 & 16 & Continuous\\\midrule
+Return MAE & 0.40102 & 0.27155 & 0.23716 & 0.22818 & 0.22585 & 0.22506\\
+\bottomrule\end{tabular}
+\caption{Population decisions at mean ABC harm 0.035 with all noise sources. One bin retains only the observed sign. The continuous reference is a posterior decision based on \(x\).}\label{tab:bins}
+\end{table}
+
+The four steps are 0.15033, 0.44701, 0.72835 and 0.96285. They beat plug-in clipping despite coarser information (Tables~\ref{tab:noise} and~\ref{tab:bins}). Conversely, linear shrinkage beats this four-bin rule. For the nested sequence \(K=1,2,4,8,16\), more bins cannot hurt at the population optimum because each refinement can repeat the coarser decisions. This nesting property need not hold after fitting on finite samples.
+
+\paragraph{If the forecast misses the peak.}
+As a stress test, set both first waveform weights to one half, as at a quarter period from the peak. Keep the original corrections fitted to population harm 0.035. The targets now have signal terms \(A/2\) and \(U/2\), with unchanged noise. Return MAEs are 0.24534 for clipping and 0.22404 for linear shrinkage. Both incur mean harm 0.07000. A lower return error alone would hide the risk violation. This shift changes both branches together.

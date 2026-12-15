@@ -1,0 +1,25 @@
+{
+  "scope": "Local A, B0, B1 archive plus dev partition, B2 development decision",
+  "hashes": {
+    "decision.md": "a7b429a2e277cf7dc7c74a12fa23b3d66b20554828c337b401979d50ca8572c2",
+    "protocol.md": "7b0e841a7c609765ca6092412ffc4f3ac2ec55b9c958348ef6ee3ce1aaf1aaba",
+    "baseline-reproduction.tsv": "5886a63ddb17e97d8e40d590454f5272faa07e6eff872b90e548e626cd87da1e",
+    "splits.tsv": "5e25632b53a382716f634b9d5d19376a7b0c0dc0aa44102c807f4bdd3b0bde5e",
+    "exposure.tsv": "ee4ea1cf582ab54af803ee9415c492c4c2f4f4784eab03d1e133333636b91fe5",
+    "runs.tsv": "38e74589dca54ab993d83f0bfe4c9a3fd9aa2adf8d4d1fd4e565e4341b50a46c",
+    "headroom.tsv": "b1f332208728e8129b23009e5c0a9c187bcef4b1227db9904051ee2a3acc8b9a",
+    "b0/current-exposure.tsv": "7e7759f486edf9841793c11521fc7269a48006c30d12d048eee013b8ba246d3b",
+    "b0/lineage.tsv": "cca139b44e6f206963e72b7079ea1fa69b24afb871b8e70448e9df215e964bc6",
+    "b0/dev-denominators.tsv": "6b529d8a62a664bfeef2e58fef52d31b0c3d6eb6a65da7e422347db45cd30a19",
+    "b0/dev-denominator-exposure.tsv": "3166560980957cf416fc5bc4b6b2ccc18b047bca7fc37b56d2319bba95bec5ff",
+    "b0/prior-art.tsv": "14b7567fbbf182dec3218b18a8b0803f9d05b571628835f45517e91db7d78756",
+    "replay/scenario/REPORT.md": "eb0d0af0e399971e70de0355da3446d70ec96d1dd84979cacfcf4b907c76fee4",
+    "d02/REPORT.md": "9299c557f1fc30cc89dddb3b27c467fc9b855ea4e8b8c94c07a34e41471d78ae",
+    "forecasting/diagnostic.pdf": "1d1b134e0d918499e67edd0ae5753f98ab2db7761d49fdd5f15b1d6dc72f5e28"
+  },
+  "ledger_runs": 26,
+  "headroom_rows": 12,
+  "policy_rows": 108,
+  "core_trajectories": 672,
+  "planning_trajectories": 192
+}

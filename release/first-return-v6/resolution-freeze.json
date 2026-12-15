@@ -1,0 +1,26 @@
+{
+  "run_id": "resolution-v1",
+  "executor_session": "resolution-cpu",
+  "protocol": "study/clipping/RESOLUTION.md",
+  "analysis": "study/clipping/RESOLUTION.md",
+  "rubric": "study/clipping/RESOLUTION.md",
+  "lineage": "results/resolution/lineage.tsv",
+  "pilot_receipts": "results/resolution/pilot.jsonl",
+  "expected_attempt_ids": [
+    "quadrature",
+    "imbalance"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "study/clipping/RESOLUTION.md": "85a01a887b44359c16d908a4954adee9d9d3dd7d8500475f026983e2fca30c8b",
+    "study/clipping/resolution.py": "0c9cc1a03154464ee776985c59ef85d37ea3a78b97a3b966ed34fc3801842fff",
+    "study/clipping/run_study.py": "72621e917a45893471fa3953550e896f1903caca3e9662aea3932d1702888e29",
+    "study/clipping/simulator.py": "64db8909bce6cae96885c1db938e07d5b7df9744afaf993e8be9ace00cbd85a8",
+    "results/resolution/lineage.tsv": "4d3253e045e4ec79177dd14d7ce1268c8494a53f96df86bddee126e217cf053b",
+    "results/resolution/registration.json": "45dc948e0bf3c245aa6feb67270c7359ff8b1a056a3f6c88d49b75170070552b",
+    "results/resolution/controls.json": "7ccf537a999557a7f389faf36d5139ca60b173f230cf3911924840220d07ea01",
+    "results/resolution/policies.json": "0a57fb61d21e4a828d7d8a00323428c5447e6dadc91cbc8a4fde6dc8036844a9",
+    "results/resolution/verification.json": "348f4556f49d4ad123617f865f3a79264a5126dfc054f2ff95aada05fb22bc65",
+    "results/resolution/pilot.jsonl": "fcb188f652e387713589d50de45d6acd91ef81742547741a6ab48413a4cc9ac3"
+  }
+}

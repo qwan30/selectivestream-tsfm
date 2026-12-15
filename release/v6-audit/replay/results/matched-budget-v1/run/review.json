@@ -1,0 +1,54 @@
+{
+  "approved": true,
+  "reviewer": "Independent Codex Python method reviewer /root/freeze_audit",
+  "freeze_sha256": "145fe38d00c69ba707ba9caf945d60e491b61b4f0b2b6fc4c26f554e7b2d91bf",
+  "utc": "2026-12-08T12:58:02.197465+00:00",
+  "fit_verification_sha256": "78fcb90f03c02331165e1cf6d277924d95b193323065696fb55cc8b9afda43ac",
+  "design_receipt_sha256": "e7bf5ca2a7a0461755139eb1109d2b155396a28af966b4ecad9fd8d3c9935b19",
+  "fit_files_checked": 22,
+  "study_pairs": 4736,
+  "training_pairs": 640,
+  "tuning_pairs": 1024,
+  "verification_pairs": 1024,
+  "planned_evaluation_pairs": 2048,
+  "evaluation_artifacts_present_at_review": false,
+  "bootstrap_draws": 10000,
+  "checks": [
+    "Frozen sources, artifacts, protocol, lineage and predecessor archive hashes agreed.",
+    "Both actual budgets, teacher settings and initial adapter matched; ten student checkpoint hashes and paired training arrays checked.",
+    "Recomputed all 324 tuning curve rows, candidate scales, independent verification upper bounds and fallbacks from saved tune/verify data, within 1e-12.",
+    "Confirmed planned eval key digest and absence of generated predictions, outcomes and scoring receipts in this run.",
+    "Verified prediction source selects only pre-return histories and drops simulator outcomes before model inference."
+  ],
+  "calibration_recalculation": {
+    "sign": {
+      "selected_scale": 0.5,
+      "tune_abc_upper99": 0.032508815581868473,
+      "scale": 0.5,
+      "verify_abc_upper99": 0.029783172584635424,
+      "fallback": false
+    },
+    "mean": {
+      "selected_scale": 0.225,
+      "tune_abc_upper99": 0.031851692247553486,
+      "scale": 0.225,
+      "verify_abc_upper99": 0.028620509170237226,
+      "fallback": false
+    },
+    "short": {
+      "selected_scale": 0.2,
+      "tune_abc_upper99": 0.03455718388627307,
+      "scale": 0.2,
+      "verify_abc_upper99": 0.03445343384651721,
+      "fallback": false
+    },
+    "long": {
+      "selected_scale": 0.125,
+      "tune_abc_upper99": 0.029640121163572793,
+      "scale": 0.125,
+      "verify_abc_upper99": 0.02696523794726277,
+      "fallback": false
+    }
+  },
+  "scope": "Internal AI methods review before evaluation. Synthetic two-source design; inferential intervals conditional on fitted models and fixed operating policies."
+}

@@ -1,0 +1,25 @@
+\section{Population calculations and sensitivity}\label{app:numerics}
+
+\paragraph{Information and risk.}
+Write \(E=b-8\), \(Z=\eta-E\), and \(s^2=0.15^2+0.25^2/12\) for the full noise setting. Then \(Z\sim\mathcal N(0,s^2)\) independently of \((A,x,U)\). The shift cannot depend on \(E\). This restriction matters because the true center 8 is available to the simulator. Using 8 directly removes \(0.25^2/12\) from the variance and changes the reference for harm. A comparison on the original scale would subtract \(\mathbb E|U+\eta-E|-\mathbb E|U+\eta|\simeq0.000434\) from the fixed-center harm in Table~\ref{tab:noise}.
+
+Let \(R=\operatorname{sign}(x)\) and \(B\) be the magnitude bin or the exact \(|x|\). Set \(T=R(A+Z)\). A shift \(Rd\) incurs conditional return loss \(\mathbb E[|T-d|\mid B]\) by symmetry, including the probability that \(R\) is wrong. Its novel cost is \(\psi_s(d)=\mathbb E[|U+Z-d|-|U+Z|]\). Conditional on \(B\), the penalized objective is convex, with interior equation
+\[
+ 2 F_{T\mid B}(d)-1+\lambda \{2 F_{U+Z}(d)-1\}=0 .
+\]
+We solve in \([0,2]\), using the corresponding endpoint if the derivative has no interior zero. A common \(\lambda\ge0\) that gives a binding budget yields a constrained optimum by averaging the conditional inequalities. At \(h=0.035\) the continuous multiplier is about 6.09242. This is an oracle for the specified information and distribution. It cannot adapt to the observed anchor error or inspect the 48 individual values.
+
+\paragraph{Numerical method.}
+For \(s>0\), the expected absolute error at residual \(v\) is
+\(2s\varphi(v/s)+v(2\Phi(v/s)-1)\), where \(\varphi\) is the standard normal density. We integrate this function over the uniform novel amplitude to check harm. For the noisy posterior we use \(d/6\) for the novel derivative, since \(|d|\le2\) stays more than 24 noise standard deviations from the support edges. The approximation comes from ignoring Gaussian tails. Likewise, we initialize the matched cap and slope by
+\[
+ c^2-2c^3/(3L)=12h,\qquad \alpha^2(L^2/3+\sigma_x^2)=12h .
+\]
+We check the integrated harm of each resulting rule within \(10^{-10}\) of its target. With the fitted cap we instead solve for the slope at that cap's integrated harm.
+
+For the nonnegative half of \(x\), integrate over \(z=(x-A)/\sigma_x\) subject to \(|A|\le L\) and \(|z|\le10\), with joint weight \(\varphi(z)/L\). Split the outer integral at policy knots and \(L\). We use Gauss--Legendre quadrature with 48 and 80 nodes per interval and solve for the multiplier by root finding. Reported MAEs agree within \(10^{-7}\). A separate adaptive integration conditions first on the historical noise and splits the amplitude integral at shifted knots. It agrees within \(10^{-8}\) for Table~\ref{tab:noise} and the finite bins in Table~\ref{tab:bins}. These checks concern numerical precision, not sampling uncertainty.
+
+\paragraph{Refitting and mixture shift.}
+For a separate sensitivity check, we draw 64 independent calibration sets of \(32\,768\) opposite-sign pairs with shared Gaussian anchor errors and independent magnitudes and historical errors. We solve the empirical quadratic calibration equation in Section~3 for clipping and linear shrinkage, then integrate population losses for each fit. Across these fits the sample standard deviations of \(c\) and \(\alpha\) are 0.00149 and 0.00143. Return MAE standard deviations are 0.00055 and 0.00086, and harm standard deviations are 0.000093 and 0.000134, respectively. The paired MAE difference (clipping minus linear) ranges from 0.01352 to 0.01590. This check omits rounding, verification and two-level selection. It does not change the experimental intervals.
+
+For the locked two-point cap the unrounded expected harms conditional on small and large true amplitudes are 0.000990 and 0.068687. Weighting by \(1-p,p\) puts the crossing at \(p\simeq0.724\) and gives 0.05176 at \(p=0.75\). The realized interval in Table~\ref{tab:shift} spans the limit even though this model calculation is above it.

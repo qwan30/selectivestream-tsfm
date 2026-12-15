@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-04T05:45:09.954421+00:00",
+  "script_sha256": "2fe98ddd37d287981419c121a9f9467bc62c414ba0fd11c52c037913ed70f56c",
+  "protected_path_attempts": [],
+  "files": {
+    "lock.json": "0158d6865d01686550fc7b5ddb293da74e2e339444bbc7581a38345bfc3ca989",
+    "teacher_comparison.json": "2a348c6a2f65daecebd215a992320d900d513f2d033b9b29e53bf4517a5ee6be",
+    "result.json": "827866638d74deae7e0f8aaffc24c197731993b2e937e9bc5a88bab7f3efa11f",
+    "REPORT.md": "3f7df54df2a0c8eac4449bf2a2d28b407b95b8f905beb9878254f719e1578661"
+  },
+  "checkpoint_dir": "C:\\Users\\NITRO\\AppData\\Local\\Temp\\rp2-lora-ckpt",
+  "checkpoint_count": 80
+}

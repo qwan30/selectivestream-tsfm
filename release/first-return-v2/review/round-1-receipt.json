@@ -1,0 +1,15 @@
+{
+  "conversation_id": "90cca727-cd8a-479e-82c0-0c1acc5f401e",
+  "status": "SUCCESS",
+  "duration_seconds": 386.0228122,
+  "num_turns": 2,
+  "usage": {
+    "input_tokens": 105175,
+    "output_tokens": 11023,
+    "thinking_tokens": 0,
+    "cache_read_tokens": 673421,
+    "total_tokens": 116198
+  },
+  "model": "claude-sonnet-5-5-high",
+  "transport": "Antigravity CLI using a native Anthropic model, resumed after the first print timed out"
+}

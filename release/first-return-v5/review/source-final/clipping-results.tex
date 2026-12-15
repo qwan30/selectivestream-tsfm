@@ -1,0 +1,23 @@
+\begin{table}[tbp]\centering\small
+\begin{tabular}{llrrrr}\toprule
+Evaluation & Policy & ABA MAE & ABC MAE & ABC harm & Upper 95\% limit \\ \midrule
+Original & Anchor & 1.0752 & 2.9891 & --- & --- \\
+ & Sign & 0.9495 & 3.0249 & 0.0357 & 0.0378 \\
+ & Clipping & 0.6096 & 3.0232 & 0.0341 & 0.0387 \\
+\midrule
+Replication & Anchor & 1.0763 & 3.0015 & --- & --- \\
+ & Sign & 0.9504 & 3.0360 & 0.0345 & 0.0356 \\
+ & Clipping & 0.6102 & 3.0373 & 0.0358 & 0.0381 \\
+\bottomrule\end{tabular}
+\caption{First-return errors on \(16\,384\) original and \(65\,536\) new pairs. ABC harm is excess MAE over the maintenance anchor. The last column gives the upper endpoint of its two-sided 95\% interval. The cap is 0.05.}\label{tab:clipping}
+\end{table}
+
+\paragraph{Original evaluation.} The sign step was 0.6480 and the clipping cap was 0.9153. Clipping minus sign was \(-0.3399\) on ABA (95\% CI \([-0.3416, -0.3383]\)) and \(-0.0016\) on ABC (95\% CI \([-0.0060, +0.0027]\)). The 90\% ABC interval \([-0.0053, +0.0020]\) crossed the lower bound (TOST \(p=0.0669\)). The joint criterion failed despite the ABA improvement and both policies meeting the harm cap (Table~\ref{tab:clipping}).
+
+\paragraph{Independent replication.} After seeing the first result, we fixed a new sample of \(32\,768\) pairs per regime. At the original estimated pair standard deviation of 0.2863 and absolute ABC difference of 0.00165, a normal approximation gave about 91\% power for the equivalence test. We kept the simulator, policies, thresholds and analysis unchanged, committed all forecasts before generating outcomes and scored once. We report separate decisions at the original nominal level without pooling samples.
+
+The replication met all four conditions. The ABA difference was \(-0.3403\) (95\% CI \([-0.3411, -0.3394]\)). The ABC difference was \(+0.0013\) (95\% CI \([-0.0009, +0.0035]\)). Its 90\% interval \([-0.0006, +0.0031]\) lay within \(\pm0.005\) (TOST \(p=0.000416\)). The ABC standard error fell from 0.00224 to 0.00112. Both 95\% ABC intervals included zero, so neither evaluation established lower ABC error for clipping.
+
+Original differences by regime (ABA, ABC) were \((-0.3401, +0.0019)\) for aligned and \((-0.3398, -0.0052)\) for jittered histories. The integrated ABC difference was \(+0.00025\) (95\% CI \([-0.00012, +0.00063]\)).
+Replication differences by regime (ABA, ABC) were \((-0.3404, +0.0006)\) for aligned and \((-0.3401, +0.0019)\) for jittered histories. The integrated ABC difference was \(+0.00035\) (95\% CI \([+0.00016, +0.00054]\)).
+These descriptive checks use the known ABC law for integration. The small positive integrated difference in the replication illustrates that equivalence permits a nonzero cost. In the noiseless uniform model, increasing harm from 0.035 to 0.040 moves the large-return sign frontier by 0.0447 ABA MAE.

@@ -1,0 +1,29 @@
+{
+  "teacher": {
+    "seed": 173,
+    "data_seed": 173,
+    "max_steps": 800,
+    "learning_rate": 0.0001,
+    "lr_scheduler_type": "linear",
+    "fp16": false,
+    "bf16": false,
+    "tf32": false,
+    "per_device_train_batch_size": 64,
+    "gradient_accumulation_steps": 1,
+    "adapter_initial_sha256": "02f7cd775effd593c2e8c275cf709475bff26966c971dc2ead1058cc7d36ba2e",
+    "actual_steps": 800
+  },
+  "teacher_fit_seconds": 265.0784415999999,
+  "teacher_targets_seconds": 36.15881409999997,
+  "teacher_peak_gpu_bytes": 1866514944,
+  "student_peak_gpu_bytes": 118434816,
+  "student_epochs": 80,
+  "student_fit_seconds": {
+    "401": 43.43143199999986,
+    "402": 44.40059670000005,
+    "403": 41.69264149999981,
+    "404": 42.29951619999997,
+    "405": 41.2315251
+  },
+  "train_rows_sha256": "34500ceb401dcc6cba0707d50629f1a5e3dcfa42b12f87bc62010972b2367908"
+}

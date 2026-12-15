@@ -1,0 +1,92 @@
+{
+  "dataset": "ETTh1",
+  "target": "LULL",
+  "source_commit": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+  "archive_sha256": "41e0e713ced4fda3f81234ab33b4854350be4a03d09fbd3615785d75638dbe30",
+  "dataset_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+  "train_range_half_open": [
+    0,
+    2880
+  ],
+  "validation_range_half_open": [
+    2880,
+    3600
+  ],
+  "test_range_half_open": [
+    3600,
+    14400
+  ],
+  "training_mean": 1.0284538174992324,
+  "training_population_std": 0.5839904079821026,
+  "metric_units": "train-standardized LULL",
+  "lookback": 60,
+  "seed": 3407,
+  "rows": [
+    {
+      "horizon": 30,
+      "origins": 359,
+      "scored_targets": 10770,
+      "first_target_row": 3600,
+      "last_target_row": 14369,
+      "method": "persistence",
+      "mse": 0.3310154895666929,
+      "mae": 0.3899680576952193,
+      "reported_mse": null
+    },
+    {
+      "horizon": 30,
+      "origins": 359,
+      "scored_targets": 10770,
+      "first_target_row": 3600,
+      "last_target_row": 14369,
+      "method": "timemixer",
+      "mse": 0.2863432033424308,
+      "mae": 0.3549167849543308,
+      "reported_mse": 0.295
+    },
+    {
+      "horizon": 30,
+      "origins": 359,
+      "scored_targets": 10770,
+      "first_target_row": 3600,
+      "last_target_row": 14369,
+      "method": "cep",
+      "mse": 0.2729246654660198,
+      "mae": 0.34682241943165465,
+      "reported_mse": 0.274
+    },
+    {
+      "horizon": 60,
+      "origins": 179,
+      "scored_targets": 10740,
+      "first_target_row": 3600,
+      "last_target_row": 14339,
+      "method": "persistence",
+      "mse": 0.4704902319301959,
+      "mae": 0.448517288028625,
+      "reported_mse": null
+    },
+    {
+      "horizon": 60,
+      "origins": 179,
+      "scored_targets": 10740,
+      "first_target_row": 3600,
+      "last_target_row": 14339,
+      "method": "timemixer",
+      "mse": 0.3881662398391282,
+      "mae": 0.4053846457063045,
+      "reported_mse": 0.376
+    },
+    {
+      "horizon": 60,
+      "origins": 179,
+      "scored_targets": 10740,
+      "first_target_row": 3600,
+      "last_target_row": 14339,
+      "method": "cep",
+      "mse": 0.3754729412767125,
+      "mae": 0.39771812041944804,
+      "reported_mse": 0.371
+    }
+  ]
+}

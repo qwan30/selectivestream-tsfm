@@ -1,0 +1,13 @@
+\begin{table}[tbp]\centering\footnotesize
+\begin{tabular}{lrrr}\toprule
+Policy & ABA MAE & ABC MAE & ABC harm \\ \midrule
+Maintenance mean & 1.0752 & 2.9891 & --- \\
+Tag sign & 0.9495 & 3.0249 & \(+0.0357\) \\
+Tag clipping & 0.6096 & 3.0232 & \(+0.0341\) \\
+\bottomrule\end{tabular}
+\caption{Held-out magnitude comparison on \(16\,384\) independent base pairs. ABC harm is excess MAE relative to the maintenance mean.}\label{tab:clipping}
+\end{table}
+
+The locked sign step was 0.6480, and the clipping cap was 0.9153. The clipping-minus-sign difference was \(-0.3399\) on ABA (95\% CI \([-0.3416, -0.3383]\)) and \(-0.0016\) on ABC (95\% CI \([-0.0060, +0.0027]\)). The 90\% ABC interval was \([-0.0053, +0.0020]\) (TOST \(p=0.0669\)). The upper 95\% endpoints for ABC harm were 0.0378 for sign and 0.0387 for clipping. The comparison failed the registered joint criterion. The ABA reduction passed its margin and both policies passed the harm cap. The ABC interval crossed the lower equivalence bound.
+
+The integrated ABC difference on evaluation prefixes was \(+0.0003\) (95\% CI \([-0.0001, +0.0006]\)). In the noiseless uniform model a harm increase from 0.035 to 0.040 changes the large-return sign frontier by 0.0447 ABA MAE. This model-specific reference gives the scale of the equivalence margin.

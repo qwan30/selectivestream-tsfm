@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "pdf_sha256": "93c424a2d512939e23e6fdd4059a16a076c49d0bdacc38b484f68e1cb74180fd",
+  "supplement_sha256": "53553db8ac819ce8a3bb9dfd4472ef31361bccdcb336401b1c07bd4d0101f729",
+  "source_sha256": "527aae1fa228c859364c6a8b6cd86cdb1ecd68d50e2a73396b8318d959ee9692",
+  "pages": 13,
+  "supplement_bytes": 68236463,
+  "files_verified": 233,
+  "analysis_artifacts": 91,
+  "source_files": 18,
+  "pdf_urls": 13,
+  "fresh_unzip": true,
+  "existing_environments": true,
+  "sign_replays": [
+    16384,
+    65536
+  ],
+  "cells": {
+    "85": 65536,
+    "86": 65536,
+    "87": 32768,
+    "88": 32768,
+    "89": 32768,
+    "90": 32768,
+    "91": 32768
+  },
+  "evaluation_pairs": 294912,
+  "descriptive_decomposition": {
+    "below": {
+      "weight": 0.539276123046875,
+      "aba_contribution": -0.03490521563817363,
+      "abc_contribution": 0.0005774318024662142
+    },
+    "at": {
+      "weight": 0.460723876953125,
+      "aba_contribution": 0.006368174788832648,
+      "abc_contribution": -0.0011250631463823658
+    }
+  },
+  "field_sources": 6,
+  "field_verdict": "metadata_insufficient",
+  "windows": 91,
+  "deployments": 1,
+  "amplitude_forecasts": 11776,
+  "cpu_calibration": "PASS after first allocation failure, ONEDNN_PRIMITIVE_CACHE_CAPACITY=2 and DNNL_PRIMITIVE_CACHE_CAPACITY=2",
+  "new_training": false,
+  "new_holdout": false,
+  "blind_citation_audit": false
+}

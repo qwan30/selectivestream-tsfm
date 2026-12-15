@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-04T10:20:12.232225+00:00",
+  "hardware": "Tesla T4",
+  "elapsed_seconds": 2329.2709564259985,
+  "script_sha256": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5",
+  "protected_path_attempts": [],
+  "files": {
+    "lock.json": "46799cec1114a333ba179a11dc0d565af9cbaed932637fc5576adf04d8f13ffe",
+    "teacher_comparison.json": "70acb191a278b26b19c95d74de068dac5ad1f045eeea918f678e6896ad97ccc1",
+    "result.json": "299453b32dccfb74510e1b72577ba80a4afc4d0a9d04f8944b6329bc84837163",
+    "REPORT.md": "12ad87c1222778ed416ce9f71f1786c2b74f1856b71b52464e59c6c28a572be9"
+  },
+  "checkpoint_dir": "/content/colab_ultra_ckpt",
+  "checkpoint_count": 240
+}

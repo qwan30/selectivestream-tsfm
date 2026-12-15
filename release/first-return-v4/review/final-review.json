@@ -1,0 +1,12 @@
+{
+  "pdf_sha256": "6b1a3091b75ebf196864886744e4bf7a91d12dbcd85b4a26ff832a8d341ab2e0",
+  "zip_sha256": "8d097567f59e7343efa143613721f2fd730d1f8ab595f942761114435182423f",
+  "analysis_receipt_sha256": "e9869a90c0fc7bb708fa90864b0e2eb25ec21fa8900c5bd11d8cb1a63abb0c63",
+  "verdict": "pass",
+  "model": "Gemini 4 Neon (High)",
+  "reviewer_session": "8a9b1255-a67d-4c54-bcc9-4d2ed1102139",
+  "scope": "Independent read-only review of the exact anonymous PDF and supplemental ZIP",
+  "evidence": "review/final-v4-cross-family.jsonl",
+  "verdict_excerpt": "review/final-v4-conclusion.txt",
+  "transport": "The verdict, artifact hashes, parity, and metadata were returned before the prose stream timeout."
+}

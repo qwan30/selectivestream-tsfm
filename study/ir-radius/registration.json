@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-03T02:06:48.404543+00:00",
+  "protocol": "eb608e577c035912d8d77eb1f4d7577ed24a4942010afeec5316eb986a29bd9f",
+  "adopted_plan": "21d9f8f4bb7bc892232262ebd88deaf154de445145a9dbc28690ca559fa40db2",
+  "split_sha256": "600515f9104a07db4d31aec7acec644c6a920aa10f7b8d912ba542323406ecf0",
+  "nist_source": "https://trec.nist.gov/data/deep/2019qrels-pass.txt",
+  "nist_sha256": "8a1f10d550732e4cd91d7fc49846a3784de4040972f583e69285a88f3c5fee92",
+  "dev": [
+    "451602",
+    "962179",
+    "156493",
+    "1133167",
+    "1115776",
+    "131843",
+    "1114646",
+    "104861",
+    "264014",
+    "1129237",
+    "1037798",
+    "168216"
+  ],
+  "sealed_count": 31,
+  "score_rows_parsed": 0
+}

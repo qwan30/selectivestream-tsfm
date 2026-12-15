@@ -1,0 +1,29 @@
+[
+  "https://api.crossref.org/works/10.1145/3774904.3792731",
+  {
+    "title": [
+      "Dynamic Multi-period Experts for Online Time Series Forecasting"
+    ],
+    "DOI": "10.1145/3774904.3792731",
+    "container-title": [
+      "Proceedings of the ACM Web Conference 2026"
+    ],
+    "page": "7669-7678",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          12
+        ]
+      ]
+    },
+    "author": [
+      "Seungha Hong",
+      "Sukang Chae",
+      "Suyeon Kim",
+      "Sanghwan Jang",
+      "Hwanjo Yu"
+    ]
+  }
+]

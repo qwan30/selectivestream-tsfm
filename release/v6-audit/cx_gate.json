@@ -1,0 +1,163 @@
+{
+  "gate": "cx_verify.py",
+  "deterministic": true,
+  "recomputed_from": "A+B",
+  "b_blind": false,
+  "counts": {
+    "MATCH": 0,
+    "MINOR": 0,
+    "ESCALATE": 13
+  },
+  "entries": [
+    {
+      "dedup_key": "01",
+      "key": "chronos",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "02",
+      "key": "biz",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "03",
+      "key": "adaptivecrc",
+      "verdict": "ESCALATE",
+      "reason": "secondary field absent on one side: pages,volume",
+      "fields": {
+        "pages": "absent",
+        "title": "same",
+        "url": "same",
+        "volume": "absent",
+        "year": "same",
+        "authors": "same",
+        "venue": "same"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "04",
+      "key": "dyname",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "05",
+      "key": "lakens",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "06",
+      "key": "lloyd",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "07",
+      "key": "automixer",
+      "verdict": "ESCALATE",
+      "reason": "venue pair not resolvable from the declared alias table",
+      "fields": {
+        "doi": "same",
+        "issue": "absent",
+        "pages": "absent",
+        "title": "same",
+        "url": "differs",
+        "volume": "absent",
+        "year": "same",
+        "authors": "same",
+        "venue": "differs_unknown_alias"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "08",
+      "key": "fsnet",
+      "verdict": "ESCALATE",
+      "reason": "venue pair not resolvable from the declared alias table",
+      "fields": {
+        "title": "same",
+        "url": "differs",
+        "year": "same",
+        "authors": "same",
+        "venue": "differs_unknown_alias"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "09",
+      "key": "memcast",
+      "verdict": "ESCALATE",
+      "reason": "secondary field absent on one side: pages,volume",
+      "fields": {
+        "pages": "absent",
+        "title": "same",
+        "url": "same",
+        "volume": "absent",
+        "year": "same",
+        "authors": "same",
+        "venue": "same"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "10",
+      "key": "altt",
+      "verdict": "ESCALATE",
+      "reason": "identifying field differs: authors",
+      "fields": {
+        "pages": "absent",
+        "title": "same",
+        "url": "same",
+        "volume": "absent",
+        "year": "same",
+        "authors": "differs",
+        "venue": "same"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "11",
+      "key": "cep",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    },
+    {
+      "dedup_key": "12",
+      "key": "onenet",
+      "verdict": "ESCALATE",
+      "reason": "venue pair not resolvable from the declared alias table",
+      "fields": {
+        "title": "same",
+        "url": "differs",
+        "year": "same",
+        "authors": "differs",
+        "venue": "differs_unknown_alias"
+      },
+      "blind": false
+    },
+    {
+      "dedup_key": "13",
+      "key": "saraf",
+      "verdict": "ESCALATE",
+      "reason": "flags: degraded_search",
+      "fields": {},
+      "blind": false
+    }
+  ]
+}

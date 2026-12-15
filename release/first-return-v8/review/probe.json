@@ -1,0 +1,19 @@
+{
+  "threadId": "142841c4-6f02-4217-b848-4081b302dfa3",
+  "content": "437\n",
+  "model": "gemini-4-neon-high",
+  "effort": "high",
+  "status": "SUCCESS",
+  "selectedModelLabel": "Gemini 4 Neon (High)",
+  "effortSource": "cli_selected_model_variant",
+  "requestedModel": "gemini-4-neon-high",
+  "requestedEffort": "high",
+  "requested": "gemini-4-neon-high",
+  "utc": "2026-12-15T17:24:27.591770+00:00",
+  "isError": false,
+  "input_sha256": "0bab14a3d128a1f84350d2f36802042305087a8f21ec13abc737c256906aaede",
+  "bridge": {
+    "name": "antigravity-exec",
+    "version": "1.0.0"
+  }
+}

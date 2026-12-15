@@ -1,0 +1,124 @@
+{
+  "run_id": "A-closure-20261202",
+  "audit_utc": "2026-12-02T05:58:52.558490+00:00",
+  "prepared_utc": "2026-12-02T00:39:01.351857+00:00",
+  "method_review_utc": "2026-12-02T00:38:43.570473+00:00",
+  "scopes": [
+    {
+      "scope": "two",
+      "expected_prefixes": 2048,
+      "planned_outcomes": 4096,
+      "prior_input_and_target_commitments": {
+        "inputs.jsonl": "c0053ccb2ef343222522b060e1deaff0d0bdf912d5eaa7e2886b69296a402c37",
+        "targets.csv": "9623781ad964f6941820409b7c22e8757cf02c38486241aad9944d6eaae66538"
+      },
+      "forecast_file_present": true,
+      "observed_forecast_sha256": "622c8d2a771850a6280058fb75a11dd9e4ad15c98e037b7b38d9252fdb960f4b",
+      "rows_observed_excluding_header": 2048,
+      "joint_prediction_commitment_utc": null,
+      "label_access_by_this_audit": false,
+      "historical_scoring_access": "no scoring receipt; OS access history unavailable"
+    },
+    {
+      "scope": "one",
+      "expected_prefixes": 768,
+      "planned_outcomes": 960,
+      "prior_input_and_target_commitments": {
+        "inputs.jsonl": "6ca49198b3eae2576693629bb5de00c5d9591ad1165841d3f2ea29390ffd410f",
+        "targets.csv": "201216a3693bd9dd7db7cf80adc5c9730c6663fcae4ccfd6a154330dca232ad2"
+      },
+      "forecast_file_present": false,
+      "observed_forecast_sha256": null,
+      "rows_observed_excluding_header": null,
+      "joint_prediction_commitment_utc": null,
+      "label_access_by_this_audit": false,
+      "historical_scoring_access": "no scoring receipt; OS access history unavailable"
+    },
+    {
+      "scope": "robot",
+      "expected_prefixes": 91,
+      "planned_outcomes": 91,
+      "prior_input_and_target_commitments": {
+        "inputs.jsonl": "54fbb3bcfb7a1af2f97e14af691c4bd29874c996690e31976dc0e7607344bdf3",
+        "targets.csv": "7c0eada4002539d51e274542f5489782ece17dc3b2b39cff969d9ff34d9c36d6"
+      },
+      "forecast_file_present": false,
+      "observed_forecast_sha256": null,
+      "rows_observed_excluding_header": null,
+      "joint_prediction_commitment_utc": null,
+      "label_access_by_this_audit": false,
+      "historical_scoring_access": "no scoring receipt; OS access history unavailable"
+    }
+  ],
+  "two_csv_lastwrite_utc": "2026-12-02T00:39:59.283845+00:00",
+  "live_python_confirmation_processes_at_inspection": 0,
+  "input_sha256": {
+    "confirmation/freeze.json": "1d47445f61f388520b1c579a0fa98d99692ff1825e64004467831331ec93a094",
+    "confirmation/PROTOCOL.md": "73bf992f482161a5e268aa218ce606c4820a95cfc40af89dd367b96d4776eb74",
+    "confirmation/prepared.json": "5731812948627e189d1dfdb364c3e56087250d7d98735d1c7caf0e2b0d337ab6",
+    "confirmation/run.py": "64964b36a9e8ebc82fe086c8677557d2154e50c5423611e053ca22fabd068f5b",
+    "confirmation/broker.py": "db20050ae4528d447c0463ee2143dfa6f87246fbafdeb320ac5a63b34ba34cda",
+    "confirmation/scoring.py": "d40a35e98e7f703e40963f8ebdb1a10fff798ecef69df790ab241768c4dcadad",
+    "results/confirmation-v1/review.json": "6e604a6bf225e2e65b95d65f798101a6f76ba1892adcc43243ffd928f7f9ee4c",
+    "results/confirmation-v1/run/design.json": "1fead5e75b6bb868d97f7576b1456e9f283f82675217834f1f17746c90c7abfc",
+    "results/pilot-v1/decision.json": "9d0e9077c82e9333ee4516057965fe8ee300e8d4dd14d65163a7952ea9cb32ea",
+    "results/pilot-v1/replay_receipt.json": "9b8154c94d73e573a9b3c153901a7fbe18597c2b7902d8aaf15ad64757ca8f76",
+    "results/gate-followup-v1/result.json": "c267e3f33de66bceffe19d570ab38e1c0654a1c989f7fa9571458257e1831258",
+    "results/kd-scale-v1/result.json": "cf288dc0c8526dd2fbcece9ea284a26a7a5391b82fd0d0e3d4edc29ba605ad24",
+    "results/kd-scale-v1/selection.csv": "ec755a9058fe13191fa28328c27e29e810c15c4f8d25a6c431574acd07fdcc83",
+    "results/kd-lookup-v1/result.json": "297476d7c7847911179f0baeb784ab5a650eba93638cc7dba38c23ef220782a3",
+    "results/assumptions-dev/summary.json": "f964d36de0667e0f26d259290d523f813d51842a3d71170f063f1adc30075f11",
+    "results/benchmark-ett/summary.json": "8ffd77ec0543b4f60d868743a4ce1d3f821c1aa014e59ee9efe4e17f2e339524",
+    "results/preparation/gift_replay.json": "09282f386abe52ab8f9e11465a77fab46f19e3b1e360e4658707a16cc177be62",
+    "results/benchmark-gift/Chronos-2.npz": "b69edd1043a0901436a5605b7d2526b5bb515299ce125fedeefc407de9e55f2a",
+    "results/benchmark-gift/Chronos-2.run.json": "9477b594b21f9a2d93ebd9fda48c5b6e87c3dc1d2d88f3cb444bbe3fa3e16d92",
+    "results/benchmark-gift/Chronos-2.scores.json": "981bcfcc6831ae37de412657d16efe3a1486124ceb889c36b8e95905582b0ea4",
+    "references/gift/TiRex-2-Zeroshot.csv": "29f560caaedc57aeddabaa2d79fc4622336a1e9ae9abf50331082f0c08e2caba",
+    "paper/build_tables.py": "4d0f88067ae0feb159ed07fdb5ffb137df87f0f94445b027f64fd324a9c24118",
+    "paper/manuscript.tex": "7f8d016b6d25f6621f62a9d9605dc29605af043917f8582f5111902063fdf6e4",
+    "paper/tmlr.sty": "816214ff5919aa457b6b443bee52b15d9561421417b7f8a50cc84651519f0002",
+    "paper/fancyhdr.sty": "3d2922548e0e5f1a6c5676eda6ebb6dc20d7d305b4d8c2be5f1c833fb1084e6d"
+  },
+  "public_score_replay": {
+    "Chronos-2": "exact score JSON match via score() (no output mutation)",
+    "Naive_and_Seasonal_Naive": "exact MASE, 228002 each",
+    "ETTh1_strict_cli": "fails exact summary equality; all raw hashes, timestamps, target arrays, configs, metric tolerances, supports and displayed scores pass",
+    "ETTh1_mse_differences": [
+      {
+        "method": "cep",
+        "horizon": 30,
+        "saved": 0.2729246654660198,
+        "local": 0.27292466546601984
+      },
+      {
+        "method": "persistence",
+        "horizon": 60,
+        "saved": 0.4704902319301959,
+        "local": 0.47049023193019585
+      },
+      {
+        "method": "cep",
+        "horizon": 60,
+        "saved": 0.3754729412767125,
+        "local": 0.37547294127671255
+      }
+    ]
+  },
+  "clean_build": {
+    "start_utc": "2026-12-02T05:57:43.6852042Z",
+    "end_utc": "2026-12-02T05:57:53.9096443Z",
+    "elapsed_seconds": 10.2244401,
+    "hardware": "AMD Ryzen 5 7535HS",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "matplotlib": "3.10.8",
+    "tectonic": "0.17.0+20260731",
+    "source_date_epoch": 1796169600,
+    "seed": "No inference or stochastic data generation",
+    "file": "diagnostic.pdf",
+    "sha256": "1d1b134e0d918499e67edd0ae5753f98ab2db7761d49fdd5f15b1d6dc72f5e28",
+    "pages": 5,
+    "bytes": 70782,
+    "text_check": "passed required unscored status, reference numbers and absent unsupported claims; no unresolved citations or overfull boxes in TeX log"
+  }
+}

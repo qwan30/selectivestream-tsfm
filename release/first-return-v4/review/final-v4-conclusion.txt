@@ -1,0 +1,30 @@
+warning: Invalid "unsandboxed" permission rules found; they are ignored and grant nothing:
+  ~/.gemini/config/config.json:
+    • unsandboxed(*)
+
+Fix: replace "unsandboxed" with "command" (e.g. command(git status)), or remove the rule. Edit the file directly or use /permissions.
+**Verdict: PASS**
+
+### 1. Independently Computed SHA-256 Digests
+- [manuscript.pdf](file:///D:/projects/research-paper-2/release/first-return-v4/review/final-v4/manuscript.pdf) (`264,259` B):
+  `6b1a3091b75ebf196864886744e4bf7a91d12dbcd85b4a26ff832a8d341ab2e0`
+- [selectivestream-first-return-v4-tmlr.zip](file:///D:/projects/research-paper-2/release/first-return-v4/review/final-v4/selectivestream-first-return-v4-tmlr.zip) (`30,215,271` B):
+  `8d097567f59e7343efa143613721f2fd730d1f8ab595f942761114435182423f`
+- Embedded `analysis-receipt.json` (`3,909` B):
+  `e9869a90c0fc7bb708fa90864b0e2eb25ec21fa8900c5bd11d8cb1a63abb0c63` (`verdict: "pass"`, `run_id: "analysis-audit"`)
+
+### 2. Embedded PDF Parity
+- **Exact byte match (`True`):** Embedded `paper/manuscript.pdf` (`264,259` B, SHA-256 `6b1a3091b75ebf196864886744e4bf7a91d12dbcd85b4a26ff832a8d341ab2e0`) is byte-for-byte identical to standalone [manuscript.pdf](file:///D:/projects/research-paper-2/release/first-return-v4/review/final-v4/manuscript.pdf).
+
+### 3. Manuscript Author Metadata & Anonymity
+- **PDF metadata (`fitz`):** `author: ""` (empty), `title: "Risk-constrained first-return recall in streaming forecasting"`, `subject: ""`, `keywords: ""`, `creator: "LaTeX with hyperref"`, `producer: "xdvipdfmx (0.1)"`, `creationDate: "D:20261207170000-00'00'"`, `modDate: ""`, `encryption: null`.
+- **Page 1 header/byline:** `Under review as submission to TMLR`, `Anonymous authors`, `Paper under double-blind review`. Double-blind anonymity is clean.
+
+### 4. Accuracy of Preregistered Margins, ABC Equivalence Failure, and Joint Decision
+- **Section 4.1 Results (Page 4) — Accurate:**
+  - **Preregistered `−0.05` ABA margin:** Explicitly stated (*"upper 95% endpoint below −0.05 for clipping minus sign ABA MAE"*). Matches `study/clipping/PROTOCOL.md` (L3: *"reduces return (ABA) MAE by at least 0.05 simulator units"*). Reported ABA difference is `−0.3399` (95% CI `[−0.3416, −0.3383]`), passing the margin.
+[agy] print timeout after 1m0s with turn in progress; returning partial output
+error: print timeout after 1m0s with the turn still in progress; the response is partial
+AGY_ERROR: {"short_error":"print timeout after 1m0s with the turn still in progress; the response is partial","status":"DEADLINE_EXCEEDED","retryable":false,"reason":"print_timeout"}
+  - **Preregistered `±0.005` ABC TOST (`α = 0.05`):** Explicitly stated (*"ABC equivalence within ±0.005 by two one-sided
+NativeCommandExitException: Program "agy.exe" ended with non-zero exit code: 3 (0x00000003).

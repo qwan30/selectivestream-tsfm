@@ -1,0 +1,81 @@
+{
+  "role": "Single-corpus descriptive dev-only check, selected because an official local dev split exists. No test judgments, threshold fitting, ANN traversal or physical I/O measurement. Not a reproduction of The Fusion Tax or a SOTA result.",
+  "corpus": "NFCorpus",
+  "input_sha256": {
+    "corpus.parquet": "f2a1c0b570a5efdf23cfa36f5e573d062cc113c6e7251e22c69b323a33ea895e",
+    "queries.parquet": "edd2b878b8130fb3b5e3c4b9428ddc1e67fbd6eedf8ae099fca3b87838ba6b29",
+    "qrels\\dev.tsv": "b1d38b5e8f78c4a5820bce2b7ec2db54911d7690dc601e76811846b211180bd8"
+  },
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "weights_sha256": "3c9f31665447c8911517620762200d2245a2518d6e7208acc78cd9db317e21ad",
+  "docs": 3633,
+  "queries": 324,
+  "dimensions": 384,
+  "spec": "FP32 CLS L2 normalized, title + text, max 128 wordpiece tokens, official English query instruction. Full scan. Symmetric sign/Hamming scores; plain tie break by string ID ascending. BM25 k1=1.2,b=0.75, log(1+(N-df+.5)/(df+.5)), unique lowercase alphanumeric query terms, positive hits only. RRF c=60, K=100 per arm; complete binary boundary bucket; expected truncated dense contributions include zero beyond K. Rescore dense top 100 in union with FP32 then re-fuse with same sparse arm; global FP32 comparator searches all documents. nDCG@10 linear qrel gains divided by log2(rank+1). Rank ties in final fusion use string ID ascending. Budget floor(0.2*N), disagreement ranks by smallest top-10 intersection with plain binary top-10 and tie-density by largest dense rank-10 bucket, tied priority ordered by SHA256(query ID). Random is analytic expectation at the same number of queries; matched query count is not matched disk bytes. Oracle uses hindsight positive gains, up to the same query count.",
+  "ndcg10": {
+    "binary_plain": 0.29658491141110493,
+    "binary_tie_expected": 0.29732899907444116,
+    "rerank_union_fp32": 0.3152172393734533,
+    "global_fp32_hybrid": 0.3173064437309127,
+    "asymmetric_no_rescore": 0.3131859104018437
+  },
+  "boundary_cuts_through_tie_at_10": 180,
+  "boundary_cuts_through_tie_at_100": 313,
+  "ties_at_rank10_fraction": 0.8734567901234568,
+  "tie_bucket_rank10_median": 3.0,
+  "ties_at_rank100_fraction": 1.0,
+  "all_full_rescore_logical_vectors": 52495,
+  "expected_random_20pct_ndcg10": 0.30086247863967813,
+  "routes": {
+    "tie_density_20pct": {
+      "queries": 64,
+      "ndcg10": 0.2989820922268845,
+      "fp32_vector_reads_logical": 10331
+    },
+    "disagreement_20pct": {
+      "queries": 64,
+      "ndcg10": 0.3027808170594014,
+      "fp32_vector_reads_logical": 9817
+    },
+    "oracle_at_most_20pct": {
+      "queries": 64,
+      "ndcg10": 0.3267639232466812,
+      "fp32_vector_reads_logical": 10273
+    },
+    "uniform_depth_matched_vectors": {
+      "queries": 324,
+      "ndcg10": 0.3115453864691429,
+      "fp32_vector_reads_logical": 9817
+    }
+  },
+  "rescore_positive_negative_equal_queries": [
+    123,
+    72,
+    129
+  ],
+  "additional_controls": "Exploratory baselines added after seeing the first routing table. Asymmetric dense scores use the original FP32 query dot the sign-only document vector, divided by a common constant if normalized; binary document storage stays fixed, zero original document vectors fetched. Exhaustive scoring arithmetic differs from Hamming and latency is unmeasured. Fixed shallow rerank reads the top 30 binary docs for every query and one extra for 97 (lowest query-ID hashes). Reorders those documents by FP32 cosine and reassigns their original sorted tie-aware dense weights before fusing. Total logical document vector count matches the disagreement policy exactly; access locality and CPU cost can differ.",
+  "descriptive_dev_contrasts_fixed_observed_routing": {
+    "ties_minus_plain": {
+      "mean": 0.0007440876633362036,
+      "descriptive_paired_95pct_bootstrap": [
+        -0.001251579508247794,
+        0.002878235440490936
+      ]
+    },
+    "asym_minus_routing": {
+      "mean": 0.01040509334244225,
+      "descriptive_paired_95pct_bootstrap": [
+        0.0030071229522327923,
+        0.01811504731032447
+      ]
+    },
+    "routing_minus_uniform_matched": {
+      "mean": -0.008764569409741484,
+      "descriptive_paired_95pct_bootstrap": [
+        -0.015967678588849184,
+        -0.0014783713103626909
+      ]
+    }
+  }
+}

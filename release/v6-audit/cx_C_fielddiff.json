@@ -1,0 +1,644 @@
+{
+  "shard_id": "C",
+  "entries": [
+    {
+      "dedup_key": "01",
+      "key": "chronos",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://arxiv.org/abs/2510.15821"
+      ],
+      "url": "https://arxiv.org/abs/2510.15821",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "A. F. Ansari and O. Shchur and J. Küken and A. Auer and B. Han and P. Mercado and S. S. Rangapuram and H. Shen and L. Stella and X. Zhang and M. Goswami and S. Kapoor and D. C. Maddix and P. Guerron and T. Hu and J. Yin and N. Erickson and P. M. Desai and H. Wang and H. Rangwala and G. Karypis and Y. Wang and M. Bohlke-Schneider",
+          "web": "Abdul Fatir Ansari and Oleksandr Shchur and Jaris Küken and Andreas Auer and Boran Han and Pedro Mercado and Syama Sundar Rangapuram and Huibin Shen and Lorenzo Stella and Xiyuan Zhang and Mononito Goswami and Shubham Kapoor and Danielle C. Maddix and Pablo Guerron and Tony Hu and Junming Yin and Nick Erickson and Prateek Mutalik Desai and Hao Wang and Huzefa Rangwala and George Karypis and Yuyang Wang and Michael Bohlke-Schneider"
+        },
+        "eprint": {
+          "status": "same",
+          "ours": "2510.15821",
+          "web": "2510.15821"
+        },
+        "journal": {
+          "status": "same",
+          "ours": "arXiv",
+          "web": "arXiv"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Chronos-2: From Univariate to Universal Forecasting",
+          "web": "Chronos-2: From Univariate to Universal Forecasting"
+        },
+        "url": {
+          "status": "same",
+          "ours": "https://arxiv.org/abs/2510.15821",
+          "web": "https://arxiv.org/abs/2510.15821"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2025",
+          "web": "2025"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "02",
+      "key": "biz",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+        "https://api.github.com/repos/BizITObs/BizITObservabilityData/commits/fec39821ee492aa4874e562d03695ce2e64a39a1",
+        "https://github.com/BizITObs/BizITObservabilityData"
+      ],
+      "url": "https://github.com/BizITObs/BizITObservabilityData",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "BizITObs",
+          "web": "BizITObs"
+        },
+        "howpublished": {
+          "status": "same",
+          "ours": "GitHub repository",
+          "web": "GitHub repository"
+        },
+        "title": {
+          "status": "differs",
+          "ours": "BizITObservabilityData: RobotShop Application Complete Time Series",
+          "web": "BizITObservabilityData"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://github.com/BizITObs/BizITObservabilityData",
+          "web": "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md"
+        },
+        "version": {
+          "status": "differs",
+          "ours": "fec3982",
+          "web": "fec39821ee492aa4874e562d03695ce2e64a39a1"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2024",
+          "web": "2024"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "03",
+      "key": "adaptivecrc",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://proceedings.mlr.press/v258/blot25a.html",
+        "https://raw.githubusercontent.com/mlresearch/v258/main/assets/blot25a/blot25a.pdf"
+      ],
+      "url": "https://proceedings.mlr.press/v258/blot25a.html",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "V. Blot and A. N. Angelopoulos and M. I. Jordan and N. J.-B. Brunel",
+          "web": "Vincent Blot and Anastasios N. Angelopoulos and Michael I. Jordan and Nicolas J-B. Brunel"
+        },
+        "booktitle": {
+          "status": "same",
+          "ours": "Proceedings of the 28th International Conference on Artificial Intelligence and Statistics",
+          "web": "Proceedings of The 28th International Conference on Artificial Intelligence and Statistics"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "19--27"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Automatically Adaptive Conformal Risk Control",
+          "web": "Automatically Adaptive Conformal Risk Control"
+        },
+        "url": {
+          "status": "same",
+          "ours": "https://proceedings.mlr.press/v258/blot25a.html",
+          "web": "https://proceedings.mlr.press/v258/blot25a.html"
+        },
+        "volume": {
+          "status": "absent",
+          "ours": null,
+          "web": "258"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2025",
+          "web": "2025"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "04",
+      "key": "dyname",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1145/3774904.3792731",
+        "https://doi.org/10.1145/3774904.3792731",
+        "https://arxiv.org/abs/2603.09062"
+      ],
+      "url": "https://doi.org/10.1145/3774904.3792731",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "S. Hong and S. Chae and S. Kim and S. Jang and H. Yu",
+          "web": "Seungha Hong and Sukang Chae and Suyeon Kim and Sanghwan Jang and Hwanjo Yu"
+        },
+        "booktitle": {
+          "status": "differs",
+          "ours": "Proceedings of the ACM Web Conference (WWW)",
+          "web": "Proceedings of the ACM Web Conference 2026"
+        },
+        "doi": {
+          "status": "same",
+          "ours": "10.1145/3774904.3792731",
+          "web": "10.1145/3774904.3792731"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "7669--7678"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Dynamic Multi-Period Experts for Online Time Series Forecasting",
+          "web": "Dynamic Multi-period Experts for Online Time Series Forecasting"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://doi.org/10.1145/3774904.3792731",
+          "web": "https://api.crossref.org/works/10.1145/3774904.3792731"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2026",
+          "web": "2026"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "05",
+      "key": "lakens",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1177/1948550617697177",
+        "https://doi.org/10.1177/1948550617697177",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906/"
+      ],
+      "url": "https://doi.org/10.1177/1948550617697177",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "D. Lakens",
+          "web": "Daniël Lakens"
+        },
+        "doi": {
+          "status": "same",
+          "ours": "10.1177/1948550617697177",
+          "web": "10.1177/1948550617697177"
+        },
+        "journal": {
+          "status": "same",
+          "ours": "Social Psychological and Personality Science",
+          "web": "Social Psychological and Personality Science"
+        },
+        "number": {
+          "status": "same",
+          "ours": "4",
+          "web": "4"
+        },
+        "pages": {
+          "status": "same",
+          "ours": "355--362",
+          "web": "355--362"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+          "web": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://doi.org/10.1177/1948550617697177",
+          "web": "https://api.crossref.org/works/10.1177/1948550617697177"
+        },
+        "volume": {
+          "status": "same",
+          "ours": "8",
+          "web": "8"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2017",
+          "web": "2017"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "06",
+      "key": "lloyd",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+        "https://doi.org/10.1109/tit.1982.1056489",
+        "https://ieeexplore.ieee.org/document/1056489/"
+      ],
+      "url": "https://ieeexplore.ieee.org/document/1056489/",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "S. Lloyd",
+          "web": "S. Lloyd"
+        },
+        "doi": {
+          "status": "absent",
+          "ours": null,
+          "web": "10.1109/tit.1982.1056489"
+        },
+        "journal": {
+          "status": "same",
+          "ours": "IEEE Transactions on Information Theory",
+          "web": "IEEE Transactions on Information Theory"
+        },
+        "number": {
+          "status": "same",
+          "ours": "2",
+          "web": "2"
+        },
+        "pages": {
+          "status": "same",
+          "ours": "129--137",
+          "web": "129--137"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Least squares quantization in PCM",
+          "web": "Least squares quantization in PCM"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://ieeexplore.ieee.org/document/1056489/",
+          "web": "https://api.crossref.org/works/10.1109/TIT.1982.1056489"
+        },
+        "volume": {
+          "status": "same",
+          "ours": "28",
+          "web": "28"
+        },
+        "year": {
+          "status": "same",
+          "ours": "1982",
+          "web": "1982"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "07",
+      "key": "automixer",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+        "https://doi.org/10.1609/aaai.v38i21.30336",
+        "https://research.ibm.com/publications/automixer-for-improved-multivariate-time-series-forecasting-on-business-and-it-observability-data",
+        "https://arxiv.org/pdf/2310.20280",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30336"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v38i21.30336",
+      "fields": {
+        "author": {
+          "status": "differs",
+          "ours": "S. Palaskar and V. Ekambaram and A. Jati and N. Gantayat and A. Saha and S. Nagar and N. H. Nguyen and P. S. Dayama and R. Sindhgatta and P. Mohapatra and H. Kumar and J. Kalagnanam and N. Hemachandra and N. Rangaraj",
+          "web": "Santosh Palaskar and Vijay Ekambaram and Arindam Jati and Neelamadhav Gantayat and Avirup Saha and Seema Nagar and Nam H. Nguyen and Pankaj Dayama and Renuka Sindhgatta and Prateeti Mohapatra and Harshit Kumar and Jayant Kalagnanam and Nandyala Hemachandra and Narayan Rangaraj"
+        },
+        "booktitle": {
+          "status": "differs",
+          "ours": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
+          "web": "Proceedings of the AAAI Conference on Artificial Intelligence"
+        },
+        "doi": {
+          "status": "same",
+          "ours": "10.1609/aaai.v38i21.30336",
+          "web": "10.1609/aaai.v38i21.30336"
+        },
+        "number": {
+          "status": "absent",
+          "ours": null,
+          "web": "21"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "22962--22968"
+        },
+        "title": {
+          "status": "same",
+          "ours": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+          "web": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://doi.org/10.1609/aaai.v38i21.30336",
+          "web": "https://api.crossref.org/works/10.1609/aaai.v38i21.30336"
+        },
+        "volume": {
+          "status": "absent",
+          "ours": null,
+          "web": "38"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2024",
+          "web": "2024"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "08",
+      "key": "fsnet",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://iclr.cc/virtual/2023/poster/11198",
+        "https://openreview.net/forum?id=q-PbpHD3EOk",
+        "https://arxiv.org/abs/2202.11672",
+        "https://mlanthology.org/iclr/2023/pham2023iclr-learning/"
+      ],
+      "url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "Q. Pham and C. Liu and D. Sahoo and S. C. H. Hoi",
+          "web": "Quang Pham and Chenghao Liu and Doyen Sahoo and Steven C.H. Hoi"
+        },
+        "booktitle": {
+          "status": "differs",
+          "ours": "International Conference on Learning Representations (ICLR)",
+          "web": "International Conference on Learning Representations"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Learning Fast and Slow for Online Time Series Forecasting",
+          "web": "Learning Fast and Slow for Online Time Series Forecasting"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://openreview.net/forum?id=q-PbpHD3EOk",
+          "web": "https://iclr.cc/virtual/2023/poster/11198"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2023",
+          "web": "2023"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "09",
+      "key": "memcast",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://proceedings.mlr.press/v306/tao26a.html"
+      ],
+      "url": "https://proceedings.mlr.press/v306/tao26a.html",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "X. Tao and M. Cheng and Z. Guo and S. Yu and Y. Liu and Q. Liu and S. Wang",
+          "web": "Xiaoyu Tao and Mingyue Cheng and Ze Guo and Shuo Yu and Yaguo Liu and Qi Liu and Shijin Wang"
+        },
+        "booktitle": {
+          "status": "same",
+          "ours": "Proceedings of the 43rd International Conference on Machine Learning",
+          "web": "Proceedings of the 43rd International Conference on Machine Learning"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "119553--119569"
+        },
+        "title": {
+          "status": "same",
+          "ours": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+          "web": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning"
+        },
+        "url": {
+          "status": "same",
+          "ours": "https://proceedings.mlr.press/v306/tao26a.html",
+          "web": "https://proceedings.mlr.press/v306/tao26a.html"
+        },
+        "volume": {
+          "status": "absent",
+          "ours": null,
+          "web": "306"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2026",
+          "web": "2026"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "10",
+      "key": "altt",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://proceedings.mlr.press/v267/zecchin25a.html"
+      ],
+      "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "M. Zecchin and S. Park and O. Simeone",
+          "web": "Matteo Zecchin and Sangwoo Park and Osvaldo Simeone"
+        },
+        "booktitle": {
+          "status": "same",
+          "ours": "Proceedings of the 42nd International Conference on Machine Learning",
+          "web": "Proceedings of the 42nd International Conference on Machine Learning"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "74018--74036"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+          "web": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection"
+        },
+        "url": {
+          "status": "same",
+          "ours": "https://proceedings.mlr.press/v267/zecchin25a.html",
+          "web": "https://proceedings.mlr.press/v267/zecchin25a.html"
+        },
+        "volume": {
+          "status": "absent",
+          "ours": null,
+          "web": "267"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2025",
+          "web": "2025"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "11",
+      "key": "cep",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://arxiv.org/abs/2506.14790v3"
+      ],
+      "url": "https://arxiv.org/abs/2506.14790v3",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "T. Zhan and M. Jin and Y. He and Y. Liang and S. Pan",
+          "web": "Tianxiang Zhan and Ming Jin and Yuanpeng He and Yuxuan Liang and Shirui Pan"
+        },
+        "eprint": {
+          "status": "same",
+          "ours": "2506.14790v3",
+          "web": "2506.14790v3"
+        },
+        "journal": {
+          "status": "same",
+          "ours": "arXiv",
+          "web": "arXiv"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+          "web": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting"
+        },
+        "url": {
+          "status": "same",
+          "ours": "https://arxiv.org/abs/2506.14790v3",
+          "web": "https://arxiv.org/abs/2506.14790v3"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2026",
+          "web": "2026"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "12",
+      "key": "onenet",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html",
+        "https://arxiv.org/abs/2309.12659"
+      ],
+      "url": "https://arxiv.org/abs/2309.12659",
+      "fields": {
+        "author": {
+          "status": "same",
+          "ours": "Y.-F. Zhang and Q. Wen and X. Wang and W. Chen and L. Sun and Z. Zhang and L. Wang and R. Jin and T. Tan",
+          "web": "Yi-Fan Zhang and Qingsong Wen and Xue Wang and Weiqi Chen and Liang Sun and Zhang Zhang and Liang Wang and Rong Jin and Tieniu Tan"
+        },
+        "booktitle": {
+          "status": "differs",
+          "ours": "Advances in Neural Information Processing Systems (NeurIPS)",
+          "web": "Advances in Neural Information Processing Systems"
+        },
+        "title": {
+          "status": "same",
+          "ours": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+          "web": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://arxiv.org/abs/2309.12659",
+          "web": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2023",
+          "web": "2023"
+        }
+      },
+      "flags": []
+    },
+    {
+      "dedup_key": "13",
+      "key": "saraf",
+      "blind": false,
+      "found": true,
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1145/3770855.3817813",
+        "https://doi.org/10.1145/3770855.3817813",
+        "https://research.birmingham.ac.uk/en/publications/stationarity-aware-retrieval-augmented-time-series-forecasting/",
+        "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/315746114/3770855.3817813.pdf"
+      ],
+      "url": "https://doi.org/10.1145/3770855.3817813",
+      "fields": {
+        "author": {
+          "status": "differs",
+          "ours": "S. Zhou and H. Schöner and Z. Wu and É. Fouché and I. A. G. Wilson and S. Wang",
+          "web": "Shiqiao Zhou and Holger Schöner and Zipeng Wu and Edouard Fouché and IAG Wilson and Shuo Wang"
+        },
+        "booktitle": {
+          "status": "differs",
+          "ours": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+          "web": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+        },
+        "doi": {
+          "status": "same",
+          "ours": "10.1145/3770855.3817813",
+          "web": "10.1145/3770855.3817813"
+        },
+        "pages": {
+          "status": "absent",
+          "ours": null,
+          "web": "6875--6886"
+        },
+        "title": {
+          "status": "same",
+          "ours": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+          "web": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting"
+        },
+        "url": {
+          "status": "differs",
+          "ours": "https://doi.org/10.1145/3770855.3817813",
+          "web": "https://api.crossref.org/works/10.1145/3770855.3817813"
+        },
+        "year": {
+          "status": "same",
+          "ours": "2026",
+          "web": "2026"
+        }
+      },
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-12T04:47:11.620821+00:00",
+  "files": {
+    "study/clipping/RESOLUTION.md": "85a01a887b44359c16d908a4954adee9d9d3dd7d8500475f026983e2fca30c8b",
+    "study/clipping/resolution.py": "0c9cc1a03154464ee776985c59ef85d37ea3a78b97a3b966ed34fc3801842fff",
+    "study/clipping/run_study.py": "72621e917a45893471fa3953550e896f1903caca3e9662aea3932d1702888e29",
+    "study/clipping/simulator.py": "64db8909bce6cae96885c1db938e07d5b7df9744afaf993e8be9ace00cbd85a8",
+    "results/resolution/lineage.tsv": "4d3253e045e4ec79177dd14d7ce1268c8494a53f96df86bddee126e217cf053b"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "blocks": {
+    "81": 32768,
+    "82": 16384,
+    "83": 32768,
+    "84": 16384,
+    "85": 65536,
+    "86": 65536,
+    "87": 32768,
+    "88": 32768,
+    "89": 32768,
+    "90": 32768,
+    "91": 32768
+  },
+  "seed": 860601
+}

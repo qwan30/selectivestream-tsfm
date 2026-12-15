@@ -1,0 +1,12 @@
+{
+  "harm_budget": 0.05,
+  "all_large_sign_gain": 0.7745966692414834,
+  "near_zero_sign_ceiling": 0.1,
+  "near_zero_magnitude_gain": 0.5954356057317858,
+  "near_zero_magnitude_shifts": [
+    0.1,
+    1.0908712114635715
+  ],
+  "quadrature_grid": 120000,
+  "absolute_harm_tolerance": 1e-08
+}

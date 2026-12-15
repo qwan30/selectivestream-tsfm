@@ -1,0 +1,22 @@
+A sign-only rule can exploit opposite-sign pairing. We tested this explanation on aligned and phase-jittered cosine streams using one shared 200-step LoRA teacher, 320 training pairs per source, and three stride-4 students trained for 12 epochs each. The direct-control students used the same architecture and optimizer budget, with observed ABA training labels for the shift and a recent-mean auxiliary target for the local head. All methods added a correction to the mean of the final 12 maintenance observations. The sign rule adds a constant with the sign of the cued tag's historical mean deviation from 8. Selection used 128 pairs per source to minimize ABA error among 81 scales whose pointwise bootstrap 99\% upper bound on ABC harm was at most 0.045. We locked the scales and the simple comparator with lowest eligible ABA error before the independent readout (128 further pairs per source). Bootstrap intervals use 10,000 paired draws stratified by source and condition on the three fitted students.
+
+\begin{table}[tbp]\centering\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Method & Scale & ABA & ABC & $\Delta$ABC vs.\ mean [95\% CI] \\
+\midrule
+Maintenance mean & 0.000 & 3.962 & 3.177 & --- \\
+Tag sign & 0.650 & 3.312 & 3.205 & +0.029 [+0.017, +0.042] \\
+Tag mean & 0.300 & 3.368 & 3.205 & +0.029 [+0.011, +0.046] \\
+Cosine filter & 0.175 & 3.386 & 3.211 & +0.035 [+0.016, +0.054] \\
+Distilled student & 0.200 & 3.630 & 3.206 & +0.030 [+0.015, +0.046] \\
+Direct student & 0.150 & 3.644 & 3.201 & +0.024 [+0.009, +0.039] \\
+\bottomrule\end{tabular}
+\caption{First forecast on 256 independent source-development pairs. All corrections use the same maintenance mean. Scales were fixed on a separate set of 256 pairs.\label{tab:sourcepilot}}
+\end{table}
+
+The sign rule was selected at scale 0.650. Distilled student minus sign rule was +0.319 [+0.272, +0.367] on ABA and +0.001 [-0.011, +0.014] on ABC. The prespecified expansion rule required at least 0.05 lower ABA MAE for the student at comparable novel-load risk. The observed difference favored the rule for all three seeds, so we ended the scaling experiment before testing a held-out waveform. This comparison estimates the performance of the shorter training recipe on the two source shapes. Figure~\ref{fig:sourcepilot} shows how the operating points were selected.
+
+\begin{figure}[tbp]\centering\includegraphics[width=0.93\linewidth]{source-pilot-tradeoff.pdf}\caption{Scale-selection curves and independent readout points on the two cosine sources. Positive horizontal values indicate lower ABA error than the maintenance mean. The dotted horizontal line marks 0.05 ABC harm.}\label{fig:sourcepilot}\end{figure}
+
+On the original opposite-sign pairs, keeping the first observation fixed while drawing independent noise at subsequent times increased the student's MAE after three observations from 0.080 to 0.144 on ABA and from 0.076 to 0.145 on ABC.

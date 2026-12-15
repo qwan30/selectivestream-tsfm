@@ -1,0 +1,21 @@
+{
+  "pdf_sha256": "93c424a2d512939e23e6fdd4059a16a076c49d0bdacc38b484f68e1cb74180fd",
+  "zip_sha256": "53553db8ac819ce8a3bb9dfd4472ef31361bccdcb336401b1c07bd4d0101f729",
+  "analysis_receipt_sha256": "17152240b9ea194af12eb1984fd0fc3f466435a7124e388777e3384d1b06abb7",
+  "verdict": "pass",
+  "reviewer_session": "v6_whole",
+  "scope": "Independent same-family review of 13-page paper, Eq. 4, simulation claims and appendices, including final PDF. Local parity checks on clean archive and source builds. Scientific assessment borderline accept for scoped claims. No historical GPU rerun.",
+  "analysis_evidence_count": 91,
+  "review_bridge_session": "1d395aa5-ddae-43f6-af86-66bd7b404dbe",
+  "archive_files_verified": 233,
+  "submitted": false,
+  "external_review": "review/external-final.txt",
+  "resolution_cpu_replay": "replay 2222b7015ba2aee35b12f4407b8050a76082c08cff3e8a883a612618b75089d8",
+  "external_review_hashes": "review/external-verdict.txt",
+  "pages": 13,
+  "strict_release": "PASS release release-manifest.json",
+  "mlflow_local_run": "014fdd555dac4269aa56a4db30094032",
+  "archive_clean_rebuild_matches": true,
+  "overleaf_source_sha256": "527aae1fa228c859364c6a8b6cd86cdb1ecd68d50e2a73396b8318d959ee9692",
+  "overleaf_clean_rebuild_matches": true
+}

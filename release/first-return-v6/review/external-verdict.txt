@@ -1,0 +1,17 @@
+**Verdict: PASS**
+
+**Issues:** None found across artifact identity, anonymity, mathematics, reported metrics, or appendix limitation qualifications.
+
+### SHA-256 Digests
+- `manuscript.pdf` ([manuscript.pdf](file:///D:/projects/research-paper-2/release/first-return-v6/review/blind/manuscript.pdf)): `93c424a2d512939e23e6fdd4059a16a076c49d0bdacc38b484f68e1cb74180fd`
+- `selectivestream-first-return-v6-tmlr.zip` ([selectivestream-first-return-v6-tmlr.zip](file:///D:/projects/research-paper-2/release/first-return-v6/review/blind/selectivestream-first-return-v6-tmlr.zip)): `53553db8ac819ce8a3bb9dfd4472ef31361bccdcb336401b1c07bd4d0101f729`
+- `analysis-receipt.json` (in ZIP): `17152240b9ea194af12eb1984fd0fc3f466435a7124e388777e3384d1b06abb7`
+
+### Audit Checks (Read-Only Local Inspection via `py -3.12`, `fitz`, `zipfile`)
+1. **PDF Match & Anonymity — PASS**
+   - `manuscript.pdf` is byte-for-byte identical to `paper/manuscript.pdf` in the sole ZIP (152,343 bytes; matching SHA-256).
+   - PDF Info metadata has empty `author`, `subject`, `keywords`, and `modDate`; XML/XMP metadata is empty; `creator` is `LaTeX with hyperref`, `producer` is `xdvipdfmx (0.1)`, `creationDate` is `D:20261212000000-00'00'`; `paper/resolution.pdf` also has blank author/title. Title page states `Anonymous authors` / `Paper under double-blind review` (`\author{}` in `paper/manuscript.tex`), and links are restricted to the 13 reference URLs. Full-ZIP text scan found no personal names, emails, or workstation paths.
+   - All 91 `artifact_sha256s` entries in `analysis-receipt.json` (`verdict: "pass"`) and internal digests in `results/resolution/{registration,commit,metrics}.json` match the archived files (0 missing, 0 mismatches).
+
+2. **Abstract & Two-Step Quantization Theorem — PASS**
+   - **Abstract vs. `results/resolution/metrics.json`:** Continuous `[0, 1.5]` relative ABA MAE reduction of `10.6%` (`(0.270372 - 0.241835)/0.270372 = 10.555%`) on `65,536` pairs (Cell 85), 90% TOST interval `[-0.00115, +0.00006]` inside `±0.005` (`p = 5.9

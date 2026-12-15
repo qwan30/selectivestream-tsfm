@@ -1,0 +1,24 @@
+{
+  "same_recipe_new_training": true,
+  "first_run_decision": "stop_current_gate",
+  "second_run_decision": "stop_current_gate",
+  "decision_snapshot_exact_match": true,
+  "calibration_files_compared": 66,
+  "calibration_files_with_different_bytes": [],
+  "first_primary_delta": 0.045956010619799294,
+  "second_primary_delta": 0.045956010619799294,
+  "second_primary_ci95": [
+    0.03137199911806319,
+    0.06061907112598419
+  ],
+  "fresh_mlflow_children": 16,
+  "fresh_analysis_checks": [
+    "sampling",
+    "scorer_invariance",
+    "contrasts",
+    "treatment_checks",
+    "gold_audits",
+    "scope_claims"
+  ],
+  "second_report_generated": true
+}

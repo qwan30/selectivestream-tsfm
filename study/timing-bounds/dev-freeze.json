@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-02T17:56:56.1970811Z",
+  "scope": "before first 32-case development scoring; no fresh evaluation",
+  "inputs": {
+    "registration.md": "1678ee16e796f9f5943827f75ec26df8a9a7bcbc69880e799850c40fc1113b0c",
+    "registration.json": "d40aabd7886e5a395b05dc971fea25693120e7f572128a255f061aeaf3635bcb",
+    "pilot-decision.md": "d2cc84c0a7222a78719b2a9406a318be7101318f116b059f67e73b2b3c935b78",
+    "common.py": "907c134ecfc36c94745e683bd84601d1732ed3d42cd00b8a82744d5908f86fbc",
+    "oracle.py": "970d2708f5c80fd91466859e024dc3901820358197351e01ef903f2f1769865d",
+    "bounds.py": "69afcddf2e3199b483c628904a348a6e268078681f325eba206a3dbfeac1e19c",
+    "exact.py": "1e1cf2d92e246e964d05a34aec3aab93f184861db645ba3f4e371d2d25f60e1f",
+    "development.py": "25b901eead9cda9ab52deec3a1d38aa97295dff947ef098069fe2d00f8dba098",
+    "proof.md": "83cec3212031bd39fbd6670c21bd9b643111959b4ed0575053e7642adad8eca1",
+    "novelty.md": "4ba13f1779602ad5faeb2337958d39ae932a543bdf3d2b314404357ce69f0585",
+    "prior-art.tsv": "c4f4d045079e9ca7ae9b5e3edcba4bd4d6c0fa3df2a1ad54d7fd26306502f063",
+    "pilot/certificate-audit.json": "cc55d7b284c0ac7deb4dd1abbaaf0c7decdd5ce141327fe10b92742946fe2e09",
+    "pilot/oracle-results.json": "edc0b6d9107186609db34dca0ab56b149b1c62431df0bcf3c7343797c6db6649"
+  }
+}

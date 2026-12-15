@@ -1,0 +1,37 @@
+{
+  "model": "TiRex-2-Zeroshot",
+  "config": "bitbrains_fast_storage/H/short",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "hardware": "Tesla T4",
+  "peak_allocated_gpu_bytes": 15246300672,
+  "elapsed_seconds_load_and_inference": 1331.254800921,
+  "origins": [
+    625,
+    673
+  ],
+  "batch_size": 512,
+  "cuda_graphs": false,
+  "tirex_repo_rev": "2148b8921dad1f11e98be47fffb501bff13cb6c6",
+  "weights_repo": "NX-AI/TiRex-2-gifteval-zs",
+  "weights_rev": "c94872d1c8caacbe7755cbfa01bc5c4c5c5ddb7f",
+  "gift_dataset_rev": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+  "prediction_sha256": "1a97b67b572bc74d0b0e5fd6ed830940410d7c2686a479552cee5bbb8978ba85",
+  "arrow_sha256": "e8dfb7ba774a767e6b5d97ac4a1522d5367de6601f584adabf4877dca395b75e",
+  "runner_sha256": "69e8f5c808174e51782be4c4ea4d742bc95a2f1b9ba6ab1afc87ca91a5c3e73a",
+  "checkpoint": {
+    "config.json": "4ff442a0eb80e86b4205b750a6e7ffb794b17130627d7d14b99140c5bfb999ea",
+    "model.safetensors": "fe452780212fcd27bb5c822c88eac97334200a35dd5f74fc0e4317fb31a37ccb"
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.1.3",
+    "pyarrow": "23.0.1",
+    "transformers": "4.57.6",
+    "chronos-forecasting": "2.3.2",
+    "gluonts": "0.16.2",
+    "pandas": "2.2.3",
+    "narwhals": "2.29.0"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  "https://api.crossref.org/works/10.1177/1948550617697177",
+  {
+    "title": [
+      "Equivalence Tests"
+    ],
+    "DOI": "10.1177/1948550617697177",
+    "container-title": [
+      "Social Psychological and Personality Science"
+    ],
+    "page": "355-362",
+    "volume": "8",
+    "issue": "4",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    },
+    "author": [
+      "Dani\u00ebl Lakens"
+    ]
+  }
+]

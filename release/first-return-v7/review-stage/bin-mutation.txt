@@ -1,0 +1,1 @@
+REJECTED altered step with unchanged reported harm (4, 0, 'stationarity')

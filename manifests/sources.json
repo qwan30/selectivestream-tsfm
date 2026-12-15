@@ -1,0 +1,281 @@
+[
+  {
+    "path": "data/public/ett/ETTh1.csv",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh1.csv",
+    "revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+    "license": "CC-BY-ND-4.0",
+    "source": "ett",
+    "bytes": 2589657,
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066"
+  },
+  {
+    "path": "data/public/ett/ETTh2.csv",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh2.csv",
+    "revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+    "license": "CC-BY-ND-4.0",
+    "source": "ett",
+    "bytes": 2417960,
+    "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b"
+  },
+  {
+    "path": "data/public/gift/bitbrains_fast_storage/H/data-00000-of-00001.arrow",
+    "url": "https://huggingface.co/datasets/Salesforce/GiftEval/resolve/30841734ac5cfddbd0c3bad6d09d2b6b32becbb0/bitbrains_fast_storage/H/data-00000-of-00001.arrow",
+    "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+    "source": "gift-data",
+    "license": "Apache-2.0 (dataset card; underlying sources retain their terms)",
+    "bytes": 25312312,
+    "sha256": "e8dfb7ba774a767e6b5d97ac4a1522d5367de6601f584adabf4877dca395b75e"
+  },
+  {
+    "path": "data/public/gift/bitbrains_fast_storage/H/dataset_info.json",
+    "url": "https://huggingface.co/datasets/Salesforce/GiftEval/resolve/30841734ac5cfddbd0c3bad6d09d2b6b32becbb0/bitbrains_fast_storage/H/dataset_info.json",
+    "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+    "source": "gift-data",
+    "license": "Apache-2.0 (dataset card; underlying sources retain their terms)",
+    "bytes": 1216,
+    "sha256": "e0508eca4a723469e20f0443a5c6dd9f895dd5f490056b6ed321d8823aefd97a"
+  },
+  {
+    "path": "data/public/gift/bitbrains_fast_storage/H/state.json",
+    "url": "https://huggingface.co/datasets/Salesforce/GiftEval/resolve/30841734ac5cfddbd0c3bad6d09d2b6b32becbb0/bitbrains_fast_storage/H/state.json",
+    "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+    "source": "gift-data",
+    "license": "Apache-2.0 (dataset card; underlying sources retain their terms)",
+    "bytes": 250,
+    "sha256": "b33e077f4b503daf9321030e16d1dc533b0190e2b9d21c3f64492e54f9506994"
+  },
+  {
+    "path": "data/sealed_heldout/robotshop/Application.csv",
+    "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/Time%20Series/RobotShop/Application.csv",
+    "revision": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+    "license": "CDLA-Sharing-1.0",
+    "source": "biz",
+    "bytes": 1788483,
+    "sha256": "eb7599a1b7283cb8872e72a901cec5e77b1bf3602b1e8d2d5b5c3ae236269aa4"
+  },
+  {
+    "path": "references/biz/Complete.md",
+    "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+    "revision": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+    "license": "CDLA-Sharing-1.0",
+    "source": "biz",
+    "bytes": 1996,
+    "sha256": "4144e1725b4d7ca4f3411731abc43d57661cc6070d767e641bb340dbd71d82e3"
+  },
+  {
+    "path": "references/biz/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/LICENSE",
+    "revision": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+    "license": "CDLA-Sharing-1.0",
+    "source": "biz",
+    "bytes": 11237,
+    "sha256": "712bb0b40cdb4432704982b8759f2a51de6c3d6767a697abda52ce1cec665f37"
+  },
+  {
+    "path": "references/biz/README.upstream.md",
+    "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/README.md",
+    "revision": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+    "license": "CDLA-Sharing-1.0",
+    "source": "biz",
+    "bytes": 1687,
+    "sha256": "6a0d60f19b92f44f3e454eae46bf01124cf147bd8aa24b4b16b2c0fa85c4284d"
+  },
+  {
+    "path": "references/cep/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/ztxtech/cep_ts/4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3/LICENSE",
+    "revision": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "license": "MIT",
+    "source": "cep",
+    "bytes": 1071,
+    "sha256": "cf802b9fa0b15860ec16d3389550bbb427c1b38f29a2d67c38a4c45dcf649dad"
+  },
+  {
+    "path": "references/cep/README.upstream.md",
+    "url": "https://raw.githubusercontent.com/ztxtech/cep_ts/4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3/README.md",
+    "revision": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "license": "MIT",
+    "source": "cep",
+    "bytes": 8091,
+    "sha256": "a9ea75f6bba60be0d718933d5f10f60f50e6d2f87ff169aac31d50b01d7d4339"
+  },
+  {
+    "path": "references/cep/ep_cep_da_ETTh1_ml_CEP_fr_TimeMixer_pn_30_fo_0.8_do_1.5_oe_fade_pt_True.json",
+    "url": "https://raw.githubusercontent.com/ztxtech/cep_ts/4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3/configs/main/ep_cep_da_ETTh1_ml_CEP_fr_TimeMixer_pn_30_fo_0.8_do_1.5_oe_fade_pt_True.json",
+    "revision": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "license": "MIT",
+    "source": "cep",
+    "bytes": 1643,
+    "sha256": "fec00ed252ffed530edfb9885fb5d2ce3d8433c7a053bd245b6129842bc8b097"
+  },
+  {
+    "path": "references/cep/ep_cep_da_ETTh1_ml_CEP_fr_TimeMixer_pn_60_fo_0.8_do_1.5_oe_fade_pt_True.json",
+    "url": "https://raw.githubusercontent.com/ztxtech/cep_ts/4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3/configs/main/ep_cep_da_ETTh1_ml_CEP_fr_TimeMixer_pn_60_fo_0.8_do_1.5_oe_fade_pt_True.json",
+    "revision": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "license": "MIT",
+    "source": "cep",
+    "bytes": 1643,
+    "sha256": "2456b4b56c27ef55dd493390e8bd8da6d7c24fe68e006db74a0a96631a2cc9fc"
+  },
+  {
+    "path": "references/ett/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/LICENSE",
+    "revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+    "license": "CC-BY-ND-4.0",
+    "source": "ett",
+    "bytes": 17818,
+    "sha256": "83cbb5c31415b1d0ee1d20d35dae3fda3a045b85fae9364cc57facc9cd6e0946"
+  },
+  {
+    "path": "references/ett/README.upstream.md",
+    "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/README.md",
+    "revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+    "license": "CC-BY-ND-4.0",
+    "source": "ett",
+    "bytes": 5398,
+    "sha256": "c1dfee894da23fec609fb6770d4fdfd8497970e1b88fcf72b3922f93a7cd706c"
+  },
+  {
+    "path": "references/gift/Chronos-2.csv",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/results/Chronos-2/all_results.csv",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 24337,
+    "sha256": "b5968b011b9f51f2401f6b639a6f539a873c30a27ff05503b21a302bc3008951"
+  },
+  {
+    "path": "references/gift/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/LICENSE.txt",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 11410,
+    "sha256": "86d1a767fde0c9fc06fbcd25ad802b6576816c3b487fb8e0deac0fff81926158"
+  },
+  {
+    "path": "references/gift/Naive.csv",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/results/Naive/all_results.csv",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 23708,
+    "sha256": "7fd8b3294122fa2db0de98ffad61a155bcf7548bd7ac152d5ca3b9bc374b3efe"
+  },
+  {
+    "path": "references/gift/README.upstream.md",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/README.md",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 15857,
+    "sha256": "2c3603d4590ee3fb970d08acffdfc4e112f1f97996234ab9167c175c281e0314"
+  },
+  {
+    "path": "references/gift/Seasonal_Naive.csv",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/results/Seasonal_Naive/all_results.csv",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 24831,
+    "sha256": "d89f8247cf455a953cdfb961b1ddd8fe452bfd8e3131b641fcc54234b710d949"
+  },
+  {
+    "path": "references/gift/TiRex-2-Zeroshot.csv",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/results/TiRex-2-Zeroshot/all_results.csv",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 25034,
+    "sha256": "29f560caaedc57aeddabaa2d79fc4622336a1e9ae9abf50331082f0c08e2caba"
+  },
+  {
+    "path": "references/gift/data.py.txt",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/src/gift_eval/data.py",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 6799,
+    "sha256": "5a3ddfd9701418a43a8a8a15090b6e654645888cdd36912e65fd4a48608da35c"
+  },
+  {
+    "path": "references/gift/dataset-card.md",
+    "url": "https://huggingface.co/datasets/Salesforce/GiftEval/resolve/30841734ac5cfddbd0c3bad6d09d2b6b32becbb0/README.md",
+    "revision": "30841734ac5cfddbd0c3bad6d09d2b6b32becbb0",
+    "source": "gift-data",
+    "license": "Apache-2.0 (dataset card; underlying sources retain their terms)",
+    "bytes": 2416,
+    "sha256": "4a88f7313563edf75f2b868c5c03b3b7c77642cf60af92f796026c3cdf6a31f2"
+  },
+  {
+    "path": "references/gift/naive.ipynb",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/gift-eval/1b520f911c24e3f45d990a6dc966fadab2ba475b/notebooks/naive.ipynb",
+    "revision": "1b520f911c24e3f45d990a6dc966fadab2ba475b",
+    "license": "Apache-2.0",
+    "source": "gift",
+    "bytes": 31391,
+    "sha256": "4c7cdf4980218bc24185b951bf097c285b186199eb2d9e7b6eb2ac5e5474fdda"
+  },
+  {
+    "path": "references/implementations/cep.zip",
+    "source": "cep",
+    "revision": "4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "license": "MIT",
+    "url": "https://codeload.github.com/ztxtech/cep_ts/zip/4a6b39c6572d468a7ff966f7e49bffc42a2f4ae3",
+    "bytes": 37106765,
+    "sha256": "41e0e713ced4fda3f81234ab33b4854350be4a03d09fbd3615785d75638dbe30"
+  },
+  {
+    "path": "references/implementations/fsnet.zip",
+    "source": "fsnet",
+    "revision": "c776afc623fa6384a6a559121aacadd2bbea5968",
+    "license": "BSD-3-Clause",
+    "url": "https://codeload.github.com/salesforce/fsnet/zip/c776afc623fa6384a6a559121aacadd2bbea5968",
+    "bytes": 113899,
+    "sha256": "339d4367cf25d7ee88409a7b14220a51d3134a697334836c6a75cc6353ab3138"
+  },
+  {
+    "path": "references/papers/automixer-v1.pdf",
+    "source": "paper",
+    "revision": "arXiv:2310.20280v1",
+    "url": "https://arxiv.org/pdf/2310.20280v1",
+    "bytes": 1584896,
+    "sha256": "dda8594988d7ebdc5c3b4312bfebb068f11b145374dae59a5b2eebca43fd7f41",
+    "license": "Local reading copy; see arXiv rights notice. Link for public release."
+  },
+  {
+    "path": "references/papers/cep-v3.pdf",
+    "url": "https://arxiv.org/pdf/2506.14790v3",
+    "revision": "arXiv:2506.14790v3",
+    "source": "paper",
+    "license": "Local reading copy; publisher or arXiv terms. Link to source for public release.",
+    "bytes": 22054979,
+    "sha256": "e789d3359ecc4a9f8b5cc35006716f4cd3bec8a2a312c2b58b87de83a7300f86"
+  },
+  {
+    "path": "references/papers/fsnet-v1.pdf",
+    "source": "paper",
+    "revision": "arXiv:2202.11672v1",
+    "url": "https://arxiv.org/pdf/2202.11672v1",
+    "bytes": 586529,
+    "sha256": "1651a936d746cc38a56458d829d96a3ffaa18929fe14a4ca92c7d3fc761bc393",
+    "license": "Local reading copy; see arXiv rights notice. Link for public release."
+  },
+  {
+    "path": "references/papers/gift-eval-v1.pdf",
+    "url": "https://arxiv.org/pdf/2410.10393v1",
+    "revision": "arXiv:2410.10393v1",
+    "source": "paper",
+    "license": "Local reading copy; publisher or arXiv terms. Link to source for public release.",
+    "bytes": 1029020,
+    "sha256": "d0f83912642d3a8317c89393fd91f1e877e5e7c3e43450861abef236ee6a0ce0"
+  },
+  {
+    "path": "references/papers/state-conditioning-v1.pdf",
+    "url": "https://arxiv.org/pdf/2611.14357v1",
+    "revision": "arXiv:2611.14357v1",
+    "source": "paper",
+    "license": "Local reading copy; publisher or arXiv terms. Link to source for public release.",
+    "bytes": 759180,
+    "sha256": "c48df2e229b99c1030a23f7c4eb2795a34e61cdb1cda543c3cfe6c03ea0f711e"
+  }
+]

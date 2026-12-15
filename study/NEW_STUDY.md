@@ -1,0 +1,16 @@
+# SelectiveStream · hợp đồng nghiên cứu, phiên bản chuẩn bị
+
+## Câu hỏi và giới hạn
+Ở lần dự báo đầu tiên sau tín hiệu B kết thúc, teacher utility có giảm MAE so với cùng dual-state GRU dùng ordinary KD, cùng byte state, dữ liệu, đầu vào, seed và ngân sách tune? Null: hiệu MAE (gate − KD) ≥ 0. Student float32, trọng số cố định khi chạy, một luồng số với tín hiệu chuyển chung; kích thước ẩn chọn ở calibration rồi khóa. Không suy rộng sang phát hiện drift không có tín hiệu hoặc mọi TSFM. Đối chứng quyết định: nhớ trung bình chu kỳ A vào một số và gọi lại theo tín hiệu, last value, seasonal naive, dual-state direct/KD và utility xáo, CEP/FSNet theo cấu hình gốc khi phù hợp. Đặt teacher Chronos-2 ở ngoài đường suy luận. P06 chứng minh tác động của initial state, P09 truy xuất forecaster, P25 truy xuất bộ nhớ; xem benchmark ở README. Đây là giả thuyết về tác động của giám sát cách **đọc** state.
+
+## Track
+Bản làm việc nội bộ theo hướng preprint, tác giả chưa chọn venue, template, số trang hay công bố. Chốt giới hạn khi chọn venue. Nếu nộp ẩn danh, dùng blocklist hash ngoài bản phát hành. Chưa cấp license phát hành cho code mới.
+
+## Đơn vị, nguồn và phép thử
+Một seed sinh một cặp stream có A khác nhau và B giống hệt nhau. Mỗi cặp có hai nhánh ABA và ABC với cùng prefix, nhận cùng tín hiệu kết thúc B. Mọi biến thể, thành viên và origin cùng nguồn thuộc cùng split. Cặp là đơn vị bootstrap; phân tích toàn bộ các cặp trong snapshot, trọng số bằng nhau. Chọn số cặp hiện tại cho pilot và phát hiện lỗi, chưa coi là power của bài chính. Không dùng test để quyết định có tạo phiên bản gold lớn hơn. RobotShop Application và Service cùng nguồn; giữ nguyên cả họ ngoài dev. ETT và Bitbrains là benchmark công khai; không gọi là gold sạch pretraining. Thời gian gốc và các kênh của cùng hệ thống không phải các mẫu độc lập. Ghi mọi ID kiểm tra trong ledger.
+
+## Kiểm soát và khóa
+Fixture máy chấm có dự báo đúng, sai đã biết, thiếu hàng, trùng hàng và vô hạn. Trên dev so oracle nhớ A, mô hình chỉ thấy B và swap state giữa cặp; oracle làm phép kiểm nguồn, không phải mô hình triển khai. So sai số theo cùng các target, không bỏ mẫu tùy model. Cần đo teacher long vs recent trước huấn luyện; nếu long không chứa A thì phép can thiệp vô nghĩa. Đo độ ổn định của dấu trên dev. Khi phát triển chỉ đọc train_dev/calibration_val. Ba training seeds đề xuất 101/202/303; giữ mọi kết quả khi đã chạy. Trước lần cuối khóa checkpoint, mọi preprocessing, độ dài context, model revisions, code closure, loss, ngưỡng và seeds; freeze.json cùng independent review receipt. Sau khi mở, chỉ chấm lại predictions bất biến. Chạy inference lần khác là phép đánh giá mới.
+
+## Thống kê và quyền sử dụng
+Một phép superiority chính (ABA first-return MAE); sai số ABC sau bằng chứng về C, B ổn định, swap, bộ nhớ và runtime là phân tích phụ. Dùng paired bootstrap CI 95% theo cặp, cùng resample cho hai phương pháp; báo mỗi training seed và trung bình qua seed. Khóa biên non-harm và cách xử lý multiplicity ở calibration trước inference cuối. Ground truth tổng hợp do generator xác định; gold quan sát lấy từ KPI đã ghi, chưa có nhãn drift xác nhận bởi người. Provenance/license và hash của mỗi artifact tải về nằm trong manifests/sources.json. Ghi MLflow và snapshot forecasts trong các run thực sau. Chưa có pilot mô hình, freeze toàn nghiên cứu, phê duyệt độc lập hoặc release.

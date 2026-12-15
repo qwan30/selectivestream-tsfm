@@ -1,0 +1,14 @@
+{
+  "run_id": "resolution-v1",
+  "manifest_sha256": "cdc29451b720c0b0d2e87d8dcda10bc2ceedb23428f87b2e731f58dbbe85954f",
+  "reviewer_session": "codex-v6-method-independent",
+  "verdict": "pass",
+  "review_independence": "same model family, separate session",
+  "scope": "Pre-evaluation method review only. No forecasts or targets generated or inspected. No calibration rerun.",
+  "checks": [
+    "Verified the manifest digest and ten frozen files. Checked all 393216 ordered pair IDs and split assignments against registration.",
+    "Inspected prefix-only fitting, policy grids and transfer, pilot receipts, quadrature, imbalance, boundary and endpoint control code. The endpoint swap fixture exercises the shared earlier scorer. Inspected the resolution scorer separately.",
+    "Recalculated all ten 99% interval endpoints from frozen means, standard errors and degrees of freedom for both verification families. All passed the locked limits.",
+    "Checked pair averaging, equal stratum weighting, Satterthwaite degrees of freedom, paired TOST and the four-part primary decision on block 85. Checked commitment before scoring and replay logic."
+  ]
+}

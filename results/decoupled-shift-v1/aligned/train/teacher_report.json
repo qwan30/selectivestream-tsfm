@@ -1,0 +1,10 @@
+{
+  "origins": 2560,
+  "pairs": 320,
+  "seconds": 37.35693360000005,
+  "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "return_shift_signed_amplitude_corr": 0.6784762332806011,
+  "mean_abs_return_shift": 0.6537459641695023,
+  "cache_sha256": "5c27587164b6ce098c5130709f992c39ca1840d3189fb60c3949ff814aee1780"
+}

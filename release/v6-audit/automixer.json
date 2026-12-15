@@ -1,0 +1,40 @@
+[
+  "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+  {
+    "title": [
+      "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data"
+    ],
+    "DOI": "10.1609/aaai.v38i21.30336",
+    "container-title": [
+      "Proceedings of the AAAI Conference on Artificial Intelligence"
+    ],
+    "page": "22962-22968",
+    "volume": "38",
+    "issue": "21",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          24
+        ]
+      ]
+    },
+    "author": [
+      "Santosh Palaskar",
+      "Vijay Ekambaram",
+      "Arindam Jati",
+      "Neelamadhav Gantayat",
+      "Avirup Saha",
+      "Seema Nagar",
+      "Nam H. Nguyen",
+      "Pankaj Dayama",
+      "Renuka Sindhgatta",
+      "Prateeti Mohapatra",
+      "Harshit Kumar",
+      "Jayant Kalagnanam",
+      "Nandyala Hemachandra",
+      "Narayan Rangaraj"
+    ]
+  }
+]

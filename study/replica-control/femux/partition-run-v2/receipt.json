@@ -1,0 +1,77 @@
+{
+  "revision": "5c5909b7d1ec92a98c792fef1be4d1b4ed15cea6",
+  "seed": 20261202,
+  "scope": "CPU dev partition, fixed k=10, five enabled forecasters, 12 days",
+  "apps": 2,
+  "panel_label_denominator": 45278,
+  "source_receipt_sha256": "3c99217117993d33208bbf9e284ea46e91c3a12a5e65ee9d334b9ec4547220b0",
+  "selection_sha256": "87cb56138e37e1d6a360ad1622fd147274af102785e5119a5955970fcb78372c",
+  "points": {
+    "10_min_keepalive": {
+      "cold_starts": 174,
+      "wasted_GB_seconds": 165161.32393988522,
+      "allocated_GB_seconds": 213456.3420336769,
+      "RUM": 1797.3411618004336,
+      "cold_pct": 0.3842925924289942,
+      "allocated_pct_of_ka": 100.0
+    },
+    "offline_k10_femux": {
+      "cold_starts": 686,
+      "wasted_GB_seconds": 62294.671982596934,
+      "allocated_GB_seconds": 107720.72472689481,
+      "RUM": 1179.1718597913225,
+      "cold_pct": 1.5150845885418966,
+      "allocated_pct_of_ka": 50.464991436000425
+    },
+    "archive_10_min_keepalive": {
+      "cold_starts": 174,
+      "wasted_GB_seconds": 167687.745713519,
+      "allocated_GB_seconds": 216661.23552601907,
+      "RUM": 1822.6839421558732,
+      "cold_pct": 0.3842925924289942,
+      "allocated_pct_of_ka": 101.50142809616617,
+      "blocks_per_app": [
+        34
+      ]
+    },
+    "archive_default_StandardScaler_femux_Density_Linearity_Stationarity_Harmonics": {
+      "cold_starts": 778,
+      "wasted_GB_seconds": 102734.76237613456,
+      "allocated_GB_seconds": 148411.64231363463,
+      "RUM": 1659.166304906556,
+      "cold_pct": 1.7182737753434338,
+      "allocated_pct_of_ka": 69.52786733795888,
+      "blocks_per_app": [
+        33
+      ]
+    }
+  },
+  "seconds": 176.3551867000001,
+  "peak_working_set_bytes": 389529600,
+  "per_app_wall_seconds": {
+    "000481d975e1672df56b11adc7957d13836870d14a1a5e0ab82a6970284b736a": 0.02018480000015188,
+    "000b058a70dedf75e66071d3fe6f8701e31fed235942f4ae734e5d7737a3707f": 0.010500600000341365,
+    "0019d10aa8d3ef382c31a7b35d88b487d937d08dcdbdcd3867386807a4f8a8b0": 0.009339499999896361,
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7": 100.91248020000012,
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1": 72.44674140000006
+  },
+  "resumed_train_file_hashes": {
+    "000481d975e1672df56b11adc7957d13836870d14a1a5e0ab82a6970284b736a.blocks.tsv": "bbaa676ee79e8a727404962195add25f5eefaa37788d4e7d1a3ffc4142edd01a",
+    "000b058a70dedf75e66071d3fe6f8701e31fed235942f4ae734e5d7737a3707f.blocks.tsv": "fc84909dec3719db61c244e736eb93db6ac9f8f35dac809d2eda4e083a8e0736",
+    "0019d10aa8d3ef382c31a7b35d88b487d937d08dcdbdcd3867386807a4f8a8b0.blocks.tsv": "3007c599625f293a91f7241233e752ad6950391fe13c7feb4fab8e66f6bbdb3b"
+  },
+  "artifact_hashes": {
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7.blocks.tsv": "0be79d7cc3a244a637d7a6003186f46e617be526f44b125489910620dc772940",
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7.forecasts.npz": "f5d55884343b4f1176e8874490bb5e0a935ec65aee556111d1d8f8cccf74d01e",
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7.offline-actions.npz": "786c0f16b6ccf0d89c88686c4a1fe63cf7cc0cc3bf32210bbf1d36da498d9e2f",
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7.trace.npz": "d3dbfb0a23cb36d2520cf6ae8f402379dacf861efcd85bd9b44193a6dd10dd65",
+    "b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7.train-only-actions.npz": "e35e79030b1e67141c56640b6f79df92ca6beb9709da89495bddbc43e108efe3",
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1.blocks.tsv": "d412791dc468ad0f0ee3cb0a72a81b69393a08ef4df0fdc22a605d6f70005c4a",
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1.forecasts.npz": "50dc7788cf40fb719f0dc39c651124b1f7353039d6631b2e395cc9237c9840fc",
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1.offline-actions.npz": "31ba9a233547d5527e6b95b8fefb00c55c76149b1d17f5926ce386f2e2b8d246",
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1.trace.npz": "aec04e477a72601005697a5cb2e9b1756f610c33c557dd5087e30b97204f12b9",
+    "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1.train-only-actions.npz": "6699e69bbd420ca03040901ed7225678519d2b9df5dd54df0b4d9dc6fc8f4e1b",
+    "router.json": "0a99bc412d21fc305f8553c345299c5a2f0e935d456d1ecf1e4f906797c6c1fe",
+    "scored-blocks.tsv": "312e1939bc34b2a44f4586911031a919baef5fb96885c379ab2e73641fb531c4"
+  }
+}

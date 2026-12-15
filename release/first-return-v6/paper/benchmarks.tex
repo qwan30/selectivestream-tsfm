@@ -1,0 +1,28 @@
+The published CEP experiment uses ETTh1 LULL, 60 observed lags and delayed online feedback \citep{cep}. We reran the released baseline and CEP configurations at seed 3407. The scaler uses rows 0--2879. Validation uses the next 720 rows. The released loader scores 359 nonoverlapping windows at horizon 30 and 179 at horizon 60, omitting the last possible block in each case. We independently rescored all 10,770 and 10,740 targets (Table~\ref{tab:etth1}). The released procedures differ in test-time train/eval mode and in their online updates. The local ranking describes those complete procedures. Both beat the persistence fallback available without recall tags.
+
+\begin{table}[tbp]\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+ETTh1 & H30 local & H30 paper & H60 local & H60 paper \\
+\midrule
+Persistence & 0.3310 & -- & 0.4705 & -- \\
+TimeMixer & 0.2863 & 0.295 & 0.3882 & 0.376 \\
+TimeMixer+CEP & 0.2729 & 0.274 & 0.3755 & 0.371 \\
+\bottomrule\end{tabular}
+\caption{Mean squared error in training-standardized LULL units. The paper values are from CEP Table X.\label{tab:etth1}}
+\end{table}
+
+GIFT-Eval \citep{gift} provides an hourly Bitbrains fastStorage task with 1,250 VMs and two target channels per VM. The two forecast origins have 625 and 673 past values. The protocol offers 240,000 target points and 228,002 have finite truth and a positive usable historical scale (Table~\ref{tab:gift}). Chronos-2 groups 100 target channels per batch at each origin with cross-series context, reproducing its published leaderboard MASE of 0.930959. TiRex-2-Zeroshot \citep{tirex}, executed on a Google Colab Linux Tesla T4 GPU at batch size 512 with CUDA graphs disabled, achieved an official GluonTS MASE of 1.062414 versus the published reference of 1.067248 (difference $-0.004834$), agreeing within $6.1 \times 10^{-5}$ of an archived Windows RTX 4050 run at batch size 8 (1.062353). The Naive row describes the no-cue fallback for lookup under the benchmark's missing-value convention. Because the dataset was public during model development, these scores cannot establish pretraining independence.
+
+\begin{table}[tbp]\centering\small
+\begin{tabular}{lrr}
+\toprule
+Bitbrains H/short & Local MASE & Leaderboard MASE \\
+\midrule
+Naive & 1.407856 & 1.407856 \\
+Seasonal Naive & 1.298512 & 1.298512 \\
+Chronos-2 & 0.930959 & 0.930959 \\
+TiRex-2-Zeroshot & 1.062414 & 1.067248 \\
+\bottomrule\end{tabular}
+\caption{Median-forecast MASE on the two 48-hour GIFT windows. The denominator for each target channel uses its own history.\label{tab:gift}}
+\end{table}

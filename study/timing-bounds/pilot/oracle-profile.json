@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "common.py": "907c134ecfc36c94745e683bd84601d1732ed3d42cd00b8a82744d5908f86fbc",
+    "oracle.py": "970d2708f5c80fd91466859e024dc3901820358197351e01ef903f2f1769865d",
+    "test_oracle.py": "b90a2d5b3de7db80f10b6aa16c16f9671ee0ba1137ac55fe69861497e8d9f634"
+  },
+  "wall_seconds": 6.265245299999151,
+  "process_cpu_seconds": 6.125,
+  "peak_working_set_bytes": 27963392,
+  "ended_utc": "2026-12-02T17:49:24.426628+00:00",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "logical_cpus": 12,
+  "python": "3.12.10",
+  "psutil": "7.2.2"
+}

@@ -1,0 +1,67 @@
+[
+  [
+    "01",
+    "Chronos-2: From Univariate to Universal Forecasting",
+    "A. F. Ansari"
+  ],
+  [
+    "02",
+    "BizITObservabilityData: RobotShop Application Complete Time Series",
+    "BizITObs"
+  ],
+  [
+    "03",
+    "Automatically Adaptive Conformal Risk Control",
+    "V. Blot"
+  ],
+  [
+    "04",
+    "Dynamic Multi-Period Experts for Online Time Series Forecasting",
+    "S. Hong"
+  ],
+  [
+    "05",
+    "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+    "D. Lakens"
+  ],
+  [
+    "06",
+    "Least squares quantization in PCM",
+    "S. Lloyd"
+  ],
+  [
+    "07",
+    "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+    "S. Palaskar"
+  ],
+  [
+    "08",
+    "Learning Fast and Slow for Online Time Series Forecasting",
+    "Q. Pham"
+  ],
+  [
+    "09",
+    "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+    "X. Tao"
+  ],
+  [
+    "10",
+    "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+    "M. Zecchin"
+  ],
+  [
+    "11",
+    "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+    "T. Zhan"
+  ],
+  [
+    "12",
+    "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+    "Y.-F. Zhang"
+  ],
+  [
+    "13",
+    "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+    "S. Zhou"
+  ]
+]

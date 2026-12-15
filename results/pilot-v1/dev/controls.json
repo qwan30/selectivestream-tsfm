@@ -1,0 +1,83 @@
+{
+  "lookup": {
+    "after_A3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 1.01852903125
+    },
+    "after_C3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.7341504479166666
+    },
+    "during_B": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.2285159791666667
+    },
+    "first_ABA": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.12517413331756208
+    },
+    "first_ABC": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 4.533979812677698
+    }
+  },
+  "recent": {
+    "after_A3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 1.01852903125
+    },
+    "after_C3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.7341504479166666
+    },
+    "during_B": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.2285159791666667
+    },
+    "first_ABA": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 4.065567604166667
+    },
+    "first_ABC": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 2.95755875
+    }
+  },
+  "seasonal12": {
+    "after_A3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 2.0285094999999997
+    },
+    "after_C3": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 1.5012503333333331
+    },
+    "during_B": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 0.32658437500000015
+    },
+    "first_ABA": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 4.065567604166667
+    },
+    "first_ABC": {
+      "n_predictions": 96,
+      "n_groups": 48,
+      "mae": 3.012677
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+  "https://api.crossref.org/works/10.1145/3770855.3817813",
+  {
+    "title": [
+      "Stationarity-Aware Retrieval-Augmented Time Series Forecasting"
+    ],
+    "DOI": "10.1145/3770855.3817813",
+    "container-title": [
+      "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
+    ],
+    "page": "6875-6886",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          8
+        ]
+      ]
+    },
+    "author": [
+      "Shiqiao Zhou",
+      "Holger Sch\u00f6ner",
+      "Zipeng Wu",
+      "Edouard Fouch\u00e9",
+      "IAG Wilson",
+      "Shuo Wang"
+    ]
+  }
+]

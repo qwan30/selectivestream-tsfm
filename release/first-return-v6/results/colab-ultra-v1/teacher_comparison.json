@@ -1,0 +1,65 @@
+{
+  "aligned": {
+    "lora_steps": 800,
+    "lora_trajectories": 12800,
+    "lora_seconds": 416.9993941749999,
+    "cal_zeroshot": {
+      "first_ABA_long_mae": 3.2871745987708567,
+      "first_ABC_long_mae": 3.081908994124055,
+      "mean_pair_gap": 1.4325029030442238,
+      "pair_order_accuracy": 0.9990234375,
+      "mean_abs_shift": 0.7201374711003155,
+      "shift_signed_amplitude_corr": 0.6981007204991526
+    },
+    "cal_lora": {
+      "first_ABA_long_mae": 0.3346681539841294,
+      "first_ABC_long_mae": 4.244105023569435,
+      "mean_pair_gap": 7.432970040477812,
+      "pair_order_accuracy": 1.0,
+      "mean_abs_shift": 3.7164850186090916,
+      "shift_signed_amplitude_corr": 0.997930499539323
+    }
+  },
+  "phase_jitter": {
+    "lora_steps": 800,
+    "lora_trajectories": 12800,
+    "lora_seconds": 413.764472587,
+    "cal_zeroshot": {
+      "first_ABA_long_mae": 3.549390096441552,
+      "first_ABC_long_mae": 3.0665706001715214,
+      "mean_pair_gap": 0.9080719077028334,
+      "pair_order_accuracy": 0.9658203125,
+      "mean_abs_shift": 0.4693948933854699,
+      "shift_signed_amplitude_corr": 0.5883745610659367
+    },
+    "cal_lora": {
+      "first_ABA_long_mae": 0.3897088072776943,
+      "first_ABC_long_mae": 4.210691207059547,
+      "mean_pair_gap": 7.350811522454023,
+      "pair_order_accuracy": 1.0,
+      "mean_abs_shift": 3.6754057633224875,
+      "shift_signed_amplitude_corr": 0.9972684311482977
+    }
+  },
+  "bursty_duty": {
+    "lora_steps": 800,
+    "lora_trajectories": 12800,
+    "lora_seconds": 412.89204014899997,
+    "cal_zeroshot": {
+      "first_ABA_long_mae": 3.9535191925155817,
+      "first_ABC_long_mae": 2.9983461078720985,
+      "mean_pair_gap": 0.09981371555477381,
+      "pair_order_accuracy": 0.8408203125,
+      "mean_abs_shift": 0.07655332353897393,
+      "shift_signed_amplitude_corr": 0.40889122644239617
+    },
+    "cal_lora": {
+      "first_ABA_long_mae": 0.446957516246587,
+      "first_ABC_long_mae": 4.205455880822391,
+      "mean_pair_gap": 7.374612172134221,
+      "pair_order_accuracy": 1.0,
+      "mean_abs_shift": 3.687306086998433,
+      "shift_signed_amplitude_corr": 0.994571283567187
+    }
+  }
+}

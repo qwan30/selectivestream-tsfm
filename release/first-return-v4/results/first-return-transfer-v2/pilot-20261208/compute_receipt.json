@@ -1,0 +1,21 @@
+{
+  "date_local": "2026-12-08",
+  "timezone": "Asia/Saigon",
+  "start_cu": 2500.0,
+  "end_cu": 2499.83,
+  "account_balance_delta_cu": 0.17,
+  "pilot_ceiling_cu": 50,
+  "allocated_gpu": "Tesla T4",
+  "advertised_cu_per_hour": 1.32,
+  "final_active_assignments": 0,
+  "final_rate_cu_per_hour": 0.0,
+  "attempts": [
+    "0.8.0 T4: HTTP 503",
+    "0.8.0 L4: HTTP 503",
+    "0.8.1 T4: trained, exported, terminated"
+  ],
+  "cloud_zip_sha256": "3b4fd1eb49d72f633063d3d126ebbd45e6da3498e3a908dc56e313a1090f3c18",
+  "protocol_sha256": "613431cd7e585781e641f4cb349491b6d6a8f696fca85f98ce219b38b37ee4c3",
+  "protected_historical_holdout_scored": false,
+  "remote_drive_backup": "Drive mount requested new OAuth consent; existing scoped client upload returned HTTP 403 quota project required. Local ZIP verified against remote SHA256."
+}

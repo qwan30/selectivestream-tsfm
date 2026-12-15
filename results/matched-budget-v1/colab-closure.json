@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-08T12:38:15.5222867Z",
+  "stop_exit": 1,
+  "response": [
+    "",
+    "Aborted.",
+    "Enter the authorization code: "
+  ],
+  "independent_runtime_unassign_timer_minutes": 45,
+  "timer_set_local": "08:56 Asia/Saigon",
+  "start_balance_cu": 2499.83
+}

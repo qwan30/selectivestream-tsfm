@@ -1,0 +1,4 @@
+Both clean builds identical on all 16 rendered pages
+overleaf/manuscript.pdf 69f11a6f45b9e9660ca376ee01b81476a77240fb896d35ff30cb6f83c6914a00
+replay/paper/manuscript.pdf 69f11a6f45b9e9660ca376ee01b81476a77240fb896d35ff30cb6f83c6914a00
+replay/analysis/population.json efed1916af6f8ef0d2525200cf82503f0214dd18f91ed67d35f520074648a856

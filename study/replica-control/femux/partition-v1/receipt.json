@@ -1,0 +1,198 @@
+{
+  "scope": "First lexicographic small authored train (3) or test (2) apps with distinct eligible owners and day 1\u201312 memory metadata; only training prefixes through day 8 enter any training fit.",
+  "archive_sha256": "aff8b3ca7240a41a109e4ee598e0a96e45fcb92e7b8395ac19cb3748cd260d89",
+  "published_split_sha256": {
+    "large_test_apps": "0262af1cb9968aa74b7fbc85853126c24c4ed7abacf4cdcee58a7c8f98e6c449",
+    "large_train_apps": "4928b05696da5a40250c9413622daf968eea7361afef0c94a2f48f63e99a7587",
+    "medium_test_apps": "6243837ded438ccce462af74c11658320db562dd6b35fcd536fbd1112f918241",
+    "medium_train_apps": "170819aa10464197eadbc5d0f6b61c070180260b26f1e312b0996b9c64b43cd5",
+    "small_test_apps": "cd934ea419649ed2c9c8fb5340156b74c7aa2ad07211c2601e57f8b506f1119d",
+    "small_train_apps": "5e8e6fa71d85792b3d8b6e6f66702b50b9991347313e0a12215aa5e959603c67"
+  },
+  "rows_per_file": [
+    [
+      "function_durations_percentiles.anon.d01.csv",
+      15
+    ],
+    [
+      "function_durations_percentiles.anon.d02.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d03.csv",
+      14
+    ],
+    [
+      "function_durations_percentiles.anon.d04.csv",
+      13
+    ],
+    [
+      "function_durations_percentiles.anon.d05.csv",
+      13
+    ],
+    [
+      "function_durations_percentiles.anon.d06.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d07.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d08.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d09.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d10.csv",
+      12
+    ],
+    [
+      "function_durations_percentiles.anon.d11.csv",
+      11
+    ],
+    [
+      "function_durations_percentiles.anon.d12.csv",
+      12
+    ],
+    [
+      "invocations_per_function_md.anon.d01.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d02.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d03.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d04.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d05.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d06.csv",
+      11
+    ],
+    [
+      "invocations_per_function_md.anon.d07.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d08.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d09.csv",
+      10
+    ],
+    [
+      "invocations_per_function_md.anon.d10.csv",
+      11
+    ],
+    [
+      "invocations_per_function_md.anon.d11.csv",
+      11
+    ],
+    [
+      "invocations_per_function_md.anon.d12.csv",
+      10
+    ],
+    [
+      "app_memory_percentiles.anon.d01.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d02.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d03.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d04.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d05.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d06.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d07.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d08.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d09.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d10.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d11.csv",
+      5
+    ],
+    [
+      "app_memory_percentiles.anon.d12.csv",
+      5
+    ]
+  ],
+  "selected_files": {
+    "app_memory_percentiles.anon.d01.csv": "8aefc951c51a2794ac976fd8e90ca03727b4e0b6e712c219e59989071d1f664d",
+    "app_memory_percentiles.anon.d02.csv": "b66d5ab9be9fd1b066b3dd96745441ae522773def2ce384a6c7954701f13b240",
+    "app_memory_percentiles.anon.d03.csv": "ab4721b723302f1177c32f73653e930a644becf0286c6352bda565ebed7d35f0",
+    "app_memory_percentiles.anon.d04.csv": "1ff5e8a50f9fd735ebec2fe9c64c1a432ac6594b24707370e29a8524819209c5",
+    "app_memory_percentiles.anon.d05.csv": "47d71fae2a2f138de21a9dd4cf15c2221f3f8bad4077c21a5b983b3d6d8bb1b1",
+    "app_memory_percentiles.anon.d06.csv": "55801ddad46b756f97538e388be823e3f005285df6a51291cc0ab95b89bc27f0",
+    "app_memory_percentiles.anon.d07.csv": "7ca1815bd54d182ebb4ae0a617ef0af3bfb8b524e8737b85b9b3a3719e78a9ca",
+    "app_memory_percentiles.anon.d08.csv": "05840c37feedbba34d3c5aae70e3ba94e8a53bae41869bc064125264364f4c2d",
+    "app_memory_percentiles.anon.d09.csv": "1e5e7f477911cde891d2339d562c7ae41637bbe5f6c8e7ae7b9a47dcc5de6d90",
+    "app_memory_percentiles.anon.d10.csv": "2a91c48bd7b6c4e724899439fd07f9ca1233177334ef2fa0c8af4d4d6ad61dd7",
+    "app_memory_percentiles.anon.d11.csv": "47f517b6bd68abdd17b5d9d5095d93ea7af41bfa0b137f8875373e06f8a5964b",
+    "app_memory_percentiles.anon.d12.csv": "fb30fd4adf53ed5c1a5c71c5f103e1c879cae406cf881057895718c3a4c72d49",
+    "function_durations_percentiles.anon.d01.csv": "7c1d2914c42c4748076510db1b9c868adde4ba3cb08afa802e4ac78172fe8f65",
+    "function_durations_percentiles.anon.d02.csv": "a15674fd1dcddd159fd6b2804514a716339b839d4eeec494a40b7748cffdb124",
+    "function_durations_percentiles.anon.d03.csv": "04da17ec066d31bd963e1cd38caa4f185c714f34c99d9fbaad93f3d5714838b4",
+    "function_durations_percentiles.anon.d04.csv": "3df0c2f44b791280fb4332e38ec9b60622bca0f0ec177aa0ade7c02926b89e5f",
+    "function_durations_percentiles.anon.d05.csv": "3a80bc65b00b576978d3912397bf4b34f3df04dcbf54080ab32f58d7459b5bc2",
+    "function_durations_percentiles.anon.d06.csv": "b0bc40e3e312656a5be266f8ab73ffba1ade96ff01011d525597e63b5a920bd0",
+    "function_durations_percentiles.anon.d07.csv": "aaf666c251d5ce3e8bae454ec4a4ed90ae91775bc3a00e8f9a0cb194336e91b5",
+    "function_durations_percentiles.anon.d08.csv": "5fa913f1900121fb4c0a1647b49a594a48a3ae08857f8fcf490f75b7d88fc374",
+    "function_durations_percentiles.anon.d09.csv": "f6a57cae8c6544366631688adb04236d109bde9d2664f31d5d575e13ca1d00dd",
+    "function_durations_percentiles.anon.d10.csv": "4a5bf533588d64a8e1bb598fcb7e0ad34d5a69dca3b5b360aed5d94d3ab3486b",
+    "function_durations_percentiles.anon.d11.csv": "85490defc3ace18f6cffb4713fbe0984b2c6ddf67f5885d6c84d73713b407dcd",
+    "function_durations_percentiles.anon.d12.csv": "3c63efa411ee119eda434fef8da69f004513d13f8f7902dd42ef5373ea0bd7f1",
+    "invocations_per_function_md.anon.d01.csv": "ef4594442e0df712c140de5531be4e9d41da5f97987f7f60b4cc8f50d0add6ec",
+    "invocations_per_function_md.anon.d02.csv": "e77473db0e72fec4ac990c167992c1a1b1375d50ab0b11b5afcdc59706227366",
+    "invocations_per_function_md.anon.d03.csv": "aecec9dd9a89d5af445efefa1d7f9e23211047adee57caf1ef03b2f3ba87d045",
+    "invocations_per_function_md.anon.d04.csv": "09b2df0dbf87d8e0c100edb39624f65e86eaf2a3e9af8bd6dee94092a6f519b3",
+    "invocations_per_function_md.anon.d05.csv": "844082d624727b401d8e99e1944fbd2fa2df4ba99b19a34cef1f469f83cfce5f",
+    "invocations_per_function_md.anon.d06.csv": "cbc0e602ad7444c8ef6f3d8bc5611dc29c44b64d95be03863b2619969cb41b0f",
+    "invocations_per_function_md.anon.d07.csv": "3dca284e3be4aa06a1918642a32cb0af1ff8d2e6b9cfe7f4f02016623999536c",
+    "invocations_per_function_md.anon.d08.csv": "4f349f3b0fc3bcf0610ffbd258038bd088fd72f0657a6abadcdad7b5ae74d6a6",
+    "invocations_per_function_md.anon.d09.csv": "c686e2eb79c211f5968f3805fa229b4d37584835a330ed5f74466bcc941df85a",
+    "invocations_per_function_md.anon.d10.csv": "8b341b8af01f5fc27e996d26506e166528e572d37e53e6a6d0f15422ed5c725f",
+    "invocations_per_function_md.anon.d11.csv": "dd3cfee186f46f9e5fb14e9a7af8f753856d7c342ea11f65df1f0a0cee91e066",
+    "invocations_per_function_md.anon.d12.csv": "667b111558a7cfa877ebc40982d12ef970e5cc9477a463239f29fdc51c57fd16"
+  },
+  "duration_seconds": 23.492148700000143,
+  "peak_working_set_bytes": 103899136
+}

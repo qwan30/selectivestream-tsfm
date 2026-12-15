@@ -1,0 +1,282 @@
+{
+  "started_utc": "2026-12-03T01:11:11.668904+00:00",
+  "archive_filename": "timing-bounds-cpu.zip",
+  "archive_sha256": "50b596f9142595623a4ee7002ce9291c03588bd3ce9c538216484bf4d9b597c6",
+  "archive_bytes": 174786,
+  "workspace": "C:\\Users\\NITRO\\AppData\\Local\\Temp\\femux-full-e9db8821985c45e4b5182f16d31d4290",
+  "manifest_members_verified": 51,
+  "extracted_bytes": 383058,
+  "command": "uv run --no-project --python 3.12.10 --with-requirements requirements.txt -- python -B reproduce.py full repeat-full",
+  "full_command_exit_code": 0,
+  "full_command_elapsed_s": 154.87953679999998,
+  "packaged_verifier_sha256": "670f5d87250ac344f69bc4445a1222e063c28855de733c57597be2c34a4cfbe4",
+  "packaged_verifier": {
+    "mode": "full",
+    "engine_sha256": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "oracle_byte_identical": true,
+    "prior_scores": {
+      "gate": false,
+      "gain": 0.0,
+      "resolved": {
+        "event_smt": 31,
+        "enumeration": 27,
+        "placements": 24,
+        "timing_rules_smt": 31
+      },
+      "audited_rows": 128
+    },
+    "replay": {
+      "gate": false,
+      "gain": 0.0,
+      "resolved": {
+        "event_smt": 31,
+        "enumeration": 27,
+        "placements": 24,
+        "timing_rules_smt": 31
+      },
+      "audited_rows": 128
+    },
+    "changed_status": {},
+    "wall_s": 152.47633339999993,
+    "cpu_s": 149.34375,
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  },
+  "table_diff": {
+    "key": "(case name, method)",
+    "rows": 128,
+    "matched_labels": 128,
+    "changed_labels": {},
+    "differing_rows_by_field": {
+      "family": 0,
+      "replicate": 0,
+      "variant": 0,
+      "name": 0,
+      "method": 0,
+      "status": 0,
+      "rule": 0,
+      "reference": 0,
+      "lower": 1,
+      "upper": 0,
+      "limit": 0,
+      "witness": 1,
+      "replay_calls_in_panel_and_audit": 5,
+      "smt_regions": 2,
+      "decision_s": 128,
+      "wall_s": 128,
+      "cpu_s": 28
+    },
+    "cases_byte_identical": true,
+    "changed_interval_or_witness_examples": {
+      "change_drain_1_0/event_smt": {
+        "archive": {
+          "status": "unknown",
+          "lower": "3499875",
+          "upper": "76943690",
+          "limit": "4277476",
+          "witness": "[[0],[],[0,59999,59999,59999]]"
+        },
+        "clean": {
+          "status": "unknown",
+          "lower": "0",
+          "upper": "76943690",
+          "limit": "4277476",
+          "witness": "[[30000],[],[7500,22500,37500,52500]]"
+        }
+      }
+    },
+    "interval_units_per_rum": 12461250
+  },
+  "gate": {
+    "archived": {
+      "baseline": "event_smt",
+      "absolute_coverage_gain": 0.0,
+      "numerical_gate": false,
+      "improved_families": [],
+      "resolved_by_family": {
+        "event_smt": {
+          "sparse": 8,
+          "regular": 8,
+          "burst": 8,
+          "change_drain": 7
+        },
+        "enumeration": {
+          "sparse": 6,
+          "regular": 8,
+          "burst": 6,
+          "change_drain": 7
+        },
+        "placements": {
+          "sparse": 4,
+          "regular": 8,
+          "burst": 5,
+          "change_drain": 7
+        },
+        "timing_rules_smt": {
+          "sparse": 8,
+          "regular": 8,
+          "burst": 8,
+          "change_drain": 7
+        }
+      }
+    },
+    "repeat": {
+      "baseline": "event_smt",
+      "absolute_coverage_gain": 0.0,
+      "numerical_gate": false,
+      "improved_families": [],
+      "resolved_by_family": {
+        "event_smt": {
+          "sparse": 8,
+          "regular": 8,
+          "burst": 8,
+          "change_drain": 7
+        },
+        "enumeration": {
+          "sparse": 6,
+          "regular": 8,
+          "burst": 6,
+          "change_drain": 7
+        },
+        "placements": {
+          "sparse": 4,
+          "regular": 8,
+          "burst": 5,
+          "change_drain": 7
+        },
+        "timing_rules_smt": {
+          "sparse": 8,
+          "regular": 8,
+          "burst": 8,
+          "change_drain": 7
+        }
+      }
+    },
+    "match": true
+  },
+  "oracle": {
+    "archived_sha256": "edc0b6d9107186609db34dca0ab56b149b1c62431df0bcf3c7343797c6db6649",
+    "replayed_sha256": "edc0b6d9107186609db34dca0ab56b149b1c62431df0bcf3c7343797c6db6649",
+    "cases": 9,
+    "schedules": 124025,
+    "extrema_witness_mismatches": [],
+    "replayed_oracle_profile": {
+      "source_sha256": {
+        "common.py": "907c134ecfc36c94745e683bd84601d1732ed3d42cd00b8a82744d5908f86fbc",
+        "oracle.py": "970d2708f5c80fd91466859e024dc3901820358197351e01ef903f2f1769865d",
+        "test_oracle.py": "b90a2d5b3de7db80f10b6aa16c16f9671ee0ba1137ac55fe69861497e8d9f634"
+      },
+      "wall_seconds": 7.332443300000023,
+      "process_cpu_seconds": 7.125,
+      "peak_working_set_bytes": 29331456,
+      "ended_utc": "2026-12-03T01:11:21.946763+00:00",
+      "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+      "logical_cpus": 12,
+      "python": "3.12.10",
+      "psutil": "7.2.2"
+    }
+  },
+  "resource_profile": {
+    "scope": "Replay on a single local CPU worker. Development peak is the Windows process-lifetime peak working set reported at the end of development. Full elapsed includes uv start and dependency setup.",
+    "full_python_wall_s": 152.47633339999993,
+    "full_python_cpu_s": 149.34375,
+    "full_command_wall_s": 154.87953679999998,
+    "development_wall_s": 144.61657460000004,
+    "development_cpu_s": 141.796875,
+    "peak_working_set_bytes": 70377472,
+    "generated_replay_bytes": 43897,
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "z3": "4.13.4"
+  },
+  "pdf": {
+    "name": "technical-report.pdf",
+    "archive_member_sha256": "fd9f0f964de85be035f3e2e9ad87d38a8d47bb8e611e2a456b9121939c24b1ff",
+    "rebuilt_sha256": "fd9f0f964de85be035f3e2e9ad87d38a8d47bb8e611e2a456b9121939c24b1ff",
+    "byte_identical": true,
+    "pages": [
+      {
+        "page": 1,
+        "page_dimensions_pt": [
+          595.2756,
+          841.8898
+        ],
+        "extracted_chars": 1753,
+        "required_text_missing": [],
+        "rendered_ink_bbox_pixel": [
+          46,
+          32,
+          490,
+          731
+        ],
+        "rendered_image_size_pixel": [
+          536,
+          758
+        ]
+      },
+      {
+        "page": 2,
+        "page_dimensions_pt": [
+          595.2756,
+          841.8898
+        ],
+        "extracted_chars": 1463,
+        "required_text_missing": [],
+        "rendered_ink_bbox_pixel": [
+          46,
+          32,
+          490,
+          731
+        ],
+        "rendered_image_size_pixel": [
+          536,
+          758
+        ]
+      },
+      {
+        "page": 3,
+        "page_dimensions_pt": [
+          595.2756,
+          841.8898
+        ],
+        "extracted_chars": 2142,
+        "required_text_missing": [],
+        "rendered_ink_bbox_pixel": [
+          46,
+          32,
+          490,
+          731
+        ],
+        "rendered_image_size_pixel": [
+          536,
+          758
+        ]
+      },
+      {
+        "page": 4,
+        "page_dimensions_pt": [
+          595.2756,
+          841.8898
+        ],
+        "extracted_chars": 1880,
+        "required_text_missing": [],
+        "rendered_ink_bbox_pixel": [
+          46,
+          32,
+          490,
+          731
+        ],
+        "rendered_image_size_pixel": [
+          536,
+          758
+        ]
+      }
+    ]
+  },
+  "limits": [
+    "New runs cover only archived synthetic development cases. No protected confirmation partition or cloud compute was used.",
+    "The exhaustive oracle checks the full millisecond domain for two single-request controls and the specified finite grids for the remaining seven.",
+    "Regenerated labels, gate and exact oracle results are the replay criteria. Search effort and times depend on the host and the 20-second timeout.",
+    "The PDF was rebuilt from archived inputs, checked for four rendered pages and extracted claim text. The independent accounting replays lower-bound witnesses. Finite checks do not prove all upper bounds on arbitrary workloads."
+  ],
+  "completed_utc": "2026-12-03T01:13:50.437819+00:00",
+  "passed": true
+}

@@ -1,0 +1,38 @@
+{
+  "track": "double-blind",
+  "pdf_path": "paper/manuscript.pdf",
+  "reproducibility_zip": "../selectivestream-first-return-v6-tmlr.zip",
+  "analysis_receipt": "analysis-receipt.json",
+  "strict_analysis_receipt": true,
+  "require_bound_analysis_artifacts": true,
+  "required_analysis_sections": [
+    "sampling",
+    "scorer_invariance",
+    "operating_points",
+    "pareto_claims",
+    "contrasts",
+    "treatment_checks",
+    "gold_audits",
+    "scope_claims"
+  ],
+  "freeze_file_in_zip": "resolution-freeze.json",
+  "forbidden_identity_sha256": [
+    "7b0aaacd69a8b83a07fe186dbef1c704a3ca72e72eb8a03b0389eae32ed45c3f",
+    "914a4395a769e446e13c0a3cb989282cf630b9dcf7df8a2dab2fe8a0e4708164",
+    "6b65b746ee22d8f53db1bfae90cc67149a9644dcc3d7656110dc98d82cc361fe"
+  ],
+  "min_font_pt": 7,
+  "require_license": false,
+  "required_notices": [
+    "TMLR",
+    "CDLA-Sharing-1.0"
+  ],
+  "release_urls": [
+    "https://jmlr.org/tmlr/author-guide.html",
+    "https://pubmed.ncbi.nlm.nih.gov/28736600/",
+    "https://arxiv.org/abs/2606.04135",
+    "https://arxiv.org/abs/2603.09062",
+    "https://arxiv.org/abs/2506.14790v3"
+  ],
+  "final_review": "review/final-review.json"
+}

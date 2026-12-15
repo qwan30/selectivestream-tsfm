@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-04T02:06:50.426342+00:00",
+  "pairs": 15,
+  "baseline_count": 15,
+  "baseline_status": {
+    "r>5": 12,
+    "r=4": 1,
+    "r=1": 1,
+    "r=3": 1
+  },
+  "candidate_run": false,
+  "candidate_count": null,
+  "newly_certified": null,
+  "disjoint_material_examples": false,
+  "material_pairs": [
+    "TUW19-p1-f__idst_bert_p1",
+    "idst_bert_p1__p_bert"
+  ],
+  "go": false,
+  "resources": {
+    "cpu_s": 0.609375,
+    "wall_s": 0.821273999999903,
+    "peak_working_set_bytes": 27615232,
+    "finished_utc": "2026-12-04T02:06:50.426342+00:00"
+  }
+}

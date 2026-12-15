@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "6b553f090390a1f649c1d2f42bee125c32ff5cf00c0bf690e64f1759cae60eda",
+  "splits": {
+    "calibration_val": [
+      61000000,
+      62000000,
+      2048
+    ],
+    "verification": [
+      63000000,
+      64000000,
+      2048
+    ],
+    "sealed_heldout": [
+      71000000,
+      72000000,
+      32768
+    ]
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "thresholds": {
+    "target": 0.035,
+    "margin": 0.005,
+    "cap": 0.05,
+    "aba_margin": 0.05
+  }
+}

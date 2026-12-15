@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-08T01:50:55.5928862Z",
+  "protocol": "4b5c94c7a2e8f32fea8455856e72ac3ae8207194b7904285c735de0fc80c1f38",
+  "lineage": "0856b5b1df4de78bf1302b5745632a9dbcb459a7face2192b49849b20197cff0",
+  "previous_pdf": "5d5ee540d85b6238879f6d229330c69bed97bac1ae01782d05e909dfa61d4596",
+  "previous_release_zip": "88898c3e04000a72e7143f660f94b6318bec26a3d0a0f25e0f6869e4b5c35b5f",
+  "purpose": "before training or outcome access"
+}

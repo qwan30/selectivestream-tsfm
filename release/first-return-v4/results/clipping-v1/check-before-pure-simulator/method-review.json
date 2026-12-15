@@ -1,0 +1,16 @@
+{
+  "run_id": "clipping-v1",
+  "manifest_sha256": "560b4b171a1eee7d4036fd4b698db79545eb5204726c26b791e31d962fa4ed75",
+  "verdict": "pass",
+  "reviewer_session": "separate-codex-method-review",
+  "review_independence": "Same model family, separate context",
+  "scope": "Pre-evaluation study code, protocol, split lineage, numeric controls, verification results and forecast commitment order.",
+  "independent_checks": [
+    "24,576 registered pair IDs across six disjoint ranges outside the earlier amplitude study.",
+    "Convolution quadrature agreed with conditional ABC risk within 5.25e-14.",
+    "Independent prefix-only calibration reproduced both policy constants within 4.25e-11.",
+    "Stratified paired TOST fixture matched an independent Welch calculation.",
+    "Controls replayed and forecast commitment precedes target generation.",
+    "The second pre-evaluation freeze relabels verification rows to the train_dev schema label without changing any data, policy, controls, or protocol."
+  ]
+}

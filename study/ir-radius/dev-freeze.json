@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-04T02:06:49.616897+00:00",
+  "sha256": {
+    "registration.json": "c8a744bc0aa4b68d9c5a1a2f50eb1d92a8ceaae75d0600c3ba6db43d6af24e23",
+    "registration.md": "eb608e577c035912d8d77eb1f4d7577ed24a4942010afeec5316eb986a29bd9f",
+    "split.tsv": "600515f9104a07db4d31aec7acec644c6a920aa10f7b8d912ba542323406ecf0",
+    "inputs.py": "5fd5120a113e2b00584bbadf501b60611d4280de023e4d71cb03f7c49c553799",
+    "pilot.py": "e7fbc6da3d40eadc6b1ce8bd2d02fa8822c69b32410a9729bbcd5c119a352d67",
+    "oracle.py": "1b40ab8810147770944ae36efd10ab019eabd09926bfe898a834baebb8591c8e",
+    "baseline.py": "a434d978854cc8905a0474dd593d2792c21e71693769cffae61dcc48dae7ba1c",
+    "numeric.py": "7e36ea70615f8dac3fcc5002e0f48757014fd0fbc8e60ab27956bdd7a0eeb63c",
+    "candidate.py": "3b8393ff212bbaa2710c94a98fc41989119a71cf5ca48f92d1061c98bde7bc6f",
+    "fixtures-120.json": "8f52b35d6ef8814cac63fd2584e853f9afbc5c4a8b98ca42dafb22a97c0214c3",
+    "controls.json": "7aef2abea21294f85a1075dfcda6342f9cc04ff904adcf7573d0db023c433690",
+    "synthetic-gate.json": "7b2ce2d3870cfa25b1ba6af14546a7ed7ec080348ed9ba3e50c72ec7a446e0ae",
+    "manifest.tsv": "56ada503a3ef5204223ae9401f8c5c8020404540030f7da3fd4a307d72d5c774",
+    "dev-input.json": "62e1871bc4b073fff1c468805aef80b865146a27f86001b4b0fe9af4a1e96b91",
+    "oracle-results.json": "a7a82ab1778afba5bfaa120003d06a722580395e51f00e16f65141f7faf3f9bb"
+  }
+}

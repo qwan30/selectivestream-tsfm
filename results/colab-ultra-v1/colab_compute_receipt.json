@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-04T10:22:37.027548+00:00",
+  "session_name": "rp2-ultra",
+  "colab_gpu_hardware": "Tesla T4 (Linux-6.6.159+-x86_64, torch 2.14.1+cu130, Python 3.13.16)",
+  "start_cu_balance": 2490.85,
+  "final_cu_balance": 2461.77,
+  "total_cu_spent_including_orphan_cleanup": 29.08,
+  "usage_rate_per_hr": 0.0,
+  "active_assignments": 0,
+  "verbatim_colab_sessions": "[colab] No active sessions found on server.",
+  "cloud_task_a_elapsed_seconds": 1331.254800921,
+  "cloud_task_b_final_pass_elapsed_seconds": 2329.2709564259985,
+  "checkpoint_count": 240,
+  "protected_path_attempts": [],
+  "sha256": {
+    "colab/run_colab_ultra_v1.py": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5",
+    "colab/Colab_Ultra_Executed_Session.ipynb": "b8c46716177fe72f54688de3167b6a3e532501e832f45f167f9387f48ce54919",
+    "results/benchmark-gift/TiRex-2-Zeroshot.npz": "1a97b67b572bc74d0b0e5fd6ed830940410d7c2686a479552cee5bbb8978ba85",
+    "results/benchmark-gift/TiRex-2-Zeroshot.run.json": "5c0637f6cd6b6115a76ad5c33d8293c66a443ade624241edf7a5be2777476225",
+    "results/benchmark-gift/TiRex-2-Zeroshot.scores.json": "0b065f520fe95c38d27d402c4d84b88b9ceccf6b7a589ae37733ebe955abee65",
+    "results/colab-ultra-v1/lock.json": "46799cec1114a333ba179a11dc0d565af9cbaed932637fc5576adf04d8f13ffe",
+    "results/colab-ultra-v1/teacher_comparison.json": "70acb191a278b26b19c95d74de068dac5ad1f045eeea918f678e6896ad97ccc1",
+    "results/colab-ultra-v1/result.json": "299453b32dccfb74510e1b72577ba80a4afc4d0a9d04f8944b6329bc84837163",
+    "results/colab-ultra-v1/REPORT.md": "12ad87c1222778ed416ce9f71f1786c2b74f1856b71b52464e59c6c28a572be9",
+    "results/colab-ultra-v1/receipt.json": "f4681eb06db2d5fd4e2cb25d4219dc3bdfbe743c55220cb25b0f09977736776a",
+    "results/colab-ultra-v1/windows_vs_colab_tirex2.json": "4f30356aa1202f186c26d39676dba0c63d94f92b91075eed6538fcb944840926"
+  }
+}

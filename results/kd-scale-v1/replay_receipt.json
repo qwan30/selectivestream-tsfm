@@ -1,0 +1,9 @@
+{
+  "replay": "PASS exact scale decision replay",
+  "altered_forecast_rejected": true,
+  "evaluation_artifacts_verified": 7,
+  "protected_path_attempts_during_selection": [],
+  "protected_path_attempts_during_evaluation": [],
+  "lock_sha256": "0cdb17bece8a99e10b15e0dbb088cc13dea5c5cb0159b97792700fd5c5cd857e",
+  "result_sha256": "cf288dc0c8526dd2fbcece9ea284a26a7a5391b82fd0d0e3d4edc29ba605ad24"
+}

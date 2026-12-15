@@ -1,0 +1,31 @@
+{
+  "interrupted_attempt": {
+    "archived_rows": 92,
+    "matching_status_on_completed_run": 92,
+    "sum_cpu_s_for_archived_rows": 59.625,
+    "total_process_cpu_s": null,
+    "same_cases_file": true,
+    "included_in_final_scores": false
+  },
+  "completed_attempt": {
+    "rows": 128,
+    "cases": 32,
+    "wall_s": 144.96081780000003,
+    "cpu_s": 140.828125,
+    "peak_working_set_bytes": 63737856
+  },
+  "stored_bytes_by_directory": {
+    "attempt-001-interrupted": 23866,
+    "dev": 34422,
+    "pilot": 15860
+  },
+  "sha256": {
+    "attempt-001-interrupted/dev.tsv": "456b4c60c813f733f099eb8c20e29aee6349dd1c497927939a024e46a404ded9",
+    "attempt-001-interrupted/cases.json": "0fe663eafa46f41df850e074954b082923b252bbc51aad555d238184c5c409a5",
+    "dev/dev.tsv": "112c73d97a4f419f17a1a75d153818aed873c69a1f2856515ba8bd4ae144f315",
+    "dev/cases.json": "0fe663eafa46f41df850e074954b082923b252bbc51aad555d238184c5c409a5",
+    "dev/decision.json": "ec3546a24ef2a8c57f71bda48527218fdc9dbceee3121d7dbdde571c5a00bf51",
+    "dev-freeze.json": "32b92dbd9275bf13b431fb4c5abcf89b4006c99d637323e6f7ccdb2ea8f90dd1",
+    "replay/engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7"
+  }
+}

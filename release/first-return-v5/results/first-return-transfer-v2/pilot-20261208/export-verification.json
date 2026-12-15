@@ -1,0 +1,9 @@
+{
+  "verified_files": 17,
+  "forecast_rows": 3072,
+  "unique_prefixes": 1024,
+  "unique_train_and_dev_pairs": 1152,
+  "checkpoints": 6,
+  "cloud_receipt_sha256": "4bfda3adc9c2f7fe129785142dd0144cca7b9f7625f173b41b12d9adfb2f6730",
+  "same_prefix_outcome_join": true
+}

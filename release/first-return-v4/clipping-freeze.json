@@ -1,0 +1,24 @@
+{
+  "run_id": "clipping-v1",
+  "executor_session": "clipping-cpu-executor",
+  "protocol": "study/clipping/PROTOCOL.md",
+  "analysis": "study/clipping/PROTOCOL.md",
+  "rubric": "study/clipping/PROTOCOL.md",
+  "lineage": "results/clipping-v1/lineage.tsv",
+  "pilot_receipts": "results/clipping-v1/pilot-receipts.jsonl",
+  "expected_attempt_ids": [
+    "quadrature",
+    "invariance"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "study/clipping/PROTOCOL.md": "7b74139992d3314c809a5383a6ad5f64cbd019091a6b339f5f26bda2e2bae9b0",
+    "study/clipping/run_study.py": "72621e917a45893471fa3953550e896f1903caca3e9662aea3932d1702888e29",
+    "study/clipping/simulator.py": "64db8909bce6cae96885c1db938e07d5b7df9744afaf993e8be9ace00cbd85a8",
+    "results/clipping-v1/registration.json": "b91a8ce2b4450f9fd7780fbf35794feb087a66d2064da33f6ed8cc47f7995097",
+    "results/clipping-v1/controls.json": "2cb97ef4ed66c8bad9d738ef8abc3a31a903da75515decc21866316c947dd1f6",
+    "results/clipping-v1/calibration.json": "4b6fb681627134c505f0966e4a5aa011d1b29bc0b1d63cac4d8a4ff95ed502f8",
+    "results/clipping-v1/lineage.tsv": "93a89e226d2a47c48259ca94ed4f83995a2ee5f20534e10b5243f551f62e7b2c",
+    "results/clipping-v1/pilot-receipts.jsonl": "3f5d806298acf48a98c4e22aa1a6b007c0d75b84fe07c77fb077a68358e29d80"
+  }
+}

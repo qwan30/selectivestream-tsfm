@@ -1,0 +1,1 @@
+I computed the SHA-256 digests of `manuscript.pdf` and `selectivestream-replay.zip` and inventoried all 88 archive entries on Python 3.12. Next, I will extract the archive to a scratch workspace and verify all internal manifests, receipts, and file hashes.

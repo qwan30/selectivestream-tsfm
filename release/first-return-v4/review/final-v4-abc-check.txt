@@ -1,0 +1,6 @@
+warning: Invalid "unsandboxed" permission rules found; they are ignored and grant nothing:
+  ~/.gemini/config/config.json:
+    • unsandboxed(*)
+
+Fix: replace "unsandboxed" with "command" (e.g. command(git status)), or remove the rule. Edit the file directly or use /permissions.
+PASS (on audited pages 1 and 4; uninspected pages 2-3, 5-20 and `results/clipping-v1/metrics.json` prevent certifying the full 20-page PDF): ABC TOST p = 0.0669 (90% CI [−0.0053, +0.0020]), and the byte-identical PDF matches the failed joint decision under the predeclared ±0.005 margin on p. 4 ("The comparison failed the registered joint criterion"), while the p. 1 abstract reports crossing the −0.005 bound without explicitly stating the joint-criterion failure or the −0.05 ABA margin.

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-01T15:30:42.681970+00:00",
+  "files": {
+    "lock.json": "a39be8bcf139760c466766f6bd9a465b1940bdfbefafaa804849fde88688174d",
+    "lookup_selection.csv": "a7d4caab27a0effae9cd4dcdc3180fa9bdc31ca5125fa3bac456ae752a3b39d5",
+    "fresh_dev/inputs.jsonl": "a5b96e1f7988c10825cfde3e25d0b64506c87f05ffa0e5f6e6412de67b2c40b3",
+    "fresh_dev/targets.csv": "df2f44bb166fa9a7900c727eb86629506a63424b40a7253bf6eacc316db1cfe3",
+    "lookup.csv": "26f967378b3ad2a502377582ed967d93ff61bbb80283ae5e58588a7607947293",
+    "kd_101.csv": "f72c8a3e4c4934d9ce2dfb1473e0d4a928930101df03e382eb0f98dd78679e00",
+    "kd_202.csv": "883784542144218d59862613687084d3cbf1c021b3554c0ed47fa6d602f05a53",
+    "kd_303.csv": "a19a48d18c658819569d33b01b73639564b281d068a35975cf5be02d6f86be1f"
+  },
+  "protected_path_attempts": []
+}

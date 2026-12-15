@@ -1,0 +1,367 @@
+{
+  "denominator": 12461250,
+  "probes": [
+    {
+      "case": {
+        "name": "empty",
+        "marks": [
+          [],
+          []
+        ],
+        "targets": [
+          1,
+          0
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "rule": "empty",
+      "reference": 7500000,
+      "lower": 0,
+      "upper": 0,
+      "witness": [
+        [],
+        []
+      ],
+      "query_status": "within",
+      "paths": 1,
+      "within": true,
+      "above": false
+    },
+    {
+      "case": {
+        "name": "invariant_nonempty",
+        "marks": [
+          [
+            1
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 1,
+        "startup": 808
+      },
+      "rule": "reserved-fifo",
+      "reference": 7499875,
+      "lower": 0,
+      "upper": 0,
+      "witness": [
+        [
+          30000
+        ]
+      ],
+      "query_status": "within",
+      "paths": 4,
+      "within": true,
+      "above": false
+    },
+    {
+      "case": {
+        "name": "strict_nonempty",
+        "marks": [
+          [
+            1000
+          ]
+        ],
+        "targets": [
+          0
+        ],
+        "cap": 1,
+        "startup": 808
+      },
+      "rule": "isolated-reactive-fifo",
+      "reference": 13693690,
+      "lower": 3750000,
+      "upper": 3750000,
+      "witness": [
+        [
+          0
+        ]
+      ],
+      "query_status": "within",
+      "paths": 3,
+      "within": false,
+      "above": true
+    },
+    {
+      "case": {
+        "name": "partialwarm",
+        "marks": [
+          [
+            20
+          ],
+          [],
+          [
+            9
+          ]
+        ],
+        "targets": [
+          1,
+          1,
+          1
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "rule": "reserved-fifo",
+      "reference": 22496375,
+      "lower": 1000,
+      "upper": 1000,
+      "witness": [
+        [
+          59999
+        ],
+        [],
+        [
+          59999
+        ]
+      ],
+      "query_status": "within",
+      "paths": 8,
+      "within": true,
+      "above": false
+    },
+    {
+      "case": {
+        "name": "switch_ready_ties",
+        "marks": [
+          [
+            807
+          ],
+          [
+            60001
+          ]
+        ],
+        "targets": [
+          1,
+          0
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "rule": "integer-order-cells",
+      "reference": 17568815,
+      "lower": 7499750,
+      "upper": 7499750,
+      "witness": [
+        [
+          59999
+        ],
+        [
+          0
+        ]
+      ],
+      "query_status": "within",
+      "paths": 10,
+      "within": false,
+      "above": true
+    },
+    {
+      "case": {
+        "name": "long_before_drain",
+        "marks": [
+          [
+            60000,
+            65000,
+            82800
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 3,
+        "startup": 808
+      },
+      "rule": "no-completion-before-drain",
+      "reference": 21589380,
+      "lower": 6249875,
+      "upper": 6249875,
+      "witness": [
+        [
+          59999,
+          59999,
+          59999
+        ]
+      ],
+      "query_status": "within",
+      "paths": 44,
+      "within": false,
+      "above": true
+    },
+    {
+      "case": {
+        "name": "long_across_action",
+        "marks": [
+          [
+            120001,
+            180000
+          ],
+          [
+            60000
+          ]
+        ],
+        "targets": [
+          1,
+          1
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "rule": "no-completion-before-drain",
+      "reference": 12044690,
+      "lower": 5624875,
+      "upper": 5624875,
+      "witness": [
+        [
+          59999,
+          59999
+        ],
+        [
+          59999
+        ]
+      ],
+      "query_status": "within",
+      "paths": 16,
+      "within": false,
+      "above": true
+    },
+    {
+      "case": {
+        "name": "all_pending_boundary",
+        "marks": [
+          [
+            9,
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "targets": [
+          2,
+          1
+        ],
+        "cap": 3,
+        "startup": 120000
+      },
+      "rule": "all-starts-pending",
+      "reference": 55068690,
+      "lower": 0,
+      "upper": 0,
+      "witness": [
+        [
+          15000,
+          45000
+        ],
+        [
+          30000
+        ]
+      ],
+      "query_status": "within",
+      "paths": 1,
+      "within": true,
+      "above": false
+    },
+    {
+      "case": {
+        "name": "reactive_gaps",
+        "marks": [
+          [
+            1600,
+            800
+          ],
+          [],
+          [
+            3
+          ]
+        ],
+        "targets": [
+          0,
+          0,
+          0
+        ],
+        "cap": 1,
+        "startup": 808
+      },
+      "rule": "isolated-reactive-fifo",
+      "reference": 29212005,
+      "lower": 8872625,
+      "upper": 8872625,
+      "witness": [
+        [
+          59999,
+          59999
+        ],
+        [],
+        [
+          59999
+        ]
+      ],
+      "query_status": "within",
+      "paths": 42,
+      "within": false,
+      "above": true
+    },
+    {
+      "case": {
+        "name": "ordinary_envelope",
+        "marks": [
+          [
+            200,
+            800
+          ],
+          [
+            19
+          ]
+        ],
+        "targets": [
+          0,
+          2
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "rule": "capacity-envelope",
+      "reference": 30566315,
+      "lower": 19443690,
+      "upper": 30566315,
+      "witness": [
+        [
+          0,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "query_status": "unknown",
+      "paths": 178,
+      "within": false,
+      "above": true
+    }
+  ],
+  "checked_stress_cases": 150,
+  "schedule_checks_by_rule": {
+    "reserved-fifo": 1428,
+    "capacity-envelope": 2184,
+    "empty": 882,
+    "all-starts-pending": 1302,
+    "isolated-reactive-fifo": 168,
+    "integer-order-cells": 294,
+    "no-completion-before-drain": 42
+  },
+  "corruption_detected": true,
+  "corrupted_upper": 3749999,
+  "violating_cost_gap": 3750000,
+  "elapsed_s": 3.3151553999996395,
+  "process_cpu_s": 3.28125,
+  "source_sha256": {
+    "common.py": "907c134ecfc36c94745e683bd84601d1732ed3d42cd00b8a82744d5908f86fbc",
+    "bounds.py": "69afcddf2e3199b483c628904a348a6e268078681f325eba206a3dbfeac1e19c",
+    "proof.md": "83cec3212031bd39fbd6670c21bd9b643111959b4ed0575053e7642adad8eca1",
+    "oracle.py": "970d2708f5c80fd91466859e024dc3901820358197351e01ef903f2f1769865d",
+    "exact.py": "1e1cf2d92e246e964d05a34aec3aab93f184861db645ba3f4e371d2d25f60e1f",
+    "check_pilot.py": "60874de6fb5f3a9db7a09a97a73667bc2fd080df3d9a3ef7cb4e155e2529ffe1"
+  }
+}

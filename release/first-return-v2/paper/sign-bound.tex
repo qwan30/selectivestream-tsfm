@@ -1,0 +1,47 @@
+\paragraph{A sharp bound for sign-only recall.}
+Consider the noiseless first-return experiment with the true baseline $\mu$.
+For a given history and cue, the returning target is $\mu+A$ and the novel
+target is $\mu+U$, where $U\sim\mathrm{Uniform}[-6,6]$ is independent of
+all information used to form the forecast. Score the same forecast $\mu+D$
+on both branches, with $|D|\leq6$. Let $G=\mathbb{E}[|A|-|A-D|]$ be the
+reduction in returning MAE relative to $\mu$, and let
+$H=\mathbb{E}[|U-D|-|U|]$ be the increase in novel MAE.
+Then every policy with $H\leq h$ satisfies
+\begin{equation}
+  G\leq\sqrt{12h}.
+  \label{eq:sign-recall-bound}
+\end{equation}
+If the sign of $A$ is known from the prefix and $|A|\geq2$ almost surely,
+the bound is attained for every $0\leq h\leq1/3$.
+
+\emph{Proof.} Conditional on $D=d$, integrating $|u-d|$ on $[-6,6]$ gives
+$\mathbb{E}[|U-d|]=((6+d)^2+(6-d)^2)/24=3+d^2/12$. Thus
+$H=\mathbb{E}[D^2]/12$. By the triangle inequality and Cauchy--Schwarz,
+$G\leq\mathbb{E}|D|\leq\sqrt{\mathbb{E}[D^2]}$. For equality choose
+$D=c\,\mathrm{sign}(A)$ with $c=\sqrt{12h}\leq2$. Every returning error
+falls by exactly $c$, and the novel cost is $c^2/12=h$. \hfill$\square$
+
+At the population harm limit $h=0.05$, an oracle knowing only the sign
+gains $\sqrt{0.6}\simeq0.775$ MAE units. Under these assumptions, learning
+the magnitude cannot further improve first-return MAE at that limit.
+The empirical experiments estimate the anchor from noisy observations,
+infer the sign from history and calibrate the harm on finite samples.
+Their gains and confidence intervals describe these fitted operating points.
+
+\paragraph{A near-zero return for which magnitude helps.}
+Keep the known baseline and independent uniform novel target. Let the old
+magnitude $M=|A|$ be equally likely to be $0.1$ or $2$, independently of
+the sign. For a sign-only policy let $d=D\,\mathrm{sign}(A)$ be its
+signed action toward the old target. Conditional on that action, the gain is
+\[
+  g(d)=\tfrac12(0.1-|0.1-d|+2-|2-d|)\leq 0.1 .
+\]
+Indeed, $|0.1-d|+|2-d|\geq1.9$ for every $d$, with equality throughout
+$[0.1,2]$. Averaging also bounds any randomized sign-only policy whose
+randomness is independent of $M$. The constant $d=\sqrt{0.6}$ attains
+gain $0.1$ at harm $0.05$. A magnitude-aware policy can instead choose
+$d=0.1$ for the small return and $d=\sqrt{1.19}$ for the larger one.
+Neither action overshoots its target. Its gain is
+$(0.1+\sqrt{1.19})/2\simeq0.5954$ at the same harm
+$(0.1^2+1.19)/24=0.05$. This is an attainable improvement for the
+two-point distribution, with the true sign and magnitude available.

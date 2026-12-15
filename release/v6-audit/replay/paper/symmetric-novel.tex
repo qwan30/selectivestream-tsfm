@@ -1,0 +1,54 @@
+\paragraph{Clipped recall under a symmetric novel load.}
+Take the baseline as known and suppose the noiseless old target has known sign
+and magnitude $M$, with $\mathbb{E}M<\infty$. Let the novel amplitude $U$ be
+independent of the forecast information, with a continuous CDF $F_U$
+symmetric about zero and $\mathbb{E}|U|<\infty$. Its excess absolute loss for
+a shift of magnitude $d\ge0$ is
+\begin{equation}
+  \phi(d)=\mathbb{E}|U-d|-\mathbb{E}|U|
+  =\int_0^d (2F_U(t)-1)\,dt .
+  \label{eq:novel-risk}
+\end{equation}
+If there is a fixed action bound, truncate the admissible maximum $M$ at
+that bound throughout the allocation below. An optimal action under
+$\mathbb{E}\phi(d)\le h$ shifts in the old direction by $d^*(M)=\min\{M,c\}$.
+For a positive budget below the cost of recalling all admissible magnitudes,
+choose $c$ so that $\mathbb{E}\phi(\min\{M,c\})=h$. At zero budget, clip at
+the end of the zero-cost interval of $\phi$. When the budget covers full
+admissible recall, use the full admissible magnitudes.
+
+\emph{Proof.} Symmetry gives the same novel risk for either sign, and
+differentiation of the expected absolute loss gives $\phi'(d)=2F_U(d)-1$.
+This derivative is nonnegative and nondecreasing. Reflecting a shift
+toward the old target and clipping it to the smaller of the old magnitude
+and the action bound can only improve the objective and weakly reduce risk.
+On the remaining interval $0\le d\le M$ the ABA gain is $d$. The expected
+risk of the clipped rule varies continuously from zero to the full
+admissible recall risk as $c$ increases to infinity. At a positive
+interior budget, $\phi'(c)>0$. With $\lambda=1/\phi'(c)$, convexity implies
+that $\min\{M,c\}$ maximizes $d-\lambda\phi(d)$ on $[0,M]$, for each $M$.
+Taking expectations and using the binding budget proves optimality.
+The endpoint rules follow from nonnegative risk and the pointwise bound on
+$d$. Flat sections can allow ties. \hfill$\square$
+
+When every admissible magnitude reaches $c$, the clipped action is a
+constant in the old direction, so the sign suffices. Under uniform
+$U$ on $[-6,6]$, for actions bounded by 6 the budget equation reduces to
+$\mathbb{E}\min\{M,c\}^2/12=h$. The preceding two-point example is the
+solution at $h=0.05$ in that case.
+
+\paragraph{A rule for noisy historical measurements.}
+If the forecaster knows the sign but infers $M$ from a noisy prefix $X$,
+the risk-penalized oracle minimizes
+$\mathbb{E}[|M-d|\mid X]+\lambda\phi(d)$ over admissible $d\ge0$.
+At a differentiable interior optimum it satisfies
+\begin{equation}
+  2F_{M\mid X}(d)-1 + \lambda(2F_U(d)-1)=0 .
+  \label{eq:posterior-shrinkage}
+\end{equation}
+At atoms or boundaries the minimum is characterized by the subgradient
+and the action constraint. With $\lambda=0$, this reduces to a conditional
+median, clipped to the action space. If the returning target itself is noisy,
+the relevant conditional distribution is that of the signed target deviation.
+The fitted policies evaluated below use neither a posterior distribution of
+the old magnitude nor this risk penalty.

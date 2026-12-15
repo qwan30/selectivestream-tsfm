@@ -1,0 +1,212 @@
+{
+  "revision": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+  "sources": {
+    "application": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/Time%20Series/RobotShop/Application.csv",
+      "sha256": "eb7599a1b7283cb8872e72a901cec5e77b1bf3602b1e8d2d5b5c3ae236269aa4"
+    },
+    "service": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/Time%20Series/RobotShop/Service.csv",
+      "sha256": "ba8cc50a98567dd1ec455f73f3a472ddfbd0950585b7909ceaa1afc41d2cddd9"
+    },
+    "bpi2012": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/Event%20Logs/BPI2012%28A%2BO%29.csv",
+      "sha256": "d2649a87a9ba7d1c14cc8d2659af6e6ea8d8f30513e447d0569a5964271376de"
+    },
+    "l2c": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/Event%20Logs/L2C.csv",
+      "sha256": "2364cb39b2a1d4bfd6d0c90dbce09ecb04ca04fefb8d5286b59ce2b70cb6913c"
+    },
+    "readme": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+      "sha256": "4144e1725b4d7ca4f3411731abc43d57661cc6070d767e641bb340dbd71d82e3"
+    },
+    "license": {
+      "url": "https://raw.githubusercontent.com/BizITObs/BizITObservabilityData/fec39821ee492aa4874e562d03695ce2e64a39a1/LICENSE",
+      "sha256": "712bb0b40cdb4432704982b8759f2a51de6c3d6767a697abda52ce1cec665f37"
+    }
+  },
+  "data_license": "Community Data License Agreement \u2013 Sharing \u2013 Version 1.0",
+  "robotshop": {
+    "application": {
+      "rows": 8834,
+      "columns": 40,
+      "kpi_columns": 4,
+      "alert_channels": 35,
+      "alert_channels_with_nonzero": 35,
+      "alert_channels_with_values_outside_0_1": 0,
+      "nonzero_alert_cells": 50243,
+      "buckets_with_nonzero_alerts": 8800,
+      "alert_cells_missing": 0,
+      "distinct_kpi_entity_names": 1,
+      "target_kpi_available_rows": 8834,
+      "target_kpi_missing_rows": 0,
+      "strictly_increasing_unique_timestamps": true,
+      "first_bucket": "2023-03-13 10:01:50",
+      "last_bucket": "2023-03-14 10:34:00",
+      "buckets_with_unavailable_required_fields": {
+        "event_id": 8800,
+        "alert_service_id": 8800,
+        "deployment_id": 8800,
+        "return_cue_receipt_time": 8800,
+        "independent_workload_label": 8800
+      },
+      "eligible_return_events": 0
+    },
+    "service": {
+      "rows": 8835,
+      "columns": 108,
+      "kpi_columns": 72,
+      "alert_channels": 35,
+      "alert_channels_with_nonzero": 35,
+      "alert_channels_with_values_outside_0_1": 0,
+      "nonzero_alert_cells": 50249,
+      "buckets_with_nonzero_alerts": 8801,
+      "alert_cells_missing": 0,
+      "distinct_kpi_entity_names": 21,
+      "target_kpi_available_rows": 8835,
+      "target_kpi_missing_rows": 0,
+      "strictly_increasing_unique_timestamps": true,
+      "first_bucket": "2023-03-13 10:01:50",
+      "last_bucket": "2023-03-14 10:34:10",
+      "buckets_with_unavailable_required_fields": {
+        "event_id": 8801,
+        "alert_service_id": 8801,
+        "deployment_id": 8801,
+        "return_cue_receipt_time": 8801,
+        "independent_workload_label": 8801
+      },
+      "eligible_return_events": 0
+    },
+    "common_timestamps": 8834,
+    "deployment_series_described": 1,
+    "independently_identifiable_eligible_deployments": 0
+  },
+  "event_logs": {
+    "bpi2012": {
+      "rows": 92093,
+      "columns": 13,
+      "distinct_nonempty_business_case_ids": 13087,
+      "distinct_nonempty_activity_names": 17,
+      "missing_business_case_id": 0,
+      "missing_activity_name": 0,
+      "missing_business_event_timestamp": 0,
+      "first_business_event_timestamp": "2011-09-30 22:38:44.546000+00:00",
+      "last_business_event_timestamp": "2012-03-14 14:50:59.683000+00:00",
+      "rows_with_robotshop_deployment_join_key": 0,
+      "eligible_return_events": 0
+    },
+    "l2c": {
+      "rows": 20086,
+      "columns": 19,
+      "distinct_nonempty_business_case_ids": 3884,
+      "distinct_nonempty_activity_names": 6,
+      "missing_business_case_id": 0,
+      "missing_activity_name": 0,
+      "missing_business_event_timestamp": 0,
+      "first_business_event_timestamp": "2020-11-02 00:09:43.057",
+      "last_business_event_timestamp": "2021-02-20 06:14:15.860",
+      "rows_with_robotshop_deployment_join_key": 0,
+      "eligible_return_events": 0
+    }
+  },
+  "sample_rows": [
+    {
+      "source": "Complete/Time Series/RobotShop/Application.csv",
+      "csv_row": 9,
+      "exported_bucket_time": "2023-03-13 10:03:00",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "Robot-Shop:calls.sum",
+      "kpi_object_name": "Robot-Shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 10,
+      "next_exported_kpi_time": "2023-03-13 10:03:10",
+      "workload_label": null,
+      "workload_label_source": null
+    },
+    {
+      "source": "Complete/Time Series/RobotShop/Application.csv",
+      "csv_row": 10,
+      "exported_bucket_time": "2023-03-13 10:03:10",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "Robot-Shop:calls.sum",
+      "kpi_object_name": "Robot-Shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 11,
+      "next_exported_kpi_time": "2023-03-13 10:03:20",
+      "workload_label": null,
+      "workload_label_source": null
+    },
+    {
+      "source": "Complete/Time Series/RobotShop/Application.csv",
+      "csv_row": 11,
+      "exported_bucket_time": "2023-03-13 10:03:20",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "Robot-Shop:calls.sum",
+      "kpi_object_name": "Robot-Shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 12,
+      "next_exported_kpi_time": "2023-03-13 10:03:30",
+      "workload_label": null,
+      "workload_label_source": null
+    },
+    {
+      "source": "Complete/Time Series/RobotShop/Service.csv",
+      "csv_row": 9,
+      "exported_bucket_time": "2023-03-13 10:03:00",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "robot-shop:calls.sum",
+      "kpi_object_name": "robot-shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 10,
+      "next_exported_kpi_time": "2023-03-13 10:03:10",
+      "workload_label": null,
+      "workload_label_source": null
+    },
+    {
+      "source": "Complete/Time Series/RobotShop/Service.csv",
+      "csv_row": 10,
+      "exported_bucket_time": "2023-03-13 10:03:10",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "robot-shop:calls.sum",
+      "kpi_object_name": "robot-shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 11,
+      "next_exported_kpi_time": "2023-03-13 10:03:20",
+      "workload_label": null,
+      "workload_label_source": null
+    },
+    {
+      "source": "Complete/Time Series/RobotShop/Service.csv",
+      "csv_row": 11,
+      "exported_bucket_time": "2023-03-13 10:03:20",
+      "exported_alert_channel": "Abnormal termination",
+      "kpi_series": "robot-shop:calls.sum",
+      "kpi_object_name": "robot-shop",
+      "alert_service_id": null,
+      "deployment_id": null,
+      "event_id": null,
+      "actual_receipt_time": null,
+      "next_exported_kpi_row": 12,
+      "next_exported_kpi_time": "2023-03-13 10:03:30",
+      "workload_label": null,
+      "workload_label_source": null
+    }
+  ],
+  "verdict": "metadata_insufficient"
+}

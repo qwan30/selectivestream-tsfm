@@ -1,0 +1,7 @@
+{
+  "pdf_sha256": "670968f4ed253a00e83bdee87f36c8d6703dda7c18e59e501ea5373374b687e4",
+  "zip_sha256": "d97fe2080cd83e2c9d285fca02a55e5e76f454b60397e71e901c3b554cb29251",
+  "analysis_receipt_sha256": "645c1f6c8963c583d3f83704c00d3b2f3e5dbc4e12ea3e2d8a417386b088a681",
+  "verdict": "pass",
+  "scope": "Local PDF metadata, parity and numerical checks against both archived scores, pages 1, 4 and 5. Independent code and raw data review preceded packaging."
+}

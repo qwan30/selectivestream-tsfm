@@ -1,0 +1,29 @@
+{
+  "model": "Chronos-2",
+  "official_gluonts_mase": 0.930959319881221,
+  "published_mase": 0.9309593597654008,
+  "signed_difference": -3.988417973666003e-08,
+  "independent_float64_mase": 0.9309593177737953,
+  "offered": 240000,
+  "eligible_scored": 228002,
+  "by_origin": [
+    {
+      "origin": 625,
+      "offered": 120000,
+      "eligible": 114048,
+      "finite_truth": 116680,
+      "scaled_error_sum": 66633.25256934635,
+      "mase": 0.5842562129046223
+    },
+    {
+      "origin": 673,
+      "offered": 120000,
+      "eligible": 113954,
+      "finite_truth": 116738,
+      "scaled_error_sum": 145627.33380171453,
+      "mase": 1.2779484160425656
+    }
+  ],
+  "prediction_sha256": "b69edd1043a0901436a5605b7d2526b5bb515299ce125fedeefc407de9e55f2a",
+  "public_reference_sha256": "b5968b011b9f51f2401f6b639a6f539a873c30a27ff05503b21a302bc3008951"
+}

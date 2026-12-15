@@ -1,0 +1,43 @@
+Read 1,980,951 rows twice, selected 115 of 115 first-day pairs.
+{
+  "run_id": "d02-sensitivity-001",
+  "revision": "77ed9f007086c68a9780a2091a1259523fef508d",
+  "command": "study/replica-control/d02/sensitivity.py study/replica-control/d02/d02-sensitivity-001",
+  "started_utc": "2026-12-02T06:09:13.140659+00:00",
+  "ended_utc": "2026-12-02T06:10:08.536250+00:00",
+  "elapsed_s": 55.396021599999585,
+  "parent_cpu_s": 50.546875,
+  "seed": "deterministic",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "logical_cpus": 12,
+  "parent_peak_rss_bytes": 39653376,
+  "child_peak_rss_bytes": 560599040,
+  "rss_definition": "Windows peak working set; decompressor observed every 10000 records",
+  "compressed_sha256": "8bb5d1c82e89e467062b6582996232df24edfebadbaf3287a8c985ca178ba92d",
+  "compressed_bytes": 18444269,
+  "raw_sha256": "d56368ef194baa8d418304bd2f87cca67668ced0d117bd89ad4ef3cf836457d2",
+  "raw_bytes": 305388316,
+  "raw_rows": 1980951,
+  "rows_floored_to_1ms": {
+    "day2": 30,
+    "day3": 32
+  },
+  "first_day_functions": 115,
+  "selected_functions": 115,
+  "source_code_sha256": {
+    "sensitivity.py": "a3b480c0e292dd22686e70ab2a13d0949cdb02a2b74d81148a51b7fd4d039d60",
+    "engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "protocol.md": "d918816f92c3770d9c5f3363acdff8223f32e0f0ce10d2d77426a8415fc1afd9"
+  },
+  "output_sha256": {
+    "by-function.tsv": "23be41c865fb15d5b15aecc1e977ff3949c0ce5c23c339183d4566413da4c642",
+    "cohort.tsv": "71dc4178815747db6b108395dc46619b69b9bf08346aaf301a3014bfe283be95",
+    "contrasts.tsv": "5472269c0681a3e24dac289f785856652bb84f70ecb8331170d0aeb358b6e08c",
+    "totals.tsv": "805abec50ff2790bfe2c7bc952ad4f48880578194efdc1f8c9d04634ce9b1d3a"
+  },
+  "output_tsv_bytes": 904013,
+  "decompressed_bytes_written_to_disk": 0,
+  "strict_reversals": 6
+}

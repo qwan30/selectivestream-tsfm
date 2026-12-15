@@ -1,0 +1,15 @@
+{
+  "endpoint": "first_ABA",
+  "direction": "candidate_minus_baseline",
+  "groups": 160,
+  "mean_delta_mae": -4.85128020078125,
+  "paired_percentile_ci95": [
+    -4.95664534609375,
+    -4.7454279234375
+  ],
+  "resamples": 10000,
+  "resample_seed": 43121,
+  "targets_sha256": "49cae3a67a88f5579a5846c648b996d2bda1da37c969d906a16d2050956309b5",
+  "candidate_sha256": "796ffff801debaf86f9ca8c6411b058b803d2df2f5bcdf5a2c6446c0a5723a5f",
+  "baseline_sha256": "90e70c7f3dd937ace0fb2477c04ae5d1ded9f8f78889b421f1cd2088175548a5"
+}

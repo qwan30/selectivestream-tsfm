@@ -1,0 +1,14 @@
+{
+  "n_pairs": 160,
+  "improved": 150,
+  "mean_mae_gain": 0.14445036463439462,
+  "exploratory_bootstrap95": [
+    0.12466507367789742,
+    0.16493658162653443
+  ],
+  "mean_target_gap": 5.13465838125,
+  "mean_forecast_gap_long": 0.045443566888570784,
+  "mean_forecast_gap_short": 0.0,
+  "correct_pair_order_long": 125,
+  "long_mean_shift": 0.14445036463439465
+}

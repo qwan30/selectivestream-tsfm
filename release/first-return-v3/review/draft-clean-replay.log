@@ -1,0 +1,78 @@
+Collecting numpy==2.5.5
+  Using cached numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Collecting pandas==3.1.2
+  Using cached pandas-3.1.2-cp312-cp312-win_amd64.whl.metadata (16 kB)
+Collecting python-dateutil>=2.9.0 (from pandas==3.1.2)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas==3.1.2)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Using cached pandas-3.1.2-cp312-cp312-win_amd64.whl (10.7 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, numpy, python-dateutil, pandas
+Successfully installed numpy-2.5.5 pandas-3.1.2 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: [clean replay directory]\.venv-study\Scripts\python.exe -m pip install --upgrade pip
+Collecting numpy==2.3.5
+  Using cached numpy-2.3.5-cp312-cp312-win_amd64.whl.metadata (60 kB)
+Collecting matplotlib==3.11.1
+  Using cached matplotlib-3.11.1-cp312-cp312-win_amd64.whl.metadata (80 kB)
+Collecting contourpy>=1.0.1 (from matplotlib==3.11.1)
+  Using cached contourpy-1.4.0-cp312-cp312-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.11.1)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib==3.11.1)
+  Using cached fonttools-4.69.1-cp312-cp312-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.11.1)
+  Using cached kiwisolver-1.5.1-cp312-cp312-win_amd64.whl.metadata (5.2 kB)
+Collecting packaging>=20.0 (from matplotlib==3.11.1)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=9 (from matplotlib==3.11.1)
+  Using cached pillow-13.0.0-cp312-cp312-win_amd64.whl.metadata (9.3 kB)
+Collecting pyparsing>=3 (from matplotlib==3.11.1)
+  Using cached pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting python-dateutil>=2.7 (from matplotlib==3.11.1)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib==3.11.1)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Using cached numpy-2.3.5-cp312-cp312-win_amd64.whl (12.8 MB)
+Using cached matplotlib-3.11.1-cp312-cp312-win_amd64.whl (9.3 MB)
+Using cached contourpy-1.4.0-cp312-cp312-win_amd64.whl (234 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.69.1-cp312-cp312-win_amd64.whl (3.0 MB)
+Using cached kiwisolver-1.5.1-cp312-cp312-win_amd64.whl (70 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pillow-13.0.0-cp312-cp312-win_amd64.whl (7.3 MB)
+Using cached pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, python-dateutil, contourpy, matplotlib
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.1 numpy-2.3.5 packaging-26.4 pillow-13.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: [clean replay directory]\.venv-figures\Scripts\python.exe -m pip install --upgrade pip
+Verified 181 extracted member digests
+Anchor fallback, endpoint swap and oracle scoring passed
+[clean replay directory]\study\amplitude\run_study.py:255: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  preds = validate(pd.read_csv(RUN / "predictions.csv", float_precision="round_trip"),
+[clean replay directory]\study\amplitude\run_study.py:265: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  gold = validate(pd.read_csv(outcomes, float_precision="round_trip"),
+ABA margin ruled out {'aba': {'mean': 0.12165069451992756, 'lower95': 0.10878696315528755, 'upper95': 0.13411622609686372, 'halfwidth95': 0.012664631470788085, 'by_seed': [0.12165069451992755]}, 'abc': {'mean': -0.027736980185688404, 'lower95': -0.032073310372084475, 'upper95': -0.023477593982818158, 'halfwidth95': 0.0042978581946331584, 'by_seed': [-0.02773698018568841]}}
+Independent table joins reproduce both conditions, every checkpoint and the joint criterion.
+[clean replay directory]\evaluation\matched_budget.py:249: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pred = validate(pd.read_csv(pred_path, float_precision="round_trip"), "eval")
+[clean replay directory]\evaluation\matched_budget.py:258: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  gold = validate(pd.read_csv(outcome_path, float_precision="round_trip"), "eval")
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: Rerunning TeX because "manuscript.aux" changed ...
+note: Rerunning TeX because "manuscript.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper\manuscript.pdf` (254.51953125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Verified 181 extracted member digests
+PASS freeze amplitude-v1 sha256:d6f50d9b48971a585da690e7b96ef6dec0131d4bdae2404f0b2a0e0a596b15ea
+PASS analysis analysis-audit sha256:f2cd179e137a8e22f40345f066320b049583dbcbcd5340d2d279a42ed0745f5e
+PDF PARITY 3836980ce87dfef76b2b854b16012b98ffad09291a696e54f37e68df34f46d0a

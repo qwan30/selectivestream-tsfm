@@ -1,0 +1,46 @@
+{
+  "run_id": "confirmation-v1",
+  "manifest_sha256": "1d47445f61f388520b1c579a0fa98d99692ff1825e64004467831331ec93a094",
+  "reviewer_session": "codex-independent-freeze_audit-358e6645",
+  "reviewer_type": "same-vendor independent AI subagent, separate session from builder",
+  "verdict": "pass",
+  "reviewed_utc": "2026-12-02T00:38:43.570473+00:00",
+  "scope": "Pre-gold independent methods and code review. Used frozen preflight, prior nonprotected development data and source/lineage metadata only. Did not read, generate, hash, predict or score protected episodes or labels.",
+  "tests": [
+    {
+      "name": "manifest and source ancestry",
+      "status": "pass",
+      "evidence": "Computed 27 frozen digests, 37 prior development source-lock digests and 8 prior development evidence digests. Three checkpoint files, heads JSON, model code and preparation commitments match their originals byte-for-byte. The two-memory generator, emit, wave, opaque and streaming lookup class match source ASTs."
+    },
+    {
+      "name": "group separation and source coverage",
+      "status": "pass",
+      "evidence": "Verified 3,761 lineage groups against all 561 earlier source groups plus the explicit 128, 1,024, 1,024 development and 1,024 prospective groups. Group and split labels match exactly. Source code for one-memory and RobotShop splits separates history from the subsequent target. Both two-memory first endpoints reference the same prefix."
+    },
+    {
+      "name": "actual restricted worker and transfer controls",
+      "status": "pass",
+      "evidence": "Isolated temporary replay via the production broker reproduced all three frozen forecast CSV files byte-for-byte on 32 two-memory prefixes, one first-cue one-memory development prefix and one constant RobotShop-shaped fixture. Broker waits for a successful kernel-denied worker file-open check before sending the first prefix."
+    },
+    {
+      "name": "no effect of IDs, hidden fields or previous episodes",
+      "status": "pass",
+      "evidence": "Reran the same 32 preflight histories in reverse order with remapped IDs, an injected target and a bogus endpoint. Each of ten forecasts for each prefix was identical. Inspected allowlisted broker fields, worker invocation, stateless recurrent evaluation and input-only predict path before commitment."
+    },
+    {
+      "name": "outcome coverage, pair bootstrap and primary decision",
+      "status": "pass",
+      "evidence": "Observed 16 groups, 32 prefixes, 64 outcomes. An independent row-wise absolute-error calculation agreed within 1e-12 for each checkpoint, each mean contrast and all 12 CI endpoints across the two branches using the prespecified 10,000 paired resamples. Full primary gate failed on these development controls as recorded. The production scorer exactly reproduced the full frozen control report."
+    },
+    {
+      "name": "perturbations and empirical signs",
+      "status": "pass",
+      "evidence": "Missing, duplicate, extra and nonfinite forecast mutations were each rejected. Adding 100 units to every signed prediction increased first-return MAE from 3.9525910018682993 to 99.96432516646718 and turned its first-return gate from pass to fail. Verified full lookup versus persistence on both branches: 0.12251392485901694 versus 4.42927246875 for ABA and 4.944873380288394 versus 3.0307443750000003 for ABC."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "The protected holdout was not examined. Confirmation applies to trusted local inference, registered seed groups and three fixed checkpoints. Runtime file access testing concerns the restricted worker on its documented path.",
+    "The CLI default selects all three datasets; the explicit --datasets arguments in the protocol must reflect the authorized scopes. This review does not release any scope."
+  ]
+}

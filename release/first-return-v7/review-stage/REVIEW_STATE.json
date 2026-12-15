@@ -1,0 +1,26 @@
+{
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "scope": "Bounded simulator preprint. No external submission or cross-vendor approval.",
+  "rounds": 4,
+  "edit_rounds": 3,
+  "final_reviews": [
+    {
+      "scope": "statistical and editorial",
+      "score": 8.7,
+      "verdict": "ready"
+    },
+    {
+      "scope": "mathematics and population",
+      "score": 9,
+      "verdict": "ready"
+    }
+  ],
+  "cross_vendor": "unavailable",
+  "reviewed_pdf_sha256": "fe88c01293893162f66aed26459a5c85c035c5aeec2d822bb0269e352ff426cf",
+  "pdf_sha256": "69f11a6f45b9e9660ca376ee01b81476a77240fb896d35ff30cb6f83c6914a00",
+  "zip_sha256": "4768190a2c4b541361ab0e8c904952866d54661179f0b67271b22f3170c2d2bb",
+  "analysis_receipt_sha256": "7590bec92db5b3800fd5afce08b4630c32d0e598f6e73a0ac9a0b1fb5bab0e38",
+  "overleaf_sha256": "49335e88557b4b654fc1f5ffa13a16b8e0bf2f15ca56ccc4450615e6a89b407d",
+  "report_sha256": "c2cb87b9de72077e15f78592483e4b9a8a249951a233d84c0c1e2439a776e8b2"
+}

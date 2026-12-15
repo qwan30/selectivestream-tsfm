@@ -1,0 +1,68 @@
+Processing train 000481d975e1672df56b11adc7957d13836870d14a1a5e0ab82a6970284b736a
+Processing train 000b058a70dedf75e66071d3fe6f8701e31fed235942f4ae734e5d7737a3707f
+Processing train 0019d10aa8d3ef382c31a7b35d88b487d937d08dcdbdcd3867386807a4f8a8b0
+Locked router 0a99bc412d21fc305f8553c345299c5a2f0e935d456d1ecf1e4f906797c6c1fe
+Processing dev b2d15a6df52d416fe6aabe3d54ef2ca2923abadfcd267ec340e7cc0664c693c7
+finished conc transform for chunk 18:13:52
+120
+Initializing forecasting simulator with AR and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 10_min_keepalive and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 5_min_keepalive and parameter None for concurrency forecasts
+Processing dev b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1
+finished conc transform for chunk 18:15:27
+120
+Initializing forecasting simulator with AR and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 10_min_keepalive and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with 5_min_keepalive and parameter None for concurrency forecasts
+{
+  "10_min_keepalive": {
+    "cold_starts": 174,
+    "wasted_GB_seconds": 165161.32393988522,
+    "allocated_GB_seconds": 213456.3420336769,
+    "RUM": 1797.3411618004336,
+    "cold_pct": 0.3842925924289942,
+    "allocated_pct_of_ka": 100.0
+  },
+  "offline_k10_femux": {
+    "cold_starts": 686,
+    "wasted_GB_seconds": 62294.671982596934,
+    "allocated_GB_seconds": 107720.72472689481,
+    "RUM": 1179.1718597913225,
+    "cold_pct": 1.5150845885418966,
+    "allocated_pct_of_ka": 50.464991436000425
+  },
+  "archive_10_min_keepalive": {
+    "cold_starts": 174,
+    "wasted_GB_seconds": 167687.745713519,
+    "allocated_GB_seconds": 216661.23552601907,
+    "RUM": 1822.6839421558732,
+    "cold_pct": 0.3842925924289942,
+    "allocated_pct_of_ka": 101.50142809616617,
+    "blocks_per_app": [
+      34
+    ]
+  },
+  "archive_default_StandardScaler_femux_Density_Linearity_Stationarity_Harmonics": {
+    "cold_starts": 778,
+    "wasted_GB_seconds": 102734.76237613456,
+    "allocated_GB_seconds": 148411.64231363463,
+    "RUM": 1659.166304906556,
+    "cold_pct": 1.7182737753434338,
+    "allocated_pct_of_ka": 69.52786733795888,
+    "blocks_per_app": [
+      33
+    ]
+  }
+}

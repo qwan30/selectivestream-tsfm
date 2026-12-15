@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-12-08T12:58:52.2800788Z",
+  "completed_utc": "2026-12-08T12:59:02.1631023Z",
+  "prediction_receipt_created_utc": "2026-12-08T12:58:38.1468686Z",
+  "prefix_forecasts": 4096,
+  "unique_prefix_ids": 4096,
+  "outcomes_absent_before_first_score": true,
+  "metrics_absent_before_first_score": true,
+  "prediction_sha256": "20f932dc2a9337fb896fef5586e045409568bf7879798e585a40621959296498",
+  "outcome_sha256": "a0a474913ab9c24cb1c5e534bf1241efd0b1e0b7331790f51207b5322606fe43",
+  "metrics_sha256": "c93b4707497d9683ad8f30284130487642976bc70c6abeaa142c9b57c0ed1fc0"
+}

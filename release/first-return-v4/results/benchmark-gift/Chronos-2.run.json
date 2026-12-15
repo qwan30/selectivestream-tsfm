@@ -1,0 +1,32 @@
+{
+  "model": "Chronos-2",
+  "config": "bitbrains_fast_storage/H/short",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "peak_allocated_gpu_bytes": 682193408,
+  "elapsed_seconds_load_and_inference": 22.953913000000284,
+  "origins": [
+    625,
+    673
+  ],
+  "batch_size": 100,
+  "prediction_sha256": "b69edd1043a0901436a5605b7d2526b5bb515299ce125fedeefc407de9e55f2a",
+  "arrow_sha256": "e8dfb7ba774a767e6b5d97ac4a1522d5367de6601f584adabf4877dca395b75e",
+  "runner_sha256": "87df65ab0cf21f06fa01adff8605f6204c6aedbd652fbab94abd6f1c6cfcf2be",
+  "checkpoint": {
+    "config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+  },
+  "packages": {
+    "torch": "2.9.1+cu126",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1",
+    "transformers": "4.57.6",
+    "chronos-forecasting": "2.3.2",
+    "gluonts": "0.16.2",
+    "pandas": "3.1.2",
+    "narwhals": "2.30.0"
+  }
+}

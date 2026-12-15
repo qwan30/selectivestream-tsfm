@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-13",
+  "pdf_sha256": "93c424a2d512939e23e6fdd4059a16a076c49d0bdacc38b484f68e1cb74180fd",
+  "type": "post-hoc deterministic population integration only, no evaluation data or new sample",
+  "model": "Unrounded continuous v6, center 8, W=6. Double precision. Both quadratures truncate the historical standard normal at +/-12. A uses the interior quadratic for ABC. B integrates the Gaussian-convolved uniform law.",
+  "columns": [
+    "coefficient_or_cap",
+    "ABA_MAE",
+    "ABC_excess_over_anchor"
+  ],
+  "rows": [
+    "linear",
+    "clipping"
+  ],
+  "parameters": {
+    "L": 1.5,
+    "sigma_proxy": 0.04330127018922193,
+    "sigma_target_minus_anchor": 0.16645820296198482
+  },
+  "cases": {
+    "0.035": {
+      "analytic_and_adaptive": [
+        [
+          0.7473978132640077,
+          0.22718273200598513,
+          0.035
+        ],
+        [
+          0.8101288262595903,
+          0.24199529684758175,
+          0.035
+        ]
+      ],
+      "gauss_legendre": [
+        [
+          0.7473978132640081,
+          0.22718273200598516,
+          0.034999999999999996
+        ],
+        [
+          0.8101288262595873,
+          0.24199529684758309,
+          0.03499999999999988
+        ]
+      ],
+      "max_difference": 2.9976021664879227e-15,
+      "linear_minus_clip_aba": -0.014812564841596626,
+      "relative_reduction": 0.06121013521566976
+    },
+    "0.0350740400621498": {
+      "analytic_and_adaptive": [
+        [
+          0.748187929633507,
+          0.22670663073969424,
+          0.0350740400621498
+        ],
+        [
+          0.8113212848020338,
+          0.241556439025904,
+          0.035074040062149786
+        ]
+      ],
+      "gauss_legendre": [
+        [
+          0.7481879296335078,
+          0.22670663073969408,
+          0.03507404006214982
+        ],
+        [
+          0.8113212848020339,
+          0.24155643902590423,
+          0.035074040062149696
+        ]
+      ],
+      "max_difference": 7.771561172376096e-16,
+      "linear_minus_clip_aba": -0.01484980828620977,
+      "relative_reduction": 0.06147552243315402
+    }
+  },
+  "noiseless": {
+    "cap": 0.8101288262597522,
+    "clip_mae": 0.15864074545258236,
+    "slope": 0.7483314773547882,
+    "linear_mae": 0.18875139198390883
+  },
+  "continuous_v6_fitted_two_level_grid": [
+    0.27030853808918304,
+    0.03506188427684595
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.18.1",
+  "budget_sensitivity": [
+    {
+      "h": 0.034,
+      "linear_mae": 0.2337242800845109,
+      "clip_mae": 0.2480050675348109
+    },
+    {
+      "h": 0.035,
+      "linear_mae": 0.22718273200598513,
+      "clip_mae": 0.24199529684758175
+    },
+    {
+      "h": 0.036,
+      "linear_mae": 0.2208487357523246,
+      "clip_mae": 0.23613788399311397
+    }
+  ],
+  "exact_proxy_noisy_target_anchor": {
+    "clip_mae": 0.23960802650552585,
+    "linear_mae": 0.2252637857198069
+  },
+  "fit_cap_novel_width4_harm": 0.05261106009322484
+}

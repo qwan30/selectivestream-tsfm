@@ -1,0 +1,20 @@
+{
+  "scope": "Post hoc NFCorpus dev. Same binary top-100 candidate order for both policies, same stable FP32 within-prefix reorder using original tie-averaged weights, identical sparse retrieval and candidate domain. Downstream top-10 sorted by fused score then document ID. Routing chosen once over this observed dev set by smallest top-10 overlap, ties by hash; prospective or shift-tested streaming thresholds were not fitted. Counts are abstract document-vector fetches; no physical I/O measured. Allocation is full 100 for 64 queries or 19 for all and one extra for 244 queries.",
+  "queries": 324,
+  "budget_per_policy_logical_fp32_vectors": 6400,
+  "selected_queries": 64,
+  "uniform_depths": [
+    19,
+    20
+  ],
+  "queries_at_larger_uniform_depth": 244,
+  "routed_ndcg10": 0.30229308218050305,
+  "shallow_ndcg10": 0.309557197148399,
+  "routed_minus_shallow": -0.007264114967895958,
+  "paired_query_bootstrap_95pct_descriptive": [
+    -0.013596652851233078,
+    -0.0008017095276910662
+  ],
+  "routing_sha256_input": "e3cd195dceae6f139a9ffe0a912c6471fd9cdab5647b4f94b14a5a1bf26600e2",
+  "checks": "Recomputed tie-averaged scores and shallow depth 30 reproduced each of the 324 saved per-query scores to 1e-12."
+}

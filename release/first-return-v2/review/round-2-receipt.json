@@ -1,0 +1,15 @@
+{
+  "conversation_id": "df1dc431-6838-4962-87be-7903f72b5062",
+  "status": "SUCCESS",
+  "duration_seconds": 81.3316889,
+  "num_turns": 1,
+  "usage": {
+    "input_tokens": 63553,
+    "output_tokens": 6135,
+    "thinking_tokens": 0,
+    "cache_read_tokens": 208997,
+    "total_tokens": 69688
+  },
+  "model": "claude-sonnet-5-5-high",
+  "transport": "Antigravity CLI"
+}

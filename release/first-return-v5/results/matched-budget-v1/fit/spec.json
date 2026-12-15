@@ -1,0 +1,58 @@
+{
+  "started_utc": "2026-12-08T12:46:00.552541+00:00",
+  "training_pairs": 640,
+  "blocks_start_count": {
+    "aligned": [
+      3110000,
+      320
+    ],
+    "phase_jitter": [
+      3120000,
+      320
+    ]
+  },
+  "student_seeds": [
+    401,
+    402,
+    403,
+    404,
+    405
+  ],
+  "teacher_seed": 173,
+  "budgets_steps_epochs": {
+    "short": [
+      200,
+      12
+    ],
+    "long": [
+      800,
+      80
+    ]
+  },
+  "student_stride": 4,
+  "student_batch": 128,
+  "train_rows_sha256": "34500ceb401dcc6cba0707d50629f1a5e3dcfa42b12f87bc62010972b2367908",
+  "chronos_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "model_id": "amazon/chronos-2",
+  "packages": {
+    "chronos-forecasting": "2.3.2",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "torch": "2.9.1+cu126",
+    "numpy": "2.5.5",
+    "accelerate": "1.16.0"
+  },
+  "python": "3.12.10",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cuda": "12.6",
+  "capability": [
+    8,
+    9
+  ],
+  "student_precision": "float32",
+  "source_sha256": {
+    "matched_budget_train.py": "8456560301b25c7437a2abf15ef24f02dd888ef5cf474ee1587126abb9212481",
+    "first_return_pilot.py": "b4b02787c4c10b373cd06f3ba3842e06ee943bcd82407ab368a77a36e0160d1f",
+    "run_colab_ultra_v1.py": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5"
+  }
+}

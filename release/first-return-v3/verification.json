@@ -1,0 +1,21 @@
+{
+  "pdf_sha256": "a66697e800e820fbfa6b8fdd16c5b45e9e8e86ba156aaa2d8e4db2d13f46e6e5",
+  "zip_sha256": "d542548671698b11c9be3393acc4c6a7f84c5bd389327b828738804cb0ef1898",
+  "analysis_receipt_sha256": "e7f8a91ac941f488afd5cbd342a43a948dacb58f4d9369ccb8109c7438c75701",
+  "package_members_checked": 181,
+  "clean_build_pdf_match": true,
+  "scoring_replay_metric_bytes_match": true,
+  "historical_scoring_replay_metric_bytes_match": true,
+  "v2_to_v3_frozen_results_preserved": true,
+  "clean_install": {
+    "study": "Python 3.12.10, NumPy 2.5.5, pandas 3.1.2",
+    "render": "Python 3.12.10, NumPy 2.3.5, Matplotlib 3.11.1, Tectonic 0.17.0+20260731",
+    "launcher": "py -3.12"
+  },
+  "clean_replay_log": "review/clean-replay.log",
+  "pages": 19,
+  "minimum_visible_font_pt": 7.0374956130981445,
+  "checked_date": "2026-12-09",
+  "final_review": "review/final-review.json",
+  "final_replay_environment": "Fresh extraction with the two environments installed from the documented pins on the preceding clean build."
+}

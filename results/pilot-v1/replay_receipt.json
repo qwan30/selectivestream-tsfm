@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "0680765b2ba5ed4f69e19061c0458cd1e7d4fab939863a216319fcc95ee25106",
+  "verified_files": 73,
+  "isolated_python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "site_packages": false,
+  "stdout": "PASS all calibration scores, intervals, interventions and decision: stop_current_gate",
+  "tamper_test": "ValueError: Archive hash mismatch: final/101/utility/calibration.csv"
+}

@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-04",
+  "auditor": "verifier-gemini-4-carbon-high-readonly",
+  "project": "research-paper-2",
+  "overall_verdict": "pass",
+  "integrity_status": "pass",
+  "checks": {
+    "gt_provenance": {
+      "status": "pass",
+      "details": "All evaluation targets come strictly from deterministic pre-prediction PRNG draws (scripts/build_gold.py:25-50, pilot/data.py:18-80, colab/decoupled_shift.py:100-166) or pinned public datasets (Salesforce/GiftEval@30841734ac5cfddbd0c3bad6d09d2b6b32becbb0 in benchmarks/gift/run_gift.py:14, BizITObs@fec3982 in scripts/build_gold.py:53-68, NIST 2019qrels-pass.txt & Parry SIGIR'25@12969fb4 in study/ir-radius/inputs.py:13-33). Frozen Chronos-2 forecasts (T_long, T_recent) are cached strictly on train splits for distillation/probing, never used as evaluation ground truth."
+    },
+    "score_normalization": {
+      "status": "pass",
+      "details": "Counterfactual streaming tasks report raw simulator MAE (evaluation/score.py:39-46, followup/scale_score.py:51-61, colab/decoupled_shift.py:914-920). GIFT-Eval Bitbrains MASE divides strictly by each channel's historical lag-24 MAE prior to forecast origin (benchmarks/gift/replay.py:31-40) matching official GluonTS MASE(seasonality=24) within 2.1e-09. TREC DL'19 nDCG@10 matches official NIST trec_eval 10.0-rc4 (5a3423cf19024371c2ca8c666ac70d83b4a36b71) across all 78 rows with max_abs_error = 4.981385879360145e-05 <= 0.00005."
+    },
+    "result_existence": {
+      "status": "pass",
+      "details": "All referenced JSON/CSV/NPZ artifacts exist and pass SHA-256 verification. Automated cross-check of 74/74 prose and table numbers in paper/manuscript.tex and all 6 generated .tex fragments passed with 0 discrepancies (including 0.047 -> 0.046 rounding fix from assumptions-dev/summary.json:693). results/confirmation-v1/ holds no fake result.json or score_receipt.json and is transparently reported as unscored."
+    },
+    "dead_code": {
+      "status": "pass",
+      "details": "AST call-graph scan across all 63 Python files (225 top-level functions) found 0 unreferenced metric or evaluation functions."
+    },
+    "scope": {
+      "status": "pass",
+      "details": "0 occurrences of 'comprehensive', 'extensive', 'robust', or 'state-of-the-art' in manuscript body ('universal' appears once in negated limitation disclaimer at paper/manuscript.tex:184). Negative and mixed findings (pilot utility-gate stop, decoupled-shift-v1 joint_pass=false vs aggressive 320-pair ordinary_kd, phase-jitter calibrated lookup novel-safety failure +0.078, and study/ir-radius go=false clean closure) are reported transparently."
+    },
+    "eval_type": "simulation_only+real_gt"
+  },
+  "gate4_and_freeze_checks": {
+    "verify_data_snapshot_63": "pass",
+    "unit_tests_14": "pass",
+    "confirmation_lineage_and_freeze": "pass",
+    "confirmation_v1_unscored_intact": "pass",
+    "prior_locks_sha256": {
+      "gate_followup_v1_sources_23": "pass",
+      "kd_scale_v1_sources_30": "pass",
+      "kd_lookup_v1_sources_37": "pass"
+    },
+    "decoupled_shift_v1": {
+      "disjoint_seeds_310000_411023_vs_11000_202000": "pass",
+      "protected_path_attempts_empty": "pass",
+      "receipt_62_files_sha256": "pass",
+      "exact_metric_replay": "pass"
+    },
+    "benchmark_gift": {
+      "chronos2_exact_replay": "pass",
+      "tirex2_zeroshot_status": "not_present_staged_for_colab"
+    },
+    "ir_radius_pilot": {
+      "frozen_11_files_unchanged": "pass",
+      "synthetic_gate_passed": true,
+      "trec_eval_max_abs_error": 4.981385879360145e-05,
+      "trec_eval_threshold_pass": true,
+      "sealed_31_topics_unopened": "pass",
+      "decision_pairs_consistency": "pass",
+      "topic_168216_8file_vs_2full_primary_identical": "pass",
+      "go": false
+    },
+    "manuscript_clean_rebuild": {
+      "clean_dir": "C:\\Users\\NITRO\\AppData\\Local\\Temp\\rp2-verify-31ff1e7e",
+      "pages": 11,
+      "tex_errors": 0,
+      "undefined_citations_or_refs": 0,
+      "overfull_boxes": 0,
+      "underfull_boxes": 0,
+      "min_font_pt": 7.173098087310791,
+      "figure_min_font_pt": {
+        "scale-selection.pdf": 8.5,
+        "mechanism-and-phase.pdf": 8.0
+      },
+      "resizebox_count": 0,
+      "bibitems_total": 21,
+      "uncited_bibitems": 0,
+      "arxiv_preprints_explicitly_labeled": true,
+      "numerical_claims_checked": 74,
+      "numerical_claims_passed": 74
+    }
+  },
+  "artifact_sha256s": {
+    "paper/manuscript.tex": "5f85c3ca5ffd78154be2775105e46634bebea2a0405ff800d92788707c5b48b5",
+    "paper/build_tables.py": "2066f813a06e84636ec3639659e820d6c59a833ad5e983ef88195ed017775616",
+    "paper/manuscript.pdf": "621186398063b9ab934b215938ae60e94cf2a697df97fcbddf116683323316ee",
+    "clean_rebuild/manuscript.pdf": "74c96acad9d6ed6116ff713329fe22ae5ef8b38ee479be1e4086e8b851e0d3c4",
+    "paper/scale-selection.pdf": "3cfd0c99bbd4cde744a65ab98aef1f17b95d88f1285e5c62012fc000c823feb6",
+    "paper/mechanism-and-phase.pdf": "8eb71c43e05644587dc5ae0b6c1631ddf0e660601cc7e4c767f243e0f553ec61",
+    "confirmation/freeze.json": "1d47445f61f388520b1c579a0fa98d99692ff1825e64004467831331ec93a094",
+    "results/decoupled-shift-v1/lock.json": "c3eba87199b800e5df6d12b81d03d10abca431817c63f13a7be25262f9f12f82",
+    "results/decoupled-shift-v1/ablation_gate.json": "4274e9d8baffbab0f3f141c802c87dee6e4495bfca6b6dfbdbf5ba018e9ed91a",
+    "results/decoupled-shift-v1/result.json": "52fc43f7a25a1da81ccb2bda86737617d284c4d2e079c7f425a615788f7a2813",
+    "results/decoupled-shift-v1/receipt.json": "11c67c56ae8079410fd1a0578053a6cb6c678ddaf7254da94dab8241d576d5ba",
+    "results/benchmark-gift/Chronos-2.scores.json": "981bcfcc6831ae37de412657d16efe3a1486124ceb889c36b8e95905582b0ea4",
+    "study/ir-radius/registration.json": "c8a744bc0aa4b68d9c5a1a2f50eb1d92a8ceaae75d0600c3ba6db43d6af24e23",
+    "study/ir-radius/synthetic-gate.json": "7b2ce2d3870cfa25b1ba6af14546a7ed7ec080348ed9ba3e50c72ec7a446e0ae",
+    "study/ir-radius/dev-freeze.json": "be3b1ab51c99adfead810f4414e572f419d8fdbf1fff92b81d0337794fc4065f",
+    "study/ir-radius/inputs-deviation.json": "642ee64612876c72cb499d6a3289f97e4e2de006f28ab09bca3ed6e53c4b6abd",
+    "study/ir-radius/scorer-check.json": "2cf713061eca0d9eff49e7f02e96666ef19d4b464bcdf670ea4f7ad0adc251c7",
+    "study/ir-radius/decision.json": "f56cd300f8af8cf834e930d2241f66c317bada19f0274dd494fbc06989eea35d"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "summary": "Pilot utility-gate supervision degraded 48-pair calibration first-return ABA MAE by +0.046 vs ordinary KD (3.807 vs 3.761; target-only 3.790) and collapsed open-gate separation (0.040 vs 0.739).",
+      "impact": "supported"
+    },
+    {
+      "id": "C2",
+      "summary": "Gate collapse is caused by L1 branch cancellation on 49.7% train / 51.0% dev returns plus stride-12 slow-state sharing with off-boundary open utility gates (0.800/0.752), proven causally by utility_detached_pred (0.038 open gap), utility_gate_decoupled_mem (1.230 open gap, 9x after_C3 MAE 0.502), and decoupled_shift (1.247 open gap, 0.079 after_C3 MAE).",
+      "impact": "supported"
+    },
+    {
+      "id": "C3",
+      "summary": "Post-hoc signed ridge readout at alpha=0.475 retains -0.308 ABA MAE gain (+0.019 ABC) on 1,024 pairs, and a 3-step historical phase rotation reverses signed KD minus lookup from +0.0341 to -0.0635.",
+      "impact": "supported"
+    },
+    {
+      "id": "C4",
+      "summary": "On disjoint seeds 310000..411023, doubling training size to 320 pairs shifts ordinary KD into an aggressive high-novel-harm regime, while end-to-end Decoupled-Shift-GRU preserves novel safety (-0.181 aligned / -0.062 jittered vs KD) and 98.1% aligned pair ordering without passing joint_pass against 320-pair KD.",
+      "impact": "supported"
+    },
+    {
+      "id": "C5",
+      "summary": "Random historical phase jitter attenuates full two-slot lookup separation by 32.7% (8.04 to 5.41, 10.5x ABA MAE increase) and causes calibration-selected lookup (beta=0.425) to violate the +0.05 novel-regime safety bound (+0.078).",
+      "impact": "supported"
+    },
+    {
+      "id": "C6",
+      "summary": "Prospective holdout confirmation-v1 remains unscored with zero opened target labels.",
+      "impact": "supported"
+    },
+    {
+      "id": "C7",
+      "summary": "Public benchmark reference scores on ETTh1 LULL and GIFT-Eval Bitbrains H/short (Chronos-2 MASE 0.930959) reproduce from pinned artifacts.",
+      "impact": "supported"
+    },
+    {
+      "id": "C8",
+      "summary": "TREC DL'19 IR rank-robustness pilot certified 15/15 dev pairs under the baseline in 0.609 CPU s with 0 B&B nodes (go = false), warranting clean closure with all 31 sealed confirmation topics unopened.",
+      "impact": "supported"
+    }
+  ]
+}

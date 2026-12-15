@@ -1,0 +1,19 @@
+{
+  "pdf_sha256": "07c09f0d5ce061026923dcfe12e52bd35b040a10050b8bcb0672799905c623f3",
+  "zip_sha256": "95b2f8a8f605625fb445411dcc1e1d7be337f63d60998bdd92cc44064b99c485",
+  "analysis_receipt_sha256": "e7f8a91ac941f488afd5cbd342a43a948dacb58f4d9369ccb8109c7438c75701",
+  "package_members_checked": 180,
+  "clean_build_pdf_match": true,
+  "scoring_replay_metric_bytes_match": true,
+  "historical_scoring_replay_metric_bytes_match": true,
+  "clean_install": {
+    "study": "Python 3.12.10, NumPy 2.5.5, pandas 3.1.2",
+    "render": "Python 3.12.10, NumPy 2.3.5, Matplotlib 3.11.1, Tectonic 0.17.0+20260731",
+    "launcher": "Direct Python 3.12.10 tested as documented"
+  },
+  "clean_replay_log": "review/clean-replay.log",
+  "final_review": "review/final-review.json",
+  "pages": 17,
+  "minimum_visible_font_pt": 7.0374956130981445,
+  "checked_date": "2026-12-09"
+}

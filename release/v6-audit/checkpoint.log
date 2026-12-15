@@ -1,0 +1,26 @@
+256 pair manipulation checks passed. Near-zero recalled members by regime: [118, 137].
+Five CPU checkpoints replayed with future access blocked.
+Traceback (most recent call last):
+  File "D:\projects\research-paper-2\release\v6-audit\replay\study\amplitude\run_study.py", line 316, in <module>
+    main()
+  File "D:\projects\research-paper-2\release\v6-audit\replay\study\amplitude\run_study.py", line 311, in main
+    {"calibrate": calibrate, "freeze": create_freeze, "predict": commit,
+  File "D:\projects\research-paper-2\release\v6-audit\replay\study\amplitude\run_study.py", line 160, in calibrate
+    policies, curves = tune(frame, gold)
+                       ^^^^^^^^^^^^^^^^^
+  File "D:\projects\research-paper-2\release\v6-audit\replay\study\amplitude\run_study.py", line 97, in tune
+    upper = np.quantile(weights @ harm.T, .99, axis=0)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\numpy\lib\_function_base_impl.py", line 4509, in quantile
+    return _quantile_unchecked(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\numpy\lib\_function_base_impl.py", line 4523, in _quantile_unchecked
+    return _ureduce(a,
+           ^^^^^^^^^^^
+  File "D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\numpy\lib\_function_base_impl.py", line 3893, in _ureduce
+    r = func(a, **kwargs)
+        ^^^^^^^^^^^^^^^^^
+  File "D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\numpy\lib\_function_base_impl.py", line 4680, in _quantile_ureduce_func
+    arr = a.copy()
+          ^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 30.6 MiB for an array with shape (10000, 401) and data type float64

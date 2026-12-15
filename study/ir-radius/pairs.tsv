@@ -1,0 +1,16 @@
+pair	a	b	original_winner	abs_gap	baseline	candidate	coherent_min	coherent_max
+bm25base_p__bm25base_rm3_p	bm25base_p	bm25base_rm3_p	bm25base_rm3_p	0.04801862347022045	r>5	not_run	0.044189304767273306	0.0703957469426439
+bm25base_p__TUW19-p1-f	bm25base_p	TUW19-p1-f	TUW19-p1-f	0.21242889950419563	r>5	not_run	0.2008018171051451	0.3138039120985005
+bm25base_p__idst_bert_p1	bm25base_p	idst_bert_p1	idst_bert_p1	0.24146023181789836	r>5	not_run	0.24130996094485693	0.3741091385126796
+bm25base_p__ms_duet_passage	bm25base_p	ms_duet_passage	ms_duet_passage	0.11534995190996086	r>5	not_run	0.12625616190880304	0.26652850065262823
+bm25base_p__p_bert	bm25base_p	p_bert	p_bert	0.21933854657703117	r>5	not_run	0.21824742759558335	0.3485427799305574
+bm25base_rm3_p__TUW19-p1-f	bm25base_rm3_p	TUW19-p1-f	TUW19-p1-f	0.16441027603397518	r>5	not_run	0.13887659323646695	0.2603616039535633
+bm25base_rm3_p__idst_bert_p1	bm25base_rm3_p	idst_bert_p1	idst_bert_p1	0.1934416083476779	r>5	not_run	0.1753470667856505	0.3254869809619688
+bm25base_rm3_p__ms_duet_passage	bm25base_rm3_p	ms_duet_passage	ms_duet_passage	0.06733132843974042	r>5	not_run	0.0649441125665863	0.20970016489098323
+bm25base_rm3_p__p_bert	bm25base_rm3_p	p_bert	p_bert	0.1713199231068107	r>5	not_run	0.1548621398139221	0.29734301600230145
+TUW19-p1-f__idst_bert_p1	TUW19-p1-f	idst_bert_p1	idst_bert_p1	0.02903133231370272	r=4	not_run	0.0022355560196203757	0.10094089186962808
+TUW19-p1-f__ms_duet_passage	TUW19-p1-f	ms_duet_passage	TUW19-p1-f	0.09707894759423477	r>5	not_run	-0.011846766378497464	0.12818810602214895
+TUW19-p1-f__p_bert	TUW19-p1-f	p_bert	p_bert	0.006909647072835528	r=1	not_run	-0.015525303540932603	0.06997178803230121
+idst_bert_p1__ms_duet_passage	idst_bert_p1	ms_duet_passage	idst_bert_p1	0.1261102799079375	r>5	not_run	0.03816107869938927	0.18129974939455218
+idst_bert_p1__p_bert	idst_bert_p1	p_bert	idst_bert_p1	0.022121685240867193	r=3	not_run	0.0039807903469530285	0.044648101584442705
+ms_duet_passage__p_bert	ms_duet_passage	p_bert	p_bert	0.10398859466707029	r>5	not_run	0.020411386837812625	0.15031947785824895

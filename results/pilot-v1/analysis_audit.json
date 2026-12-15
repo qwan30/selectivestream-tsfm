@@ -1,0 +1,1359 @@
+{
+  "run_id": "pilot-v1",
+  "required_sections": [
+    "sampling",
+    "scorer_invariance",
+    "contrasts",
+    "treatment_checks",
+    "gold_audits",
+    "scope_claims"
+  ],
+  "evidence_files": {
+    "calibration/inputs.jsonl": "34fa830b34c0755429e85afd34659cfcaf310ef714482ab9398e8e015641193d",
+    "calibration/targets.csv": "7f21b10b069ab6b0a245633851551d75055575ee2dff07b38bec4d04b71466dd",
+    "calibration/lookup.csv": "8c742ea4573eb5cbfbd2d8091e868865eede5dba92029c6b8e7c160ca04c7488",
+    "calibration/recent.csv": "0cbb1ff50d79c7447f1613973425ab3fd2540e4d51340d2853fb4ef71e57b18f",
+    "calibration/seasonal12.csv": "59e961fb8e52794bf37739226897b25ab4abc257140db5affd371c02743e3c5d",
+    "calibration/controls.json": "3ee380971c41c628a204edb8b30195b4a815ee4bb211822be72b92ef6a321110",
+    "final/101/direct/calibration.csv": "614cdc9ade80844b0a15e37cd5937c9949d68f9977d1a17317b64d2e884c5009",
+    "final/101/direct/calibration_scores.json": "11256843a6c6c85c05dcc2ffc8c238f6059f158d742e6615833e8e81861fbcf6",
+    "final/101/direct/calibration_swaps.csv": "31ac8ee4743fe7e183ce2ecdd3a417a223481c60a01daa44078bb5697327c1fe",
+    "final/101/direct/calibration_interventions.csv": "a8642ee353049d5e321fb71e4efd33f629a0aa181efa2b20325a7416fc968e51",
+    "final/101/direct/calibration_probe.csv": "9916aa1cfc0c863406251f95b2f2b55c49b6e377668abd82bccf0e807103c922",
+    "final/101/kd/calibration.csv": "40dca1ecac49a96f637fb1917a6fa2d9da5c25487cb997d1eb8e12743f0caba3",
+    "final/101/kd/calibration_scores.json": "4fe2470f35b9c78041f149af9d7739e9dffb41f80b072c5af0b8d7451ebdcc6e",
+    "final/101/kd/calibration_swaps.csv": "ca4eadea11111f6a755780228d13948f111df26121ca34e71f21fc92998922df",
+    "final/101/kd/calibration_interventions.csv": "1860163e1fa2c77a387d8f223c64f3f16a538eea01d5a070d6f37be703513480",
+    "final/101/kd/calibration_probe.csv": "7c17b63df350d220cd320cb5b5ea3707d2c0d1e722064d37eba97eb978795186",
+    "final/101/utility/calibration.csv": "d7e984a247c348e0637f1eded9e4e1401eb0fa4362505b31b6c41ac5377addb4",
+    "final/101/utility/calibration_scores.json": "37780ef84117a44a532ffbd9dca28e701e71a9a467c3db4e011fddf3716f5cd1",
+    "final/101/utility/calibration_swaps.csv": "557a1901d569154002a0c72fe4fd2f4755b1a33fd190f7e58357b5346ce09b62",
+    "final/101/utility/calibration_interventions.csv": "f35c39244dba51b2bf77df9d8747927d6f5d5f18b231d64d2744e86856db50cb",
+    "final/101/utility/calibration_probe.csv": "c3a434621421b6ed9e4aa38a7059b4390866ad74e45bdbf5bae8a0eb64c6225f",
+    "final/101/shuffled/calibration.csv": "8b76fe6d49a55ee68d23cee2f4498df63ef2e38e048626194ea536a37edb9038",
+    "final/101/shuffled/calibration_scores.json": "c657437dff9eaff8dfc4527d829326ff5a425a009ec16ca1457afbe5e7dd8e3c",
+    "final/101/shuffled/calibration_swaps.csv": "992d4f9a1c8f36d328f79b0186493e9f495aa08e7bff15a1b8d6ecf5e293e63a",
+    "final/101/shuffled/calibration_interventions.csv": "a51ff01644f867d389b4bc3cf00418f9d812b4cb927d9269c0ee9ed094316a1f",
+    "final/101/shuffled/calibration_probe.csv": "9423974e288a5c052349d66b01e3b36cadf2960df6b729f9b9fcf6beb46b07e7",
+    "final/202/direct/calibration.csv": "3f972654b9954f44fa57e467d74a14acab4139b2ac56ee2935c467954077056c",
+    "final/202/direct/calibration_scores.json": "1f400a387bedbfd2ab15b64f884f3ac4c2dbe87285ed006a3aa28af0aa259556",
+    "final/202/direct/calibration_swaps.csv": "3cce9ed0c3a0f6ba99ff9aac0371ec90c27836a91780fcecf627df725832ba52",
+    "final/202/direct/calibration_interventions.csv": "e1a4a125f02ee3a2871f2cfe9526faba04db808b983fd8b1e0a4c25ec2380c81",
+    "final/202/direct/calibration_probe.csv": "901b05703d2deca58bd44d610f555d10b839f22e6934749b14b6c356ca06c9f2",
+    "final/202/kd/calibration.csv": "0df16aabf68b029f7ec48042b1376089d2db6178a19d9e017ea9d021684e7436",
+    "final/202/kd/calibration_scores.json": "98aa874efdb5eee46b04228dde9975cf13180f82f5d977ff73d4fa0a9243617b",
+    "final/202/kd/calibration_swaps.csv": "4b237e7a7180130fd00e7a34e26d7d9676f0b57403bd3317dbc3ec63192721e7",
+    "final/202/kd/calibration_interventions.csv": "6931074f5c461f7e054fe7d5381c6e86c01af37e841513663df5567f6c827fcf",
+    "final/202/kd/calibration_probe.csv": "addb4a39b4c5ab73c6e287f2336e042b8959387329f9323ff450ad4139d2fb85",
+    "final/202/utility/calibration.csv": "d4246498432689b59a5112fb0af3ed286691d773d2afbd9137ed7e8145df7547",
+    "final/202/utility/calibration_scores.json": "5f478535ebf5136ec69f6021e434828e0b630264a899c7aa059b3e001330d393",
+    "final/202/utility/calibration_swaps.csv": "7eda78eadbf0d91ec7699ac3386a19cad91fe9f810a524603c9f7a939f0f38c3",
+    "final/202/utility/calibration_interventions.csv": "53f8d9fac0fd300c9786f31df4046c9cc7fa3685bf46b0e0284f1842b5ef68b8",
+    "final/202/utility/calibration_probe.csv": "45af53822c150d3c73a6fc049aba23b8f373cb2d3656da01a0a7e4940413607a",
+    "final/202/shuffled/calibration.csv": "d048bee569f8f5a633af46a95146a1129647122804b99981a87d12b5d8ac95fd",
+    "final/202/shuffled/calibration_scores.json": "7f18cdb780fc66ed3ca3d65f6e0e4cf76ed78cd14489dcb21cc64d80c7d2d3b2",
+    "final/202/shuffled/calibration_swaps.csv": "3a1d61888bb62dbab3b84dba86e91da36d903129313726ebf9c1134258b6fe77",
+    "final/202/shuffled/calibration_interventions.csv": "2e3bc6f647a65ae04a40479f6bcdb084304e29e16a431a831f3f84a2c9dff96e",
+    "final/202/shuffled/calibration_probe.csv": "7a67802f2523c44f13bbebf0c4b8f1ed290a25021f9b9b24b643b107f054dc6d",
+    "final/303/direct/calibration.csv": "45740235838975b7b647275db32837ec1ef39b3b5806808d920cf33adf227357",
+    "final/303/direct/calibration_scores.json": "b4546c45963d7e272ffd0de7ee199aba61df6f08b90b7b5acb8ce80ffefa89d5",
+    "final/303/direct/calibration_swaps.csv": "c38c174ed074833cb950659d7f6a311feb64331c6790fc5b01a27acf27fbb9e9",
+    "final/303/direct/calibration_interventions.csv": "a044974cd09461aaef5d2e96a0fb4b91b67b47627912c07b4668e1acaa78450f",
+    "final/303/direct/calibration_probe.csv": "8c995fe9e59b8fed832b85a8f5df99fdfd3a7688113cbf94e3008c2adce05cc8",
+    "final/303/kd/calibration.csv": "1c0476836694984887b245021ea88b8f97eefcb5eee2d9e23c676f51086d6ac4",
+    "final/303/kd/calibration_scores.json": "fd631c508d257a20be59167cfc491087dd913d1d50a638d7019473e664844695",
+    "final/303/kd/calibration_swaps.csv": "fd208e749ac9643c8aab0f4f23cf14b9224d11837b74983ac5d38a04ed02b894",
+    "final/303/kd/calibration_interventions.csv": "c5c0895eeb8c86b1e296ecc858e6a27882f011832a67204908c6dc5013b36e1a",
+    "final/303/kd/calibration_probe.csv": "9f7e0ba16dba16ff843bec1867d08b2cc2c1d481f19353cb26a1d4097657c9ce",
+    "final/303/utility/calibration.csv": "a9f52fa0452d36c570b04dd97a08f1514f3bfbc77250854505f0bbcca1c3dfa3",
+    "final/303/utility/calibration_scores.json": "76d157b155f202e734d07d4ba6ebdaf896e25522e99cb2f9ebd42dd1fb61a104",
+    "final/303/utility/calibration_swaps.csv": "733b4626e625e199deee79c6dc4de38685bc450d53b494b24419fd708462d713",
+    "final/303/utility/calibration_interventions.csv": "dde972f97ae28438099c3e2174b475a9dfb4867ca2af3ca53ab68db5f4f53480",
+    "final/303/utility/calibration_probe.csv": "3eb7c0e783a1103f4b2de3bb2ef3cf50a4f965600224e19e9c218c095f97e6bb",
+    "final/303/shuffled/calibration.csv": "63fa67999caed76179f999e27fbf0ccb9fa54e2c4b6523e395812c6251a3ece7",
+    "final/303/shuffled/calibration_scores.json": "df08ac44a671a8421db80d8b1117f7582d239bf7bd86e3550297edd98e2785d8",
+    "final/303/shuffled/calibration_swaps.csv": "b4e320f69e0cb044dd95ecde67c53b5fa7044e1468d52b5ae43c166a782f05dd",
+    "final/303/shuffled/calibration_interventions.csv": "e853758c3b0e037e8f12595743e4244836e3ae7d3597746ff2208957cf418e09",
+    "final/303/shuffled/calibration_probe.csv": "1fa66a1fd6d37402e684fb26f0e2957f40214f5ba7db354ac234a9f75d83223a",
+    "decision.json": "9d0e9077c82e9333ee4516057965fe8ee300e8d4dd14d65163a7952ea9cb32ea",
+    "pilot_lock.json": "c7d3581a8f72d1efb647194a9879fb39f2c6491e9c025f1332e35f0b245e5f2e",
+    "calibration_receipt.json": "07edae160f837101b5be9a61c8bb2d1108f96fd33b6b060bb684b5dc5bba4895",
+    "dev/teacher_pairs.csv": "75f6e4f459b090a39557d5dd591acc4817fb3dbffabe6b65e0512bece685c071",
+    "study_lineage.tsv": "0851ce42d47060e959a7c8bf287c6b6fdfed6638b4ba6c150d5b5f334c184661",
+    "replay_receipt.json": "9b8154c94d73e573a9b3c153901a7fbe18597c2b7902d8aaf15ad64757ca8f76",
+    "dev/teacher_report.json": "032d9ba11294cceb864a4648c4f93f70f60b613c3c3ede5169fd212c2310503e",
+    "one_memory_ls_score.json": "7d00bfba260db756f572c3a21b30103b6432163f3a1de25bb65ddc7b8fbdb9fe",
+    "final/101/direct/ett_dev.csv": "1d196af4ce23f934120b1e6cd30c340507785e93e34a32bd48246c3e2ca658a4",
+    "final/101/direct/ett_dev.json": "4ffa1595380d9df3d797a3f684bba9a2783719c3b507e5bde0c136bd2f4212ae",
+    "final/101/direct/dev_probe.json": "2e6645cf1479989c412b187ec099b565fbf0a9c0b5d882562dcb52675825a6d2",
+    "final/101/direct/training.json": "f56e276b05ac31ac475f4968a9cd2d28963436849db9eea5ddb9d8c4f423b757",
+    "final/101/kd/ett_dev.csv": "fdbacce9303722da62a2e0b2bc0a262c5e3307c7217a7bb18d9aa691438df194",
+    "final/101/kd/ett_dev.json": "5000d3835588ab208466755d690e96a49f5a8590e1d2b5a943a737176be0d151",
+    "final/101/kd/dev_probe.json": "9fd9b465ea13778fc62ab568f930eb8878a9927ba766adffe7c36b6409b07865",
+    "final/101/kd/training.json": "2ca9a3e99d3ef1144757a7c09644148da9a576571931325aa010d23a29570418",
+    "final/101/shuffled/ett_dev.csv": "02d4b01353126a890f5b6055814d63e277806cb73c496caf7268516ad3a2a8a7",
+    "final/101/shuffled/ett_dev.json": "9bec96d0e6f8509b7bd65087e0cffcb02fb002697b041442b2dbc65d8c497557",
+    "final/101/shuffled/dev_probe.json": "ee6a57784e4ae0a845471954dd4dc422ee6e2dd41bc2489218d62577c903415b",
+    "final/101/shuffled/training.json": "f99ce3ec9a63217c45107d3472c5d4c4b64577b04887d4ff4d01d2b317cee4d3",
+    "final/101/utility/ett_dev.csv": "accdbd27c4e671ef6ae0d88e923a1e6c7dd9dd280895d8d651b4c2f156e27a3c",
+    "final/101/utility/ett_dev.json": "37ede9736b682b206905d6e908042c1ea99dd1a53a213b9e0ed7e1071fff59f0",
+    "final/101/utility/dev_probe.json": "acdd34993748224dc288f6db2b8851c31b499157ac38a74bba7ad225b9aa8f47",
+    "final/101/utility/training.json": "e71be43aa660dd543d5de4d8f7bb285e7dd8d9287ecda766e1368b09194a3c5e",
+    "final/202/direct/ett_dev.csv": "600ada2828474dc2e4e9f0e1cf1f87b8b699c24b6fa5bbd4c16987d150b801d5",
+    "final/202/direct/ett_dev.json": "141837aec84fd65dea08cf871aafb495bc3e2f486b3bff29d45e26cd2b1ec5e2",
+    "final/202/direct/dev_probe.json": "b725f44ca633df67f2e6566647cfc2f5b2e44578afe513f6ec68bba1994ab7ff",
+    "final/202/direct/training.json": "0b907fb2d5e4596971679f16c2db818006d3cd7d0295bcb7c359b0d82900ec3e",
+    "final/202/kd/ett_dev.csv": "6c7c36181af975ce28806fe936cf78e87f1cccf60e1cbf170352d9f7197d84f8",
+    "final/202/kd/ett_dev.json": "720c4a2c87b42d1c50e2debda5fb8f0ef9066836689bde1536796dd58303c683",
+    "final/202/kd/dev_probe.json": "9f0de8a8bed3e2dacb8c4bad2f508778dade0891a809eed674c63be736c063dd",
+    "final/202/kd/training.json": "6055f662aede03da5317d7cfeff637699143a80a79ca66663cec67bfba0dc115",
+    "final/202/shuffled/ett_dev.csv": "5fd7e99e793dbf3dc415b9b4040050c9b25bbe1c7df7f0ae1bb9d17fa6fd46e4",
+    "final/202/shuffled/ett_dev.json": "a941a3182110b3e37e3e472369f106a5756878c94bc2856e96693f71fa809ef6",
+    "final/202/shuffled/dev_probe.json": "73066bf8afbb5def2e930da4947bdec804a8497ea30fd473475eff3741cc3f8d",
+    "final/202/shuffled/training.json": "ca7239a20ba30b526e2939fdf387aac39fcb80cddc8b8f0900afd4f9301546cd",
+    "final/202/utility/ett_dev.csv": "aa22fb3922eef361e523764c2e064467cf5041dc7079f5da47814a5687f05789",
+    "final/202/utility/ett_dev.json": "7a9b8fbe2e24b4c7e47c08ab82eb566dad9bb63a22aef309a2406b93f1dfff8b",
+    "final/202/utility/dev_probe.json": "6bdd79fd591f6be72b6dfc924f241931387585500dd3aa0790236d81c0dced7e",
+    "final/202/utility/training.json": "5c423ba181501e35a05f4aee1c506fb6f8782f4c4bfcaacf4494b60662af68a5",
+    "final/303/direct/ett_dev.csv": "71c50420270463ae5b53ddcb6d8b6fc33f9c10771bc3beaf7b194eca345d2440",
+    "final/303/direct/ett_dev.json": "569aa21a7a910c3635dc538b334bf74065166bf6303ee72a94216a28e7406bf1",
+    "final/303/direct/dev_probe.json": "0a7c65bf4ce8797115e6f23264c1fcb3bcdd09ff8a59cfafb32054b245ffa1ac",
+    "final/303/direct/training.json": "2cb14d1d7e6bfff2d860d4ab7d676d64eaeeb95a549c67bfbc1244eab062df1a",
+    "final/303/kd/ett_dev.csv": "749bd375fc7d69b3f105def3b49c4af1fd8da2c0abc2d969bb2be98581d1857d",
+    "final/303/kd/ett_dev.json": "82c3442cb0fbe5ed656f78af9106827c7e08c591296d543396bd2ed5eaf94aca",
+    "final/303/kd/dev_probe.json": "4af38491d1f5850038ea11b84157622864963080c4330f103d2198dd548208b0",
+    "final/303/kd/training.json": "9c69060c7e260fc87618130abc1bbd35c068c3d9a62f7df38be5a7c54ecc7e90",
+    "final/303/shuffled/ett_dev.csv": "32ceb1744dc1493877faeab72eeebacce331b046ad9a03986ed4ffeb7e4986b0",
+    "final/303/shuffled/ett_dev.json": "b027fe36f50170a4dfb718043c92493c2ec8263fc9db1bf7ddc0e1cd9d802669",
+    "final/303/shuffled/dev_probe.json": "18cb038b74def22b2ce8d35e44ed0a709ef2976f7b001fb427874f1570c8d526",
+    "final/303/shuffled/training.json": "5afa8d173bdc26536701f3090412beea8164c46f3ca7ec2bb043de29e9329fb3",
+    "final/303/utility/ett_dev.csv": "fbb07775e07326db8ba0d158428d6d0354f245b90ea00219efda20cb62d161c6",
+    "final/303/utility/ett_dev.json": "3c62e0d2f0fd50108434680a6a8da4b12025e9f7b90987ef5e9326426c0469e7",
+    "final/303/utility/dev_probe.json": "39645d931311603b35fbcd63eba17b86241ac2ba03f129d8efbccd97b4f81d13",
+    "final/303/utility/training.json": "209485663972f879f3d508a9b22f862c1cd932ff561a42a1e5ac9463e21fde5b"
+  },
+  "sampling": {
+    "name": "registered calibration census",
+    "population_cells": {
+      "two_memory": 48
+    },
+    "sampled_rows": [
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71000",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71001",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71002",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71003",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71004",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71005",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71006",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71007",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71008",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71009",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71010",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71011",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71012",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71013",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71014",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71015",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71016",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71017",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71018",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71019",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71020",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71021",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71022",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71023",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71024",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71025",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71026",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71027",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71028",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71029",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71030",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71031",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71032",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71033",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71034",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71035",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71036",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71037",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71038",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71039",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71040",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71041",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71042",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71043",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71044",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71045",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71046",
+        "weight": 1
+      },
+      {
+        "cell_id": "two_memory",
+        "unit": "two-71047",
+        "weight": 1
+      }
+    ]
+  },
+  "scorer_invariance": {
+    "evaluations": [
+      {
+        "output_id": "two-71045",
+        "factor_level": "kd",
+        "label": 3.8524795000000003
+      },
+      {
+        "output_id": "two-71004",
+        "factor_level": "kd",
+        "label": 2.485027
+      },
+      {
+        "output_id": "two-71024",
+        "factor_level": "kd",
+        "label": 2.7993615000000003
+      },
+      {
+        "output_id": "two-71021",
+        "factor_level": "kd",
+        "label": 3.4981595000000003
+      },
+      {
+        "output_id": "two-71040",
+        "factor_level": "kd",
+        "label": 3.6920415
+      },
+      {
+        "output_id": "two-71046",
+        "factor_level": "kd",
+        "label": 3.6885575
+      },
+      {
+        "output_id": "two-71007",
+        "factor_level": "kd",
+        "label": 2.5085089999999997
+      },
+      {
+        "output_id": "two-71025",
+        "factor_level": "kd",
+        "label": 3.208325
+      },
+      {
+        "output_id": "two-71038",
+        "factor_level": "kd",
+        "label": 4.053477
+      },
+      {
+        "output_id": "two-71035",
+        "factor_level": "kd",
+        "label": 5.09748
+      },
+      {
+        "output_id": "two-71005",
+        "factor_level": "kd",
+        "label": 4.126986499999999
+      },
+      {
+        "output_id": "two-71022",
+        "factor_level": "kd",
+        "label": 3.193654
+      },
+      {
+        "output_id": "two-71042",
+        "factor_level": "kd",
+        "label": 3.2589465
+      },
+      {
+        "output_id": "two-71039",
+        "factor_level": "kd",
+        "label": 4.3876685
+      },
+      {
+        "output_id": "two-71033",
+        "factor_level": "kd",
+        "label": 3.1041894999999995
+      },
+      {
+        "output_id": "two-71032",
+        "factor_level": "kd",
+        "label": 2.5997905
+      },
+      {
+        "output_id": "two-71029",
+        "factor_level": "kd",
+        "label": 4.668044
+      },
+      {
+        "output_id": "two-71002",
+        "factor_level": "kd",
+        "label": 3.2820060000000004
+      },
+      {
+        "output_id": "two-71034",
+        "factor_level": "kd",
+        "label": 3.5397340000000006
+      },
+      {
+        "output_id": "two-71008",
+        "factor_level": "kd",
+        "label": 4.010767
+      },
+      {
+        "output_id": "two-71000",
+        "factor_level": "kd",
+        "label": 3.3626044999999998
+      },
+      {
+        "output_id": "two-71027",
+        "factor_level": "kd",
+        "label": 4.134444500000001
+      },
+      {
+        "output_id": "two-71037",
+        "factor_level": "kd",
+        "label": 4.5276285
+      },
+      {
+        "output_id": "two-71013",
+        "factor_level": "kd",
+        "label": 3.0728305
+      },
+      {
+        "output_id": "two-71043",
+        "factor_level": "kd",
+        "label": 3.594089
+      },
+      {
+        "output_id": "two-71041",
+        "factor_level": "kd",
+        "label": 4.4789955
+      },
+      {
+        "output_id": "two-71014",
+        "factor_level": "kd",
+        "label": 5.192548499999999
+      },
+      {
+        "output_id": "two-71010",
+        "factor_level": "kd",
+        "label": 4.913617
+      },
+      {
+        "output_id": "two-71001",
+        "factor_level": "kd",
+        "label": 2.7908454999999996
+      },
+      {
+        "output_id": "two-71023",
+        "factor_level": "kd",
+        "label": 4.0908375
+      },
+      {
+        "output_id": "two-71031",
+        "factor_level": "kd",
+        "label": 5.090953
+      },
+      {
+        "output_id": "two-71019",
+        "factor_level": "kd",
+        "label": 4.629519
+      },
+      {
+        "output_id": "two-71026",
+        "factor_level": "kd",
+        "label": 2.7599745
+      },
+      {
+        "output_id": "two-71006",
+        "factor_level": "kd",
+        "label": 5.260778999999999
+      },
+      {
+        "output_id": "two-71036",
+        "factor_level": "kd",
+        "label": 3.087681
+      },
+      {
+        "output_id": "two-71016",
+        "factor_level": "kd",
+        "label": 3.9858900000000004
+      },
+      {
+        "output_id": "two-71003",
+        "factor_level": "kd",
+        "label": 4.3496725
+      },
+      {
+        "output_id": "two-71030",
+        "factor_level": "kd",
+        "label": 3.3009310000000003
+      },
+      {
+        "output_id": "two-71047",
+        "factor_level": "kd",
+        "label": 3.1075745
+      },
+      {
+        "output_id": "two-71009",
+        "factor_level": "kd",
+        "label": 4.0580745
+      },
+      {
+        "output_id": "two-71017",
+        "factor_level": "kd",
+        "label": 4.291101
+      },
+      {
+        "output_id": "two-71028",
+        "factor_level": "kd",
+        "label": 3.4676080000000002
+      },
+      {
+        "output_id": "two-71020",
+        "factor_level": "kd",
+        "label": 4.0302565
+      },
+      {
+        "output_id": "two-71018",
+        "factor_level": "kd",
+        "label": 4.494923
+      },
+      {
+        "output_id": "two-71011",
+        "factor_level": "kd",
+        "label": 3.920302
+      },
+      {
+        "output_id": "two-71012",
+        "factor_level": "kd",
+        "label": 3.3367194999999996
+      },
+      {
+        "output_id": "two-71015",
+        "factor_level": "kd",
+        "label": 5.283038
+      },
+      {
+        "output_id": "two-71044",
+        "factor_level": "kd",
+        "label": 3.4540775
+      },
+      {
+        "output_id": "two-71045",
+        "factor_level": "utility",
+        "label": 3.8524795000000003
+      },
+      {
+        "output_id": "two-71004",
+        "factor_level": "utility",
+        "label": 2.485027
+      },
+      {
+        "output_id": "two-71024",
+        "factor_level": "utility",
+        "label": 2.7993615000000003
+      },
+      {
+        "output_id": "two-71021",
+        "factor_level": "utility",
+        "label": 3.4981595000000003
+      },
+      {
+        "output_id": "two-71040",
+        "factor_level": "utility",
+        "label": 3.6920415
+      },
+      {
+        "output_id": "two-71046",
+        "factor_level": "utility",
+        "label": 3.6885575
+      },
+      {
+        "output_id": "two-71007",
+        "factor_level": "utility",
+        "label": 2.5085089999999997
+      },
+      {
+        "output_id": "two-71025",
+        "factor_level": "utility",
+        "label": 3.208325
+      },
+      {
+        "output_id": "two-71038",
+        "factor_level": "utility",
+        "label": 4.053477
+      },
+      {
+        "output_id": "two-71035",
+        "factor_level": "utility",
+        "label": 5.09748
+      },
+      {
+        "output_id": "two-71005",
+        "factor_level": "utility",
+        "label": 4.126986499999999
+      },
+      {
+        "output_id": "two-71022",
+        "factor_level": "utility",
+        "label": 3.193654
+      },
+      {
+        "output_id": "two-71042",
+        "factor_level": "utility",
+        "label": 3.2589465
+      },
+      {
+        "output_id": "two-71039",
+        "factor_level": "utility",
+        "label": 4.3876685
+      },
+      {
+        "output_id": "two-71033",
+        "factor_level": "utility",
+        "label": 3.1041894999999995
+      },
+      {
+        "output_id": "two-71032",
+        "factor_level": "utility",
+        "label": 2.5997905
+      },
+      {
+        "output_id": "two-71029",
+        "factor_level": "utility",
+        "label": 4.668044
+      },
+      {
+        "output_id": "two-71002",
+        "factor_level": "utility",
+        "label": 3.2820060000000004
+      },
+      {
+        "output_id": "two-71034",
+        "factor_level": "utility",
+        "label": 3.5397340000000006
+      },
+      {
+        "output_id": "two-71008",
+        "factor_level": "utility",
+        "label": 4.010767
+      },
+      {
+        "output_id": "two-71000",
+        "factor_level": "utility",
+        "label": 3.3626044999999998
+      },
+      {
+        "output_id": "two-71027",
+        "factor_level": "utility",
+        "label": 4.134444500000001
+      },
+      {
+        "output_id": "two-71037",
+        "factor_level": "utility",
+        "label": 4.5276285
+      },
+      {
+        "output_id": "two-71013",
+        "factor_level": "utility",
+        "label": 3.0728305
+      },
+      {
+        "output_id": "two-71043",
+        "factor_level": "utility",
+        "label": 3.594089
+      },
+      {
+        "output_id": "two-71041",
+        "factor_level": "utility",
+        "label": 4.4789955
+      },
+      {
+        "output_id": "two-71014",
+        "factor_level": "utility",
+        "label": 5.192548499999999
+      },
+      {
+        "output_id": "two-71010",
+        "factor_level": "utility",
+        "label": 4.913617
+      },
+      {
+        "output_id": "two-71001",
+        "factor_level": "utility",
+        "label": 2.7908454999999996
+      },
+      {
+        "output_id": "two-71023",
+        "factor_level": "utility",
+        "label": 4.0908375
+      },
+      {
+        "output_id": "two-71031",
+        "factor_level": "utility",
+        "label": 5.090953
+      },
+      {
+        "output_id": "two-71019",
+        "factor_level": "utility",
+        "label": 4.629519
+      },
+      {
+        "output_id": "two-71026",
+        "factor_level": "utility",
+        "label": 2.7599745
+      },
+      {
+        "output_id": "two-71006",
+        "factor_level": "utility",
+        "label": 5.260778999999999
+      },
+      {
+        "output_id": "two-71036",
+        "factor_level": "utility",
+        "label": 3.087681
+      },
+      {
+        "output_id": "two-71016",
+        "factor_level": "utility",
+        "label": 3.9858900000000004
+      },
+      {
+        "output_id": "two-71003",
+        "factor_level": "utility",
+        "label": 4.3496725
+      },
+      {
+        "output_id": "two-71030",
+        "factor_level": "utility",
+        "label": 3.3009310000000003
+      },
+      {
+        "output_id": "two-71047",
+        "factor_level": "utility",
+        "label": 3.1075745
+      },
+      {
+        "output_id": "two-71009",
+        "factor_level": "utility",
+        "label": 4.0580745
+      },
+      {
+        "output_id": "two-71017",
+        "factor_level": "utility",
+        "label": 4.291101
+      },
+      {
+        "output_id": "two-71028",
+        "factor_level": "utility",
+        "label": 3.4676080000000002
+      },
+      {
+        "output_id": "two-71020",
+        "factor_level": "utility",
+        "label": 4.0302565
+      },
+      {
+        "output_id": "two-71018",
+        "factor_level": "utility",
+        "label": 4.494923
+      },
+      {
+        "output_id": "two-71011",
+        "factor_level": "utility",
+        "label": 3.920302
+      },
+      {
+        "output_id": "two-71012",
+        "factor_level": "utility",
+        "label": 3.3367194999999996
+      },
+      {
+        "output_id": "two-71015",
+        "factor_level": "utility",
+        "label": 5.283038
+      },
+      {
+        "output_id": "two-71044",
+        "factor_level": "utility",
+        "label": 3.4540775
+      }
+    ]
+  },
+  "contrasts": {
+    "name": "gate minus KD",
+    "claim_type": "pilot_decision",
+    "tested_scope": "two-memory synthetic pilot calibration, conditional on three trained seeds",
+    "claimed_scope": "two-memory synthetic pilot calibration, conditional on three trained seeds",
+    "ci95": [
+      0.03137199911806319,
+      0.06061907112598419
+    ]
+  },
+  "treatment_checks": {
+    "realized_gaps": {
+      "name": "dev teacher pair ordering",
+      "observations": [
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.8992147445678711
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 3.250098705291748
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.5858726501464844
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.23094749450683594
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.10515928268432617
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.322190761566162
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 3.584075927734375
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.9183239936828613
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.004633903503418
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.0799360275268555
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.7510199546813965
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.34375905990600586
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.4887065887451172
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.0056362152099609375
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.25600147247314453
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.36696481704711914
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.244706630706787
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.495737075805664
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.32365989685058594
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.2521500587463379
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.28783321380615234
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.6364998817443848
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.1800436973571777
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.366309642791748
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.446934700012207
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.6337385177612305
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.4683551788330078
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.39865827560424805
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.1180005073547363
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.039229393005371
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.3360724449157715
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.112746238708496
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.6850390434265137
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.1083474159240723
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.3131265640258789
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.2725062370300293
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 3.643035411834717
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.539186954498291
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.7108221054077148
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.48293399810791
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.1247701644897461
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 3.1954007148742676
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.3318772315979004
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.6338043212890625
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 1.903419017791748
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 2.501591205596924
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.44272565841674805
+        },
+        {
+          "assigned_sign": 1,
+          "realized_gap": 0.2851142883300781
+        }
+      ]
+    }
+  },
+  "gold_audits": {
+    "name": "development and calibration split separation",
+    "benchmark_ids": [
+      "two-71000",
+      "two-71001",
+      "two-71002",
+      "two-71003",
+      "two-71004",
+      "two-71005",
+      "two-71006",
+      "two-71007",
+      "two-71008",
+      "two-71009",
+      "two-71010",
+      "two-71011",
+      "two-71012",
+      "two-71013",
+      "two-71014",
+      "two-71015",
+      "two-71016",
+      "two-71017",
+      "two-71018",
+      "two-71019",
+      "two-71020",
+      "two-71021",
+      "two-71022",
+      "two-71023",
+      "two-71024",
+      "two-71025",
+      "two-71026",
+      "two-71027",
+      "two-71028",
+      "two-71029",
+      "two-71030",
+      "two-71031",
+      "two-71032",
+      "two-71033",
+      "two-71034",
+      "two-71035",
+      "two-71036",
+      "two-71037",
+      "two-71038",
+      "two-71039",
+      "two-71040",
+      "two-71041",
+      "two-71042",
+      "two-71043",
+      "two-71044",
+      "two-71045",
+      "two-71046",
+      "two-71047"
+    ],
+    "prior_inspected_ids": [
+      "two-51000",
+      "two-51001",
+      "two-51002",
+      "two-51003",
+      "two-51004",
+      "two-51005",
+      "two-51006",
+      "two-51007",
+      "two-51008",
+      "two-51009",
+      "two-51010",
+      "two-51011",
+      "two-51012",
+      "two-51013",
+      "two-51014",
+      "two-51015",
+      "two-51016",
+      "two-51017",
+      "two-51018",
+      "two-51019",
+      "two-51020",
+      "two-51021",
+      "two-51022",
+      "two-51023",
+      "two-51024",
+      "two-51025",
+      "two-51026",
+      "two-51027",
+      "two-51028",
+      "two-51029",
+      "two-51030",
+      "two-51031",
+      "two-51032",
+      "two-51033",
+      "two-51034",
+      "two-51035",
+      "two-51036",
+      "two-51037",
+      "two-51038",
+      "two-51039",
+      "two-51040",
+      "two-51041",
+      "two-51042",
+      "two-51043",
+      "two-51044",
+      "two-51045",
+      "two-51046",
+      "two-51047",
+      "two-51048",
+      "two-51049",
+      "two-51050",
+      "two-51051",
+      "two-51052",
+      "two-51053",
+      "two-51054",
+      "two-51055",
+      "two-51056",
+      "two-51057",
+      "two-51058",
+      "two-51059",
+      "two-51060",
+      "two-51061",
+      "two-51062",
+      "two-51063",
+      "two-51064",
+      "two-51065",
+      "two-51066",
+      "two-51067",
+      "two-51068",
+      "two-51069",
+      "two-51070",
+      "two-51071",
+      "two-51072",
+      "two-51073",
+      "two-51074",
+      "two-51075",
+      "two-51076",
+      "two-51077",
+      "two-51078",
+      "two-51079",
+      "two-51080",
+      "two-51081",
+      "two-51082",
+      "two-51083",
+      "two-51084",
+      "two-51085",
+      "two-51086",
+      "two-51087",
+      "two-51088",
+      "two-51089",
+      "two-51090",
+      "two-51091",
+      "two-51092",
+      "two-51093",
+      "two-51094",
+      "two-51095",
+      "two-51096",
+      "two-51097",
+      "two-51098",
+      "two-51099",
+      "two-51100",
+      "two-51101",
+      "two-51102",
+      "two-51103",
+      "two-51104",
+      "two-51105",
+      "two-51106",
+      "two-51107",
+      "two-51108",
+      "two-51109",
+      "two-51110",
+      "two-51111",
+      "two-51112",
+      "two-51113",
+      "two-51114",
+      "two-51115",
+      "two-51116",
+      "two-51117",
+      "two-51118",
+      "two-51119",
+      "two-51120",
+      "two-51121",
+      "two-51122",
+      "two-51123",
+      "two-51124",
+      "two-51125",
+      "two-51126",
+      "two-51127",
+      "two-51128",
+      "two-51129",
+      "two-51130",
+      "two-51131",
+      "two-51132",
+      "two-51133",
+      "two-51134",
+      "two-51135",
+      "two-51136",
+      "two-51137",
+      "two-51138",
+      "two-51139",
+      "two-51140",
+      "two-51141",
+      "two-51142",
+      "two-51143",
+      "two-51144",
+      "two-51145",
+      "two-51146",
+      "two-51147",
+      "two-51148",
+      "two-51149",
+      "two-51150",
+      "two-51151",
+      "two-51152",
+      "two-51153",
+      "two-51154",
+      "two-51155",
+      "two-51156",
+      "two-51157",
+      "two-51158",
+      "two-51159",
+      "two-61000",
+      "two-61001",
+      "two-61002",
+      "two-61003",
+      "two-61004",
+      "two-61005",
+      "two-61006",
+      "two-61007",
+      "two-61008",
+      "two-61009",
+      "two-61010",
+      "two-61011",
+      "two-61012",
+      "two-61013",
+      "two-61014",
+      "two-61015",
+      "two-61016",
+      "two-61017",
+      "two-61018",
+      "two-61019",
+      "two-61020",
+      "two-61021",
+      "two-61022",
+      "two-61023",
+      "two-61024",
+      "two-61025",
+      "two-61026",
+      "two-61027",
+      "two-61028",
+      "two-61029",
+      "two-61030",
+      "two-61031",
+      "two-61032",
+      "two-61033",
+      "two-61034",
+      "two-61035",
+      "two-61036",
+      "two-61037",
+      "two-61038",
+      "two-61039",
+      "two-61040",
+      "two-61041",
+      "two-61042",
+      "two-61043",
+      "two-61044",
+      "two-61045",
+      "two-61046",
+      "two-61047"
+    ],
+    "declared_seeds": [
+      101,
+      202,
+      303
+    ],
+    "audited_seeds": [
+      101,
+      202,
+      303
+    ],
+    "provenance": "synthetic_generator"
+  },
+  "scope_claims": {
+    "name": "pilot decision",
+    "tested_scope": "two-memory synthetic pilot calibration, conditional on three trained seeds",
+    "claimed_scope": "two-memory synthetic pilot calibration, conditional on three trained seeds"
+  },
+  "inapplicable": {
+    "operating_points": "No verifier threshold. Pilot decision margins were set on dev before calibration.",
+    "pareto_claims": "No Pareto frontier or joint accuracy/latency dominance claim."
+  }
+}

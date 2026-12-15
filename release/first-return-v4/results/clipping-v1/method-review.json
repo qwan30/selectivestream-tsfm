@@ -1,0 +1,16 @@
+{
+  "run_id": "clipping-v1",
+  "manifest_sha256": "14c4edb23423f1e8f933d9634ba33258c25aa002e7fe2cb9df1aa119ec02bd62",
+  "verdict": "pass",
+  "reviewer_session": "separate-codex-method-review",
+  "review_independence": "Same model family, separate context",
+  "scope": "Pre-evaluation study code, protocol, split lineage, independent numeric controls and forecast commitment.",
+  "independent_checks": [
+    "24,576 pair IDs across six disjoint ranges outside the earlier amplitude study.",
+    "Convolution quadrature agreed with conditional ABC loss within 5.25e-14.",
+    "Independent prefix-only calibration reproduced both policy constants within 4.25e-11.",
+    "Stratified paired TOST matched an independent Welch fixture.",
+    "The standalone simulator exactly reproduced all 16,384 calibration and verification prefixes and all 24 unregistered development targets checked against the legacy simulator.",
+    "The verification split uses the train_dev label in the three-split verifier schema."
+  ]
+}

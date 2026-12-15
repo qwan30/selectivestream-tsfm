@@ -1,0 +1,58 @@
+[dblp] Error on query 'self-preference bias LLM judges': Expecting value: line 1 column 1 (char 0)
+[semantic_scholar] HTTP 429; retrying in 3s (attempt 2/4)
+[semantic_scholar] HTTP 429; retrying in 6s (attempt 3/4)
+[semantic_scholar] HTTP 429; retrying in 12s (attempt 4/4)
+[semantic_scholar] Error on query 'self-preference bias LLM judges': 429 Client Error:  for url: https://api.semanticscholar.org/graph/v1/paper/search?query=self-preference+bias+LLM+judges&offset=0&limit=3&fields=title%2Cauthors%2Cyear%2Cabstract%2CcitationCount%2Curl%2Cvenue%2CpublicationDate%2CexternalIds&year=2023-2026
+
+per-source hits: arxiv=3, dblp=0, open_alex=3, openreview=0, semantic_scholar=0, crossref=3
+unique papers: 8 (1 cross-source duplicate records merged)
+============================================================
+  [1] (score 4) The Judge Is Not Impartial: Self-Preference in Medical LLM Evaluation
+      Authors: Zara Ansari, Shlok Natarajan, Vincent Yip...
+      Year: 2026  Citations: 0  Venue: arXiv
+      Sources: arxiv  arXiv:2611.18616
+      URL: http://arxiv.org/abs/2611.18616v1
+
+  [2] (score 4) Quantifying and Mitigating Self-Preference Bias of LLM Judges
+      Authors: Jinming Yang, Zheng Hu, Chuxian Qiu...
+      Year: 2026  Citations: 0  Venue: arXiv
+      Sources: arxiv  arXiv:2604.22891
+      URL: http://arxiv.org/abs/2604.22891v4
+
+  [3] (score 4) The Unreliable Judges: Assessing Reproducibility and Self-Preference Bias of LLMs as Free-Text Evaluators
+      Authors: J I Alvarez-Arenas, D Jimenez-Carretero, D Mañanes...
+      Year: None  Citations: 0  Venue: 
+      Sources: crossref  doi:10.64898/2026.06.15.26355670
+      URL: https://doi.org/10.64898/2026.06.15.26355670
+
+  [4] (score 3) LLM Evaluators Recognize and Favor Their Own Generations
+      Authors: Arjun Panickssery, Samuel R. Bowman, Shi Feng
+      Year: 2024  Citations: 1459  Venue: neural information processing systems
+      Sources: open_alex  doi:10.52202/079017-2197
+      URL: https://doi.org/10.52202/079017-2197
+
+  [5] (score 3) Self-Preference Bias in LLM-as-a-Judge
+      Authors: Koki Wataoka, Tsubasa Takahashi, Ryokan Ri
+      Year: 2024  Citations: 465  Venue: arXiv
+      Sources: open_alex,arxiv  doi:10.48550/arxiv.2410.21819 arXiv:2410.21819
+      URL: https://doi.org/10.48550/arxiv.2410.21819
+
+  [6] (score 3) Self-Preference or Position Bias? A Controlled Multilingual Study of Evaluation Bias in LLM-as-Judge Pairwise Comparison
+      Authors: Tomáš Bruckner, Filip Vencovský, Oleg Svatoš
+      Year: 2026  Citations: 0  Venue: Acta Informatica Pragensia
+      Sources: crossref  doi:10.18267/j.aip.336
+      URL: https://doi.org/10.18267/j.aip.336
+
+  [7] (score 3) Self- and Other-Labels Induce Bidirectional Bias in LLM Judges
+      Authors: Songeun Chae, Min Kim, Donghoon Jung...
+      Year: 2026  Citations: 0  Venue: Findings of the Association for Computational Linguistics: EMNLP 2026
+      Sources: crossref  doi:10.18653/2026.findings-emnlp.1571
+      URL: https://doi.org/10.18653/2026.findings-emnlp.1571
+
+  [8] (score 1) Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+      Authors: Ye, Jiayi, Yanbo Wang, Huang, Yue...
+      Year: 2025  Citations: 621  Venue: International Conference on Learning Representations
+      Sources: open_alex  doi:10.48550/arxiv.2410.02736
+      URL: https://doi.org/10.48550/arxiv.2410.02736
+
+Total: 8 unique papers (ranked; surveys sunk to the bottom).

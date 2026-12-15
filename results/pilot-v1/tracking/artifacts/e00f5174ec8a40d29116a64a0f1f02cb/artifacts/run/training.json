@@ -1,0 +1,42 @@
+{
+  "method": "shuffled",
+  "seed": 101,
+  "epochs": 16,
+  "batch": 128,
+  "learning_rate": 0.003,
+  "kd_weight": 0.25,
+  "utility_weight": 0.5,
+  "seconds": 1.2764869999991788,
+  "loss_per_epoch": [
+    2.496269702911377,
+    2.145970582962036,
+    1.649074912071228,
+    1.5033981800079346,
+    1.4304358959197998,
+    1.433308482170105,
+    1.4227838516235352,
+    1.4211937189102173,
+    1.4172214269638062,
+    1.4112180471420288,
+    1.4095913171768188,
+    1.4086458683013916,
+    1.406227707862854,
+    1.4047260284423828,
+    1.4077160358428955,
+    1.4053385257720947
+  ],
+  "origins": 1280,
+  "parameters": 6439,
+  "state_bytes": 196,
+  "state_representation": "fast and slow float32 plus one serialized int32 phase",
+  "torch_peak_allocated_bytes": 100909056,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.9.1+cu126",
+  "cuda": "12.6",
+  "checkpoint_sha256": "66de3af2c710826465a76e7ff8f443a8aa7d87e2bc65449d98b9d24e0b71c4a1",
+  "training_files": {
+    "inputs.jsonl": "3d584595ffdf8c9ea65ea48d79342925301c8c615b9db6c51f08746392a2d28f",
+    "targets.csv": "29fd5478d1067827d884462f1566f6929948744b14ff22e4208bf82320b6b7c2",
+    "teacher.csv": "fc4f476fde963b3190140c3fdff3099b81cc897e7a95141e532028e09017bb7b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-08T12:47:41.9607390Z",
+  "prior_local_start_utc": "2026-12-08T12:37:51.6381110Z",
+  "local_retry_start_utc": "2026-12-08T12:46:00.5525410Z",
+  "prior_local_checkpoint": "short arm completed; long teacher interrupted before a fit receipt",
+  "action": "Re-ran both arms from scratch with the same registered seeds on the same RTX 4050, before calibration or evaluation. Intermediate first-attempt weights excluded from readout.",
+  "prior_short_fit_sha256": "ffa8ae75e3fad305e323d3916a9e5593155febe04c415f06c8ba686f96d22b88",
+  "protocol_sha256": "4b5c94c7a2e8f32fea8455856e72ac3ae8207194b7904285c735de0fc80c1f38",
+  "prior_training_input_sha256": "34500ceb401dcc6cba0707d50629f1a5e3dcfa42b12f87bc62010972b2367908",
+  "retry_training_input_sha256": "34500ceb401dcc6cba0707d50629f1a5e3dcfa42b12f87bc62010972b2367908",
+  "matched_short_checkpoint_sha256": {
+    "teacher/finetuned-ckpt/adapter_model.safetensors": "026820225a36abfd6ada8bc6ea5c95889403afa70f30088d36d0dab379595b2b",
+    "students/kd-401.pt": "5866443c317ff39c6d68bac7ecfb878d667b826431feefa0e6322580007b6056",
+    "students/kd-402.pt": "260060dc524e0cbc416607dbeb144c4e7a44f81573827127db032f03c33825d1",
+    "students/kd-403.pt": "964bba808f775320c6036f857bf19d730385d0d69d8b8cac5037359e6453c82d",
+    "students/kd-404.pt": "5eb0683430c774e37b38c70fbcbeb21d88c0bb2a18c37012179f12f0672f9c7a",
+    "students/kd-405.pt": "f3f54c9146aa27ecc7c1300a3224c0813653d3e494236baaff735c40ae62f790"
+  }
+}

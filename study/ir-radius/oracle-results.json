@@ -1,0 +1,3134 @@
+{
+  "seed": 20261203,
+  "sha256": {
+    "fixtures-120.json": "8f52b35d6ef8814cac63fd2584e853f9afbc5c4a8b98ca42dafb22a97c0214c3",
+    "controls.json": "7aef2abea21294f85a1075dfcda6342f9cc04ff904adcf7573d0db023c433690",
+    "oracle.py": "1b40ab8810147770944ae36efd10ab019eabd09926bfe898a834baebb8591c8e"
+  },
+  "ended_utc": "2026-12-04T01:59:07.039991+00:00",
+  "resources": {
+    "wall_seconds": 0.22874700000011217,
+    "cpu_seconds": 0.203125,
+    "peak_working_set_bytes": 26091520
+  },
+  "summary": {
+    "cases": {
+      "cases": 120,
+      "assignments": 22431,
+      "status_counts": {
+        "tie": 14,
+        "r>5": 70,
+        "r=3": 4,
+        "r=1": 19,
+        "r=2": 10,
+        "r=4": 2,
+        "r=5": 1
+      }
+    },
+    "controls": {
+      "cases": 10,
+      "assignments": 86,
+      "status_counts": {
+        "r=1": 3,
+        "r=2": 1,
+        "r>5": 3,
+        "tie": 3
+      }
+    }
+  },
+  "cases": {
+    "case-000": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 1,
+        "plus": 0
+      }
+    },
+    "case-001": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.13552795378250886518564862392727625038733542025700027826335286264422073837142093",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-002": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.058597102104375035537128891997543522847645196078210633294287316312347637317686608",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 6,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-003": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.55459037132356954951480341590473885228562218804523286410076615802743588061944778",
+      "assignments": 12,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 5,
+        "3": 2
+      },
+      "signs": {
+        "minus": 12,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-004": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.19713672223931388423999507543566369459173094058015921143118473819418284087172849",
+      "assignments": 24,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 9,
+        "3": 7,
+        "4": 2
+      },
+      "signs": {
+        "minus": 24,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-005": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.098324292869682563743367714527315984862271113427084527303222606838205510341484779",
+      "assignments": 72,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 19,
+        "3": 25,
+        "4": 16,
+        "5": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 72
+      }
+    },
+    "case-006": {
+      "status": "r=3",
+      "full_min_radius": 3,
+      "witness": [
+        [
+          "0",
+          "d5",
+          2
+        ],
+        [
+          "0",
+          "d4",
+          0
+        ],
+        [
+          "0",
+          "d9",
+          3
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.27532656156100229899221695198964737963514691708559941146158738199995628941246292",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 213
+      }
+    },
+    "case-007": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.11297790289741139152962751417809688462182142334029394891806825125943821083489313",
+      "assignments": 432,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 42,
+        "3": 96,
+        "4": 129,
+        "5": 102,
+        "6": 44,
+        "7": 8
+      },
+      "signs": {
+        "minus": 432,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-008": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.14020319784019388098312486977116871605939248711484323536471723027917313531534094",
+      "assignments": 576,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 43,
+        "3": 104,
+        "4": 155,
+        "5": 146,
+        "6": 85,
+        "7": 28,
+        "8": 4
+      },
+      "signs": {
+        "minus": 576,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-009": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.37179138989315612713955168858076676366430974108969854205659860976398100833339253",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-010": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.25",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-011": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.092465275022560911526974621540400550983743564863028890781517252955386450318712696",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 4,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-012": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.20745405467118351810277606947811562451713969011771061105921337770396179458523222",
+      "assignments": 12,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 5,
+        "3": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 12
+      }
+    },
+    "case-013": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d3",
+          1
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.012658422878863832165058406638663960117080633586292897399806368570794758902833876",
+      "assignments": 36,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "signs": {
+        "minus": 2,
+        "zero": 0,
+        "plus": 34
+      }
+    },
+    "case-014": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "2",
+          "d8",
+          3
+        ],
+        [
+          "2",
+          "d4",
+          2
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.050444897936188573069516535569463632246816043975177378632001907968279323910503630",
+      "assignments": 72,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 19,
+        "3": 25,
+        "4": 16,
+        "5": 4
+      },
+      "signs": {
+        "minus": 42,
+        "zero": 0,
+        "plus": 30
+      }
+    },
+    "case-015": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.42229532928885526823977733630899780698884895701559246302901162727029575619934472",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 216
+      }
+    },
+    "case-016": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d14",
+          0
+        ],
+        [
+          "1",
+          "d5",
+          1
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.056404189840771572499051168621309065637142946598679234290998567662942343257435335",
+      "assignments": 648,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 51,
+        "3": 129,
+        "4": 192,
+        "5": 168,
+        "6": 80,
+        "7": 16
+      },
+      "signs": {
+        "minus": 631,
+        "zero": 0,
+        "plus": 17
+      }
+    },
+    "case-017": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 576,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 43,
+        "3": 104,
+        "4": 155,
+        "5": 146,
+        "6": 85,
+        "7": 28,
+        "8": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 576,
+        "plus": 0
+      }
+    },
+    "case-018": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.052209007645817871340637839037261335287726693432237351241848498114548699481329441",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-019": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 2,
+        "zero": 1,
+        "plus": 0
+      }
+    },
+    "case-020": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.5",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-021": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.40113547590507448200894214665705930694699072527739034843960910403914302659779508",
+      "assignments": 18,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 8,
+        "3": 4
+      },
+      "signs": {
+        "minus": 18,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-022": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.084788201621112361131238996071233098558791236997630261746593633531755362093340141",
+      "assignments": 54,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 18,
+        "3": 20,
+        "4": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 54
+      }
+    },
+    "case-023": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d5",
+          1
+        ],
+        [
+          "1",
+          "d6",
+          3
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.044851907563245323599217445203775921247509540341655597937634967839001119154070386",
+      "assignments": 72,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 19,
+        "3": 25,
+        "4": 16,
+        "5": 4
+      },
+      "signs": {
+        "minus": 4,
+        "zero": 0,
+        "plus": 68
+      }
+    },
+    "case-024": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d1",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.098139260245860855031399812677974573000657954892485333695185109563915527046237276",
+      "assignments": 96,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 20,
+        "3": 30,
+        "4": 25,
+        "5": 11,
+        "6": 2
+      },
+      "signs": {
+        "minus": 4,
+        "zero": 0,
+        "plus": 92
+      }
+    },
+    "case-025": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.13708900036155934366171389764565880095737110443279911278990459200942680723276836",
+      "assignments": 648,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 51,
+        "3": 129,
+        "4": 192,
+        "5": 168,
+        "6": 80,
+        "7": 16
+      },
+      "signs": {
+        "minus": 648,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-026": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "2",
+          "d9",
+          0
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.085277544292015009477552544336475357632397031662476420103187164684177543922237919",
+      "assignments": 1296,
+      "count_by_cost": {
+        "0": 1,
+        "1": 12,
+        "2": 62,
+        "3": 180,
+        "4": 321,
+        "5": 360,
+        "6": 248,
+        "7": 96,
+        "8": 16
+      },
+      "signs": {
+        "minus": 1032,
+        "zero": 0,
+        "plus": 264
+      }
+    },
+    "case-027": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.60819873412313857032216456653610154644952060019736296893904082631921628389069328",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-028": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.14417509314028695518083198369746018423993960406053013248305996455460357159546523",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-029": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.088363340960607214968031570955626597263848130318183847800161054868070002983491718",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 6,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-030": {
+      "status": "r=3",
+      "full_min_radius": 3,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.625",
+      "assignments": 8,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 3,
+        "3": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 7
+      }
+    },
+    "case-031": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.23288321920183756374741118916271575101176863924628083769970271650630028299802846",
+      "assignments": 24,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 9,
+        "3": 7,
+        "4": 2
+      },
+      "signs": {
+        "minus": 24,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-032": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "2",
+          "d7",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.038418671409703000718516857138890295969107356440131400098309354064160833962411197",
+      "assignments": 108,
+      "count_by_cost": {
+        "0": 1,
+        "1": 8,
+        "2": 25,
+        "3": 38,
+        "4": 28,
+        "5": 8
+      },
+      "signs": {
+        "minus": 67,
+        "zero": 0,
+        "plus": 41
+      }
+    },
+    "case-033": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d9",
+          0
+        ],
+        [
+          "0",
+          "d3",
+          2
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.19119027222781724840742735005744037212821236376579649770797117444258082209559886",
+      "assignments": 64,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 15,
+        "3": 20,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "signs": {
+        "minus": 8,
+        "zero": 0,
+        "plus": 56
+      }
+    },
+    "case-034": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 288,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 34,
+        "3": 70,
+        "4": 85,
+        "5": 61,
+        "6": 24,
+        "7": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 288,
+        "plus": 0
+      }
+    },
+    "case-035": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "2",
+          "d3",
+          1
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.053881638243468458058869101515533610427818321162880847051338639001677341649173630",
+      "assignments": 1296,
+      "count_by_cost": {
+        "0": 1,
+        "1": 12,
+        "2": 62,
+        "3": 180,
+        "4": 321,
+        "5": 360,
+        "6": 248,
+        "7": 96,
+        "8": 16
+      },
+      "signs": {
+        "minus": 1272,
+        "zero": 0,
+        "plus": 24
+      }
+    },
+    "case-036": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.18479207737390865549401858575638396881320689079844889787357437357896403593162638",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-037": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.19052581505293266000374683531039693041595745782364512818297818316360129849065683",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-038": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 9,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 3,
+        "plus": 6
+      }
+    },
+    "case-039": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.40081271225600561672717024868999992382658763776616033810435746565050555716633200",
+      "assignments": 27,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 12,
+        "3": 8
+      },
+      "signs": {
+        "minus": 27,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-040": {
+      "status": "r=4",
+      "full_min_radius": 4,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.7",
+      "assignments": 16,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 6,
+        "3": 4,
+        "4": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 15
+      }
+    },
+    "case-041": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "2",
+          "d3",
+          2
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.018617446758075417185054395148109435385489744459518373908901967429653714568832811",
+      "assignments": 162,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 32,
+        "3": 56,
+        "4": 48,
+        "5": 16
+      },
+      "signs": {
+        "minus": 108,
+        "zero": 0,
+        "plus": 54
+      }
+    },
+    "case-042": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d3",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.091093971378709883402642435709520363411003075762238681112293963804319729585068646",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 63,
+        "zero": 0,
+        "plus": 153
+      }
+    },
+    "case-043": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.12164066284777125912891345133587049049926813419741848221278421595887312996166245",
+      "assignments": 432,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 42,
+        "3": 96,
+        "4": 129,
+        "5": 102,
+        "6": 44,
+        "7": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 432
+      }
+    },
+    "case-044": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.34959990751515718137117280249909888128723900568897008111154191425629172749903507",
+      "assignments": 384,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 35,
+        "3": 77,
+        "4": 105,
+        "5": 91,
+        "6": 49,
+        "7": 15,
+        "8": 2
+      },
+      "signs": {
+        "minus": 384,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-045": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.49342462468584119189780680484758663471699116186032862153934270890166459158472754",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-046": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.17344375714503994241933140161517998505028504323319441265137729213856394303727921",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-047": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d3",
+          2
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.0023617348312903914600297254249110732387864593776077185258885479574313695018856222",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 4,
+        "zero": 0,
+        "plus": 2
+      }
+    },
+    "case-048": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d6",
+          2
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.037435728718825670453065311363169300903172300425164582200983072699117649168124033",
+      "assignments": 18,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 8,
+        "3": 4
+      },
+      "signs": {
+        "minus": 9,
+        "zero": 0,
+        "plus": 9
+      }
+    },
+    "case-049": {
+      "status": "r=3",
+      "full_min_radius": 3,
+      "witness": [
+        [
+          "0",
+          "d3",
+          0
+        ],
+        [
+          "0",
+          "d8",
+          3
+        ],
+        [
+          "1",
+          "d10",
+          3
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.060639838663245389113249224014010403632603797331365428316859229587489944274301895",
+      "assignments": 81,
+      "count_by_cost": {
+        "0": 1,
+        "1": 8,
+        "2": 24,
+        "3": 32,
+        "4": 16
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 78
+      }
+    },
+    "case-050": {
+      "status": "r=5",
+      "full_min_radius": 5,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ],
+        [
+          "4",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.75",
+      "assignments": 32,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 10,
+        "3": 10,
+        "4": 5,
+        "5": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 31
+      }
+    },
+    "case-051": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 216,
+        "plus": 0
+      }
+    },
+    "case-052": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.11091028978407836923315176425093985627619481219051001411293001249058507844781023",
+      "assignments": 432,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 42,
+        "3": 96,
+        "4": 129,
+        "5": 102,
+        "6": 44,
+        "7": 8
+      },
+      "signs": {
+        "minus": 432,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-053": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.072321099685607710209868186076843519223719373115471643716891992728797190049184539",
+      "assignments": 1296,
+      "count_by_cost": {
+        "0": 1,
+        "1": 12,
+        "2": 62,
+        "3": 180,
+        "4": 321,
+        "5": 360,
+        "6": 248,
+        "7": 96,
+        "8": 16
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1296
+      }
+    },
+    "case-054": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.28011078361234525280397532613741747835549313324595307727128747437951699037822930",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-055": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.22483591289937237199505208032459712045731862692291682327475598131442198214932049",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-056": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.10105556578286655601185492622325961844927608540764576540335118132210302890738680",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 6
+      }
+    },
+    "case-057": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 12,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 5,
+        "3": 2
+      },
+      "signs": {
+        "minus": 9,
+        "zero": 1,
+        "plus": 2
+      }
+    },
+    "case-058": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.30703032665016358265774336060003792134743309173207489804952607207469179630410193",
+      "assignments": 54,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 18,
+        "3": 20,
+        "4": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 54
+      }
+    },
+    "case-059": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.083543683301987080590958786528642282681839721725676518830624464473396788189537675",
+      "assignments": 48,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 14,
+        "3": 16,
+        "4": 9,
+        "5": 2
+      },
+      "signs": {
+        "minus": 48,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-060": {
+      "status": "r>5",
+      "full_min_radius": 6,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ],
+        [
+          "4",
+          "x",
+          0
+        ],
+        [
+          "5",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.78571428571428571428571428571428571428571428571428571428571428571428571428571429",
+      "assignments": 64,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 15,
+        "3": 20,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 63
+      }
+    },
+    "case-061": {
+      "status": "r=4",
+      "full_min_radius": 4,
+      "witness": [
+        [
+          "0",
+          "d9",
+          3
+        ],
+        [
+          "0",
+          "d5",
+          0
+        ],
+        [
+          "0",
+          "d2",
+          0
+        ],
+        [
+          "1",
+          "d5",
+          1
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.082642276993625351671434292651281767112550879045603881162901272755001524733217097",
+      "assignments": 288,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 34,
+        "3": 70,
+        "4": 85,
+        "5": 61,
+        "6": 24,
+        "7": 4
+      },
+      "signs": {
+        "minus": 285,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-062": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.33822159732196938850497358950806965587276875566917345892669455245945373654788243",
+      "assignments": 576,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 43,
+        "3": 104,
+        "4": 155,
+        "5": 146,
+        "6": 85,
+        "7": 28,
+        "8": 4
+      },
+      "signs": {
+        "minus": 576,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-063": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.44152771440282543814151086815786799714372414631971489948232108869237633257389322",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-064": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.22278738393068479099622265327487836640051239528178528427567745031508476781181649",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 3,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-065": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "1",
+          "d4",
+          3
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.084468840665555468909679645874400755283892539161474617721877097965172584369847266",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 4,
+        "zero": 0,
+        "plus": 2
+      }
+    },
+    "case-066": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.19824157573043930734112058499814708698009709526152564343462020154730149707446266",
+      "assignments": 8,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 3,
+        "3": 1
+      },
+      "signs": {
+        "minus": 8,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-067": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.26021687017621340889180863648438815352734149992683117992932246814094117318038249",
+      "assignments": 36,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "signs": {
+        "minus": 36,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-068": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 108,
+      "count_by_cost": {
+        "0": 1,
+        "1": 8,
+        "2": 25,
+        "3": 38,
+        "4": 28,
+        "5": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 108,
+        "plus": 0
+      }
+    },
+    "case-069": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.44474397346532871613197938462290777918741589749112457627170330013250912777610532",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 216,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-070": {
+      "status": "r>5",
+      "full_min_radius": 7,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ],
+        [
+          "4",
+          "x",
+          0
+        ],
+        [
+          "5",
+          "x",
+          0
+        ],
+        [
+          "6",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.8125",
+      "assignments": 128,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 21,
+        "3": 35,
+        "4": 35,
+        "5": 21,
+        "6": 7,
+        "7": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 127
+      }
+    },
+    "case-071": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.22358638904368162305195121270789780705985452949749966217124213104652627894067543",
+      "assignments": 1296,
+      "count_by_cost": {
+        "0": 1,
+        "1": 12,
+        "2": 62,
+        "3": 180,
+        "4": 321,
+        "5": 360,
+        "6": 248,
+        "7": 96,
+        "8": 16
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1296
+      }
+    },
+    "case-072": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.25660171383182024869481408490607601440438268653268751022187188055931574902051376",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-073": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.11502814720050367632864579584874497417984909627148664606219145566339031801424123",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 2
+      }
+    },
+    "case-074": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.17912751639824307021886599173510628760830497819588578098526117644225467402784011",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 6,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-075": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.45691170764593625404020820913249854841013682408455864828574944667311385719010989",
+      "assignments": 18,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 8,
+        "3": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 18
+      }
+    },
+    "case-076": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 36,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "signs": {
+        "minus": 9,
+        "zero": 18,
+        "plus": 9
+      }
+    },
+    "case-077": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d9",
+          0
+        ],
+        [
+          "0",
+          "d0",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.014881466376286297157265734838781843457897227146763801722335675508343367017772167",
+      "assignments": 243,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 40,
+        "3": 80,
+        "4": 80,
+        "5": 32
+      },
+      "signs": {
+        "minus": 12,
+        "zero": 0,
+        "plus": 231
+      }
+    },
+    "case-078": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d10",
+          0
+        ],
+        [
+          "0",
+          "d2",
+          3
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.17424058895460592031565452140301330193093210424784273028466910671083486172101373",
+      "assignments": 96,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 20,
+        "3": 30,
+        "4": 25,
+        "5": 11,
+        "6": 2
+      },
+      "signs": {
+        "minus": 48,
+        "zero": 0,
+        "plus": 48
+      }
+    },
+    "case-079": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "1",
+          "d3",
+          1
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.046533542695338230040652163763165018361822344357922867322284788177093803914585872",
+      "assignments": 192,
+      "count_by_cost": {
+        "0": 1,
+        "1": 8,
+        "2": 27,
+        "3": 50,
+        "4": 55,
+        "5": 36,
+        "6": 13,
+        "7": 2
+      },
+      "signs": {
+        "minus": 94,
+        "zero": 0,
+        "plus": 98
+      }
+    },
+    "case-080": {
+      "status": "r>5",
+      "full_min_radius": 8,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ],
+        [
+          "4",
+          "x",
+          0
+        ],
+        [
+          "5",
+          "x",
+          0
+        ],
+        [
+          "6",
+          "x",
+          0
+        ],
+        [
+          "7",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.83333333333333333333333333333333333333333333333333333333333333333333333333333333",
+      "assignments": 256,
+      "count_by_cost": {
+        "0": 1,
+        "1": 8,
+        "2": 28,
+        "3": 56,
+        "4": 70,
+        "5": 56,
+        "6": 28,
+        "7": 8,
+        "8": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 255
+      }
+    },
+    "case-081": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.068573475167951388830640399980641678100477965142848107670137110837429946469537517",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-082": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.079239050625888723859130714760726811866910253451129014955534937224927143695752753",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-083": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.19017608539344329075487399094621525770947420258850286619005391190730924821876496",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 4
+      }
+    },
+    "case-084": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d4",
+          2
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.033006661775888382037109209521000383099137130930482011238053614642123628145440902",
+      "assignments": 27,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 12,
+        "3": 8
+      },
+      "signs": {
+        "minus": 12,
+        "zero": 0,
+        "plus": 15
+      }
+    },
+    "case-085": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 54,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 18,
+        "3": 20,
+        "4": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 54,
+        "plus": 0
+      }
+    },
+    "case-086": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.31216626885558723849853878038757006607982744110607142245051848329632397396717365",
+      "assignments": 48,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 14,
+        "3": 16,
+        "4": 9,
+        "5": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 48
+      }
+    },
+    "case-087": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d0",
+          3
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.15566025963041747395025995944389180906476624141417183879692357654534053191599106",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 204,
+        "zero": 0,
+        "plus": 12
+      }
+    },
+    "case-088": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "1",
+          "d2",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.0072973734809687081749085346831212235872616162035157216160778391130070358988819497",
+      "assignments": 648,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 51,
+        "3": 129,
+        "4": 192,
+        "5": 168,
+        "6": 80,
+        "7": 16
+      },
+      "signs": {
+        "minus": 143,
+        "zero": 0,
+        "plus": 505
+      }
+    },
+    "case-089": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "1",
+          "d13",
+          0
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.026309203309415597589062270464386924037025920131967806925691064935969927365923821",
+      "assignments": 864,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 52,
+        "3": 138,
+        "4": 225,
+        "5": 231,
+        "6": 146,
+        "7": 52,
+        "8": 8
+      },
+      "signs": {
+        "minus": 787,
+        "zero": 0,
+        "plus": 77
+      }
+    },
+    "case-090": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.21319522758597279969247843718704008971553806785195636048837284234778206293033249",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-091": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.091883355915165180785404101910945847543570985972631013388850605818808497993583973",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 2,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-092": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.035660536160772856554628523892340275198280109620470489390392542121132879499086299",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 6,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-093": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.61509890331751774523093807053892963790721237686070269513793522823285400558887278",
+      "assignments": 12,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 5,
+        "3": 2
+      },
+      "signs": {
+        "minus": 12,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-094": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.20498512033405491067501654869021776113416328596975899363325082951540780512786046",
+      "assignments": 36,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 36
+      }
+    },
+    "case-095": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 72,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 19,
+        "3": 25,
+        "4": 16,
+        "5": 4
+      },
+      "signs": {
+        "minus": 36,
+        "zero": 18,
+        "plus": 18
+      }
+    },
+    "case-096": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d4",
+          3
+        ],
+        [
+          "0",
+          "d2",
+          0
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.26974058041262706206207223738618810005092623031798725677246412068128586515209339",
+      "assignments": 216,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 33,
+        "3": 63,
+        "4": 66,
+        "5": 36,
+        "6": 8
+      },
+      "signs": {
+        "minus": 144,
+        "zero": 0,
+        "plus": 72
+      }
+    },
+    "case-097": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d2",
+          2
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.039426069795675835296040003944958336493390368028921719083634347901290480725492405",
+      "assignments": 432,
+      "count_by_cost": {
+        "0": 1,
+        "1": 10,
+        "2": 42,
+        "3": 96,
+        "4": 129,
+        "5": 102,
+        "6": 44,
+        "7": 8
+      },
+      "signs": {
+        "minus": 160,
+        "zero": 0,
+        "plus": 272
+      }
+    },
+    "case-098": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.055193375553456444466084494854454776902100338605060655155681667031322302516249234",
+      "assignments": 864,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 52,
+        "3": 138,
+        "4": 225,
+        "5": 231,
+        "6": 146,
+        "7": 52,
+        "8": 8
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 864
+      }
+    },
+    "case-099": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.52620877586275744384052027613218721884069405909903983230277551099921356560812789",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-100": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.25",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-101": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.21903941647351019806215238086770912093275533681849072385451847424541943702340449",
+      "assignments": 6,
+      "count_by_cost": {
+        "0": 1,
+        "1": 3,
+        "2": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 6
+      }
+    },
+    "case-102": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 18,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 8,
+        "3": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 18,
+        "plus": 0
+      }
+    },
+    "case-103": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.11690390947795362646526625138752940344799902461759736405484822893139640041369344",
+      "assignments": 24,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 9,
+        "3": 7,
+        "4": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 24
+      }
+    },
+    "case-104": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.045397801191515574524776074659026060271491462688177594840955687754042579165334025",
+      "assignments": 72,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 19,
+        "3": 25,
+        "4": 16,
+        "5": 4
+      },
+      "signs": {
+        "minus": 72,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-105": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.24706758259427803581177988647328226523514862388574366618447404539736411010774578",
+      "assignments": 96,
+      "count_by_cost": {
+        "0": 1,
+        "1": 7,
+        "2": 20,
+        "3": 30,
+        "4": 25,
+        "5": 11,
+        "6": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 96
+      }
+    },
+    "case-106": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.22921054286327029550279551253538650487395169811761496014189683633567553157213311",
+      "assignments": 288,
+      "count_by_cost": {
+        "0": 1,
+        "1": 9,
+        "2": 34,
+        "3": 70,
+        "4": 85,
+        "5": 61,
+        "6": 24,
+        "7": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 288
+      }
+    },
+    "case-107": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "0",
+          "d3",
+          2
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.023420325883108379520214705249916919659859265294934715103017859518093583038226960",
+      "assignments": 1944,
+      "count_by_cost": {
+        "0": 1,
+        "1": 13,
+        "2": 73,
+        "3": 231,
+        "4": 450,
+        "5": 552,
+        "6": 416,
+        "7": 176,
+        "8": 32
+      },
+      "signs": {
+        "minus": 1013,
+        "zero": 0,
+        "plus": 931
+      }
+    },
+    "case-108": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.23273836377250857565524868373405686937853630956149122791077392947018450747336520",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "case-109": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.20271610181248095141128888621872917926167064956659926940319934486444078690709504",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-110": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.5",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "case-111": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.13388488928317387656590323795590698701219209469792825759388251641344563576872866",
+      "assignments": 18,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 8,
+        "3": 4
+      },
+      "signs": {
+        "minus": 18,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-112": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.30670012702153055629158510986571553273993155633909251440534725102772567156784132",
+      "assignments": 36,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 36
+      }
+    },
+    "case-113": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.36562271958873359949767328617172936214357464433262372910754876692768343925722541",
+      "assignments": 32,
+      "count_by_cost": {
+        "0": 1,
+        "1": 5,
+        "2": 10,
+        "3": 10,
+        "4": 5,
+        "5": 1
+      },
+      "signs": {
+        "minus": 32,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-114": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 486,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 50,
+        "3": 120,
+        "4": 160,
+        "5": 112,
+        "6": 32
+      },
+      "signs": {
+        "minus": 310,
+        "zero": 1,
+        "plus": 175
+      }
+    },
+    "case-115": {
+      "status": "r=3",
+      "full_min_radius": 3,
+      "witness": [
+        [
+          "0",
+          "d2",
+          0
+        ],
+        [
+          "1",
+          "d9",
+          0
+        ],
+        [
+          "1",
+          "d5",
+          2
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.12267829345415512020769955280584348423193783351975150021459003308628597002424157",
+      "assignments": 648,
+      "count_by_cost": {
+        "0": 1,
+        "1": 11,
+        "2": 51,
+        "3": 129,
+        "4": 192,
+        "5": 168,
+        "6": 80,
+        "7": 16
+      },
+      "signs": {
+        "minus": 574,
+        "zero": 0,
+        "plus": 74
+      }
+    },
+    "case-116": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "d3",
+          3
+        ],
+        [
+          "1",
+          "d1",
+          3
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-0.12298579522323441395577866434292304675682831988385741460533793169327752408673028",
+      "assignments": 1296,
+      "count_by_cost": {
+        "0": 1,
+        "1": 12,
+        "2": 62,
+        "3": 180,
+        "4": 321,
+        "5": 360,
+        "6": 248,
+        "7": 96,
+        "8": 16
+      },
+      "signs": {
+        "minus": 1144,
+        "zero": 0,
+        "plus": 152
+      }
+    },
+    "case-117": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": -1,
+      "original_gap": "-0.32984782883685934587228937401016189007804298446911168753711172329561244810932537",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 0
+      }
+    },
+    "case-118": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.26517478576417548008124486983700225282617587129592197810117948655484917111967788",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 0,
+        "plus": 2
+      }
+    },
+    "case-119": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 9,
+      "count_by_cost": {
+        "0": 1,
+        "1": 4,
+        "2": 4
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 9,
+        "plus": 0
+      }
+    }
+  },
+  "controls": {
+    "outside_top10_changes_macro_winner": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "q",
+          "outside",
+          3
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.22458844762381333238327120287157170376154938709431005285498436883706144909091514",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 1
+      }
+    },
+    "exact_two_edits": {
+      "status": "r=2",
+      "full_min_radius": 2,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.5",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 3
+      }
+    },
+    "cannot_stack_two_grades_on_one_cell": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.55082310475237333523345759425685659247690122581137989429003126232587710181816971",
+      "assignments": 3,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 1,
+        "plus": 2
+      }
+    },
+    "zero_ideal_and_tied_order": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 1,
+        "plus": 1
+      }
+    },
+    "same_ranking": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 2,
+        "plus": 0
+      }
+    },
+    "after_edit_only_tie": {
+      "status": "r>5",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 1,
+      "original_gap": "0.61314719276545841312975386153217912353485814054289657161050507117335798145927720",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 1,
+        "plus": 1
+      }
+    },
+    "budget_six_not_five": {
+      "status": "r>5",
+      "full_min_radius": 6,
+      "witness": [
+        [
+          "0",
+          "x",
+          0
+        ],
+        [
+          "1",
+          "x",
+          0
+        ],
+        [
+          "2",
+          "x",
+          0
+        ],
+        [
+          "3",
+          "x",
+          0
+        ],
+        [
+          "4",
+          "x",
+          0
+        ],
+        [
+          "5",
+          "x",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.78571428571428571428571428571428571428571428571428571428571428571428571428571429",
+      "assignments": 64,
+      "count_by_cost": {
+        "0": 1,
+        "1": 6,
+        "2": 15,
+        "3": 20,
+        "4": 15,
+        "5": 6,
+        "6": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 63
+      }
+    },
+    "same_document_id_different_topics": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "1",
+          "d",
+          0
+        ]
+      ],
+      "initial_sign": 1,
+      "original_gap": "0.30657359638272920656487693076608956176742907027144828580525253558667899072963860",
+      "assignments": 4,
+      "count_by_cost": {
+        "0": 1,
+        "1": 2,
+        "2": 1
+      },
+      "signs": {
+        "minus": 2,
+        "zero": 0,
+        "plus": 2
+      }
+    },
+    "mirrored_topic_exact_cancellation": {
+      "status": "tie",
+      "full_min_radius": null,
+      "witness": [],
+      "initial_sign": 0,
+      "original_gap": "0",
+      "assignments": 1,
+      "count_by_cost": {
+        "0": 1
+      },
+      "signs": {
+        "minus": 0,
+        "zero": 1,
+        "plus": 0
+      }
+    },
+    "negative_initial_gap": {
+      "status": "r=1",
+      "full_min_radius": 1,
+      "witness": [
+        [
+          "q",
+          "d",
+          3
+        ]
+      ],
+      "initial_sign": -1,
+      "original_gap": "-1",
+      "assignments": 2,
+      "count_by_cost": {
+        "0": 1,
+        "1": 1
+      },
+      "signs": {
+        "minus": 1,
+        "zero": 0,
+        "plus": 1
+      }
+    }
+  }
+}

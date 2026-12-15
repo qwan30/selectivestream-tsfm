@@ -1,0 +1,16 @@
+{
+  "fit_files_checked": 22,
+  "student_checkpoints": 10,
+  "source_pairs": 640,
+  "paired_train_arrays_and_order_identical": true,
+  "adapter_initial_sha256": "02f7cd775effd593c2e8c275cf709475bff26966c971dc2ead1058cc7d36ba2e",
+  "training_receipt_sha256": "e17990fefebc5a4a94c58ed7a6bfcafe6a73c0796fec8a54dc4ef5e7ecabca96",
+  "teacher_actual_steps": [
+    200,
+    800
+  ],
+  "student_epochs": [
+    12,
+    80
+  ]
+}

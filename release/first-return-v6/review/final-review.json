@@ -1,0 +1,8 @@
+{
+  "pdf_sha256": "93c424a2d512939e23e6fdd4059a16a076c49d0bdacc38b484f68e1cb74180fd",
+  "zip_sha256": "53553db8ac819ce8a3bb9dfd4472ef31361bccdcb336401b1c07bd4d0101f729",
+  "analysis_receipt_sha256": "17152240b9ea194af12eb1984fd0fc3f466435a7124e388777e3384d1b06abb7",
+  "verdict": "pass",
+  "reviewer_session": "v6_whole",
+  "scope": "Independent same-family review of 13-page paper, Eq. 4, simulation claims and appendices, including final PDF. Local parity checks on clean archive and source builds. Scientific assessment borderline accept for scoped claims. No historical GPU rerun."
+}

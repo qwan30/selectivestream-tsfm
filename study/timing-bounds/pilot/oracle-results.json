@@ -1,0 +1,493 @@
+{
+  "denominator": 12461250,
+  "cases": [
+    {
+      "case": {
+        "name": "cold_single_all_ms",
+        "marks": [
+          [
+            1000
+          ]
+        ],
+        "targets": [
+          0
+        ],
+        "cap": 1,
+        "startup": 808
+      },
+      "grids": [
+        "0..59999"
+      ],
+      "count": 60000,
+      "minimum": 10169690,
+      "maximum": 17443690,
+      "argmin": [
+        [
+          58192
+        ]
+      ],
+      "argmax": [
+        [
+          0
+        ]
+      ],
+      "midpoint_score": 13693690,
+      "max_abs_error": 3750000,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "reserved_single_all_ms",
+        "marks": [
+          [
+            1
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 1,
+        "startup": 808
+      },
+      "grids": [
+        "0..59999"
+      ],
+      "count": 60000,
+      "minimum": 7499875,
+      "maximum": 7499875,
+      "argmin": [
+        [
+          0
+        ]
+      ],
+      "argmax": [
+        [
+          0
+        ]
+      ],
+      "midpoint_score": 7499875,
+      "max_abs_error": 0,
+      "within": true
+    },
+    {
+      "case": {
+        "name": "cap_one_same_ms_queue",
+        "marks": [
+          [
+            40000,
+            40000,
+            1
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 1,
+        "startup": 0
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          10000,
+          30000,
+          50000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 220,
+      "minimum": 0,
+      "maximum": 7499875,
+      "argmin": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "argmax": [
+        [
+          59999,
+          59999,
+          59999
+        ]
+      ],
+      "midpoint_score": 1250000,
+      "max_abs_error": 6249875,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "change_at_tick",
+        "marks": [
+          [
+            60000
+          ],
+          [
+            5
+          ]
+        ],
+        "targets": [
+          1,
+          0
+        ],
+        "cap": 1,
+        "startup": 0
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ],
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 64,
+      "minimum": 125,
+      "maximum": 17568565,
+      "argmin": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "argmax": [
+        [
+          59999
+        ],
+        [
+          59999
+        ]
+      ],
+      "midpoint_score": 17568065,
+      "max_abs_error": 17567940,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "ready_tie_and_scale_out",
+        "marks": [
+          [
+            808,
+            1400,
+            17
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          10000,
+          30000,
+          50000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 220,
+      "minimum": 7221875,
+      "maximum": 24792565,
+      "argmin": [
+        [
+          0,
+          10000,
+          30000
+        ]
+      ],
+      "argmax": [
+        [
+          0,
+          0,
+          59999
+        ]
+      ],
+      "midpoint_score": 7221875,
+      "max_abs_error": 17570690,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "cross_tick_fifo",
+        "marks": [
+          [
+            60003,
+            2000
+          ],
+          [
+            1,
+            70
+          ]
+        ],
+        "targets": [
+          2,
+          0
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          15000,
+          30000,
+          45000,
+          59998,
+          59999
+        ],
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          15000,
+          30000,
+          45000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 3025,
+      "minimum": 7600750,
+      "maximum": 38979505,
+      "argmin": [
+        [
+          0,
+          59998
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "argmax": [
+        [
+          809,
+          59999
+        ],
+        [
+          15000,
+          15000
+        ]
+      ],
+      "midpoint_score": 30434440,
+      "max_abs_error": 22833690,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "drain_long_setup",
+        "marks": [
+          [
+            4,
+            7
+          ]
+        ],
+        "targets": [
+          1
+        ],
+        "cap": 2,
+        "startup": 60010
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          15000,
+          30000,
+          45000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 55,
+      "minimum": 25071190,
+      "maximum": 25071190,
+      "argmin": [
+        [
+          0,
+          0
+        ]
+      ],
+      "argmax": [
+        [
+          0,
+          0
+        ]
+      ],
+      "midpoint_score": 25071190,
+      "max_abs_error": 0,
+      "within": true
+    },
+    {
+      "case": {
+        "name": "idle_then_burst",
+        "marks": [
+          [],
+          [
+            30,
+            40
+          ],
+          [
+            3
+          ]
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ],
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          15000,
+          30000,
+          45000,
+          59998,
+          59999
+        ],
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 440,
+      "minimum": 22490875,
+      "maximum": 40059565,
+      "argmin": [
+        [],
+        [
+          0,
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "argmax": [
+        [],
+        [
+          0,
+          59998
+        ],
+        [
+          0
+        ]
+      ],
+      "midpoint_score": 22490875,
+      "max_abs_error": 17568690,
+      "within": false
+    },
+    {
+      "case": {
+        "name": "empty",
+        "marks": [
+          [],
+          []
+        ],
+        "targets": [
+          1,
+          0
+        ],
+        "cap": 2,
+        "startup": 808
+      },
+      "grids": [
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ],
+        [
+          0,
+          1,
+          807,
+          808,
+          809,
+          30000,
+          59998,
+          59999
+        ]
+      ],
+      "count": 1,
+      "minimum": 7500000,
+      "maximum": 7500000,
+      "argmin": [
+        [],
+        []
+      ],
+      "argmax": [
+        [],
+        []
+      ],
+      "midpoint_score": 7500000,
+      "max_abs_error": 0,
+      "within": true
+    }
+  ],
+  "engine_sha256": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7"
+}

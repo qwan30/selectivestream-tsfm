@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-02",
+  "scope": "Independent aggregation of author-provided per-application totals and FaasCache aggregate points for Fig 11 left. Does not regenerate forecasts or rerun the simulator. No proposed-model results.",
+  "repository": "https://github.com/ubc-cirrus-lab/femux",
+  "revision": "5c5909b7d1ec92a98c792fef1be4d1b4ed15cea6",
+  "path": "plots/data/faascache_data/faascache_results.zip",
+  "upstream_git_blob": "d39bb6712d488718f85356ba26f3ea53977fc57f",
+  "sha256": "c701fecb41a7379934e75e951cbfe3c877f35cc23296e51f2d267f7a5f03433d",
+  "formula": "0.808 * cold_starts + wasted_GB_seconds / 99.69",
+  "application_rows_in_archive": {
+    "default": 2511,
+    "4_cs": 2511,
+    "4_wm": 2511,
+    "10_min_keepalive": 2517
+  },
+  "results": {
+    "default": {
+      "cold_starts": 85541,
+      "wasted_GB_seconds": 14992820.95176358,
+      "default_RUM": 219511.5602576345
+    },
+    "4_cs": {
+      "cold_starts": 51173,
+      "wasted_GB_seconds": 19595405.857707225,
+      "default_RUM": 237911.1891329845
+    },
+    "4_wm": {
+      "cold_starts": 121409,
+      "wasted_GB_seconds": 13719906.389472658,
+      "default_RUM": 235724.17557581162
+    },
+    "10_min_keepalive": {
+      "cold_starts": 55074,
+      "wasted_GB_seconds": 22360570.795298357,
+      "default_RUM": 268800.83318064356
+    },
+    "FaasCache_200GB": {
+      "cold_starts": 435600,
+      "wasted_GB_seconds": 10507276.170130976,
+      "default_RUM": 457364.3001517803
+    },
+    "FaasCache_240GB": {
+      "cold_starts": 264739,
+      "wasted_GB_seconds": 13918531.616141476,
+      "default_RUM": 353527.2443717673
+    },
+    "FaasCache_270GB": {
+      "cold_starts": 187937,
+      "wasted_GB_seconds": 16502979.611324076,
+      "default_RUM": 317396.07534922333
+    },
+    "FaasCache_300GB": {
+      "cold_starts": 144124,
+      "wasted_GB_seconds": 19082525.688102193,
+      "default_RUM": 307870.8467106249
+    }
+  },
+  "reductions_percent": {
+    "default_RUM_reduction_vs_FaasCache_270GB_pct": 30.839863090269414,
+    "FeMux_CS_cold_start_reduction_vs_FaasCache_300GB_pct": 64.49376925425328,
+    "FeMux_CS_waste_reduction_vs_FaasCache_300GB_pct": -2.6876954234879236,
+    "FeMux_Mem_cold_start_reduction_vs_FaasCache_240GB_pct": 54.14011535890065,
+    "FeMux_Mem_waste_reduction_vs_FaasCache_240GB_pct": 1.4270559003398797
+  },
+  "diagnostic_hindsight_per_app": {
+    "scope": "Public released benchmark, descriptive after inspection. One fixed variant selected per app among default, 4_cs, 4_wm with future costs known. Lower bound only for this action set and granularity, with published independent-app simulated costs. No trained candidate.",
+    "matched_unique_applications": 2511,
+    "default_RUM": 219511.56025763444,
+    "oracle_RUM": 202370.24318461,
+    "relative_reduction_percent": 7.808844806581561,
+    "ten_minute_unique_apps_in_archive": 2517,
+    "shared_apps_with_ten_minute_file": 2511
+  }
+}

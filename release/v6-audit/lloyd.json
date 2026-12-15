@@ -1,0 +1,26 @@
+[
+  "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+  {
+    "title": [
+      "Least squares quantization in PCM"
+    ],
+    "DOI": "10.1109/tit.1982.1056489",
+    "container-title": [
+      "IEEE Transactions on Information Theory"
+    ],
+    "page": "129-137",
+    "volume": "28",
+    "issue": "2",
+    "published": {
+      "date-parts": [
+        [
+          1982,
+          3
+        ]
+      ]
+    },
+    "author": [
+      "S. Lloyd"
+    ]
+  }
+]

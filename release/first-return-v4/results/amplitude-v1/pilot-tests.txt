@@ -1,0 +1,3 @@
+Anchor fallback, endpoint swap and oracle scoring passed
+256 pair manipulation checks passed. Near-zero recalled members by regime: [118, 137].
+Five CPU checkpoints replayed with future access blocked.

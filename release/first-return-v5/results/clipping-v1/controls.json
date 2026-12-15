@@ -1,0 +1,7 @@
+{
+  "quadrature_max_abs_error": 1.7763568394002505e-15,
+  "oracle": "pass",
+  "zero_shift": "pass",
+  "risk_imbalance": "pass",
+  "endpoint_swap": "pass"
+}

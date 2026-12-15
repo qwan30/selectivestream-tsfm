@@ -1,0 +1,13 @@
+{
+  "primary_pass": false,
+  "primary_startup_ms": 808,
+  "primary_pass_placements": [],
+  "sensitivity_startup_ms": 5000,
+  "sensitivity_pass_placements": [],
+  "apps": 42,
+  "function_windows": 230,
+  "audited_score_rows": 2760,
+  "rum_denominator": 12461250,
+  "delta": "quantile60 RUM minus femux_port RUM",
+  "by_function_sha256": "346a0118140b99eb2c9fa37305316df47f29330e3e8bbd7eedeb6304acb96ebf"
+}

@@ -1,0 +1,21 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{llrrrr}\toprule
+Magnitude & Rule & ABA MAE & ABC MAE & ABC harm & 95\% CI for harm \\
+\midrule
+Continuous & Anchor & 0.76087 & 3.00025 & --- & --- \\
+ & Sign & 0.40010 & 3.03592 & 0.03567 & \([+0.0345, +0.0368]\) \\
+ & Two levels & 0.27037 & 3.03730 & 0.03705 & \([+0.0353, +0.0388]\) \\
+ & Clipping & 0.24184 & 3.03675 & 0.03650 & \([+0.0348, +0.0382]\) \\
+\midrule
+Two-point & Anchor & 1.07739 & 2.99690 & --- & --- \\
+ & Sign & 0.95141 & 3.03268 & 0.03578 & \([+0.0347, +0.0368]\) \\
+ & Two levels & 0.61177 & 3.03289 & 0.03599 & \([+0.0337, +0.0383]\) \\
+ & Clipping & 0.61442 & 3.03287 & 0.03597 & \([+0.0337, +0.0382]\) \\
+ & Fixed bit & 0.61111 & 3.03304 & 0.03615 & \([+0.0339, +0.0384]\) \\
+\bottomrule\end{tabular}
+\caption{Independent evaluations with \(65\,536\) pairs each. Harm is the excess over the maintenance anchor. The fixed bit uses the two noiseless steps specified before this study. Only the continuous clipping versus fitted two-level contrast is confirmatory in this study.}\label{tab:main}
+\end{table}
+Clipping reduced ABA MAE by 10.6\% relative to two levels on the continuous source (Table~\ref{tab:main}). The paired difference was \(-0.02854\) (95\% CI \([-0.02914, -0.02794]\)). Even its upper endpoint was below \(-0.01\). The ABC difference was \(-0.00055\) (95\% CI \([-0.00127, +0.00017]\)). Its 90\% interval \([-0.00115, +0.00006]\) fit within the margin (TOST \(p=5.92\times10^{-34}\)). The upper endpoints for both harms were below 0.05. All four conditions held.
+
+The ranking reversed on the two-point source. Clipping minus the fitted two-level rule was \(+0.00265\) on ABA (95\% CI \([+0.00249, +0.00280]\)). Even the fixed bit produced a similar reduction relative to sign. These comparisons describe this two-point source. They do not test equality between the magnitude rules.

@@ -1,0 +1,51 @@
+{
+  "reviewer": "Independent AI numerical and manuscript reviewer, paper_audit (Codex)",
+  "verdict": "approved",
+  "scope": "Post-score numerical, code and compiled manuscript review. No model fitting or human peer review.",
+  "files_sha256": {
+    "paper/manuscript.pdf": "e228e56efe715e10f9ece52c89f74c3798e575bf1b7874fd8f9ada631992bd25",
+    "results/matched-budget-v1/run/metrics.json": "c93b4707497d9683ad8f30284130487642976bc70c6abeaa142c9b57c0ed1fc0",
+    "results/matched-budget-v1/run/predictions.csv": "20f932dc2a9337fb896fef5586e045409568bf7879798e585a40621959296498",
+    "results/matched-budget-v1/run/outcomes.csv": "a0a474913ab9c24cb1c5e534bf1241efd0b1e0b7331790f51207b5322606fe43",
+    "results/matched-budget-v1/run/freeze.json": "145fe38d00c69ba707ba9caf945d60e491b61b4f0b2b6fc4c26f554e7b2d91bf",
+    "results/matched-budget-v1/run/review.json": "1f8d619960eb6cbdddcd84234e2ee22c3aceee0446f092680a5c0716c58cb39d",
+    "results/matched-budget-v1/score-receipt.json": "7d486f85377a2ca3e8a7b52744f20da5ef0e0c2263a229ac36cd7de5d10b848e",
+    "study/matched-budget-v1/PROTOCOL.md": "4b5c94c7a2e8f32fea8455856e72ac3ae8207194b7904285c735de0fc80c1f38"
+  },
+  "independent_check": {
+    "fresh_base_pairs": 2048,
+    "unique_forecasts": 4096,
+    "registered_numeric_outputs_checked": 414,
+    "bootstrap_draws_stratified_by_source": 10000,
+    "bootstrap_seed": 903,
+    "maximum_absolute_error": 1.7763568394002505e-14,
+    "tolerance_absolute": 1e-11,
+    "quantities": "Pooled and both source-family MAEs, all contrasts, interval endpoints and per-seed means for both branches. Verified all four decision thresholds.",
+    "method": "Independent NumPy comparison using CSV predictions and outcomes and source-stratified multinomial pair weights; no imports of study scorers.",
+    "independent_generator_check": {
+      "method": "Reconstructed registered seeds, selected tag, history, return noise, novel and returning loads with Python standard library.",
+      "max_absolute_target_error": 0,
+      "target_values": 8192,
+      "max_absolute_error_in_maintenance_sign_mean_forecasts": 3.552713678800501e-15
+    }
+  },
+  "criteria": {
+    "aba_margin": false,
+    "abc_margin": true,
+    "long_abc": true,
+    "sign_abc": true
+  },
+  "joint_pass": false,
+  "pdf_review": {
+    "pages": 16,
+    "table_7_numeric_cells": 26,
+    "effects": "Verified six contrast estimates and twelve interval endpoints on page 12 plus both primary estimates and intervals on page 1 against published precision.",
+    "interpretation": "Page 14 distinguishes sign advantage on ABA from lower long-student loss on ABC. Intervals apply to the calibrated policies on two source families given their fitted teachers and students.",
+    "external_scope": "No unseen load shape or real deployment was tested in this comparison."
+  },
+  "additional_review": [
+    "Four matched-budget boundary tests passed.",
+    "Sign-bound quadrature on 249 shifts had maximum risk-formula discrepancy 9.74e-9.",
+    "Both rules and student use the simulator center of 8; all policies add corrections to the shared last-12 anchor."
+  ]
+}

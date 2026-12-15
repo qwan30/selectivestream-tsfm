@@ -1,0 +1,17 @@
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.pyc
+.venv/
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.tar.xz
+*.zip
+*.rar
+*.dll
+study/replica-control/femux/upstream/

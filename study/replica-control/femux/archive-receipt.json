@@ -1,0 +1,63 @@
+{
+  "revision": "5c5909b7d1ec92a98c792fef1be4d1b4ed15cea6",
+  "sha256": "c701fecb41a7379934e75e951cbfe3c877f35cc23296e51f2d267f7a5f03433d",
+  "panel": "11 left",
+  "run_id": "b1-author-archive-v1",
+  "seed": null,
+  "comparison_absolute_tolerance": {
+    "cold_starts": 0,
+    "wasted_GB_seconds": 1e-05,
+    "RUM": 1e-06
+  },
+  "application_count": {
+    "10_min_keepalive": 2517,
+    "4_cs": 2511,
+    "4_wm": 2511,
+    "default": 2511
+  },
+  "intersection_count": 2511,
+  "points": {
+    "10_min_keepalive": {
+      "cold_starts": 55074,
+      "wasted_GB_seconds": 22360570.795298357,
+      "RUM": 268800.83318064356
+    },
+    "4_cs": {
+      "cold_starts": 51173,
+      "wasted_GB_seconds": 19595405.857707225,
+      "RUM": 237911.1891329845
+    },
+    "4_wm": {
+      "cold_starts": 121409,
+      "wasted_GB_seconds": 13719906.389472658,
+      "RUM": 235724.17557581162
+    },
+    "default": {
+      "cold_starts": 85541,
+      "wasted_GB_seconds": 14992820.95176358,
+      "RUM": 219511.5602576345
+    },
+    "FaasCache_200GB": {
+      "cold_starts": 435600,
+      "wasted_GB_seconds": 10507276.170130976,
+      "RUM": 457364.3001517803
+    },
+    "FaasCache_240GB": {
+      "cold_starts": 264739,
+      "wasted_GB_seconds": 13918531.616141476,
+      "RUM": 353527.2443717673
+    },
+    "FaasCache_270GB": {
+      "cold_starts": 187937,
+      "wasted_GB_seconds": 16502979.611324076,
+      "RUM": 317396.07534922333
+    },
+    "FaasCache_300GB": {
+      "cold_starts": 144124,
+      "wasted_GB_seconds": 19082525.688102193,
+      "RUM": 307870.8467106249
+    }
+  },
+  "duration_seconds": 12.961356199999955,
+  "peak_process_working_set_bytes": 82853888
+}

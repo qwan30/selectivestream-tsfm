@@ -1,0 +1,11 @@
+{
+  "all_1024_prefixes_and_targets_match_generator": true,
+  "cpu_vs_gpu_max_abs_component_error": {
+    "kd-401": 9.298324584960938e-06,
+    "kd-402": 9.5367431640625e-06,
+    "kd-403": 1.1444091796875e-05,
+    "direct-401": 1.1682510375976562e-05,
+    "direct-402": 1.4185905456542969e-05,
+    "direct-403": 1.0967254638671875e-05
+  }
+}

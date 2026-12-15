@@ -1,0 +1,413 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{booktabs,graphicx,amsmath,amssymb}
+\usepackage{xurl}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={Risk-constrained first-return recall in streaming forecasting},
+  hidelinks
+}
+\raggedbottom
+\setlength{\parskip}{0.5pc plus 2pt minus 1pt}
+\DeclareMathSizes{10}{10}{7.5}{7.2}
+\DeclareMathSizes{9}{9}{7.3}{7.2}
+\DeclareMathSizes{8}{8}{7.2}{7.2}
+
+\title{Risk-constrained first-return recall in streaming forecasting}
+\author{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A tag announced after maintenance can signal the return of a historical load (ABA) or introduce a novel load (ABC). We commit one forecast before observing either outcome and score it on both. With a known baseline, a noiseless return of known sign and magnitude, and an independent symmetric novel load, an optimal correction clips the old magnitude at a risk-dependent cap. A shift based only on the sign can attain the same gain when all old magnitudes reach that cap. \input{clipping-abstract} A separate large-load comparison found an error trade-off between the sign rule and a recurrent student at unequal ABC harms. The evidence concerns simulated workloads.
+\end{abstract}
+
+\section{The decision at the end of maintenance}
+Two services undergo the same maintenance procedure after different historical workloads. At the end of maintenance their recent telemetry is identical. A previously observed tag is announced before the first new observation. If the old load returns, a forecast can benefit from recalling its historical amplitude. If the tag is reused for a new load, the same correction can increase error. Measuring the two errors separately reveals the price of recalling the old load.
+
+We study how much of the old load to recall under a budget on excess novel-load error. The theory gives a clipping rule for a known return magnitude and identifies conditions where sign alone suffices. Our primary comparison tests a clipped magnitude estimated from noisy history against a rule that uses the same historical sign with a constant shift. Earlier comparisons examine a tune-and-verify protocol with an anchor fallback and a recurrent student trained on larger loads.
+
+\subsection{Related forecasting protocols}
+Online forecasting under concept drift typically adapts model parameters or ensemble weights after post-transition errors are observed. Complementary learning and ensembling methods update fast per-layer adapters with associative memory \citep{fsnet} or combine cross-time and cross-variate learners online \citep{onenet}. Residual-triggered and test-time adaptation frameworks detect context-driven distribution shifts to fine-tune prediction layers \citep{solid}, calibrate gated inputs and outputs \citep{tafas}, reweight frozen foundation-model forecasts \citep{elf}, or synthesize proactive and drift-pattern-aware updates under delayed feedback \citep{proceed,padre}. To handle recurring regimes without raw sample replay, Continuous Evolution Pool (CEP) indexes a pool of forecasters such as TimeMixer \citep{timemixer} via low-order window statistics \citep{cep}, while DynaME routes between periodic recurring-drift experts and a general emergent-drift expert \citep{dyname}. CEP and DynaME evaluate adaptation on observed time-series trajectories. Our paired experiment holds the prefix fixed and scores one forecast against both possible outcomes. The forecast is committed before feedback arrives.
+
+Memory and context are already central to forecasting research. MemCast uses hierarchical memory of historical patterns and reasoning trajectories for experience-conditioned forecasting \citep{memcast}. Stationarity-aware retrieval addresses the risk that similar historical inputs lead to different futures by balancing relevance and diversity among retrieved cases \citep{saraf}. Chronos-2 conditions on long histories and covariates via group attention \citep{chronos}, while TiRex-2 \citep{tirex} and initial-state conditioning \citep{statecond} maintain recurrent state for streaming inference at tens of millions of parameters. Studies of non-stationary context show that stale history induces context inertia requiring adaptive window selection \citep{inertia} and that long windows primarily identify the latent generative process separately from local conditional forecasting \citep{butera2026}. Offline distillation compresses TSFMs or cross-architecture teachers into compact students via horizon-weighted alignment \citep{distilts}, multi-scale MLP transfer \citep{timedistill}, or two-stage edge distillation \citep{rednet}. These distillation studies evaluate static multi-horizon windows.
+
+Learn-then-Test and adaptive variants offer finite-sample population-risk guarantees for hyperparameter selection under their assumptions \citep{altt}. Adaptive conformal risk control addresses approximate control conditional on features of the input \citep{adaptivecrc}. Our main comparison uses model-based calibration and tests marginal ABC harm on held-out pairs. The earlier comparisons use a separate verification split and an empirical bootstrap bound on marginal harm.
+
+\section{Observable histories and targets}
+Each source seed generates a pair of streams ($m \in \{0, 1\}$) that first traverse two tagged historical regimes in a shared random permutation of $\{1, 2\}$, with 48 observations per tag. Within historical slot $k \in \{1, 2\}$ at local index $j \in \{0,\dots,47\}$, observations follow a periodic template $\psi_j \in [0, 1]$ of period 12 around baseline $\mu = 8$:
+\begin{equation}
+\label{eq:generator}
+\begin{aligned}
+y_{k,j}^{(m)} &= \mu + a_k^{(m)} \psi_{j + \phi_k} + \epsilon_{k,j}^{(m)},
+\qquad
+\epsilon_{k,j}^{(m)} \sim \mathcal{N}(0, 0.15^2), \\
+w_j &= \frac{1 + \cos(2\pi j / 12)}{2},
+\qquad
+w^{\mathrm{burst}}_j = \max\bigl(0,\, \cos(2\pi j / 12)\bigr)^{4},
+\end{aligned}
+\end{equation}
+where, in the historical experiments, magnitudes $|a_k^{(m)}| \sim \mathrm{Uniform}[2, 6]$ are drawn independently while paired members carry opposite signs, $\operatorname{sign}(a_k^{(0)}) = -\operatorname{sign}(a_k^{(1)})$. The baseline \texttt{aligned} regime sets $\psi_j = w_j$ and $\phi_k = 0$; \texttt{phase\_jitter} sets $\psi_j = w_j$ and draws an independent integer phase offset $\phi_k \sim \mathrm{Uniform}\{0,\dots,11\}$ per historical slot; and \texttt{bursty\_duty} (Section~\ref{sec:colab_ultra}) sets $\psi_j = w^{\mathrm{burst}}_j$ with $\phi_k \sim \mathrm{Uniform}\{0,\dots,11\}$, producing skewed narrow spikes whose return peak $\psi_0 = 1$ matches the cosine amplitude scale while violating the raised-cosine template of the matched filter. Both members then receive the \emph{exact same} maintenance sequence of length $L_B \in \{60, 84, 108\}$ with tag $\tau_t = 0$ and $y_t \sim \mathcal{N}(\mu, 0.25^2)$, followed by the same announced return cue $k_{\mathrm{next}} \in \{1, 2\}$. Which historical slot is cued is observable; whether its amplitude returns is hidden.
+
+At prefix length $L = 96 + L_B$, each stream emits a single forecast $\hat{y}$ scored against two counterfactual futures that share the member's post-transition noise realization $\eta^{(m)} \sim \mathcal{N}(0, 0.15^2)$: the returning branch $y^{\mathrm{ABA}} = \mu + a_{k_{\mathrm{next}}}^{(m)} \psi_0 + \eta^{(m)}$ and a novel branch $y^{\mathrm{ABC}} = \mu + a_{\mathrm{new}} \psi_0 + \eta^{(m)}$ with $a_{\mathrm{new}} \sim \mathrm{Uniform}[-6, 6]$ ($\psi_0 = 1$). Because both branches share an identical observable prefix, no causal predictor can inspect post-transition data at this origin. Each seed also emits three unambiguous auxiliary origins: \texttt{during\_B} at length $L - 1$ ($\tau = 0, k_{\mathrm{next}} = 0$), and \texttt{after\_A3} and \texttt{after\_C3} at length $L + 3$ after three returning or novel observations have arrived. Forecast files use SHA-256-hashed opaque origin identifiers, and all resampling treats the source seed pair as the independent unit.
+
+\section{When sign is sufficient and when magnitude can help}
+\input{sign-bound}
+
+\input{symmetric-novel}
+
+\section{Registered first-return comparisons}
+\subsection{Clipping versus sign under a shared ABC calibration target}
+\input{clipping-method}
+\input{clipping-results}
+
+\subsection{Earlier near-zero comparison with an anchor fallback}
+\input{amplitude-results}
+
+The noiseless sign-only ceiling of 0.1 concerns a population gain from the
+true baseline. Here the 0.1217 gain is an estimate relative to the noisy
+maintenance mean. At the small magnitude, noise can raise the expected
+absolute error at the anchor more than at a sign forecast that overshoots
+the noiseless target.
+
+\subsection{Locked operating points on large historical loads}
+The recurrent student uses separate fast and slow states and a learned correction from the slow state. Appendix~\ref{app:predictors} describes the architecture and training objectives.
+\input{matched-budget}
+
+\input{risk-frontier}
+
+\section{Interpretation and limitations}
+The replication improves precision for the same simulator. Both evaluations concern the fixed two-point magnitude mixture, known historical center and correctly specified ABC law used for calibration. The cued history covers four complete periods, so the average cosine weight is one half in both phase regimes. Changes in waveform mean, a missing tag or a misspecified ABC law can alter the operating points. The intervals estimate marginal risks conditional on the locked policies and the specified source mixture.
+
+The earlier near-zero comparison measures the outcome of a different tune-and-verify procedure. Its magnitude rules all reverted to the anchor. One verification check per family supplies one fallback decision, and estimating fallback frequencies would require independent repeats of the selection procedure. In the large-load comparison, sign had lower ABA error and the longer student had lower ABC error at their selected scales. The two ABC harms differ even though both pass the same cap.
+
+Earlier diagnostics in the appendix distinguish decodable amplitude in a student state from the size of the deployed correction. Opposite-sign pairs make pair ordering easy once sign is known. The same-sign diagnostic separates ordering from calibrated MAE. The direct training control ran for 12 epochs. The longer comparison changes both teacher and student budgets, so the effect of distillation at 80 epochs is unidentified. Each waveform-specific system was fitted on its evaluated waveform and used its own anchor. The state-byte counts cover selected storage only. They do not measure runtime memory, latency or throughput.
+
+\paragraph{Field eligibility.}
+We inspected the service- and application-level RobotShop KPI and alert matrices and the separate event logs in a fixed \href{https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md}{BizITObs snapshot}. The matrices contain KPI timestamps but lack a record linking a return signal received before the KPI to an identified deployment and an independent old/new workload label. Business-process event logs have no join key to these deployments. Zero events met the eligibility criteria for a labeled field evaluation. Appendix~\ref{app:prospective} records the earlier prospective design. ETTh1 and GIFT-Eval Bitbrains results are separate public benchmark checks (Appendix~\ref{app:benchmarks}).
+
+\section*{Reproducibility and use}
+CPU replay regenerates the clipping predictions from prefixes and reproduces both clipping scores from committed predictions and simulated targets. The supplement includes both protocols, split ledgers, controls and frozen policies. Replay also reproduces both historical comparisons from archived forecasts and targets. The larger-load study includes ten student checkpoints and both adapters. Optional frozen-checkpoint inference regenerates the earlier near-zero forecasts from fitted weights. Historical waveform-specific tables rebuild from aggregate metrics and digest records. AI systems assisted implementation, experiment execution, statistical checks, literature review and drafting.
+
+\begingroup
+\raggedright
+\emergencystretch=1.5em
+\begin{thebibliography}{24}
+
+\bibitem[Aksu et al.(2024)]{gift}
+T.~Aksu, G.~Woo, J.~Liu, X.~Liu, C.~Liu, S.~Savarese, C.~Xiong, and D.~Sahoo.
+\emph{GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation}.
+NeurIPS 2024 Workshop on Time Series in the Age of Large Models (TSALM); arXiv preprint arXiv:2410.10393, 2024.
+\url{https://arxiv.org/abs/2410.10393}
+
+\bibitem[Ansari et al.(2025)]{chronos}
+A.~F. Ansari, O.~Shchur, J.~K\"uken, A.~Auer, B.~Han, P.~Mercado, S.~S. Rangapuram, H.~Shen, L.~Stella, X.~Zhang, M.~Goswami, S.~Kapoor, D.~C. Maddix, P.~Guerron, T.~Hu, J.~Yin, N.~Erickson, P.~M. Desai, H.~Wang, H.~Rangwala, G.~Karypis, Y.~Wang, and M.~Bohlke-Schneider.
+\emph{Chronos-2: From Univariate to Universal Forecasting}.
+arXiv preprint arXiv:2510.15821, 2025.
+\url{https://arxiv.org/abs/2510.15821}
+
+\bibitem[BizITObs(2024)]{biz}
+BizITObs.
+\emph{BizITObservabilityData: RobotShop Application Complete Time Series}.
+GitHub repository, revision \texttt{fec3982}, 2024.
+\url{https://github.com/BizITObs/BizITObservabilityData}
+
+\bibitem[Blot et al.(2025)]{adaptivecrc}
+V.~Blot, A.~N. Angelopoulos, M.~I. Jordan, and N.~J.-B. Brunel.
+\emph{Automatically Adaptive Conformal Risk Control}.
+In \emph{Proceedings of the 28th International Conference on Artificial Intelligence and Statistics}, 2025.
+\url{https://proceedings.mlr.press/v258/blot25a.html}
+
+\bibitem[Butera et al.(2026)]{butera2026}
+L.~Butera, G.~De~Felice, A.~Cini, and C.~Alippi.
+\emph{Why Do Time Series Models Need Long Context Windows?}
+arXiv preprint arXiv:2606.01999, 2026.
+\url{https://arxiv.org/abs/2606.01999}
+
+\bibitem[Chen et al.(2024)]{solid}
+M.~Chen, L.~Shen, H.~Fu, Z.~Li, J.~Sun, and C.~Liu.
+\emph{Calibration of Time-Series Forecasting: Detecting and Adapting Context-Driven Distribution Shift}.
+In \emph{Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)}, 2024.
+\url{https://doi.org/10.1145/3637528.3671926}
+
+\bibitem[Du \& Tang(2026)]{inertia}
+Y.~Du and G.~Tang.
+\emph{Breaking Context Inertia: Adaptive Context Management for Time Series Foundation Models in Non-Stationary Environments}.
+\emph{Neurocomputing}, 2026.
+\url{https://doi.org/10.1016/j.neucom.2026.134129}
+
+\bibitem[Fu et al.(2026)]{rednet}
+D.~Fu, Y.~Zuo, S.~Yuan, H.~Lin, Y.~Liu, and J.~Wu.
+\emph{REDNet: Two-Stage Knowledge Distillation for Robust Edge Time Series Forecasting}.
+\emph{Pattern Recognition Letters}, 2026.
+\url{https://doi.org/10.1016/j.patrec.2026.08.011}
+
+\bibitem[Hong et al.(2026)]{dyname}
+S.~Hong, S.~Chae, S.~Kim, S.~Jang, and H.~Yu.
+\emph{Dynamic Multi-Period Experts for Online Time Series Forecasting}.
+In \emph{Proceedings of the ACM Web Conference (WWW)}, 2026.
+\url{https://doi.org/10.1145/3774904.3792731}
+
+\bibitem[Kim et al.(2025)]{tafas}
+H.~Kim, S.~Kim, J.~Mok, and S.~Yoon.
+\emph{Battling the Non-Stationarity in Time Series Forecasting via Test-Time Adaptation}.
+In \emph{Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)}, 2025.
+\url{https://doi.org/10.1609/aaai.v39i17.33965}
+
+\bibitem[Lakens(2017)]{lakens}
+D.~Lakens.
+\emph{Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses}.
+\emph{Social Psychological and Personality Science}, 8(4):355--362, 2017.
+\url{https://doi.org/10.1177/1948550617697177}
+
+\bibitem[Lee et al.(2025)]{elf}
+T.~Lee, W.~Toner, R.~Singh, A.~Joosen, and M.~Asenov.
+\emph{Lightweight Online Adaption for Time Series Foundation Model Forecasts}.
+In \emph{Proceedings of the 42nd International Conference on Machine Learning (ICML)}, 2025.
+\url{https://arxiv.org/abs/2502.12920}
+
+\bibitem[Li et al.(2026a)]{distilts}
+Y.~Li, K.~Ding, C.~Yang, S.-Y. Chen, and Y.~Tian.
+\emph{Distilling Time Series Foundation Models for Efficient Forecasting}.
+In \emph{Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)}, 2026.
+\url{https://doi.org/10.1109/icassp55912.2026.11460474}
+
+\bibitem[Li et al.(2026b)]{padre}
+X.~Li, F.~Teng, C.~Zhou, and Q.~Duan.
+\emph{Beyond Uniform Updates: Drift Pattern Aware Online Time Series Forecasting Under Delayed Feedback}.
+In \emph{Proceedings of the 35th International Joint Conference on Artificial Intelligence (IJCAI)}, 2026.
+\url{https://doi.org/10.24963/ijcai.2026/503}
+
+\bibitem[Ni et al.(2026)]{timedistill}
+J.~Ni, Z.~Liu, S.~Wang, M.~Jin, and W.~Jin.
+\emph{TimeDistill: Efficient Long-Term Time Series Forecasting with MLP via Cross-Architecture Distillation}.
+In \emph{Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)}, 2026.
+\url{https://doi.org/10.1145/3770854.3780218}
+
+\bibitem[Palaskar et al.(2024)]{automixer}
+S.~Palaskar, V.~Ekambaram, A.~Jati, N.~Gantayat, A.~Saha, S.~Nagar, N.~H. Nguyen, P.~S. Dayama, R.~Sindhgatta, P.~Mohapatra, H.~Kumar, J.~Kalagnanam, N.~Hemachandra, and N.~Rangaraj.
+\emph{AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data}.
+In \emph{Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)}, 2024.
+\url{https://doi.org/10.1609/aaai.v38i21.30336}
+
+\bibitem[Pham et al.(2023)]{fsnet}
+Q.~Pham, C.~Liu, D.~Sahoo, and S.~C.~H. Hoi.
+\emph{Learning Fast and Slow for Online Time Series Forecasting}.
+In \emph{International Conference on Learning Representations (ICLR)}, 2023.
+\url{https://openreview.net/forum?id=q-PbpHD3EOk}
+
+\bibitem[Podest et al.(2026)]{tirex}
+P.~Podest, M.~Pichler, E.~B\"urger, L.~Z\'olyomi, B.~Voggenberger, W.~F. Berghammer, D.~Klotz, S.~B\"ock, G.~Klambauer, and S.~Hochreiter.
+\emph{TiRex-2: Generalizing TiRex to Multivariate Data and Streaming}.
+Accepted at \emph{Advances in Neural Information Processing Systems (NeurIPS, Oral)}; arXiv preprint arXiv:2607.01204v2, 2026.
+\url{https://arxiv.org/abs/2607.01204}
+
+\bibitem[Tao et al.(2026)]{memcast}
+X.~Tao, M.~Cheng, Z.~Guo, S.~Yu, Y.~Liu, Q.~Liu, and S.~Wang.
+\emph{MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning}.
+In \emph{Proceedings of the 43rd International Conference on Machine Learning}, 2026.
+\url{https://proceedings.mlr.press/v306/tao26a.html}
+
+\bibitem[Voggenberger et al.(2026)]{statecond}
+B.~Voggenberger, C.~Ganh\"or, L.~Z\'olyomi, S.~B\"ock, and S.~Hochreiter.
+\emph{The Unused Input: The Initial State as a Conditioning Interface for Recurrent TSFMs}.
+NeurIPS 2026 Workshop on Foundation Models for Temporal Systems (FMTS); arXiv preprint arXiv:2611.14357, 2026.
+\url{https://arxiv.org/abs/2611.14357}
+
+\bibitem[Wang et al.(2024)]{timemixer}
+S.~Wang, H.~Wu, X.~Shi, T.~Hu, H.~Luo, L.~Ma, J.~Y. Zhang, and J.~Zhou.
+\emph{TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting}.
+In \emph{International Conference on Learning Representations (ICLR)}, 2024.
+\url{https://arxiv.org/abs/2405.14616}
+
+\bibitem[Zecchin et al.(2025)]{altt}
+M.~Zecchin, S.~Park, and O.~Simeone.
+\emph{Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection}.
+In \emph{Proceedings of the 42nd International Conference on Machine Learning}, 2025.
+\url{https://proceedings.mlr.press/v267/zecchin25a.html}
+
+\bibitem[Zhan et al.(2026)]{cep}
+T.~Zhan, M.~Jin, Y.~He, Y.~Liang, and S.~Pan.
+\emph{Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting}.
+arXiv preprint arXiv:2506.14790v3, version dated 2026.
+\url{https://arxiv.org/abs/2506.14790v3}
+
+\bibitem[Zhang et al.(2023)]{onenet}
+Y.-F. Zhang, Q.~Wen, X.~Wang, W.~Chen, L.~Sun, Z.~Zhang, L.~Wang, R.~Jin, and T.~Tan.
+\emph{OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling}.
+In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.
+\url{https://arxiv.org/abs/2309.12659}
+
+\bibitem[Zhao \& Shen(2025)]{proceed}
+L.~Zhao and Y.~Shen.
+\emph{Proactive Model Adaptation Against Concept Drift for Online Time Series Forecasting}.
+In \emph{Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)}, 2025.
+\url{https://doi.org/10.1145/3690624.3709210}
+
+\bibitem[Zhou et al.(2026)]{saraf}
+S.~Zhou, H.~Sch\"oner, Z.~Wu, \'E.~Fouch\'e, I.~A.~G. Wilson, and S.~Wang.
+\emph{Stationarity-Aware Retrieval-Augmented Time Series Forecasting}.
+In \emph{Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining}, 2026.
+\url{https://doi.org/10.1145/3770855.3817813}
+
+\end{thebibliography}
+\endgroup
+\clearpage
+\appendix
+\section{Ordering and memory diagnostics}
+\input{ordering-diagnostic}
+
+\section{Predictors and fitting}\label{app:predictors}
+\paragraph{Dual-scale streaming student and slow stride.} At step $t \in \{1,\dots,L\}$ with observation $y_t$ and regime tag $\tau_t \in \{0, 1, 2\}$, inputs are normalized with center $\mu = 8$ and scale $s = 4$:
+\begin{equation}
+\label{eq:features}
+x_t = \left[\frac{y_t - \mu}{s},\; \mathbb{I}(\tau_t = 1),\; \mathbb{I}(\tau_t = 2)\right]^{\!\top} \in \mathbb{R}^{3}.
+\end{equation}
+A fast GRU ($H = 24$ hidden units) updates at every observation, while a slow 24-unit GRU ticks every $S \in \{4, 12\}$ steps from $h^{\mathrm{fast}}_0 = h^{\mathrm{slow}}_0 = \mathbf{0} \in \mathbb{R}^{24}$ ($S = 12$ in the baseline architecture; $S = 4$ sub-cycle ticking in Section~\ref{sec:colab_ultra}):
+\begin{equation}
+\label{eq:encode}
+h^{\mathrm{fast}}_t = \mathrm{GRU}_{\mathrm{fast}}\!\left(x_t,\, h^{\mathrm{fast}}_{t-1}\right), \quad t = 1,\dots,L;
+\qquad
+h^{\mathrm{slow}}_j = \mathrm{GRU}_{\mathrm{slow}}\!\left(h^{\mathrm{fast}}_{jS},\, h^{\mathrm{slow}}_{j-1}\right), \quad j = 1,\dots,\lfloor L/S \rfloor.
+\end{equation}
+The slow GRU initializes its input-to-update-gate bias to $2\cdot\mathbf{1}_{24}$ so initial retention $\sigma(2) \approx 0.881$ favors preserving pre-maintenance state. Given announced cue $k_{\mathrm{next}} \in \{0, 1, 2\}$ encoded as $c_i = [\mathbb{I}(k_{\mathrm{next},i} = 1),\, \mathbb{I}(k_{\mathrm{next},i} = 2)]^{\top} \in \{0,1\}^2$, the readout combines an affine local head, a two-layer $\tanh$ memory head, and an affine gate logit:
+\begin{align}
+\label{eq:heads}
+\ell_i &= \mu + s\Bigl(w_f^{\top}\!\left[h^{\mathrm{fast}}_{L_i};\, c_i\right] + b_f\Bigr),
+\qquad
+\tilde{m}_i = s\Bigl(w_{m,2}^{\top}\tanh\!\left(W_{m,1}\!\left[h^{\mathrm{slow}}_{\lfloor L_i/S \rfloor};\, c_i\right] + b_{m,1}\right) + b_{m,2}\Bigr), \\
+\label{eq:readout}
+g_i &= w_g^{\top}\!\left[h^{\mathrm{fast}}_{L_i};\, h^{\mathrm{slow}}_{\lfloor L_i/S \rfloor};\, c_i\right] + b_g,
+\qquad
+\hat{y}_i = \ell_i + \sigma(g_i)\,\tilde{m}_i,
+\end{align}
+where $\sigma(z) = (1 + e^{-z})^{-1}$. For both $S = 12$ and $S = 4$, the student has 6,439 shared parameters and serializes two FP32 hidden vectors plus one INT32 phase counter modulo $S$ in 196 bytes of mutable recurrent state per stream. The pilot accounting with rolling maintenance mean and counters totals 304 bytes per stream for the student and 124 for the sign rule. The 6,439 shared FP32 parameters occupy another 25,756 bytes once per model. These counts exclude framework overhead and training resources.
+
+\paragraph{Teacher supervision, causal LoRA adaptation, and pilot objectives.} On training splits only, a Chronos-2 teacher \citep{chronos} (revision \texttt{29ec3766}, binary past and future covariates \texttt{key1}, \texttt{key2}) produces median forecasts $T_{\mathrm{long},i}$ (context window 8,192) and $T_{\mathrm{recent},i}$ (last 48 steps). In Section~\ref{sec:colab_ultra}, we also adapt Chronos-2 causally on training streams via low-rank adaptation (LoRA). In the 20-seed study the runner loaded FP32 weights on a Tesla T4 and disabled TF32. The archived run lacks a trainer precision log. The five causal training records per stream (\texttt{during\_B} plus equal-weighted \texttt{first\_ABA}, \texttt{first\_ABC}, \texttt{after\_A3}, \texttt{after\_C3}, with zero oracle privilege) are left-padded with \texttt{NaN} targets and zero covariates to length $L_{\mathrm{pad}} = 208$ (\texttt{min\_past} $= 207$, \texttt{prediction\_length} $= 1$, \texttt{context\_length} $= 256$) and fine-tuned at learning rate $10^{-4}$ and effective batch size 128 before freezing teacher caches. Let $\mathcal{Y}_i = \{y_i^{\mathrm{ABA}}, y_i^{\mathrm{ABC}}\}$ at ambiguous return origins and $\{y_i\}$ elsewhere. Scalar teacher utility is
+\begin{equation}
+\label{eq:utility}
+u_i = \frac{1}{|\mathcal{Y}_i|}\sum_{y \in \mathcal{Y}_i}
+\Bigl(\bigl|y - T_{\mathrm{recent},i}\bigr| - \bigl|y - T_{\mathrm{long},i}\bigr|\Bigr).
+\end{equation}
+Over mini-batches $\mathcal{B}$ of size 128, the pilot compares four matched objectives:
+\begin{align}
+\label{eq:Ldirect}
+\mathcal{L}_{\mathrm{direct}}(\theta) &= \frac{1}{|\mathcal{B}|}\sum_{i \in \mathcal{B}}
+\frac{1}{|\mathcal{Y}_i|}\sum_{y \in \mathcal{Y}_i} |\hat{y}_i - y|, \\
+\label{eq:Lkd}
+\mathcal{L}_{\mathrm{KD}}(\theta) &= \mathcal{L}_{\mathrm{direct}}(\theta)
++ \frac{0.25}{|\mathcal{B}|}\sum_{i \in \mathcal{B}} |\hat{y}_i - T_{\mathrm{long},i}|, \\
+\label{eq:Lutil}
+\mathcal{L}_{\mathrm{util}}(\theta) &= \mathcal{L}_{\mathrm{KD}}(\theta)
++ \frac{0.50}{|\mathcal{B}|}\sum_{i \in \mathcal{B}}
+\mathrm{BCE}_{\mathrm{logits}}\!\left(g_i,\, \sigma(u_i)\right),
+\end{align}
+plus a \texttt{shuffled} control permuting $u_i$ uniformly within each $(\text{origin type}, k_{\mathrm{next}}, L)$ stratum. Models use AdamW (learning rate $3\times 10^{-3}$, weight decay $0.01$, gradient norm clip $1.0$, 80 epochs). The pilot trained seeds 101, 202 and 303 on 160 pairs (seeds 51000--51159) and developed on 48 pairs (61000--61047) in 76.8 seconds of GPU loop time on an RTX 4050 Laptop GPU, excluding teacher caching.
+
+\paragraph{Signed readouts, decoupled shift distillation, and scale selection.} Let $b_i = \mathbb{I}(\tau_{L_i} = 0 \wedge k_{\mathrm{next},i} \in \{1, 2\})$ mark observable post-maintenance return boundaries, and define the signed teacher shift $\Delta_i = T_{\mathrm{long},i} - T_{\mathrm{recent},i}$. For the post-hoc readout, we standardize frozen slow states per cue $k \in \{1, 2\}$ on training return origins ($\tilde{z}_i = (h^{\mathrm{slow}}_i - \bar{h}_k) \oslash \max(\hat{\sigma}_{h,k}, 10^{-6})$), fit unit-penalty ridge regression, and apply a scaled correction strictly at $b_i = 1$:
+\begin{equation}
+\label{eq:signed_pred}
+\tilde{\beta}_k = \left(\tilde{Z}_k^{\top}\tilde{Z}_k + I_{24}\right)^{-1}\tilde{Z}_k^{\top}(\Delta_k - \bar{\Delta}_k \mathbf{1}),
+\quad
+w_k = \tilde{\beta}_k \oslash \max(\hat{\sigma}_{h,k}, 10^{-6}),
+\quad
+\hat{y}^{\mathrm{signed}}_i = \hat{y}^{\mathrm{KD}}_i + \alpha\,b_i\bigl(w_{k_{\mathrm{next},i}}^{\top} h^{\mathrm{slow}}_i + b_k\bigr),
+\end{equation}
+where $b_k = \bar{\Delta}_k - \bar{h}_k^{\top} w_k$. To eliminate post-hoc probing while preventing utility-gate collapse inside the same 6,439-parameter, 196-byte recurrent-state design, \texttt{Decoupled-Shift-GRU} detaches encoder states in the gate ($g_i = w_g^{\top}[\operatorname{sg}(h^{\mathrm{fast}}_i);\, \operatorname{sg}(h^{\mathrm{slow}}_i);\, c_i] + b_g$) and assigns orthogonal losses to the local, memory and gate heads:
+\begin{align}
+\label{eq:decoupled_loss}
+\mathcal{L}_{\mathrm{dec}}(\theta)
+&= \frac{1}{|\mathcal{B}|}\sum_{i \in \mathcal{B}}\!\left(\frac{1}{|\mathcal{Y}_i|}\sum_{y \in \mathcal{Y}_i}|\ell_i - y| + 0.25\,|\ell_i - T_{\mathrm{recent},i}| + 0.50\,\mathrm{BCE}_{\mathrm{logits}}(g_i, b_i)\right) \nonumber \\
+&\quad + \frac{1}{|\mathcal{B}_{\mathrm{ret}}|}\sum_{i \in \mathcal{B}_{\mathrm{ret}}}\rho_{0.5}(\tilde{m}_i - \Delta_i), \\
+\label{eq:decoupled_infer}
+\hat{y}^{\mathrm{dec}}_i &= \ell_i + \alpha_{\mathrm{cal}}\,b_i\,\tilde{m}_i,
+\end{align}
+where $\mathcal{B}_{\mathrm{ret}} = \{i \in \mathcal{B} : b_i = 1\}$ and $\rho_{0.5}$ is the Huber (\texttt{smooth\_l1}) loss with threshold $0.5$. In Section~\ref{sec:colab_ultra}, we select the largest $\alpha_{\mathrm{cal}} \in \{0.025, 0.050, \dots, 2.000\}$ on 1,024 calibration pairs whose paired-bootstrap 99\% upper bound on \texttt{first\_ABC} MAE change versus \texttt{local\_only} ($\alpha = 0$) is at most $+0.045$, with a fallback to 0.025 if no candidate passes. These are pointwise bootstrap bounds across an 80-point search. The separate evaluation tests whether the upper bound on ABC harm meets $+0.050$. Two ablations isolate the collapse mechanism: \texttt{utility\_detached\_pred} optimizes \eqref{eq:Lutil} with $\hat{y}_i = \ell_i + \operatorname{sg}(\sigma(g_i))\tilde{m}_i$, while \texttt{utility\_gate\_decoupled\_mem} replaces $\mathrm{BCE}_{\mathrm{logits}}(g_i, b_i)$ in \eqref{eq:decoupled_loss} with $\mathrm{BCE}_{\mathrm{logits}}(g_i, \sigma(u_i))$.
+
+\paragraph{Streaming two-slot matched filter.} Over the first 96 labeled observations ($t = 0,\dots,95$), the arithmetic rule accumulates inner products against the aligned cosine template $w_j$ with exact normalizer $N_w = \sum_{j=0}^{47} w_j^2 = 18$:
+\begin{equation}
+\label{eq:lookup}
+S_k = \sum_{t=0}^{95} \mathbb{I}(\tau_t = k)\,(y_t - \mu)\,w_{t \bmod 48}, \quad k \in \{1, 2\};
+\qquad
+\hat{y}^{\mathrm{lookup}}_i = y_{L_i} + \beta\,b_i\!\left(\mu + \frac{S_{k_{\mathrm{next},i}}}{N_w} - y_{L_i}\right).
+\end{equation}
+The state packs two FP64 sums, the last FP64 observation, an INT32 count and an INT32 last tag into 32 bytes (\texttt{<dddii}). Both state budgets exclude shared code and fixed weights. Without labeled slots and known phase, \eqref{eq:lookup} reverts to persistence ($y_{L_i}$).
+
+\section{Pilot failure, optimization mechanisms, and multi-regime scaling}
+
+\subsection{Calibration outcome and mathematical root cause of gate collapse}
+On the 48-pair calibration split (seeds 71000--71047), ordinary KD improved first-return ABA MAE over target-only \texttt{direct} training from 3.790 to 3.761, whereas utility gate supervision degraded MAE to 3.807 ($+0.046$ versus ordinary KD; 95\% CI 0.031 to 0.061) and finished within 0.002 of the stratum-shuffled control (3.808; difference $-0.0015$, 95\% CI $-0.0020$ to $-0.0010$; persistence 3.815; full lookup 0.114 on ABA and 4.288 on ABC). Per protocol, expansion of the utility gate stopped. On the 48-pair development split (true high-minus-low return gap 8.131), ordinary KD produced a learned-gate return gap of 0.152 and an open-gate gap ($\sigma(g_i) \leftarrow 1$) of 0.739 (seed range 0.256 to 1.149) at mean return gate 0.373. Utility supervision collapsed both gaps to 0.025 and 0.040 despite a higher mean return gate of 0.560.
+
+Under equal branch weights and absolute loss, whenever both teacher forecasts lie between the returning and novel targets ($y_i^{\mathrm{ABC}} < T_{\mathrm{recent},i} \le T_{\mathrm{long},i} < y_i^{\mathrm{ABA}}$ or reversed), the two $L_1$ differences in \eqref{eq:utility} cancel identically:
+\begin{equation}
+\label{eq:cancel}
+u_i = \frac{1}{2}\Bigl[(T_{\mathrm{long},i} - T_{\mathrm{recent},i}) + (T_{\mathrm{recent},i} - T_{\mathrm{long},i})\Bigr] = 0
+\quad\Longrightarrow\quad \sigma(u_i) = \tfrac{1}{2}.
+\end{equation}
+In cached training data, $|u_i| < 10^{-5}$ occurs on 159 of 320 return origins (49.7\%) and on 49 of 96 development return origins (51.0\%); in 48 of those 49 neutral development origins, $|\Delta_i|$ still exceeds 0.01, yielding an amplitude correlation of 0.748 for $\Delta_i$ versus 0.198 for $u_i$. Second, differentiating $\mathcal{L}_{\mathrm{KD}}$ with respect to $\tilde{m}_i$ gives
+\begin{equation}
+\label{eq:memgrad}
+\frac{\partial \mathcal{L}_{\mathrm{KD}}}{\partial \tilde{m}_i}
+= \sigma(g_i)\!\left[\frac{1}{|\mathcal{Y}_i|}\sum_{y \in \mathcal{Y}_i}\operatorname{sign}(\hat{y}_i - y)
++ 0.25\operatorname{sign}(\hat{y}_i - T_{\mathrm{long},i})\right].
+\end{equation}
+Because return prefix lengths $L \in \{156, 180, 204\}$ are exact multiples of $S = 12$, post-transition origins \texttt{after\_A3} and \texttt{after\_C3} at length $L + 3$ index the \emph{identical} slow state $\lfloor(L+3)/12\rfloor = \lfloor L/12\rfloor$ and cue $c_i$ as the return boundary, emitting the exact same memory scalar $\tilde{m}_i$. Yet Chronos-2's long window beats its 48-step window after three post-transition steps (mean training $\sigma(u_i)$ of 0.835 on \texttt{after\_A3}, 0.718 on \texttt{after\_C3}, and 0.499 on \texttt{during\_B}), pulling the utility model's learned gates open to 0.800, 0.752 and 0.497 on development data (versus 0.207, 0.211 and 0.383 under ordinary KD). The local head already fits \texttt{after\_C3} to 0.057 MAE. The utility gate increases the coefficient on the memory gradient at these origins by a factor of $0.752/0.211 \approx 3.6$. When a memory correction increases the residual error, this strengthens pressure to suppress it. Within-stratum shuffling preserves per-origin $\sigma(u_i)$ means and reproduces the same collapse (open gap 0.033).
+
+Table~\ref{tab:ablation} and Figure~\ref{fig:mechanism}A test this account on the frozen pilot train/dev split. Detaching gate gradients in the forecast (\texttt{utility\_detached\_pred}) leaves collapse unchanged (native gap 0.021, open gap 0.038), showing that blocking this gradient alone does not restore the gap. Conversely, supervising $\tilde{m}_i$ directly on $\Delta_i$ while retaining the utility gate (\texttt{utility\_gate\_decoupled\_mem}) restores the open-gate gap $30.4\times$ (0.040 to 1.230) and native gap $27.8\times$ (0.025 to 0.684), but causes \texttt{after\_A3} and \texttt{after\_C3} MAE to jump $9\times$ (0.058/0.057 to 0.523/0.502) because the utility gate stays open off-boundary (0.781/0.772). Replacing utility BCE with observable boundary gating (\texttt{decoupled\_shift}) closes off-boundary gates (0.076/0.082), achieving native gap 0.795, open gap 1.247, first-return ABA MAE 3.668 (3.442 open), post-transition \texttt{after\_C3} MAE 0.079, and amplitude correlation 0.795.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{scale-selection.pdf}
+\caption{Trade-off of scaling the post-hoc signed ridge correction $\alpha$ on 128 fresh development pairs (seeds 82000--82127) relative to native ordinary KD. Shaded bands denote pointwise 95\% paired bootstrap intervals; dotted lines mark the $-0.20$ return gain target and $+0.05$ novel-regime safety cap; dashed lines mark the selected multiplier $\alpha = 0.475$.\label{fig:scale}}
+\end{figure}
+
+\subsection{Post-hoc signed readout and sensitivity to lookup assumptions}
+Although utility supervision collapsed $\tilde{m}_i$, slow-state swaps indicated that historical amplitude remained linearly decodable from $h^{\mathrm{slow}}_{\lfloor L/S \rfloor}$. On 128 fresh development pairs (seeds 82000--82127), applying the unscaled ridge readout \eqref{eq:signed_pred} ($\alpha = 1$) to utility slow states reduced first-return ABA MAE relative to native KD by 0.576 (95\% CI $-0.657$ to $-0.498$), and applying the same readout to ordinary KD slow states improved a further 0.046 (95\% CI $+0.021$ to $+0.070$), whereas fitting to shuffled signed shifts lost the gain. Selecting $\alpha = 0.475$ on those 128 pairs (Figure~\ref{fig:scale}) and evaluating on 1,024 subsequent development pairs (seeds 93000--94023) retained a 0.308 ABA MAE reduction (95\% CI $-0.321$ to $-0.295$, versus $-0.649$ at $\alpha = 1$) while bounding novel ABC degradation to 0.019 (95\% CI $+0.011$ to $+0.028$, versus $+0.070$ at $\alpha = 1$). On a second 1,024-pair development split (seeds 105000--106023), the two-slot matched filter at $\beta = 0.10$ beat scaled signed KD by 0.034 (ABA MAE 3.657 versus 3.691; difference $+0.0341$, 95\% CI $+0.0228$ to $+0.0452$).
+
+\input{assumptions}
+
+To test what drives that development ranking, we re-evaluated the 1,024-pair split under single-feature input perturbations while holding targets fixed (Table~\ref{tab:assumptions}). Unmodified inputs reproduced stored predictions with zero error. Rotating each historical slot by three steps relative to $w_j$ reversed the ranking: signed KD minus lookup shifted from $+0.0341$ to $-0.0635$ (95\% CI $-0.0747$ to $-0.0526$), as matched-filter MAE degraded by 0.136 versus 0.038 for signed KD. Reallocating historical slot durations from 48/48 to 36/60 preserved the ranking ($+0.0392$, 95\% CI $+0.0291$ to $+0.0491$). Announcing the wrong historical key increased ABA error over native KD by 0.085 for signed KD and 0.046 for lookup, while omitting the return cue zeroed both corrections so native KD beat lookup's raw-persistence fallback by 0.025 ($-0.0249$, 95\% CI $-0.0266$ to $-0.0230$). These descriptive perturbations were excluded from the sealed confirmatory decision.
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{mechanism-and-phase.pdf}
+\caption{Causal mechanism and phase-drift evaluation (\texttt{decoupled-shift-v1}). \textbf{A:} On 48 pilot development pairs, detaching gate gradients leaves return separation collapsed, decoupling memory supervision under the utility gate triggers a $9\times$ post-transition MAE penalty (0.502), and boundary-cue gating resolves both. \textbf{B:} On 1,024 disjoint evaluation pairs (seeds 410000--411023), arrows trace each method from aligned (solid) to random historical phase jitter (open markers).\label{fig:mechanism}}
+\end{figure}
+
+\subsection{End-to-end decoupled shift distillation and the cost of full recall}\label{sec:decoupled}
+To evaluate end-to-end \texttt{Decoupled-Shift-GRU} \eqref{eq:decoupled_loss}--\eqref{eq:decoupled_infer} without touching prior seeds (11000--202000) or sealed holdouts, we pre-registered a disjoint seed block comprising 320 training pairs (310000--310319), 96 calibration pairs (320000--320095) and 1,024 single-shot evaluation pairs (410000--411023) across \texttt{aligned} and \texttt{phase\_jitter} regimes. Frozen zero-shot Chronos-2 was cached on training splits (shift-amplitude correlation 0.678 aligned, 0.577 phase-jittered), and multipliers were locked on calibration pairs over $\{0.025,\dots,1.000\}$ subject to novel-regime upper 95\% CI $\le +0.05$ relative to 320-pair \texttt{ordinary\_kd} ($\alpha_{\mathrm{cal}} = 1.000$ for \texttt{Decoupled-Shift-GRU}; $\alpha_{\mathrm{cal}} = 0.250$ and $0.425$ for post-hoc signed KD; $\beta_{\mathrm{cal}} = 0.350$ and $0.425$ for calibrated lookup).
+
+\input{decoupled-shift}
+
+Table~\ref{tab:decoupled} and Figure~\ref{fig:mechanism}B reveal three findings. First, the 320-pair \texttt{ordinary\_kd} fit expressed more recall than the 160-pair pilot (3.989 development ABA MAE), with lower return error (2.829 aligned and 3.383 phase-jittered ABA MAE; pair gaps 2.41 and 1.27) that harms novel arrivals (3.204 and 3.032 ABC MAE, $+0.276$ and $+0.105$ worse than zero-memory \texttt{local\_only} at 2.928 and 2.927). To quantify the cost of full recall, consider an oracle that knows the historical amplitude, ignores observation noise and minimizes target absolute loss alone. At a return cue where $y^{\mathrm{ABA}} = \mu + a$ ($|a| \le 6$) and $y^{\mathrm{ABC}} = \mu + U$ ($U \sim \mathrm{Uniform}[-6, 6]$) receive equal weight, for $a > 0$ and $\hat{y} \in [\mu - 6, \mu + a)$,
+\begin{equation}
+\label{eq:bayes_l1}
+\frac{\partial}{\partial \hat{y}}\!\left(\frac{1}{2}|\hat{y} - y^{\mathrm{ABA}}| + \frac{1}{2}\mathbb{E}|\hat{y} - y^{\mathrm{ABC}}|\right)
+= -\frac{1}{2} + \frac{\hat{y} - \mu}{12}
+= \frac{\hat{y} - (\mu + 6)}{12} < 0.
+\end{equation}
+Above $\mu+a$ the derivative is positive, and reflection covers $a<0$. The oracle population $L_1$ minimizer is full recall $\hat{y}^* = \mu + a$, which increases novel-regime MAE over $\hat{y} = \mu$ by $\mathbb{E}|a - U| - \mathbb{E}|U| = a^2 / 12$, giving expectation $\frac{13}{9} \approx 1.444 \gg 0.05$ for $|a| \sim \mathrm{Uniform}[2, 6]$. The finite student also fits a teacher loss and estimates amplitude from noisy observations. The oracle calculation gives no learning curve for this objective. Second, end-to-end \texttt{Decoupled-Shift-GRU} ($\alpha_{\mathrm{cal}} = 1.000$) lowers ABA MAE relative to \texttt{local\_only} by 0.600 under aligned phases (3.412, 98.1\% correct pair ordering versus 78.5\% for \texttt{ordinary\_kd}) and by 0.285 under phase jitter (3.727, 83.5\% ordering), beats fixed lookup ($\beta = 0.10$) by $-0.198$ aligned (95\% CI $-0.229$ to $-0.167$) and has a phase-jitter contrast with an interval spanning zero ($-0.014$, 95\% CI $-0.041$ to $+0.011$), cuts \texttt{after\_A3}/\texttt{after\_C3} MAE by over $12\times$ versus lookup (0.060/0.057 and 0.059/0.056 versus 1.005/0.733), and reduces ABC error by $-0.181$ and $-0.062$ versus \texttt{ordinary\_kd}, though zero-shot teacher shift attenuation leaves its ABA MAE higher than 320-pair \texttt{ordinary\_kd}. Third, random historical phase jitter degrades full lookup ($\beta = 1$) $10.5\times$ on ABA (0.126 to 1.323) and attenuates pair separation by 32.7\% (8.04 to 5.41, matching $\frac{1}{12}\sum_{\phi=0}^{11}\frac{2+\cos(2\pi\phi/12)}{3} = \frac{2}{3}$); raising $\beta_{\mathrm{cal}}$ to $0.425$ violates the $+0.05$ novel-regime safety cap on evaluation pairs ($+0.078$, 95\% CI $+0.051$ to $+0.105$).
+
+\subsection{Teacher adaptation and calibration within each load shape}\label{sec:colab_ultra}
+Two bottlenecks remained in Section~\ref{sec:decoupled}: zero-shot Chronos-2 under-expressed historical shifts across maintenance distractors ($r = 0.577$ under phase jitter), and the ABC error threshold did not always hold on a new evaluation split. An intermediate 10-seed (101--110) study (\texttt{lora-h100-v1}, disjoint seeds 510000--611023: 640 training, 192 calibration, 1,024 evaluation pairs) verified that 400-step causal Chronos-2 LoRA cut calibration teacher ABA MAE from 3.228 to 0.657 (\texttt{aligned}) and 3.497 to 0.576 (\texttt{phase\_jitter}), enabling 10-seed \texttt{lora\_decoupled\_shift\_s12} ($\alpha = 0.200$) to reach 3.364 (SD 0.014, 100.0\% ordering, beating calibrated lookup 3.631 by $-0.267$) on \texttt{aligned} and 3.339 (SD 0.017, 100.0\% ordering, beating calibrated lookup 3.561 by $-0.221$) on \texttt{phase\_jitter}. However, the evaluation upper limits after calibration on 192 pairs slightly exceeded the $+0.050$ threshold under phase jitter ($+0.0510$ for $S = 12$ and $+0.0514$ for $S = 4$).
+
+\begin{figure}[tbp]\centering
+\includegraphics[width=\linewidth]{lora-ultra-regimes.pdf}
+\caption{LoRA adaptation and first-return errors within each load shape. \textbf{A.} Teacher ABA error and signed-shift correlation on 1,024 calibration pairs. \textbf{B.} Mean changes in ABA and ABC error relative to the learned local forecast on 2,048 evaluation pairs, averaged over 20 student seeds. Points use separately calibrated scales. The horizontal line marks the ABC threshold. Table~\ref{tab:colab_ultra} gives interval bounds.\label{fig:lora_ultra}}
+\end{figure}
+
+We therefore executed a prospective 20-seed (101--120) study on a Google Colab Cloud Tesla T4 GPU (\texttt{colab-ultra-v1}, strictly disjoint seeds: 1,280 training pairs 710000--711279, 1,024 calibration pairs 720000--721023 with 99\% upper CI $\le +0.045$ versus \texttt{local\_only}, and 2,048 evaluation pairs 810000--812047) spanning \texttt{aligned}, \texttt{phase\_jitter}, and non-sinusoidal \texttt{bursty\_duty} (Tables~\ref{tab:teacher_lora}--\ref{tab:colab_ultra}, Figure~\ref{fig:lora_ultra}). Teachers, students and scales were fitted separately for each shape. The three experiments reuse the same source-pair seed ranges. The shrinkage reference is the LoRA stride-12 local head. Lookup interpolates from the last observation, whereas each student adds a correction to its own learned local forecast. Thus the head-to-head comparison here measures the complete fitted forecasting systems.
+
+\input{colab-ultra}
+
+Four results stand out. First, 800-step causal LoRA adaptation reduced calibration teacher ABA MAE from 3.287 to 0.335 (\texttt{aligned}), 3.549 to 0.390 (\texttt{phase\_jitter}), and 3.954 to 0.447 (\texttt{bursty\_duty}), lifting shift-amplitude correlation from $0.698 / 0.588 / 0.409$ to $0.998 / 0.997 / 0.995$ with 100.0\% pair ordering (Table~\ref{tab:teacher_lora}). Second, consistent with \eqref{eq:bayes_l1}, 1,280-pair \texttt{ordinary\_kd\_s12} pushed ABA MAE down to $1.570 / 1.712 / 2.454$ (20-seed SD $0.269 / 0.278 / 0.609$) at the cost of $+0.500 / +0.447 / +0.252$ novel-regime degradation over \texttt{local\_only}, failing novel safety in every regime. Third, after scale selection, both \texttt{lora\_decoupled\_shift\_s12} and \texttt{lora\_decoupled\_shift\_s4} passed the joint gate in all three regimes (stride-4 evaluation ABC 95\% upper bounds $+0.035, +0.034, +0.046 \le +0.050$), achieved 100.0\% pair ordering with 20-seed ABA SDs of 0.007--0.010, and beat both \texttt{two\_slot\_lookup\_fixed} and \texttt{two\_slot\_lookup\_cal} on every single seed (20/20 negative deltas; \texttt{lora\_s4} minus \texttt{lookup\_cal}: $-0.0597$ [$-0.0606, -0.0589$] aligned, $-0.0897$ [$-0.0970, -0.0824$] phase-jittered, and $-0.1815$ [$-0.1950, -0.1683$] bursty). Fourth, in the bursty regime, \texttt{zs\_decoupled\_shift\_s12} ($-0.056$) and \texttt{two\_slot\_lookup\_fixed} ($-0.094$) both missed the $-0.20$ return threshold, \texttt{two\_slot\_lookup\_full} degraded $24\times$ on ABA (0.124 aligned to 2.981), whereas sub-cycle \texttt{lora\_decoupled\_shift\_s4} ($S = 4$, identical 6,439 parameters and 196 bytes) beat $S = 12$ on all 20/20 seeds by $-0.0915$ (95\% CI $-0.0924$ to $-0.0907$; 3.310 versus 3.401) and lowered post-transition \texttt{after\_A3}/\texttt{after\_C3} MAE by 14--17$\times$ versus lookup (0.015/0.014 versus 0.247/0.190). The calibrated stride-4 and stride-12 systems used different multipliers (0.175 and 0.150) and incurred different ABC costs ($+0.039$ and $+0.029$). The ABA difference reflects the two complete configurations.
+
+\subsection{Development pilot with a common anchor}
+\input{source-pilot}
+
+\section{Earlier prospective evaluation}\label{app:prospective}
+\input{confirmation}
+
+\section{Public workload benchmark checks}\label{app:benchmarks}
+\input{benchmarks}
+\end{document}

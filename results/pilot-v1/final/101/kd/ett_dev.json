@@ -1,0 +1,20 @@
+{
+  "source": "ETTh1 LULL",
+  "validation_rows": [
+    2880,
+    3599
+  ],
+  "origins": 720,
+  "scaler_fit_rows": [
+    0,
+    2879
+  ],
+  "warm_prefix": 96,
+  "horizon": 1,
+  "batch": 1,
+  "device": "cuda:0",
+  "mae": 0.6380746151335016,
+  "naive_mae": 0.11323750023212698,
+  "step_read_p95_ms": 1.452855001298303,
+  "step_read_median_ms": 1.0071500000776723
+}

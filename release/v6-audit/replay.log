@@ -1,0 +1,53 @@
+**********************
+PowerShell transcript start
+Start time: 20261212121513
+Username: ACER\NITRO
+RunAs User: ACER\NITRO
+Configuration Name: 
+Machine: ACER (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\dependencies\native\powershell\pwsh.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Set-Location release/first-return-v6; $w="$HOME/.codex/plugins/marketplaces/ecc/skills/wf-research"; $env:PYTHONDONTWRITEBYTECODE="1"; $env:OPENBLAS_NUM_THREADS="1"; $ErrorActionPreference='Stop';$PSNativeCommandUseErrorActionPreference=$true; $env:PYTHONUTF8='1';$env:SOURCE_DATE_EPOCH='1797033600';$env:OMP_NUM_THREADS='1';$env:MKL_NUM_THREADS='1'
+$studyPy=(Resolve-Path ../../.venv-pilot/Scripts/python.exe).Path
+$zip=(Resolve-Path ../selectivestream-first-return-v6-tmlr.zip).Path
+py -3.12 -m zipfile -e $zip ../v6-audit/replay
+Set-Location ../v6-audit/replay
+Start-Transcript -Path ../replay.log
+& $studyPy study/amplitude/test_scoring.py
+& $studyPy study/amplitude/run_study.py replay
+& $studyPy evaluation/matched_budget.py replay --out results/matched-budget-v1/run --protocol study/matched-budget-v1/PROTOCOL.md --review results/matched-budget-v1/run/review.json
+py -3.12 study/clipping/run_study.py replay
+py -3.12 study/clipping/replicate.py replay
+py -3.12 study/clipping/resolution.py prepare
+py -3.12 study/clipping/resolution.py replay
+py -3.12 study/clipping/audit_resolution.py
+py -3.12 paper/build_resolution.py
+tectonic paper/manuscript.tex
+py -3.12 study/clipping/package_release.py $zip
+Stop-Transcript
+Process ID: 30808
+PSVersion: 7.7.0
+PSEdition: Core
+GitCommitId: 7.7.0
+OS: Microsoft Windows 10.0.26300
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is ../replay.log
+
+
+
+
+
+
+
+
+
+
+
+**********************
+PowerShell transcript end
+End time: 20261212121738
+**********************

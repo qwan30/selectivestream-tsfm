@@ -1,0 +1,13 @@
+protocol	dataset	horizon	metric	method	reported_value	source	status
+GIFT H/short	bitbrains_fast_storage/H	48	MASE[0.5]	Naive	1.4078564206723017	references/gift/Naive.csv	replayed
+GIFT H/short	bitbrains_fast_storage/H	48	MASE[0.5]	Seasonal_Naive	1.2985124569638047	references/gift/Seasonal_Naive.csv	replayed
+GIFT H/short	bitbrains_fast_storage/H	48	MASE[0.5]	Chronos-2	0.9309593597654008	references/gift/Chronos-2.csv	published_only
+GIFT H/short	bitbrains_fast_storage/H	48	MASE[0.5]	TiRex-2-Zeroshot	1.0672482531133942	references/gift/TiRex-2-Zeroshot.csv	published_only
+CEP v3 table X	ETTh1	30	MSE	TimeMixer	0.295	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh1	60	MSE	TimeMixer	0.376	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh1	30	MSE	TimeMixer+CEP	0.274	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh1	60	MSE	TimeMixer+CEP	0.371	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh2	30	MSE	TimeMixer	2.112	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh2	60	MSE	TimeMixer	3.149	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh2	30	MSE	TimeMixer+CEP	2.0	references/papers/cep-v3.pdf#page=14	published_only
+CEP v3 table X	ETTh2	60	MSE	TimeMixer+CEP	3.016	references/papers/cep-v3.pdf#page=14	published_only

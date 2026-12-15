@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-12T04:49:32.865777+00:00",
+  "files": {
+    "resolution-freeze.json": "cdc29451b720c0b0d2e87d8dcda10bc2ceedb23428f87b2e731f58dbbe85954f",
+    "results/resolution/method-review.json": "cebd27a235ca16c76983df4419c040373585ca8f0fc52907a28c7adce6c32ddc",
+    "results/resolution/forecast-85.npy": "f9ec3b373ebc517e2754213e5b71e0e661569ec015aa616af98144fb138ded56",
+    "results/resolution/forecast-86.npy": "ebab4ab3cd8c0d06539aac09a8c87c06705bb2d9507892d569112184b98f0c0a",
+    "results/resolution/forecast-87.npy": "29cb006048338d3aa5ac0ee978fe345d3c537b3ed09f63c998b3a1ab405b4e83",
+    "results/resolution/forecast-88.npy": "4637aac9d65e26c61578ca8498ba6ff8e2260fd4eee362e20d2127c7460d0826",
+    "results/resolution/forecast-89.npy": "1c26901f7d74d1cdefe133d2424d127035061717b958bd30b8bb3b2195d77858",
+    "results/resolution/forecast-90.npy": "2a9bdcfa47d90cbbf8378bdd799b72e372effd245b8524d371c22cc1fe37417d",
+    "results/resolution/forecast-91.npy": "db5348a116d55bc5f2ad4005170b5bbe9376578206682b8cc675bd2bd51fb3b5"
+  }
+}

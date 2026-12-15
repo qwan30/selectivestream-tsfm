@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "bounds.tsv": "552c74960463ad82a0852dafb5a1e422b81dd8b92d3ae2ed2c34e7562a6e20eb",
+    "metadata.tsv": "8e98f6d43564d309756d17f160f3da235ebdf99d62d34fe6ce91924fa2e657c0",
+    "prefix_bound.py": "4733d0d78a8c64a5c69e5fdba339c214eddc9c22736e9f20fe44d4a40ce38d46",
+    "engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7"
+  },
+  "n": 96,
+  "seconds": 1.910901599999761,
+  "cpu_s": 2.046875,
+  "peak_rss_bytes": 36859904
+}

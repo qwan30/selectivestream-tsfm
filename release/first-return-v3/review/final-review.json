@@ -1,0 +1,15 @@
+{
+  "pdf_sha256": "a66697e800e820fbfa6b8fdd16c5b45e9e8e86ba156aaa2d8e4db2d13f46e6e5",
+  "zip_sha256": "d542548671698b11c9be3393acc4c6a7f84c5bd389327b828738804cb0ef1898",
+  "analysis_receipt_sha256": "e7f8a91ac941f488afd5cbd342a43a948dacb58f4d9369ccb8109c7438c75701",
+  "verdict": "pass",
+  "reviewer_verdict": "almost ready for author review",
+  "score": 8.5,
+  "model": "claude-sonnet-5-5-high",
+  "executor_model": "gpt-6.2-sol",
+  "independence": "cross-family (Anthropic model via Antigravity CLI)",
+  "reviewer_session": "dd37a648-a5fd-4c81-9d2d-ba3e585543ff",
+  "transport_status": "SUCCESS",
+  "report_sha256": "16c025546a0bd21cdb342492d26094c123c42fa98d5269d7e82924819271bef5",
+  "scope": "Exact final PDF, ZIP, receipt and embedded PDF parity, with a focused review of the clipping proof and the conclusions of the two registered studies. Full independent rescoring was conducted on the preceding draft with identical experiment files. Clean-room final replay was verified separately."
+}

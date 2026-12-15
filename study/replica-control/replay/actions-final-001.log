@@ -1,0 +1,47 @@
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+1 e0b0aff5 ['FFT_10' 'MarkovChain'] 236.01
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+2 ef23d4e2 ['MarkovChain'] 242.22
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+3 42d54b57 ['MarkovChain'] 247.18
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+4 44c6cb8c ['MarkovChain'] 576.36
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+5 461d9a4e ['MarkovChain'] 581.06
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+6 79315a03 ['MarkovChain'] 585.97
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+7 2f2d377d ['MarkovChain'] 590.46
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+8 dab9dc25 ['5_min_keepalive' 'FFT_10' 'MarkovChain'] 613.48
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+9 b1329b90 ['5_min_keepalive' 'MarkovChain'] 620.75
+120
+Initializing forecasting simulator with FFT and parameter 10 for concurrency forecasts
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+10 46e598dd ['5_min_keepalive' 'FFT_10' 'MarkovChain'] 641.87
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+11 5916bbb1 ['MarkovChain'] 648.18
+120
+Initializing forecasting simulator with MarkovChain and parameter None for concurrency forecasts
+12 fbb80ebc ['5_min_keepalive' 'MarkovChain'] 658.19
+seconds 658.186

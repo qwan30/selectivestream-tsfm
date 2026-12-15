@@ -1,0 +1,19 @@
+{
+  "method": "uniform midpoint quadrature on [-6,6]",
+  "bins": 16384,
+  "distinct_shift_values_tested": 249,
+  "max_absolute_harm_formula_error": 9.735425576806733e-09,
+  "budgets_checked_for_attainment": [
+    0,
+    1e-05,
+    0.01,
+    0.05,
+    0.17,
+    0.3333333333333333
+  ],
+  "max_absolute_sign_gain_error": 3.608224830031759e-16,
+  "population_gain_at_h_0.05": 0.7745966692414834,
+  "population_harm_at_this_gain_numerical": 0.04999999221359124,
+  "nonconstant_shift_gain": 1.2714285714285716,
+  "nonconstant_shift_upper_bound_from_quadrature": 1.3939210280931997
+}

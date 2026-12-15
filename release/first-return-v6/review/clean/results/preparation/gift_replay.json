@@ -1,0 +1,20 @@
+{
+  "config": "bitbrains_fast_storage/H/short",
+  "source_series": 1250,
+  "windows": 2,
+  "horizon": 48,
+  "offered_points": 240000,
+  "tolerance": 1e-06,
+  "results": {
+    "Naive": {
+      "local_mase": 1.4078564169077084,
+      "published_mase": 1.4078564206723017,
+      "scored_points": 228002
+    },
+    "Seasonal_Naive": {
+      "local_mase": 1.2985124537403472,
+      "published_mase": 1.2985124569638047,
+      "scored_points": 228002
+    }
+  }
+}

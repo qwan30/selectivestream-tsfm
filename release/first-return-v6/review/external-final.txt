@@ -1,0 +1,8 @@
+**Verdict: PASS**
+
+- **Artifact & Anonymity:** `manuscript.pdf` matches `paper/manuscript.pdf` identically; PDF author/XMP metadata are blank; all 91 `analysis-receipt.json` hashes verified.
+- **Theorem (Eq. 4):** Two-step quantization proof and numerics ($c \simeq 0.8101$, bound $0.00456$) verified.
+- **Abstract & Tables 1–3:** Exact match to `results/resolution/metrics.json` across cells 85–91 (0 mismatches).
+- **Appendix Qualifications:** Matched; Appendix B qualifies prior failures (original ABC miss, anchor fallback, student failure) and Appendix C qualifies shared 4-step noise.
+- **Unresolved Issues:** None.
+

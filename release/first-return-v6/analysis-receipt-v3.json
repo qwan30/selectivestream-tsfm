@@ -1,0 +1,28 @@
+{
+  "verdict": "pass",
+  "run_id": "analysis-audit",
+  "manifest_sha256": "f2cd179e137a8e22f40345f066320b049583dbcbcd5340d2d279a42ed0745f5e",
+  "checked_sections": [
+    "sampling",
+    "scorer_invariance",
+    "operating_points",
+    "contrasts",
+    "treatment_checks",
+    "gold_audits",
+    "scope_claims"
+  ],
+  "artifact_sha256s": {
+    "amplitude-freeze.json": "d6f50d9b48971a585da690e7b96ef6dec0131d4bdae2404f0b2a0e0a596b15ea",
+    "study/amplitude/PROTOCOL.md": "46e6435433e6a368532ea096ffbc5dcc4af902a8c06f038bc9485479c32be050",
+    "results/matched-budget-v1/run/metrics.json": "c93b4707497d9683ad8f30284130487642976bc70c6abeaa142c9b57c0ed1fc0",
+    "results/amplitude-v1/metrics.json": "3777b462d5277e272a0e93916d9fdc43af24d0bf16065b20c50a078cd39ff9a1",
+    "results/amplitude-v1/predictions.csv": "7b9286f2d591d72e43be0d85fc4db76838be31b1bcf4029a9f28788e201d25de",
+    "results/amplitude-v1/prediction-receipt.json": "ddb85e8105091b06d8ba33c6dd6b9433b6a64c5c57aa63508d257d55918e6ae7",
+    "results/amplitude-v1/outcomes.csv": "507859f4c6c158e7fccab9f74f81a4dd83867963443058229e6646ecbe887a33",
+    "results/amplitude-v1/lineage.tsv": "5c8bc0bdf8ead6394f0db3fac14ca50702c10c3ab1f5734b7c3f2d83ed0b328a",
+    "results/amplitude-v1/calibration.json": "7ea543d79c0d4da4c55daf38bba78d6d93a92739e198a0bdd648dd2c60263291",
+    "results/amplitude-v1/theory.json": "e56a40ff62a4934081e237930a6bbe7e8ac11df9d6e437f1da2b8801d8c59351",
+    "results/amplitude-v1/pilot-tests.txt": "05bdff6c3fc4446f84015e0c85038f68d926e3935cbe3cd8fd1c3f1f97c0e74a",
+    "results/amplitude-v1/method-review.json": "2112be3632bf2b82c77f5c436ff91e8e8b208f39edfd1caceec542222123594c"
+  }
+}

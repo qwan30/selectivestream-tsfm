@@ -1,0 +1,15 @@
+{
+  "run_id": "clipping-v1",
+  "manifest_sha256": "d9a15200463854abfeeb98e59283894df9512d1f3dc345d362cccba5504ed405",
+  "verdict": "pass",
+  "reviewer_session": "separate-codex-method-review",
+  "review_independence": "Same model family, separate context",
+  "scope": "Pre-evaluation study code, protocol, split lineage, numeric controls, verification results and forecast commitment order.",
+  "independent_checks": [
+    "24,576 registered pair IDs across six disjoint ranges outside the earlier amplitudes study.",
+    "Convolution quadrature agreed with conditional ABC risk within 5.25e-14.",
+    "Stratified paired TOST fixture matched an independent Welch calculation.",
+    "Controls replayed and forecast commitment precedes target generation."
+  ],
+  "notes": "One package-path bootstrap causes late-import lint notices. Controls use assertions and were checked under normal nonoptimized Python."
+}

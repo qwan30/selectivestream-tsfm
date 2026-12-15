@@ -1,0 +1,192 @@
+{
+  "audited_utc": "2026-12-02T17:35:41.390284+00:00",
+  "reviewer": "Independent Codex review agent",
+  "scope": "Azure D02 development windows only. Separate exact rational cost reduction and leave-one-app-out computation from saved components; selected-function replay uses the published study engine and decoder, separately rebuilt schedules and frozen action tapes.",
+  "tests_passed": 11,
+  "frozen_code_files_verified": 7,
+  "relative_cost_definition": "RUM(quantile60) minus RUM(FeMux)",
+  "primary_pass": false,
+  "sensitivity_pass": false,
+  "function_windows": 230,
+  "apps": 42,
+  "per_policy_rows": 2760,
+  "checked_totals": 24,
+  "checked_contrasts": 8,
+  "checked_app_deletions": 336,
+  "verified_files_sha256": {
+    "actions.npz": "20f2e56dbd547bc6efcd29f234bffc0c0b7aa55184d43e0d97432df28f265639",
+    "by-function.tsv": "346a0118140b99eb2c9fa37305316df47f29330e3e8bbd7eedeb6304acb96ebf",
+    "functions.tsv": "874555697653cf001217ad37498088e8e1589c39bd69a13ac69604f41cde454e",
+    "receipt.json": "0e3c90e8bb4601d0ae74a5a97036cab3355c7b03cd69ba4edfd4b17c7fbb717a",
+    "totals.tsv": "032ad1d49c25b26a223eeb6a57ac4b41fbbab9529246d657dc181b7196b69810",
+    "contrasts.tsv": "89ed4b89abe49241fcd7b6d4c047f58777e9d39ff7624d1e2e5d64d103a6d4b9",
+    "leave-one-app-out.tsv": "3e1bab63947b54fa999598dc7307fd6b8915df554c85fc89c9e5d9b138592641",
+    "decision.json": "7c6554ab40955fb96bcf3caa58a2cf7d540a5a87d47844a5ea7a90c0c2326e14"
+  },
+  "ordering": "registered_utc < frozen_utc < started_utc verified",
+  "independent_replay": {
+    "selection": "Maximize the smaller of day2 and day3 previous D02 request counts among functions active on both. Break ties by (app,func).",
+    "app": "70b9cea7ca266637479483f517194c402dfe99b5fc2357e6ebac5e715c9a34a2",
+    "func": "30aa434528bc68ee07745ee7be3a0bdb33d58961fdc8460ce5b5b46b4def96e8",
+    "archive_sha256": "8bb5d1c82e89e467062b6582996232df24edfebadbaf3287a8c985ca178ba92d",
+    "decoded_sha256": "d56368ef194baa8d418304bd2f87cca67668ced0d117bd89ad4ef3cf836457d2",
+    "two_window_counts": [
+      3531,
+      1665
+    ],
+    "verified_metrics": [
+      "cold_starts",
+      "wasted_pod_ms",
+      "busy_pod_ms",
+      "completed",
+      "drain_wasted_pod_ms"
+    ],
+    "matching_cells": [
+      {
+        "window": "day2",
+        "schedule": "inferred",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "inferred",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day2",
+        "schedule": "inferred",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "inferred",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day2",
+        "schedule": "simultaneous",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "simultaneous",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day2",
+        "schedule": "simultaneous",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "simultaneous",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day2",
+        "schedule": "uniform",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "uniform",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day2",
+        "schedule": "uniform",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day2",
+        "schedule": "uniform",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "inferred",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "inferred",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "inferred",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "inferred",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "simultaneous",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "simultaneous",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "simultaneous",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "simultaneous",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "uniform",
+        "startup_ms": 808,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "uniform",
+        "startup_ms": 808,
+        "policy": "quantile60"
+      },
+      {
+        "window": "day3",
+        "schedule": "uniform",
+        "startup_ms": 5000,
+        "policy": "femux_port"
+      },
+      {
+        "window": "day3",
+        "schedule": "uniform",
+        "startup_ms": 5000,
+        "policy": "quantile60"
+      }
+    ]
+  },
+  "conclusion": "No aggregate reversal in the eight full-cohort contrasts. Exact gate reproduced."
+}

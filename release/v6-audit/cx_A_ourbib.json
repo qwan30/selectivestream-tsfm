@@ -1,0 +1,187 @@
+{
+  "shard_id": "A",
+  "entries": [
+    {
+      "dedup_key": "01",
+      "key": "chronos",
+      "bibtex": "@article{chronos,\n  title = {Chronos-2: From Univariate to Universal Forecasting},\n  author = {A. F. Ansari and O. Shchur and J. Küken and A. Auer and B. Han and P. Mercado and S. S. Rangapuram and H. Shen and L. Stella and X. Zhang and M. Goswami and S. Kapoor and D. C. Maddix and P. Guerron and T. Hu and J. Yin and N. Erickson and P. M. Desai and H. Wang and H. Rangwala and G. Karypis and Y. Wang and M. Bohlke-Schneider},\n  year = {2025},\n  url = {https://arxiv.org/abs/2510.15821},\n  journal = {arXiv},\n  eprint = {2510.15821}\n}",
+      "verbatim_tex": "\\bibitem[Ansari et al.(2025)]{chronos}\nA.~F. Ansari, O.~Shchur, J.~K\\\"uken, A.~Auer, B.~Han, P.~Mercado, S.~S. Rangapuram, H.~Shen, L.~Stella, X.~Zhang, M.~Goswami, S.~Kapoor, D.~C. Maddix, P.~Guerron, T.~Hu, J.~Yin, N.~Erickson, P.~M. Desai, H.~Wang, H.~Rangwala, G.~Karypis, Y.~Wang, and M.~Bohlke-Schneider.\n\\emph{Chronos-2: From Univariate to Universal Forecasting}.\narXiv preprint arXiv:2510.15821, 2025.\n\\url{https://arxiv.org/abs/2510.15821}",
+      "fields": {
+        "title": "Chronos-2: From Univariate to Universal Forecasting",
+        "author": "A. F. Ansari and O. Shchur and J. Küken and A. Auer and B. Han and P. Mercado and S. S. Rangapuram and H. Shen and L. Stella and X. Zhang and M. Goswami and S. Kapoor and D. C. Maddix and P. Guerron and T. Hu and J. Yin and N. Erickson and P. M. Desai and H. Wang and H. Rangwala and G. Karypis and Y. Wang and M. Bohlke-Schneider",
+        "year": "2025",
+        "url": "https://arxiv.org/abs/2510.15821",
+        "journal": "arXiv",
+        "eprint": "2510.15821"
+      }
+    },
+    {
+      "dedup_key": "02",
+      "key": "biz",
+      "bibtex": "@misc{biz,\n  title = {BizITObservabilityData: RobotShop Application Complete Time Series},\n  author = {BizITObs},\n  year = {2024},\n  url = {https://github.com/BizITObs/BizITObservabilityData},\n  howpublished = {GitHub repository},\n  version = {fec3982}\n}",
+      "verbatim_tex": "\\bibitem[BizITObs(2024)]{biz}\nBizITObs.\n\\emph{BizITObservabilityData: RobotShop Application Complete Time Series}.\nGitHub repository, revision \\texttt{fec3982}, 2024.\n\\url{https://github.com/BizITObs/BizITObservabilityData}",
+      "fields": {
+        "title": "BizITObservabilityData: RobotShop Application Complete Time Series",
+        "author": "BizITObs",
+        "year": "2024",
+        "url": "https://github.com/BizITObs/BizITObservabilityData",
+        "howpublished": "GitHub repository",
+        "version": "fec3982"
+      }
+    },
+    {
+      "dedup_key": "03",
+      "key": "adaptivecrc",
+      "bibtex": "@inproceedings{adaptivecrc,\n  title = {Automatically Adaptive Conformal Risk Control},\n  author = {V. Blot and A. N. Angelopoulos and M. I. Jordan and N. J.-B. Brunel},\n  year = {2025},\n  url = {https://proceedings.mlr.press/v258/blot25a.html},\n  booktitle = {Proceedings of the 28th International Conference on Artificial Intelligence and Statistics}\n}",
+      "verbatim_tex": "\\bibitem[Blot et al.(2025)]{adaptivecrc}\nV.~Blot, A.~N. Angelopoulos, M.~I. Jordan, and N.~J.-B. Brunel.\n\\emph{Automatically Adaptive Conformal Risk Control}.\nIn \\emph{Proceedings of the 28th International Conference on Artificial Intelligence and Statistics}, 2025.\n\\url{https://proceedings.mlr.press/v258/blot25a.html}",
+      "fields": {
+        "title": "Automatically Adaptive Conformal Risk Control",
+        "author": "V. Blot and A. N. Angelopoulos and M. I. Jordan and N. J.-B. Brunel",
+        "year": "2025",
+        "url": "https://proceedings.mlr.press/v258/blot25a.html",
+        "booktitle": "Proceedings of the 28th International Conference on Artificial Intelligence and Statistics"
+      }
+    },
+    {
+      "dedup_key": "04",
+      "key": "dyname",
+      "bibtex": "@inproceedings{dyname,\n  title = {Dynamic Multi-Period Experts for Online Time Series Forecasting},\n  author = {S. Hong and S. Chae and S. Kim and S. Jang and H. Yu},\n  year = {2026},\n  url = {https://doi.org/10.1145/3774904.3792731},\n  booktitle = {Proceedings of the ACM Web Conference (WWW)},\n  doi = {10.1145/3774904.3792731}\n}",
+      "verbatim_tex": "\\bibitem[Hong et al.(2026)]{dyname}\nS.~Hong, S.~Chae, S.~Kim, S.~Jang, and H.~Yu.\n\\emph{Dynamic Multi-Period Experts for Online Time Series Forecasting}.\nIn \\emph{Proceedings of the ACM Web Conference (WWW)}, 2026.\n\\url{https://doi.org/10.1145/3774904.3792731}",
+      "fields": {
+        "title": "Dynamic Multi-Period Experts for Online Time Series Forecasting",
+        "author": "S. Hong and S. Chae and S. Kim and S. Jang and H. Yu",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3774904.3792731",
+        "booktitle": "Proceedings of the ACM Web Conference (WWW)",
+        "doi": "10.1145/3774904.3792731"
+      }
+    },
+    {
+      "dedup_key": "05",
+      "key": "lakens",
+      "bibtex": "@article{lakens,\n  title = {Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses},\n  author = {D. Lakens},\n  year = {2017},\n  url = {https://doi.org/10.1177/1948550617697177},\n  journal = {Social Psychological and Personality Science},\n  volume = {8},\n  number = {4},\n  pages = {355--362},\n  doi = {10.1177/1948550617697177}\n}",
+      "verbatim_tex": "\\bibitem[Lakens(2017)]{lakens}\nD.~Lakens.\n\\emph{Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses}.\n\\emph{Social Psychological and Personality Science}, 8(4):355--362, 2017.\n\\url{https://doi.org/10.1177/1948550617697177}",
+      "fields": {
+        "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+        "author": "D. Lakens",
+        "year": "2017",
+        "url": "https://doi.org/10.1177/1948550617697177",
+        "journal": "Social Psychological and Personality Science",
+        "volume": "8",
+        "number": "4",
+        "pages": "355--362",
+        "doi": "10.1177/1948550617697177"
+      }
+    },
+    {
+      "dedup_key": "06",
+      "key": "lloyd",
+      "bibtex": "@article{lloyd,\n  title = {Least squares quantization in PCM},\n  author = {S. Lloyd},\n  year = {1982},\n  url = {https://ieeexplore.ieee.org/document/1056489/},\n  journal = {IEEE Transactions on Information Theory},\n  volume = {28},\n  number = {2},\n  pages = {129--137}\n}",
+      "verbatim_tex": "\\bibitem[Lloyd(1982)]{lloyd}\nS.~Lloyd. \\emph{Least squares quantization in PCM}.\nIEEE Transactions on Information Theory, 28(2), 129--137, 1982.\n\\url{https://ieeexplore.ieee.org/document/1056489/}",
+      "fields": {
+        "title": "Least squares quantization in PCM",
+        "author": "S. Lloyd",
+        "year": "1982",
+        "url": "https://ieeexplore.ieee.org/document/1056489/",
+        "journal": "IEEE Transactions on Information Theory",
+        "volume": "28",
+        "number": "2",
+        "pages": "129--137"
+      }
+    },
+    {
+      "dedup_key": "07",
+      "key": "automixer",
+      "bibtex": "@inproceedings{automixer,\n  title = {AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data},\n  author = {S. Palaskar and V. Ekambaram and A. Jati and N. Gantayat and A. Saha and S. Nagar and N. H. Nguyen and P. S. Dayama and R. Sindhgatta and P. Mohapatra and H. Kumar and J. Kalagnanam and N. Hemachandra and N. Rangaraj},\n  year = {2024},\n  url = {https://doi.org/10.1609/aaai.v38i21.30336},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},\n  doi = {10.1609/aaai.v38i21.30336}\n}",
+      "verbatim_tex": "\\bibitem[Palaskar et al.(2024)]{automixer}\nS.~Palaskar, V.~Ekambaram, A.~Jati, N.~Gantayat, A.~Saha, S.~Nagar, N.~H. Nguyen, P.~S. Dayama, R.~Sindhgatta, P.~Mohapatra, H.~Kumar, J.~Kalagnanam, N.~Hemachandra, and N.~Rangaraj.\n\\emph{AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data}.\nIn \\emph{Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)}, 2024.\n\\url{https://doi.org/10.1609/aaai.v38i21.30336}",
+      "fields": {
+        "title": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+        "author": "S. Palaskar and V. Ekambaram and A. Jati and N. Gantayat and A. Saha and S. Nagar and N. H. Nguyen and P. S. Dayama and R. Sindhgatta and P. Mohapatra and H. Kumar and J. Kalagnanam and N. Hemachandra and N. Rangaraj",
+        "year": "2024",
+        "url": "https://doi.org/10.1609/aaai.v38i21.30336",
+        "booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
+        "doi": "10.1609/aaai.v38i21.30336"
+      }
+    },
+    {
+      "dedup_key": "08",
+      "key": "fsnet",
+      "bibtex": "@inproceedings{fsnet,\n  title = {Learning Fast and Slow for Online Time Series Forecasting},\n  author = {Q. Pham and C. Liu and D. Sahoo and S. C. H. Hoi},\n  year = {2023},\n  url = {https://openreview.net/forum?id=q-PbpHD3EOk},\n  booktitle = {International Conference on Learning Representations (ICLR)}\n}",
+      "verbatim_tex": "\\bibitem[Pham et al.(2023)]{fsnet}\nQ.~Pham, C.~Liu, D.~Sahoo, and S.~C.~H. Hoi.\n\\emph{Learning Fast and Slow for Online Time Series Forecasting}.\nIn \\emph{International Conference on Learning Representations (ICLR)}, 2023.\n\\url{https://openreview.net/forum?id=q-PbpHD3EOk}",
+      "fields": {
+        "title": "Learning Fast and Slow for Online Time Series Forecasting",
+        "author": "Q. Pham and C. Liu and D. Sahoo and S. C. H. Hoi",
+        "year": "2023",
+        "url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+        "booktitle": "International Conference on Learning Representations (ICLR)"
+      }
+    },
+    {
+      "dedup_key": "09",
+      "key": "memcast",
+      "bibtex": "@inproceedings{memcast,\n  title = {MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning},\n  author = {X. Tao and M. Cheng and Z. Guo and S. Yu and Y. Liu and Q. Liu and S. Wang},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v306/tao26a.html},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning}\n}",
+      "verbatim_tex": "\\bibitem[Tao et al.(2026)]{memcast}\nX.~Tao, M.~Cheng, Z.~Guo, S.~Yu, Y.~Liu, Q.~Liu, and S.~Wang.\n\\emph{MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning}.\nIn \\emph{Proceedings of the 43rd International Conference on Machine Learning}, 2026.\n\\url{https://proceedings.mlr.press/v306/tao26a.html}",
+      "fields": {
+        "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+        "author": "X. Tao and M. Cheng and Z. Guo and S. Yu and Y. Liu and Q. Liu and S. Wang",
+        "year": "2026",
+        "url": "https://proceedings.mlr.press/v306/tao26a.html",
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning"
+      }
+    },
+    {
+      "dedup_key": "10",
+      "key": "altt",
+      "bibtex": "@inproceedings{altt,\n  title = {Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection},\n  author = {M. Zecchin and S. Park and O. Simeone},\n  year = {2025},\n  url = {https://proceedings.mlr.press/v267/zecchin25a.html},\n  booktitle = {Proceedings of the 42nd International Conference on Machine Learning}\n}",
+      "verbatim_tex": "\\bibitem[Zecchin et al.(2025)]{altt}\nM.~Zecchin, S.~Park, and O.~Simeone.\n\\emph{Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection}.\nIn \\emph{Proceedings of the 42nd International Conference on Machine Learning}, 2025.\n\\url{https://proceedings.mlr.press/v267/zecchin25a.html}",
+      "fields": {
+        "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+        "author": "M. Zecchin and S. Park and O. Simeone",
+        "year": "2025",
+        "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+        "booktitle": "Proceedings of the 42nd International Conference on Machine Learning"
+      }
+    },
+    {
+      "dedup_key": "11",
+      "key": "cep",
+      "bibtex": "@article{cep,\n  title = {Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting},\n  author = {T. Zhan and M. Jin and Y. He and Y. Liang and S. Pan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2506.14790v3},\n  journal = {arXiv},\n  eprint = {2506.14790v3}\n}",
+      "verbatim_tex": "\\bibitem[Zhan et al.(2026)]{cep}\nT.~Zhan, M.~Jin, Y.~He, Y.~Liang, and S.~Pan.\n\\emph{Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting}.\narXiv preprint arXiv:2506.14790v3, version dated 2026.\n\\url{https://arxiv.org/abs/2506.14790v3}",
+      "fields": {
+        "title": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+        "author": "T. Zhan and M. Jin and Y. He and Y. Liang and S. Pan",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2506.14790v3",
+        "journal": "arXiv",
+        "eprint": "2506.14790v3"
+      }
+    },
+    {
+      "dedup_key": "12",
+      "key": "onenet",
+      "bibtex": "@inproceedings{onenet,\n  title = {OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling},\n  author = {Y.-F. Zhang and Q. Wen and X. Wang and W. Chen and L. Sun and Z. Zhang and L. Wang and R. Jin and T. Tan},\n  year = {2023},\n  url = {https://arxiv.org/abs/2309.12659},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)}\n}",
+      "verbatim_tex": "\\bibitem[Zhang et al.(2023)]{onenet}\nY.-F. Zhang, Q.~Wen, X.~Wang, W.~Chen, L.~Sun, Z.~Zhang, L.~Wang, R.~Jin, and T.~Tan.\n\\emph{OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling}.\nIn \\emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.\n\\url{https://arxiv.org/abs/2309.12659}",
+      "fields": {
+        "title": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+        "author": "Y.-F. Zhang and Q. Wen and X. Wang and W. Chen and L. Sun and Z. Zhang and L. Wang and R. Jin and T. Tan",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2309.12659",
+        "booktitle": "Advances in Neural Information Processing Systems (NeurIPS)"
+      }
+    },
+    {
+      "dedup_key": "13",
+      "key": "saraf",
+      "bibtex": "@inproceedings{saraf,\n  title = {Stationarity-Aware Retrieval-Augmented Time Series Forecasting},\n  author = {S. Zhou and H. Schöner and Z. Wu and É. Fouché and I. A. G. Wilson and S. Wang},\n  year = {2026},\n  url = {https://doi.org/10.1145/3770855.3817813},\n  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining},\n  doi = {10.1145/3770855.3817813}\n}",
+      "verbatim_tex": "\\bibitem[Zhou et al.(2026)]{saraf}\nS.~Zhou, H.~Sch\\\"oner, Z.~Wu, \\'E.~Fouch\\'e, I.~A.~G. Wilson, and S.~Wang.\n\\emph{Stationarity-Aware Retrieval-Augmented Time Series Forecasting}.\nIn \\emph{Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining}, 2026.\n\\url{https://doi.org/10.1145/3770855.3817813}",
+      "fields": {
+        "title": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+        "author": "S. Zhou and H. Schöner and Z. Wu and É. Fouché and I. A. G. Wilson and S. Wang",
+        "year": "2026",
+        "url": "https://doi.org/10.1145/3770855.3817813",
+        "booktitle": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+        "doi": "10.1145/3770855.3817813"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.1 numpy-2.3.5 packaging-26.4 pillow-13.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: [clean replay directory]\.venv-figures\Scripts\python.exe -m pip install --upgrade pip
+Verified 180 extracted member digests
+Anchor fallback, endpoint swap and oracle scoring passed
+[clean replay directory]\study\amplitude\run_study.py:255: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  preds = validate(pd.read_csv(RUN / "predictions.csv", float_precision="round_trip"),
+[clean replay directory]\study\amplitude\run_study.py:265: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  gold = validate(pd.read_csv(outcomes, float_precision="round_trip"),
+ABA margin ruled out {'aba': {'mean': 0.12165069451992756, 'lower95': 0.10878696315528755, 'upper95': 0.13411622609686372, 'halfwidth95': 0.012664631470788085, 'by_seed': [0.12165069451992755]}, 'abc': {'mean': -0.027736980185688404, 'lower95': -0.032073310372084475, 'upper95': -0.023477593982818158, 'halfwidth95': 0.0042978581946331584, 'by_seed': [-0.02773698018568841]}}
+Independent table joins reproduce both conditions, every checkpoint and the joint criterion.
+[clean replay directory]\evaluation\matched_budget.py:249: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  pred = validate(pd.read_csv(pred_path, float_precision="round_trip"), "eval")
+[clean replay directory]\evaluation\matched_budget.py:258: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  gold = validate(pd.read_csv(outcome_path, float_precision="round_trip"), "eval")
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: Rerunning TeX because "manuscript.out" changed ...
+note: Rerunning TeX because "manuscript.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `paper\manuscript.pdf` (248.6044921875 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Verified 180 extracted member digests
+PASS freeze amplitude-v1 sha256:d6f50d9b48971a585da690e7b96ef6dec0131d4bdae2404f0b2a0e0a596b15ea
+PASS analysis analysis-audit sha256:f2cd179e137a8e22f40345f066320b049583dbcbcd5340d2d279a42ed0745f5e
+PDF SHA-256 07c09f0d5ce061026923dcfe12e52bd35b040a10050b8bcb0672799905c623f3
+CLEAN FINAL [clean replay directory]

@@ -1,0 +1,39 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{llrrr}\toprule
+Evaluation & Rule & ABA MAE & ABC MAE & 95\% CI for ABC harm \\
+\midrule
+Continuous & Sign & 0.40010 & 3.03592 & \([+0.03451, +0.03684]\) \\
+ & Two levels & 0.27037 & 3.03730 & \([+0.03530, +0.03880]\) \\
+ & Clipping & 0.24184 & 3.03675 & \([+0.03485, +0.03816]\) \\
+\midrule
+Two-point & Sign & 0.95141 & 3.03268 & \([+0.03475, +0.03681]\) \\
+ & Two levels & 0.61177 & 3.03289 & \([+0.03369, +0.03829]\) \\
+ & Clipping & 0.61442 & 3.03287 & \([+0.03369, +0.03825]\) \\
+ & Fixed bit & 0.61111 & 3.03304 & \([+0.03386, +0.03843]\) \\
+\midrule
+Large 25\% & Sign & 0.75344 & 3.03661 & \([+0.03423, +0.03729]\) \\
+ & Two levels & 0.37642 & 3.01949 & \([+0.01591, +0.02138]\) \\
+ & Clipping & 0.37953 & 3.01951 & \([+0.01595, +0.02137]\) \\
+ & Fixed bit & 0.37598 & 3.01965 & \([+0.01608, +0.02152]\) \\
+\midrule
+Large 60\% & Sign & 1.03251 & 3.03335 & \([+0.03404, +0.03691]\) \\
+ & Two levels & 0.70912 & 3.04088 & \([+0.03974, +0.04627]\) \\
+ & Clipping & 0.71139 & 3.04099 & \([+0.03988, +0.04634]\) \\
+ & Fixed bit & 0.70833 & 3.04104 & \([+0.03992, +0.04641]\) \\
+\midrule
+Large 75\% & Sign & 1.15080 & 3.03528 & \([+0.03385, +0.03662]\) \\
+ & Two levels & 0.85036 & 3.05161 & \([+0.04846, +0.05467]\) \\
+ & Clipping & 0.85263 & 3.05156 & \([+0.04845, +0.05458]\) \\
+ & Fixed bit & 0.84939 & 3.05179 & \([+0.04867, +0.05483]\) \\
+\midrule
+Center +0.15 & Sign & 0.42970 & 3.02863 & \([+0.03026, +0.03678]\) \\
+ & Two levels & 0.33844 & 3.02817 & \([+0.02985, +0.03627]\) \\
+ & Clipping & 0.33212 & 3.02847 & \([+0.03042, +0.03630]\) \\
+\midrule
+Novel width 4 & Sign & 0.40074 & 2.06271 & \([+0.05112, +0.05480]\) \\
+ & Two levels & 0.27005 & 2.06280 & \([+0.05046, +0.05563]\) \\
+ & Clipping & 0.24065 & 2.06325 & \([+0.05105, +0.05595]\) \\
+\bottomrule\end{tabular}
+\caption{Pointwise results including the fixed two-point rule. Within a row group, all strategies see the same prefixes and outcomes.}\label{tab:extra}
+\end{table}

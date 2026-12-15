@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-12-02T17:24:25.1846393Z",
+  "phase": "before first dev score",
+  "source_sha256": {
+    "protocol.md": "9bd5976d2a4e631bd0f65d99c3098ca255d32e3e5798d19a68af94ec59a32252",
+    "registration.json": "5b9a87f33fa8df1a1a54133de34bfeaea3075edbdac71b3b717d3e0d7670d761",
+    "pilot_policy.py": "056c4094f183b51ddfbc801dbcedda3d593eadaa790ce4d5eb1e714949c03ed4",
+    "run.py": "82eae9b757e6ab9127ecf433ff2ef42916df74920e714c1393dff5ffc37df3c0",
+    "verdict.py": "3a27dcad104f6b323ff70179e9bedb1d1f6f903a1fcead4f8b1a4ea9ed981e98",
+    "test_pilot.py": "1e60bff9f7f5569a187a6bb9d5202dacf2ed0e69af2e9ee270b67640e547e925",
+    "test_verdict.py": "39ed46ef9729ff26f0b6c9b3097a74dba67c44605aede12e9d7d830c5776d187"
+  }
+}

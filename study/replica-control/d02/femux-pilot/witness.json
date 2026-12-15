@@ -1,0 +1,154 @@
+{
+  "source": "AI-proposed synthetic construction",
+  "history": [
+    {
+      "minute": 5,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2820,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2821,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2822,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2823,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2824,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    },
+    {
+      "minute": 2825,
+      "offset_ms": 1000,
+      "service_ms": 61000
+    }
+  ],
+  "all_unlisted_history_minutes": "zero invocations",
+  "bootstrap_service_ms": 1000,
+  "scored_minute": 2880,
+  "scored_service_ms": [
+    1000
+  ],
+  "initial_ready": 0,
+  "config": {
+    "cap": 32,
+    "ramp": 32,
+    "min_scale": 0,
+    "initial_ready": 0,
+    "startup_ms": 808,
+    "memory_mb": 1000
+  },
+  "selected_offset_ms": 1000,
+  "actions": {
+    "femux": [
+      0
+    ],
+    "quantile60": [
+      2
+    ]
+  },
+  "femux_arm": [
+    "MarkovChain"
+  ],
+  "trials": [
+    {
+      "offset_ms": 30000,
+      "signs": {
+        "inferred": 1,
+        "uniform": 1,
+        "simultaneous": 1
+      }
+    },
+    {
+      "offset_ms": 1000,
+      "signs": {
+        "inferred": -1,
+        "uniform": 1,
+        "simultaneous": 1
+      }
+    }
+  ],
+  "scores": {
+    "inferred": {
+      "actual_offset_ms": 1000,
+      "femux": {
+        "cold_starts": 1,
+        "wasted_pod_ms": 58000,
+        "starting_pod_ms": 808,
+        "busy_pod_ms": 1000,
+        "rum_exact": "1731869/1246125",
+        "rum": 1.3898035911325108
+      },
+      "quantile60": {
+        "cold_starts": 0,
+        "wasted_pod_ms": 119000,
+        "starting_pod_ms": 1616,
+        "busy_pod_ms": 1000,
+        "rum_exact": "11900/9969",
+        "rum": 1.1937004714615307
+      },
+      "delta_rum_exact": "-244369/1246125",
+      "delta_rum": -0.19610311967098004,
+      "sign": -1
+    },
+    "uniform": {
+      "actual_offset_ms": 30000,
+      "femux": {
+        "cold_starts": 1,
+        "wasted_pod_ms": 29000,
+        "starting_pod_ms": 808,
+        "busy_pod_ms": 1000,
+        "rum_exact": "1369369/1246125",
+        "rum": 1.0989017955662554
+      },
+      "quantile60": {
+        "cold_starts": 0,
+        "wasted_pod_ms": 119000,
+        "starting_pod_ms": 1616,
+        "busy_pod_ms": 1000,
+        "rum_exact": "11900/9969",
+        "rum": 1.1937004714615307
+      },
+      "delta_rum_exact": "39377/415375",
+      "delta_rum": 0.09479867589527535,
+      "sign": 1
+    },
+    "simultaneous": {
+      "actual_offset_ms": 30000,
+      "femux": {
+        "cold_starts": 1,
+        "wasted_pod_ms": 29000,
+        "starting_pod_ms": 808,
+        "busy_pod_ms": 1000,
+        "rum_exact": "1369369/1246125",
+        "rum": 1.0989017955662554
+      },
+      "quantile60": {
+        "cold_starts": 0,
+        "wasted_pod_ms": 119000,
+        "starting_pod_ms": 1616,
+        "busy_pod_ms": 1000,
+        "rum_exact": "11900/9969",
+        "rum": 1.1937004714615307
+      },
+      "delta_rum_exact": "39377/415375",
+      "delta_rum": 0.09479867589527535,
+      "sign": 1
+    }
+  },
+  "protocol_sha256": "9bd5976d2a4e631bd0f65d99c3098ca255d32e3e5798d19a68af94ec59a32252"
+}

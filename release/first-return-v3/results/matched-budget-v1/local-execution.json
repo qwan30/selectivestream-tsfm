@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-08T12:37:46.7441192Z",
+  "route": "local_cuda_both_arms",
+  "reason": "Operator switched off Colab. No fitted cloud artifact in workspace. Both arms are fitted afresh, with the same pinned code, protocol and base weights.",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "model_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "weight_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "config_sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+  "previous_cloud_job": "ss-budget-v1",
+  "final_readout_opened": false,
+  "frozen_design": "e7bf5ca2a7a0461755139eb1109d2b155396a28af966b4ecad9fd8d3c9935b19"
+}

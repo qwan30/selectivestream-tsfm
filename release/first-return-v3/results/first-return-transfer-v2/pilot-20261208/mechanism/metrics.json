@@ -1,0 +1,55 @@
+{
+  "dev_source_pairs": 256,
+  "same_sign": {
+    "sign": {
+      "order_half_credit_ties": 0.5,
+      "aba_mae": 3.3613127080078127
+    },
+    "mean": {
+      "order_half_credit_ties": 0.98046875,
+      "aba_mae": 3.410428123706055
+    },
+    "matched": {
+      "order_half_credit_ties": 0.984375,
+      "aba_mae": 3.426397570186044
+    },
+    "kd": {
+      "order_half_credit_ties": 0.7760416666666666,
+      "aba_mae": 3.6469717129351538
+    },
+    "direct": {
+      "order_half_credit_ties": 0.7643229166666666,
+      "aba_mae": 3.6661729343790506
+    }
+  },
+  "after_three_mae": {
+    "kd_after_A3_shared": 0.0804417599478563,
+    "kd_after_A3_independent": 0.1444905239093619,
+    "kd_after_C3_shared": 0.07612715009411176,
+    "kd_after_C3_independent": 0.1450883289020848,
+    "direct_after_A3_shared": 0.07805900279178223,
+    "direct_after_A3_independent": 0.14177863219054768,
+    "direct_after_C3_shared": 0.07609074896407127,
+    "direct_after_C3_independent": 0.14369899303731773
+  },
+  "one_thread_timing": {
+    "sign": {
+      "median_us": 0.8,
+      "p95_us": 0.9,
+      "steps": 1260,
+      "last_prediction": 7.269674833333328
+    },
+    "kd": {
+      "median_us": 97.8,
+      "p95_us": 275.53,
+      "steps": 1260,
+      "last_prediction": 7.44294095805867
+    }
+  },
+  "shared_ring_bytes": 96,
+  "ring_sum_bytes": 8,
+  "ring_index_uint32_bytes": 4,
+  "sign_running_sums_bytes": 16,
+  "student_state_bytes": 196,
+  "timing_scope": "Python steady-state per step on one source prefix, includes rolling anchor; input feature encoding prepared before timing."
+}

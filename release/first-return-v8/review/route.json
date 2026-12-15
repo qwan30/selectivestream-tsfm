@@ -1,0 +1,1 @@
+{"backend": "antigravity", "host": "codex", "source": "project", "model": "gemini-4-neon-high", "effort": "high", "transport": "mcp", "fresh_tool": "mcp__antigravity__antigravity", "continuation_tool": "mcp__antigravity__antigravity-reply"}

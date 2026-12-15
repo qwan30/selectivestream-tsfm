@@ -1,0 +1,12 @@
+{
+  "scope": "Independent local AI rescore on development data",
+  "source_pairs": 1024,
+  "unique_prefixes": 2048,
+  "scoring_targets": 4096,
+  "registered_source_hashes_verified": 37,
+  "run_artifact_hashes_verified": 8,
+  "maximum_reported_metric_discrepancy_below": 2e-14,
+  "lookup_waveform_replay_max_absolute_error": 1.78e-15,
+  "independent_decision": "lookup",
+  "scope_limit": "Same simulator, known waveform and cue, three fixed KD checkpoints. 32 bytes measures serialized per-stream state."
+}

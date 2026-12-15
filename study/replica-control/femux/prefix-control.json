@@ -1,0 +1,14 @@
+{
+  "app": "b2df8a6b4906a5efc8d3d5690e0d01e5aeeb3cb4dc570d4adb54288b4ab177e1",
+  "changed_trace_tick": 1008,
+  "perturbation": 3.0,
+  "compared_ticks": 1009,
+  "max_absolute_difference_by_arm": {
+    "AR_10": 0.0,
+    "FFT_10": 0.0,
+    "MarkovChain": 0.0,
+    "10_min_keepalive": 0.0,
+    "5_min_keepalive": 0.0
+  },
+  "identical_cluster_selections": true
+}

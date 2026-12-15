@@ -1,0 +1,36 @@
+{
+  "locked_utc": "2026-12-01T11:45:54.257804+00:00",
+  "fresh_pair_start": 82000,
+  "fresh_pair_count": 128,
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "heads_sha256": "e52a4c3f9f81c7ee42ffbc468a1c14f5de6d72fa11a6c4f2c69f720840bf3ff3",
+  "sources": {
+    "results/pilot-v1/final/101/kd/model.pt": "1f09d58097ae400e4452b79cd30dcb1423284969a759352e0ce2b68fb075f145",
+    "results/pilot-v1/final/101/utility/model.pt": "a7710d23bb249fdcd25cd831f001be94457fd78357e217838a75febe741f7a47",
+    "results/pilot-v1/final/202/kd/model.pt": "5635f520ce2acfb40c182f41252841eda527074a5f24621e10267224a24c8413",
+    "results/pilot-v1/final/202/utility/model.pt": "0a3e9367c0cbc1df1dbb1f23a7f40d91284145ee9c0bdee173d50589fda0e322",
+    "results/pilot-v1/final/303/kd/model.pt": "1b2be9430b21733ca9e1459d6d79dbd0b9e0c2384590f77e39090b5db4e41ba8",
+    "results/pilot-v1/final/303/utility/model.pt": "40c5c90a5d42e236d7da98cdcd5f500b7ec72eac8c6b81b845817dcd8d7897a9",
+    "results/pilot-v1/train/teacher.csv": "fc4f476fde963b3190140c3fdff3099b81cc897e7a95141e532028e09017bb7b",
+    "results/pilot-v1/train/inputs.jsonl": "3d584595ffdf8c9ea65ea48d79342925301c8c615b9db6c51f08746392a2d28f",
+    "study/GATE_FOLLOWUP_PROTOCOL.md": "24aa3234dcf0aa48b0bd46259c5f0b0de837c35f4baa1982f75df099239d36e2",
+    "followup/run.py": "4b5b9f1021fb3c01b97b57c9d2896846827f197230e30057afb8c7608720c30b",
+    "followup/diagnose.py": "c06fa9ff56fc0d1a4affd99df8891a5aa2660390fa787102274c6fe9176d0053",
+    "followup/signed.py": "20c7f7037789dff110b905c13d03cf356e88d337e706a5e80455ba67277cc5dd",
+    "followup/score.py": "d8490092a80fb4a063da8f4347f71e6cfae9ac19b03d001866eaf816a41fd89e",
+    "pilot/model.py": "69adfd7e998eb7d68e4498213cf25362763ff33cc1fc125974a88a03b58a2b7c",
+    "pilot/teacher.py": "e7d7338f4a05ca03bd6763b7ce7bf3f8d2dd525e49bafeea8c78e48eb601a13a",
+    "pilot/student.py": "069e197a86f52e640c21a1f4aa585691cb7c6aa7d50367ea9fa28a2eb55c8267",
+    "pilot/analysis.py": "53bd93f1b9baef9ce51bcc9271bb4072a46fbbc4e298f075924bc93726ff9fa9",
+    "pilot/data.py": "770ebb871cab14acc88f717ba01ed8907b55952445b4a2e642f24905a1fe88d3",
+    "pilot/diagnostics.py": "0fa51c0b8d2bc4db9ab0fc351fc665c2e628e4fc0964b3b45b4c030c6e0aaf3e",
+    "scripts/build_gold.py": "63c05c8ee8a72aa91a35ec6d83873c81c3333a9c880c10e776df8129c2d08ffe",
+    "evaluation/score.py": "363f85d296d683aab546eefc4e2087e2cf342974924d0fd70e947d51e4603b2d",
+    "scripts/profile_chronos_dev.py": "93730cb07ab256f45f3a836846441c35b47c789e7b1fd33bcde529bdbf7f8f52",
+    "requirements-pilot-windows.txt": "530baa23ee68c7c59d4b70a1c79e01a19869faf83085e38e45350a2a0507a28e"
+  }
+}

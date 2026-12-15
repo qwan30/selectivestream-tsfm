@@ -1,0 +1,33 @@
+{
+  "start_utc": "2026-12-02T11:30:47.948719+00:00",
+  "end_utc": "2026-12-02T11:30:49.699022+00:00",
+  "command": [
+    "study/replica-control/replay/scenario/run.py",
+    "study/replica-control/replay/scenario/planner-001",
+    "calibrate"
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "logical_cpus": 12,
+  "peak_rss": 189820928,
+  "wall_s": 1.7790726000002905,
+  "hashes": {
+    "replay\\scenario\\run.py": "1a7933e31432606489805358594eb2ee20f4afcb78cf958a081e6b3193766efa",
+    "replay\\scenario\\planner.py": "3b9aa35b1c016497e85daf5bb91e8a3f39fbef36a190f245955f7df9b007a4a4",
+    "replay\\scenario\\protocol.md": "5e83d5677aa304df7d2952d2998a1a22181ff2cbe8e6e49204643f1312e17fa5",
+    "replay\\engine.py": "0ca62b540649b3da77a8ec3298b33960604b3375ee23e0372910c1075c166db7",
+    "replay\\pilot_data.py": "60187fd6289257e96aa986091ec4a811e4d1083c9babc8a7e770429d1f0fe9af",
+    "b0\\pilot\\metadata.tsv": "8e98f6d43564d309756d17f160f3da235ebdf99d62d34fe6ce91924fa2e657c0"
+  },
+  "apps": [
+    "706a9271b6f9fafcbe2f1bc2e15d7a27f2c7d206c729e7bb7c79eb8ace16aaee",
+    "78fcd15017e918aa583551b97e8e53fa494af5b5d7c776c492bb9bba3c3e0c9d",
+    "7ef9e3d5d1872bf7db94ee3accf078ffea62b3664f18eef4f9e03d5b52314568",
+    "879132e6815ced6f371a02f09b2ae7ec00d9891592af6445afb57216a87398cf",
+    "9e55fb7dd26fa87d7e818045ce1ce395fd481443dae96333bd3f685badd51f89",
+    "afdfd8be5ee72db5f624ebe0013df7c22f0e085dbae73a290f4d477b6570461f",
+    "e5af414793d2bf02d570c9817795c2bfdd55bc232d3ba381f40b73c570ca0a9d",
+    "f738bf1446035f998bac2fc1ea6340a7a485215a785c2939522fd07e0520409a"
+  ],
+  "anchor_count": 1333
+}

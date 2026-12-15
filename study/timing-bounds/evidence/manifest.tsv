@@ -1,0 +1,20 @@
+original_relative_to_study_replica_control	sha256	bytes	packaged	digest_reference
+baseline-reproduction.tsv	5886a63ddb17e97d8e40d590454f5272faa07e6eff872b90e548e626cd87da1e	3336	1	handoff-verification.json
+d02/femux-pilot/REPORT.md	10e0fcba7673b21c881efa497f23f47cc03b3e404b8805aca242a8a5556f0c8b	7530	1	first measured for this package
+d02/femux-pilot/audit.json	2b1d30d71dceccd8064235b39346681f98bb5b26795f10ade0ac2cbc43f8e1ce	5783	1	first measured for this package
+d02/femux-pilot/protocol.md	9bd5976d2a4e631bd0f65d99c3098ca255d32e3e5798d19a68af94ec59a32252	4638	1	d02/femux-pilot/run-001/receipt.json
+d02/femux-pilot/run-001/actions.npz	20f2e56dbd547bc6efcd29f234bffc0c0b7aa55184d43e0d97432df28f265639	181650	0	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/by-function.tsv	346a0118140b99eb2c9fa37305316df47f29330e3e8bbd7eedeb6304acb96ebf	538434	0	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/contrasts.tsv	89ed4b89abe49241fcd7b6d4c047f58777e9d39ff7624d1e2e5d64d103a6d4b9	1797	1	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/decision.json	7c6554ab40955fb96bcf3caa58a2cf7d540a5a87d47844a5ea7a90c0c2326e14	405	1	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/forecaster.log	98e174565a5476e8dc0f1ed0d519c227839a09f9a37a59e2766e3d99fbf5eee3	15060	0	d02/femux-pilot/run-001/receipt.json
+d02/femux-pilot/run-001/functions.tsv	874555697653cf001217ad37498088e8e1589c39bd69a13ac69604f41cde454e	17214	0	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/leave-one-app-out.tsv	3e1bab63947b54fa999598dc7307fd6b8915df554c85fc89c9e5d9b138592641	48848	1	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/receipt.json	0e3c90e8bb4601d0ae74a5a97036cab3355c7b03cd69ba4edfd4b17c7fbb717a	2907	1	d02/femux-pilot/audit.json
+d02/femux-pilot/run-001/totals.tsv	032ad1d49c25b26a223eeb6a57ac4b41fbbab9529246d657dc181b7196b69810	2415	1	d02/femux-pilot/audit.json
+d02/femux-pilot/witness.json	720d9d2d3ad3d4419e7b2e7b8b7fb29906d4ec755735365005c480db3dda1cc8	3477	1	previous witness handoff digest
+decision.md	a7b429a2e277cf7dc7c74a12fa23b3d66b20554828c337b401979d50ca8572c2	10149	1	handoff-verification.json
+femux/archive-receipt.json	5f42f6e3244ea2297b7eb78a8c0b18dc5c24fd27ad88a5056cab568aed42c3f8	1725	1	first measured for this package
+forecasting/diagnostic.pdf	1d1b134e0d918499e67edd0ae5753f98ab2db7761d49fdd5f15b1d6dc72f5e28	70782	1	handoff-verification.json
+handoff-verification.json	c21755f5059431b376cd17bc9c2159bcf480da24134dd0651818d498be77f3ce	1652	1	first measured for this package
+headroom.tsv	b1f332208728e8129b23009e5c0a9c187bcef4b1227db9904051ee2a3acc8b9a	5318	1	handoff-verification.json

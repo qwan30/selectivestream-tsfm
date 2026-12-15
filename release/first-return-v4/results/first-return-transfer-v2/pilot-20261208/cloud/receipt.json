@@ -1,0 +1,39 @@
+{
+  "completed_utc": "2026-12-07T17:18:05.591605+00:00",
+  "elapsed_seconds": 122.01894201300001,
+  "teacher_fit_seconds": 56.01445783600002,
+  "teacher_predict_seconds": 39.737462015999995,
+  "teacher_peak_gpu_bytes": 1863626240,
+  "student_peak_gpu_bytes": 82667520,
+  "student_fit_seconds": {
+    "kd-401": 3.9021241890000056,
+    "direct-401": 2.868092805999993,
+    "kd-402": 3.083255066999982,
+    "direct-402": 3.3721128450000037,
+    "kd-403": 2.9474668030000544,
+    "direct-403": 2.9144245419999493
+  },
+  "unique_dev_returns": 1024,
+  "rows": 3072,
+  "forecast_components_before_join_sha256": "3f8811069b94a696f30a40499794947081ff2b6d95849889d60f38ed56f67367",
+  "protected_path_attempts": [],
+  "files_sha256": {
+    "forecast_components.csv": "3f8811069b94a696f30a40499794947081ff2b6d95849889d60f38ed56f67367",
+    "lineage.csv": "404bb26d983756d9e8175e2ac9fb80e162537fa7cb6349059351a14493af2d76",
+    "outcomes.csv": "c48baf4fffa677f6c41594c1b8a6f7f0f283372e599be9b807cabcc8bfa98110",
+    "predictions.csv": "0636b139791fd39c1735a91df0b105e72db8ef58070d4b90c5a68ae97fe9543a",
+    "spec.json": "88e8ed541666fe5e5d837b4bc31109aa8691e654475546fe7559963cb4d7ef69",
+    "students/direct-401.pt": "7c5e5fd32ba16c491827f1e65a0ec327422da078803dda0fb4a2bd5cdc65e901",
+    "students/direct-402.pt": "9f7947afb990b6ad9a7af54d92eddcf15384aabcaeacef1bc86f4ac049b88224",
+    "students/direct-403.pt": "d551a9707192f87f4d5d70d620d999168b839b92565993b2cbbc92537ad88db6",
+    "students/kd-401.pt": "509fb9199e69d2b2ea715cdc14c98300aff56da0a6bcb5312a5d378d83f881e1",
+    "students/kd-402.pt": "f5208ae329e218e1962f61930b46928de7ca91a33eba54567cce7540e129fd99",
+    "students/kd-403.pt": "028a26001f6a3acfb4018e2c075239767aade6ff7c47fa1af924126c8734e627",
+    "teacher/finetuned-ckpt/README.md": "f06f0fe81ce398b773700c972e98f547e6a85290df40e6f8b44e830e971d0c28",
+    "teacher/finetuned-ckpt/adapter_config.json": "611c30c1d82ad5de1512fff0202e70ac0d34495ece737a5c797bbe494c0b832a",
+    "teacher/finetuned-ckpt/adapter_model.safetensors": "f6ca624ce590e99a5e749c43ac4b9683f94fe696390b27dce43b5261edd26874",
+    "teacher_config.json": "34a8434754e59ab39abfa959688f5c5920f536166bca9fe0bde74aea5e232461",
+    "teacher_dev.csv": "fe97273f85481933bf0ccc1e06f6146ebd20d0bfba06297c2bd2a69fd8bb828b",
+    "training.npz": "07142af57ee41d460227241576b8ed070d219bf492b5d930f815c3018936c284"
+  }
+}

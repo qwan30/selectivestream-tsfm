@@ -1,0 +1,285 @@
+{
+  "shard_id": "B",
+  "blind": false,
+  "entries": [
+    {
+      "dedup_key": "01",
+      "title_queried": "Chronos-2: From Univariate to Universal Forecasting",
+      "found": true,
+      "source_url": "https://arxiv.org/abs/2510.15821",
+      "bibtex": "@article{web01,\n  title = {Chronos-2: From Univariate to Universal Forecasting},\n  author = {Abdul Fatir Ansari and Oleksandr Shchur and Jaris Küken and Andreas Auer and Boran Han and Pedro Mercado and Syama Sundar Rangapuram and Huibin Shen and Lorenzo Stella and Xiyuan Zhang and Mononito Goswami and Shubham Kapoor and Danielle C. Maddix and Pablo Guerron and Tony Hu and Junming Yin and Nick Erickson and Prateek Mutalik Desai and Hao Wang and Huzefa Rangwala and George Karypis and Yuyang Wang and Michael Bohlke-Schneider},\n  year = {2025},\n  url = {https://arxiv.org/abs/2510.15821},\n  journal = {arXiv},\n  eprint = {2510.15821}\n}",
+      "sources_tried": [
+        "https://arxiv.org/abs/2510.15821"
+      ],
+      "note": "",
+      "fields": {
+        "title": "Chronos-2: From Univariate to Universal Forecasting",
+        "author": "Abdul Fatir Ansari and Oleksandr Shchur and Jaris Küken and Andreas Auer and Boran Han and Pedro Mercado and Syama Sundar Rangapuram and Huibin Shen and Lorenzo Stella and Xiyuan Zhang and Mononito Goswami and Shubham Kapoor and Danielle C. Maddix and Pablo Guerron and Tony Hu and Junming Yin and Nick Erickson and Prateek Mutalik Desai and Hao Wang and Huzefa Rangwala and George Karypis and Yuyang Wang and Michael Bohlke-Schneider",
+        "year": "2025",
+        "url": "https://arxiv.org/abs/2510.15821",
+        "journal": "arXiv",
+        "eprint": "2510.15821"
+      }
+    },
+    {
+      "dedup_key": "02",
+      "title_queried": "BizITObservabilityData",
+      "found": true,
+      "source_url": "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+      "bibtex": "@misc{web02,\n  title = {BizITObservabilityData},\n  author = {BizITObs},\n  year = {2024},\n  url = {https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md},\n  version = {fec39821ee492aa4874e562d03695ce2e64a39a1},\n  howpublished = {GitHub repository}\n}",
+      "sources_tried": [
+        "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+        "https://api.github.com/repos/BizITObs/BizITObservabilityData/commits/fec39821ee492aa4874e562d03695ce2e64a39a1",
+        "https://github.com/BizITObs/BizITObservabilityData"
+      ],
+      "note": "Repository and RobotShop application table. Record uses the repository name.",
+      "fields": {
+        "title": "BizITObservabilityData",
+        "author": "BizITObs",
+        "year": "2024",
+        "url": "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+        "version": "fec39821ee492aa4874e562d03695ce2e64a39a1",
+        "howpublished": "GitHub repository"
+      }
+    },
+    {
+      "dedup_key": "03",
+      "title_queried": "Automatically Adaptive Conformal Risk Control",
+      "found": true,
+      "source_url": "https://proceedings.mlr.press/v258/blot25a.html",
+      "bibtex": "@inproceedings{web03,\n  title = {Automatically Adaptive Conformal Risk Control},\n  author = {Vincent Blot and Anastasios N. Angelopoulos and Michael I. Jordan and Nicolas J-B. Brunel},\n  year = {2025},\n  url = {https://proceedings.mlr.press/v258/blot25a.html},\n  booktitle = {Proceedings of The 28th International Conference on Artificial Intelligence and Statistics},\n  volume = {258},\n  pages = {19--27}\n}",
+      "sources_tried": [
+        "https://proceedings.mlr.press/v258/blot25a.html",
+        "https://raw.githubusercontent.com/mlresearch/v258/main/assets/blot25a/blot25a.pdf"
+      ],
+      "note": "PDF byline gives Michael I. Jordan. PMLR landing page omits middle initial.",
+      "fields": {
+        "title": "Automatically Adaptive Conformal Risk Control",
+        "author": "Vincent Blot and Anastasios N. Angelopoulos and Michael I. Jordan and Nicolas J-B. Brunel",
+        "year": "2025",
+        "url": "https://proceedings.mlr.press/v258/blot25a.html",
+        "booktitle": "Proceedings of The 28th International Conference on Artificial Intelligence and Statistics",
+        "volume": "258",
+        "pages": "19--27"
+      }
+    },
+    {
+      "dedup_key": "04",
+      "title_queried": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+      "found": true,
+      "source_url": "https://api.crossref.org/works/10.1145/3774904.3792731",
+      "bibtex": "@inproceedings{web04,\n  title = {Dynamic Multi-period Experts for Online Time Series Forecasting},\n  author = {Seungha Hong and Sukang Chae and Suyeon Kim and Sanghwan Jang and Hwanjo Yu},\n  year = {2026},\n  url = {https://api.crossref.org/works/10.1145/3774904.3792731},\n  booktitle = {Proceedings of the ACM Web Conference 2026},\n  doi = {10.1145/3774904.3792731},\n  pages = {7669--7678}\n}",
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1145/3774904.3792731",
+        "https://doi.org/10.1145/3774904.3792731",
+        "https://arxiv.org/abs/2603.09062"
+      ],
+      "note": "Crossref deposit and author preprint.",
+      "fields": {
+        "title": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+        "author": "Seungha Hong and Sukang Chae and Suyeon Kim and Sanghwan Jang and Hwanjo Yu",
+        "year": "2026",
+        "url": "https://api.crossref.org/works/10.1145/3774904.3792731",
+        "booktitle": "Proceedings of the ACM Web Conference 2026",
+        "doi": "10.1145/3774904.3792731",
+        "pages": "7669--7678"
+      }
+    },
+    {
+      "dedup_key": "05",
+      "title_queried": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+      "found": true,
+      "source_url": "https://api.crossref.org/works/10.1177/1948550617697177",
+      "bibtex": "@article{web05,\n  title = {Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses},\n  author = {Daniël Lakens},\n  year = {2017},\n  url = {https://api.crossref.org/works/10.1177/1948550617697177},\n  journal = {Social Psychological and Personality Science},\n  doi = {10.1177/1948550617697177},\n  pages = {355--362},\n  volume = {8},\n  number = {4}\n}",
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1177/1948550617697177",
+        "https://doi.org/10.1177/1948550617697177",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906/"
+      ],
+      "note": "Subtitle from full paper at PMC.",
+      "fields": {
+        "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+        "author": "Daniël Lakens",
+        "year": "2017",
+        "url": "https://api.crossref.org/works/10.1177/1948550617697177",
+        "journal": "Social Psychological and Personality Science",
+        "doi": "10.1177/1948550617697177",
+        "pages": "355--362",
+        "volume": "8",
+        "number": "4"
+      }
+    },
+    {
+      "dedup_key": "06",
+      "title_queried": "Least squares quantization in PCM",
+      "found": true,
+      "source_url": "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+      "bibtex": "@article{web06,\n  title = {Least squares quantization in PCM},\n  author = {S. Lloyd},\n  year = {1982},\n  url = {https://api.crossref.org/works/10.1109/TIT.1982.1056489},\n  journal = {IEEE Transactions on Information Theory},\n  doi = {10.1109/tit.1982.1056489},\n  pages = {129--137},\n  volume = {28},\n  number = {2}\n}",
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+        "https://doi.org/10.1109/tit.1982.1056489",
+        "https://ieeexplore.ieee.org/document/1056489/"
+      ],
+      "note": "IEEE landing page JS check. DOI redirects to IEEE 1056489. Crossref metadata.",
+      "fields": {
+        "title": "Least squares quantization in PCM",
+        "author": "S. Lloyd",
+        "year": "1982",
+        "url": "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+        "journal": "IEEE Transactions on Information Theory",
+        "doi": "10.1109/tit.1982.1056489",
+        "pages": "129--137",
+        "volume": "28",
+        "number": "2"
+      }
+    },
+    {
+      "dedup_key": "07",
+      "title_queried": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+      "found": true,
+      "source_url": "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+      "bibtex": "@inproceedings{web07,\n  title = {AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data},\n  author = {Santosh Palaskar and Vijay Ekambaram and Arindam Jati and Neelamadhav Gantayat and Avirup Saha and Seema Nagar and Nam H. Nguyen and Pankaj Dayama and Renuka Sindhgatta and Prateeti Mohapatra and Harshit Kumar and Jayant Kalagnanam and Nandyala Hemachandra and Narayan Rangaraj},\n  year = {2024},\n  url = {https://api.crossref.org/works/10.1609/aaai.v38i21.30336},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  doi = {10.1609/aaai.v38i21.30336},\n  pages = {22962--22968},\n  volume = {38},\n  number = {21}\n}",
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+        "https://doi.org/10.1609/aaai.v38i21.30336",
+        "https://research.ibm.com/publications/automixer-for-improved-multivariate-time-series-forecasting-on-business-and-it-observability-data",
+        "https://arxiv.org/pdf/2310.20280",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/30336"
+      ],
+      "note": "AAAI landing page access denied. Crossref deposit, IBM Research and author PDF.",
+      "fields": {
+        "title": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+        "author": "Santosh Palaskar and Vijay Ekambaram and Arindam Jati and Neelamadhav Gantayat and Avirup Saha and Seema Nagar and Nam H. Nguyen and Pankaj Dayama and Renuka Sindhgatta and Prateeti Mohapatra and Harshit Kumar and Jayant Kalagnanam and Nandyala Hemachandra and Narayan Rangaraj",
+        "year": "2024",
+        "url": "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+        "booktitle": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "doi": "10.1609/aaai.v38i21.30336",
+        "pages": "22962--22968",
+        "volume": "38",
+        "number": "21"
+      }
+    },
+    {
+      "dedup_key": "08",
+      "title_queried": "Learning Fast and Slow for Online Time Series Forecasting",
+      "found": true,
+      "source_url": "https://iclr.cc/virtual/2023/poster/11198",
+      "bibtex": "@inproceedings{web08,\n  title = {Learning Fast and Slow for Online Time Series Forecasting},\n  author = {Quang Pham and Chenghao Liu and Doyen Sahoo and Steven C.H. Hoi},\n  year = {2023},\n  url = {https://iclr.cc/virtual/2023/poster/11198},\n  booktitle = {International Conference on Learning Representations}\n}",
+      "sources_tried": [
+        "https://iclr.cc/virtual/2023/poster/11198",
+        "https://openreview.net/forum?id=q-PbpHD3EOk",
+        "https://arxiv.org/abs/2202.11672",
+        "https://mlanthology.org/iclr/2023/pham2023iclr-learning/"
+      ],
+      "note": "OpenReview challenge. The ICLR poster points to that forum. Initials from the preprint.",
+      "fields": {
+        "title": "Learning Fast and Slow for Online Time Series Forecasting",
+        "author": "Quang Pham and Chenghao Liu and Doyen Sahoo and Steven C.H. Hoi",
+        "year": "2023",
+        "url": "https://iclr.cc/virtual/2023/poster/11198",
+        "booktitle": "International Conference on Learning Representations"
+      }
+    },
+    {
+      "dedup_key": "09",
+      "title_queried": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "found": true,
+      "source_url": "https://proceedings.mlr.press/v306/tao26a.html",
+      "bibtex": "@inproceedings{web09,\n  title = {MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning},\n  author = {Xiaoyu Tao and Mingyue Cheng and Ze Guo and Shuo Yu and Yaguo Liu and Qi Liu and Shijin Wang},\n  year = {2026},\n  url = {https://proceedings.mlr.press/v306/tao26a.html},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  volume = {306},\n  pages = {119553--119569}\n}",
+      "sources_tried": [
+        "https://proceedings.mlr.press/v306/tao26a.html"
+      ],
+      "note": "",
+      "fields": {
+        "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+        "author": "Xiaoyu Tao and Mingyue Cheng and Ze Guo and Shuo Yu and Yaguo Liu and Qi Liu and Shijin Wang",
+        "year": "2026",
+        "url": "https://proceedings.mlr.press/v306/tao26a.html",
+        "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+        "volume": "306",
+        "pages": "119553--119569"
+      }
+    },
+    {
+      "dedup_key": "10",
+      "title_queried": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+      "found": true,
+      "source_url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "bibtex": "@inproceedings{web10,\n  title = {Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection},\n  author = {Matteo Zecchin and Sangwoo Park and Osvaldo Simeone},\n  year = {2025},\n  url = {https://proceedings.mlr.press/v267/zecchin25a.html},\n  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},\n  volume = {267},\n  pages = {74018--74036}\n}",
+      "sources_tried": [
+        "https://proceedings.mlr.press/v267/zecchin25a.html"
+      ],
+      "note": "",
+      "fields": {
+        "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+        "author": "Matteo Zecchin and Sangwoo Park and Osvaldo Simeone",
+        "year": "2025",
+        "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+        "booktitle": "Proceedings of the 42nd International Conference on Machine Learning",
+        "volume": "267",
+        "pages": "74018--74036"
+      }
+    },
+    {
+      "dedup_key": "11",
+      "title_queried": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+      "found": true,
+      "source_url": "https://arxiv.org/abs/2506.14790v3",
+      "bibtex": "@article{web11,\n  title = {Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting},\n  author = {Tianxiang Zhan and Ming Jin and Yuanpeng He and Yuxuan Liang and Shirui Pan},\n  year = {2026},\n  url = {https://arxiv.org/abs/2506.14790v3},\n  journal = {arXiv},\n  eprint = {2506.14790v3}\n}",
+      "sources_tried": [
+        "https://arxiv.org/abs/2506.14790v3"
+      ],
+      "note": "Version 3 dated 18 Aug 2026, first posted 2025.",
+      "fields": {
+        "title": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+        "author": "Tianxiang Zhan and Ming Jin and Yuanpeng He and Yuxuan Liang and Shirui Pan",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2506.14790v3",
+        "journal": "arXiv",
+        "eprint": "2506.14790v3"
+      }
+    },
+    {
+      "dedup_key": "12",
+      "title_queried": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+      "found": true,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html",
+      "bibtex": "@inproceedings{web12,\n  title = {OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling},\n  author = {Yi-Fan Zhang and Qingsong Wen and Xue Wang and Weiqi Chen and Liang Sun and Zhang Zhang and Liang Wang and Rong Jin and Tieniu Tan},\n  year = {2023},\n  url = {https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html},\n  booktitle = {Advances in Neural Information Processing Systems}\n}",
+      "sources_tried": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html",
+        "https://arxiv.org/abs/2309.12659"
+      ],
+      "note": "",
+      "fields": {
+        "title": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+        "author": "Yi-Fan Zhang and Qingsong Wen and Xue Wang and Weiqi Chen and Liang Sun and Zhang Zhang and Liang Wang and Rong Jin and Tieniu Tan",
+        "year": "2023",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html",
+        "booktitle": "Advances in Neural Information Processing Systems"
+      }
+    },
+    {
+      "dedup_key": "13",
+      "title_queried": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+      "found": true,
+      "source_url": "https://api.crossref.org/works/10.1145/3770855.3817813",
+      "bibtex": "@inproceedings{web13,\n  title = {Stationarity-Aware Retrieval-Augmented Time Series Forecasting},\n  author = {Shiqiao Zhou and Holger Schöner and Zipeng Wu and Edouard Fouché and IAG Wilson and Shuo Wang},\n  year = {2026},\n  url = {https://api.crossref.org/works/10.1145/3770855.3817813},\n  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},\n  doi = {10.1145/3770855.3817813},\n  pages = {6875--6886}\n}",
+      "sources_tried": [
+        "https://api.crossref.org/works/10.1145/3770855.3817813",
+        "https://doi.org/10.1145/3770855.3817813",
+        "https://research.birmingham.ac.uk/en/publications/stationarity-aware-retrieval-augmented-time-series-forecasting/",
+        "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/315746114/3770855.3817813.pdf"
+      ],
+      "note": "Crossref returned 429 once. Successful retry and ACM paper hosted by Birmingham.",
+      "fields": {
+        "title": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+        "author": "Shiqiao Zhou and Holger Schöner and Zipeng Wu and Edouard Fouché and IAG Wilson and Shuo Wang",
+        "year": "2026",
+        "url": "https://api.crossref.org/works/10.1145/3770855.3817813",
+        "booktitle": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+        "doi": "10.1145/3770855.3817813",
+        "pages": "6875--6886"
+      }
+    }
+  ]
+}

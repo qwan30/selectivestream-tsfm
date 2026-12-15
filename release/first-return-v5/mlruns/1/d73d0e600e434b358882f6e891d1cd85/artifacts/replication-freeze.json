@@ -1,0 +1,33 @@
+{
+  "run_id": "clipping-replication",
+  "executor_session": "clipping-cpu-executor",
+  "protocol": "study/clipping/REPLICATION.md",
+  "analysis": "study/clipping/REPLICATION.md",
+  "rubric": "study/clipping/REPLICATION.md",
+  "lineage": "results/clipping-replication/lineage.tsv",
+  "pilot_receipts": "results/clipping-replication/pilot-receipts.jsonl",
+  "expected_attempt_ids": [
+    "quadrature",
+    "invariance"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "study/clipping/PROTOCOL.md": "7b74139992d3314c809a5383a6ad5f64cbd019091a6b339f5f26bda2e2bae9b0",
+    "study/clipping/run_study.py": "72621e917a45893471fa3953550e896f1903caca3e9662aea3932d1702888e29",
+    "study/clipping/simulator.py": "64db8909bce6cae96885c1db938e07d5b7df9744afaf993e8be9ace00cbd85a8",
+    "results/clipping-v1/registration.json": "b91a8ce2b4450f9fd7780fbf35794feb087a66d2064da33f6ed8cc47f7995097",
+    "results/clipping-v1/controls.json": "2cb97ef4ed66c8bad9d738ef8abc3a31a903da75515decc21866316c947dd1f6",
+    "results/clipping-v1/calibration.json": "4b6fb681627134c505f0966e4a5aa011d1b29bc0b1d63cac4d8a4ff95ed502f8",
+    "results/clipping-v1/lineage.tsv": "93a89e226d2a47c48259ca94ed4f83995a2ee5f20534e10b5243f551f62e7b2c",
+    "results/clipping-v1/pilot-receipts.jsonl": "3f5d806298acf48a98c4e22aa1a6b007c0d75b84fe07c77fb077a68358e29d80",
+    "clipping-freeze.json": "14c4edb23423f1e8f933d9634ba33258c25aa002e7fe2cb9df1aa119ec02bd62",
+    "study/clipping/REPLICATION.md": "6b553f090390a1f649c1d2f42bee125c32ff5cf00c0bf690e64f1759cae60eda",
+    "study/clipping/replicate.py": "5e2ff07cd37cdca7e240f590a159c222e68f2f5229ee00ab6ed1f2a55b63ce0e",
+    "results/clipping-v1/metrics.json": "00c5c7942dc11967805794ff3b1568ce2823ac92e4fef07db67f948f94a428d0",
+    "results/clipping-replication/registration.json": "9d4c9af155026ed4531ce4d3eb7eb437158ce65244bacbdb6b3b0db9ca9d9d31",
+    "results/clipping-replication/controls.json": "2cb97ef4ed66c8bad9d738ef8abc3a31a903da75515decc21866316c947dd1f6",
+    "results/clipping-replication/calibration.json": "4b6fb681627134c505f0966e4a5aa011d1b29bc0b1d63cac4d8a4ff95ed502f8",
+    "results/clipping-replication/lineage.tsv": "413f56c3e385897aa4481fa08df25035ee33623fa98b858b9a6c4763bbb26211",
+    "results/clipping-replication/pilot-receipts.jsonl": "888af7123b9539c4a51cc51e4efb749cad27c7bb99c45c533d2a7df7bd333114"
+  }
+}

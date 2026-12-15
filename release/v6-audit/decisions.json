@@ -1,0 +1,165 @@
+[
+  {
+    "key": "chronos",
+    "where": "Phụ lục C",
+    "claim": "Nguồn nhận diện Chronos-2. Hai cửa sổ giáo viên và hàm mất mát thuộc thí nghiệm nội bộ.",
+    "detail": "Đúng 23 tên theo thứ tự arXiv 2025.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://arxiv.org/abs/2510.15821"
+    ]
+  },
+  {
+    "key": "biz",
+    "where": "Phụ lục D",
+    "claim": "Nguồn cho bảng RobotShop. Số 91 xuất phát từ cách chia cửa sổ trong dự án.",
+    "detail": "Tên mô tả tập con. fec3982 trùng commit ngày 14/11/2024 và cả sáu tệp.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://github.com/BizITObs/BizITObservabilityData/blob/fec39821ee492aa4874e562d03695ce2e64a39a1/Complete/README.md",
+      "https://api.github.com/repos/BizITObs/BizITObservabilityData/commits/fec39821ee492aa4874e562d03695ce2e64a39a1",
+      "https://github.com/BizITObs/BizITObservabilityData"
+    ]
+  },
+  {
+    "key": "adaptivecrc",
+    "where": "§1",
+    "claim": "Bài báo nghiên cứu kiểm soát rủi ro có điều kiện xấp xỉ. V6 chỉ kiểm định trung bình biên.",
+    "detail": "Trang PMLR ghi Michael Jordan. PDF in Michael I. Jordan như v6.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://proceedings.mlr.press/v258/blot25a.html",
+      "https://raw.githubusercontent.com/mlresearch/v258/main/assets/blot25a/blot25a.pdf"
+    ]
+  },
+  {
+    "key": "dyname",
+    "where": "§1",
+    "claim": "Các chuyên gia riêng cho mẫu lặp lại và mẫu mới.",
+    "detail": "Khác viết hoa ở Multi-period. DOI khớp WWW 2026.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://api.crossref.org/works/10.1145/3774904.3792731",
+      "https://doi.org/10.1145/3774904.3792731",
+      "https://arxiv.org/abs/2603.09062"
+    ]
+  },
+  {
+    "key": "lakens",
+    "where": "§3 và phụ lục B",
+    "claim": "Nguồn cho TOST. Biên ±0,005 do tác giả chọn trong protocol.",
+    "detail": "Bản toàn văn xác nhận phụ đề, tập 8 số 4 và trang 355–362.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://api.crossref.org/works/10.1177/1948550617697177",
+      "https://doi.org/10.1177/1948550617697177",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906/"
+    ]
+  },
+  {
+    "key": "lloyd",
+    "where": "§1",
+    "claim": "Nguồn về lượng tử hóa bình phương tối thiểu. Cận cho MAE trong v6 có chứng minh riêng.",
+    "detail": "DOI dẫn tới IEEE 1056489. Khớp tập 28 số 2 và trang 129–137.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+      "https://doi.org/10.1109/tit.1982.1056489",
+      "https://ieeexplore.ieee.org/document/1056489/"
+    ]
+  },
+  {
+    "key": "automixer",
+    "where": "Phụ lục D",
+    "claim": "Nguồn cho bối cảnh BizITObs. Không quy số cửa sổ hay nhãn sự kiện cho AutoMixer.",
+    "detail": "IBM, Crossref và bản tác giả ghi Pankaj Dayama. V6 dùng P. S. Dayama ở vị trí 8/14.",
+    "adjudication": "MINOR",
+    "action": "Tùy chọn đổi thành P. Dayama để theo đúng cách in.",
+    "evidence": [
+      "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+      "https://doi.org/10.1609/aaai.v38i21.30336",
+      "https://research.ibm.com/publications/automixer-for-improved-multivariate-time-series-forecasting-on-business-and-it-observability-data",
+      "https://arxiv.org/pdf/2310.20280",
+      "https://ojs.aaai.org/index.php/AAAI/article/view/30336"
+    ]
+  },
+  {
+    "key": "fsnet",
+    "where": "§1",
+    "claim": "Học nhanh và chậm để thích nghi dự báo trực tuyến.",
+    "detail": "Poster ICLR xác nhận mã OpenReview, tên đầy đủ có C.H. ở arXiv. Năm 2023 thuộc hội nghị.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://iclr.cc/virtual/2023/poster/11198",
+      "https://openreview.net/forum?id=q-PbpHD3EOk",
+      "https://arxiv.org/abs/2202.11672",
+      "https://mlanthology.org/iclr/2023/pham2023iclr-learning/"
+    ]
+  },
+  {
+    "key": "memcast",
+    "where": "§1",
+    "claim": "Bộ nhớ lưu kinh nghiệm từ dữ liệu huấn luyện. Không suy ra khả năng nhận biết ABA/ABC.",
+    "detail": "PMLR 306, ICML 2026. Bảy tác giả theo đúng thứ tự.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://proceedings.mlr.press/v306/tao26a.html"
+    ]
+  },
+  {
+    "key": "altt",
+    "where": "§1",
+    "claim": "aLTT kiểm soát rủi ro khi chọn siêu tham số. V6 tách biệt việc đánh giá quy tắc cố định.",
+    "detail": "PMLR ghi Matteo Zecchin, Sangwoo Park, Osvaldo Simeone. Ba chữ viết tắt trong v6 khớp.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://proceedings.mlr.press/v267/zecchin25a.html"
+    ]
+  },
+  {
+    "key": "cep",
+    "where": "§1",
+    "claim": "Nhóm mô hình dự báo thích nghi khi phân phối cũ xuất hiện lại.",
+    "detail": "Phiên bản v3 ngày 18/08/2026 có đúng năm tác giả. Bản đầu đăng năm 2025.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://arxiv.org/abs/2506.14790v3"
+    ]
+  },
+  {
+    "key": "onenet",
+    "where": "§1",
+    "claim": "Kết hợp mô hình trực tuyến khi phân phối thay đổi.",
+    "detail": "NeurIPS 2023 xác nhận bài và thứ tự. Liên kết arXiv của v6 tới cùng công trình.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/dd6a47bc0aad6f34aa5e77706d90cdc4-Abstract-Conference.html",
+      "https://arxiv.org/abs/2309.12659"
+    ]
+  },
+  {
+    "key": "saraf",
+    "where": "§1",
+    "claim": "Truy hồi các đoạn lịch sử tương tự và đa dạng theo tính dừng.",
+    "detail": "IAG Wilson và I. A. G. Wilson tương đương. KDD 2026, phần V.2.",
+    "adjudication": "MATCH",
+    "action": "Giữ nguyên",
+    "evidence": [
+      "https://api.crossref.org/works/10.1145/3770855.3817813",
+      "https://doi.org/10.1145/3770855.3817813",
+      "https://research.birmingham.ac.uk/en/publications/stationarity-aware-retrieval-augmented-time-series-forecasting/",
+      "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/315746114/3770855.3817813.pdf"
+    ]
+  }
+]

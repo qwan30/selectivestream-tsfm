@@ -1,0 +1,285 @@
+{
+  "utc": "2026-12-04T02:20:28.474633+00:00",
+  "study": "decoupled-shift-v1",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "architecture": {
+    "hidden": 24,
+    "stride": 12,
+    "center": 8.0,
+    "scale": 4.0,
+    "parameters": 6439,
+    "student_state_bytes": 196,
+    "lookup_state_bytes": 32
+  },
+  "ranges": {
+    "train": [
+      310000,
+      320
+    ],
+    "cal": [
+      320000,
+      96
+    ],
+    "eval": [
+      410000,
+      1024
+    ]
+  },
+  "reserved_prior_envelope": [
+    11000,
+    202001
+  ],
+  "disjoint_from_prior_seeds": true,
+  "regimes": {
+    "aligned": "Historical slots use phase offset phi_k = 0 (matching original pilot generator); return starts at i = 0.",
+    "phase_jitter": "Each historical slot k receives an independent uniform integer phase offset phi_k in {0..11} drawn from Random(seed + 10_000_000) applied to wave(amp_k, i + phi_k) for i=0..47, while return starts at i = 0 so target distribution is identical to aligned."
+  },
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "epochs": 80,
+  "batch": 128,
+  "learning_rate": 0.003,
+  "scale_grid": [
+    0.025,
+    1.0,
+    40
+  ],
+  "novel_margin_cap": 0.05,
+  "return_gain_threshold": -0.2,
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 43121,
+    "unit": "source pair"
+  },
+  "locked_regimes": {
+    "aligned": {
+      "scales": {
+        "posthoc_signed_kd": 0.25,
+        "decoupled_shift_gru": 1.0,
+        "two_slot_lookup_cal": 0.35,
+        "two_slot_lookup_fixed": 0.1
+      },
+      "training_meta": {
+        "101_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 101,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 18.847101699999257,
+          "final_loss": 0.9784877896308899,
+          "peak_gpu_bytes": 104505856,
+          "checkpoint_sha256": "ba9e6c10b48f64b344556c8352d9dd6adba6676a822eb40032eb00a8ee2728f6"
+        },
+        "202_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 202,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 23.22509530000025,
+          "final_loss": 0.962315022945404,
+          "peak_gpu_bytes": 104565248,
+          "checkpoint_sha256": "13c336c496a05f9bc99cad2668910448971bc7721175810310b808d6d822e29b"
+        },
+        "303_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 303,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 23.51524359999985,
+          "final_loss": 0.9885818362236023,
+          "peak_gpu_bytes": 104565248,
+          "checkpoint_sha256": "922ab302d40c649a4bbb39abde709d5057cb20c214f92690e7417dae84254580"
+        },
+        "101_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 101,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 26.720838999999614,
+          "final_loss": 1.4087473154067993,
+          "peak_gpu_bytes": 104566784,
+          "checkpoint_sha256": "d176d5767fcf70ceadbc61ba6be6d8d4c2245995bbf491f79eedbcd93cdfb226"
+        },
+        "202_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 202,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 26.288523999999597,
+          "final_loss": 1.3871049880981445,
+          "peak_gpu_bytes": 104566784,
+          "checkpoint_sha256": "c53a726f2e560b870e73a0cc754051fe5c47e963ea2e4e70877b332bdc741d11"
+        },
+        "303_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 303,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 27.24791070000083,
+          "final_loss": 1.4009294509887695,
+          "peak_gpu_bytes": 104566784,
+          "checkpoint_sha256": "77015f554f993fbb7e7c331bf29ff8bf8f90f1bb59f63537b95f93486ca2a25d"
+        }
+      }
+    },
+    "phase_jitter": {
+      "scales": {
+        "posthoc_signed_kd": 0.425,
+        "decoupled_shift_gru": 1.0,
+        "two_slot_lookup_cal": 0.425,
+        "two_slot_lookup_fixed": 0.1
+      },
+      "training_meta": {
+        "101_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 101,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 23.046264300000075,
+          "final_loss": 1.042113184928894,
+          "peak_gpu_bytes": 110994944,
+          "checkpoint_sha256": "2bb375d9f24aa2ab7514e949b46282667f792217484b642ab07e8b3ba69ccc2e"
+        },
+        "202_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 202,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 23.25323329999992,
+          "final_loss": 1.0621700286865234,
+          "peak_gpu_bytes": 110994944,
+          "checkpoint_sha256": "5f6db2093951ef69091c07d2803b972ed5a2939121078481f979d66fd90c8a76"
+        },
+        "303_ordinary_kd": {
+          "variant": "ordinary_kd",
+          "seed": 303,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 23.80330429999958,
+          "final_loss": 1.0489126443862915,
+          "peak_gpu_bytes": 110994944,
+          "checkpoint_sha256": "12f13d93c456663ea6efa25c8095e1b91f0eca92588ac1c35739687a4af2c016"
+        },
+        "101_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 101,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 26.81657189999987,
+          "final_loss": 1.34991455078125,
+          "peak_gpu_bytes": 110996480,
+          "checkpoint_sha256": "2a9136e0f00117898abf1ffe7dc7c877f87dd6100a31b44ed89372440830f587"
+        },
+        "202_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 202,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 28.166482699999506,
+          "final_loss": 1.437186598777771,
+          "peak_gpu_bytes": 110996480,
+          "checkpoint_sha256": "403522d704a117d42091e6756829420c93b19f6b365d376f21c0239f2de2aed1"
+        },
+        "303_decoupled_shift_gru": {
+          "variant": "decoupled_shift",
+          "seed": 303,
+          "epochs": 80,
+          "batch": 128,
+          "learning_rate": 0.003,
+          "parameters": 6439,
+          "state_bytes": 196,
+          "seconds": 26.5123708000001,
+          "final_loss": 1.3277987241744995,
+          "peak_gpu_bytes": 110996480,
+          "checkpoint_sha256": "47cd39a4ae32661d6d7fed5f20deccb775fa0ca28d982b08c9515dbdfa8631f0"
+        }
+      }
+    }
+  },
+  "sources_sha256": {
+    "colab/decoupled_shift.py": "1a7ebca3c8eef309c254de1d74b9f07dc9f1b2f5f1c4f49b183152d49c2a9231",
+    "pilot/model.py": "69adfd7e998eb7d68e4498213cf25362763ff33cc1fc125974a88a03b58a2b7c",
+    "pilot/student.py": "069e197a86f52e640c21a1f4aa585691cb7c6aa7d50367ea9fa28a2eb55c8267",
+    "pilot/teacher.py": "e7d7338f4a05ca03bd6763b7ce7bf3f8d2dd525e49bafeea8c78e48eb601a13a",
+    "pilot/data.py": "770ebb871cab14acc88f717ba01ed8907b55952445b4a2e642f24905a1fe88d3",
+    "followup/signed.py": "20c7f7037789dff110b905c13d03cf356e88d337e706a5e80455ba67277cc5dd",
+    "followup/scale_score.py": "2ee13f5f6d6a8ad226ad87e7553e521e82ccc70613371c03c8722c582c835689",
+    "evaluation/score.py": "363f85d296d683aab546eefc4e2087e2cf342974924d0fd70e947d51e4603b2d",
+    "evaluation/stream_lookup.py": "b5e103a559f8052cbee9cc8e62935a3ce4e68ac406d59caad88f1165735b600c",
+    "scripts/build_gold.py": "63c05c8ee8a72aa91a35ec6d83873c81c3333a9c880c10e776df8129c2d08ffe",
+    "models/chronos-2/29ec3766d36d6f73f0696f85560a422f50e8498c/config.json": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "models/chronos-2/29ec3766d36d6f73f0696f85560a422f50e8498c/model.safetensors": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+  },
+  "artifacts_sha256": {
+    "aligned/train/inputs.jsonl": "af94ccb82d6703d0f473d0600084dcd8f6fa21c352110520e0870041c83c0cc7",
+    "aligned/train/targets.csv": "b5a452c4a6dc8f429fc59fc5a103cfe712ec08ef61418ec7c8e21deb8cb49bc7",
+    "aligned/cal/inputs.jsonl": "4aa7b6796d7cbc88ab58c7da30044c86005b95ae14a1d7ead94619c29eb8481c",
+    "aligned/cal/targets.csv": "071cb819919c4555920a07300e012e605c9e4b7881507a837ed7f5ca342fdad4",
+    "aligned/train/teacher.csv": "5c27587164b6ce098c5130709f992c39ca1840d3189fb60c3949ff814aee1780",
+    "aligned/train/teacher_report.json": "38c249acb559f20f33ff07475cc3c8301965aeac07330ae6320a1c866170a55e",
+    "phase_jitter/train/inputs.jsonl": "55ef42c616c6c070895ba4efbbbd97f259c1b56f3fbe620d4db8b3763a5f2d66",
+    "phase_jitter/train/targets.csv": "89cde82bbfe3a32d2323597451047e3eb5b28d2cd037286fc945f2fcbc47f28f",
+    "phase_jitter/cal/inputs.jsonl": "b5766b08e7dd9906fa033c98f0a5af3148c79dc65a4c62a94ed516c4513fd0b8",
+    "phase_jitter/cal/targets.csv": "e24246807b52b2ca45f1abdceb52c3f66c1b15a73de6a1c4569861c14446a3e7",
+    "phase_jitter/train/teacher.csv": "fd659f7a4de3a10c5bcabccf3ee550eed623aeb83eeb4f7246ac32f0844956f0",
+    "phase_jitter/train/teacher_report.json": "94c72f43804e8c0ea636c77d24f9928632de8c8d004c2dba0ee4a7fff6d9cf71",
+    "aligned/models/101_ordinary_kd.pt": "ba9e6c10b48f64b344556c8352d9dd6adba6676a822eb40032eb00a8ee2728f6",
+    "aligned/models/202_ordinary_kd.pt": "13c336c496a05f9bc99cad2668910448971bc7721175810310b808d6d822e29b",
+    "aligned/models/303_ordinary_kd.pt": "922ab302d40c649a4bbb39abde709d5057cb20c214f92690e7417dae84254580",
+    "aligned/models/101_decoupled_shift_gru.pt": "d176d5767fcf70ceadbc61ba6be6d8d4c2245995bbf491f79eedbcd93cdfb226",
+    "aligned/models/202_decoupled_shift_gru.pt": "c53a726f2e560b870e73a0cc754051fe5c47e963ea2e4e70877b332bdc741d11",
+    "aligned/models/303_decoupled_shift_gru.pt": "77015f554f993fbb7e7c331bf29ff8bf8f90f1bb59f63537b95f93486ca2a25d",
+    "aligned/posthoc_heads.json": "8f012d6b29b12543349db8e8b8d071d91fe3db18d4d728eeb175b2f5b13a12ae",
+    "aligned/cal_sweep_posthoc_signed_kd.csv": "90a284c93c9850c1fb7e6b3fa72bedb29d40718033a87d4bfd0c72799a7d0b79",
+    "aligned/cal_sweep_decoupled_shift_gru.csv": "2656f27f0319a43cfee5409bdfd4517d570ec465af3c1867f342d58f8999cf9b",
+    "aligned/cal_sweep_two_slot_lookup_cal.csv": "7e785907ec092fd19a215e38499d327826860bec2f4aa7d42e23a3f7394448ff",
+    "phase_jitter/models/101_ordinary_kd.pt": "2bb375d9f24aa2ab7514e949b46282667f792217484b642ab07e8b3ba69ccc2e",
+    "phase_jitter/models/202_ordinary_kd.pt": "5f6db2093951ef69091c07d2803b972ed5a2939121078481f979d66fd90c8a76",
+    "phase_jitter/models/303_ordinary_kd.pt": "12f13d93c456663ea6efa25c8095e1b91f0eca92588ac1c35739687a4af2c016",
+    "phase_jitter/models/101_decoupled_shift_gru.pt": "2a9136e0f00117898abf1ffe7dc7c877f87dd6100a31b44ed89372440830f587",
+    "phase_jitter/models/202_decoupled_shift_gru.pt": "403522d704a117d42091e6756829420c93b19f6b365d376f21c0239f2de2aed1",
+    "phase_jitter/models/303_decoupled_shift_gru.pt": "47cd39a4ae32661d6d7fed5f20deccb775fa0ca28d982b08c9515dbdfa8631f0",
+    "phase_jitter/posthoc_heads.json": "e6fb8450e593a949cca64c769705a62a0bcd296e93b22f66ab1db47ae71e6822",
+    "phase_jitter/cal_sweep_posthoc_signed_kd.csv": "bd14a2a86e2d69c926a36d2ebb8f4dea3cb5aae719235e8688fe1c4ff6099772",
+    "phase_jitter/cal_sweep_decoupled_shift_gru.csv": "d7e765bd11cc1ee802f212c9405125b7b13f3a9f6faa64b7a978e7092ec3d612",
+    "phase_jitter/cal_sweep_two_slot_lookup_cal.csv": "960df78f04abae305e9b6fe6e94bd264d4a5c01e958de31d0b3a621017986c2b"
+  },
+  "protected_path_attempts": []
+}

@@ -1,0 +1,5 @@
+pattern	policy	requests	cold_starts	wasted_gb_seconds	rum
+repeats	recent	2160	0	43130.88	432.65001504664457
+repeats	history	2160	0	43130.88	432.65001504664457
+phase_shift_30min	recent	2160	0	43130.88	432.65001504664457
+phase_shift_30min	history	2160	0	43130.88	432.65001504664457

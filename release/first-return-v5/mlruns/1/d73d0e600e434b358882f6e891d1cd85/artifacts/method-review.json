@@ -1,0 +1,15 @@
+{
+  "run_id": "clipping-replication",
+  "manifest_sha256": "148efc1d43c58295fcf0faf9f738ba2a44d001c526d8edac89b1c2c780fe4abd",
+  "verdict": "pass",
+  "reviewer_session": "codex-replication-freeze-audit",
+  "review_independence": "Same model family, separate reviewer context",
+  "scope": "Pre-evaluation protocol, frozen code and inputs, lineage, controls, inference and forecast commitment. No replication forecasts or targets accessed.",
+  "independent_checks": [
+    "Verified all frozen file hashes and registered runtime. Original calibration bytes and policy parameters are unchanged.",
+    "Checked 65,536 new pair IDs against original clipping and amplitude ledgers. Verified both members and 32,768 pairs per regime. Original evaluation IDs are retained as train_dev.",
+    "Reran numerical and negative controls and matched the frozen controls record.",
+    "Both one-sided probabilities matched independent SciPy Welch tests on a synthetic fixture within 1e-12. The design scenario gives 91.23 percent power.",
+    "Reviewed the unchanged intersection decision and the code path verifying the freeze, review, forecast hash, row count and keys before target generation."
+  ]
+}

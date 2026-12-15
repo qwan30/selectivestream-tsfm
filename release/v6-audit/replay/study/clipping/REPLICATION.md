@@ -1,0 +1,5 @@
+# Independent replication, fixed before evaluation
+
+After the first score (TOST p = 0.06685), replicate the question, simulator, estimand, null, controls, prediction rules and joint decision in PROTOCOL.md without refitting or recalibrating. The original calibration and verification records apply unchanged. Replace only the sealed sample with 32,768 aligned pairs starting at 71000000 and 32,768 phase-jittered pairs starting at 72000000. Use both members. Treat the first evaluation as previously inspected, never pool it. Under the original effective pair SD 0.28632 and absolute contrast 0.001645, normal-approximation TOST power at this fixed size is about 91%. This is a design scenario, not a success guarantee.
+
+Commit all predictions before generating any targets. Score once with the original CPU runner. No interim looks, sample expansion, tuning or changes of endpoint. Report both decisions regardless of direction, separately at the original nominal levels. No inference based on either study passing. Inference concerns only the fixed simulated mixture and policies. Release anonymously in TMLR review format with the original protocol and all outcomes.

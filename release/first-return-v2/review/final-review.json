@@ -1,0 +1,15 @@
+{
+  "pdf_sha256": "07c09f0d5ce061026923dcfe12e52bd35b040a10050b8bcb0672799905c623f3",
+  "zip_sha256": "95b2f8a8f605625fb445411dcc1e1d7be337f63d60998bdd92cc44064b99c485",
+  "analysis_receipt_sha256": "e7f8a91ac941f488afd5cbd342a43a948dacb58f4d9369ccb8109c7438c75701",
+  "verdict": "pass",
+  "reviewer_verdict": "almost ready for author review",
+  "score": 7.5,
+  "model": "claude-sonnet-5-5-high",
+  "executor_model": "gpt-6.2-sol",
+  "independence": "cross-family (Anthropic model via Antigravity CLI)",
+  "reviewer_session": "cf7f7a4d-2131-44df-9cc5-a2928f9298c1",
+  "transport_status": "SUCCESS",
+  "report_sha256": "6d512488d14bf86f0e6fa22a0136acf50778756eca1653437a4177c689e9e7a9",
+  "scope": "Exact PDF and ZIP integrity, archive data means and pair counts, theoretical derivations, abstract and limitations, and replay instructions. Clean-room rebuild was verified separately."
+}

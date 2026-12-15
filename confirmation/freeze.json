@@ -1,0 +1,47 @@
+{
+  "run_id": "confirmation-v1",
+  "executor_session": "confirmation_build",
+  "protocol": "PROTOCOL.md",
+  "analysis": "scoring.py",
+  "rubric": "PROTOCOL.md",
+  "lineage": "lineage.tsv",
+  "pilot_receipts": "pilot_receipts.jsonl",
+  "require_pilot_controls": true,
+  "expected_attempt_ids": [
+    "return_lookup_control",
+    "novel_branch_control"
+  ],
+  "frozen_files": {
+    "broker.py": "db20050ae4528d447c0463ee2143dfa6f87246fbafdeb320ac5a63b34ba34cda",
+    "generator.py": "a79d51eaf4d97ea8b4c9c4623dc63cfbf6144e224d1998b0c14655ea77ebdb21",
+    "heads.json": "e52a4c3f9f81c7ee42ffbc468a1c14f5de6d72fa11a6c4f2c69f720840bf3ff3",
+    "kd_101.pt": "1f09d58097ae400e4452b79cd30dcb1423284969a759352e0ce2b68fb075f145",
+    "kd_202.pt": "5635f520ce2acfb40c182f41252841eda527074a5f24621e10267224a24c8413",
+    "kd_303.pt": "1b2be9430b21733ca9e1459d6d79dbd0b9e0c2384590f77e39090b5db4e41ba8",
+    "lineage.tsv": "8fdeea71fd142322ef9644bda41c1143b09d7d9691e5423b19da9e090633306c",
+    "lookup.py": "51babe7600009b3cb07958de23632b4d44084f13142e75e729419ae039b63319",
+    "model.py": "69adfd7e998eb7d68e4498213cf25362763ff33cc1fc125974a88a03b58a2b7c",
+    "pilot_receipts.jsonl": "3e7160e569931af85cbd7b59474a9be2fc47754cf459e7fdd0375f22f79bef7e",
+    "preflight/control.json": "36c2426ae465a86132adf8e554d56cb889da7f48552f73b2fa1b5cd34d6c4fa7",
+    "preflight/forecasts.csv": "7ba59d8c3b061ebcf9768b5831c9b2385cb1658a487b5396ffc2cdcc93d255a9",
+    "preflight/inputs.jsonl": "dd17dc546e6595f05f3548d4689600ca3181bf28219b57e8adf335960340310c",
+    "preflight/one_dev.csv": "208e1296817de91abbcc1afa2c3b0a518feb91fcb795f6234b4370c72c65b375",
+    "preflight/one_dev.jsonl": "49fa1b25c9fd2d2fddf079394576680d72b3411f3b0e778a069fd550c373a317",
+    "preflight/provenance.json": "4048d7bf4ece3b7f2a518c83138504f3b4b1d8a21c18d1ce59fda50c4a853082",
+    "preflight/targets.csv": "259bce2267fdaf9514cc9bcb1487c6bef08f230a7bf9b531761e4d083ae47575",
+    "preflight/zero_variance.csv": "cc189a6a212386d71cc889137c4bf6197c461952628df4f80a6ed3c365de934e",
+    "preflight/zero_variance.jsonl": "3a6f8c849c9184f8846970b64ff6ea831b1bdebfdbdc8c04fe1b8b8abe93da96",
+    "preflight.py": "f3e942fcb5d0b6cb91545b6b9b5921f34ef5e8b9f9a3be7a2032d8945153f91e",
+    "prepared.json": "5731812948627e189d1dfdb364c3e56087250d7d98735d1c7caf0e2b0d337ab6",
+    "PROTOCOL.md": "73bf992f482161a5e268aa218ce606c4820a95cfc40af89dd367b96d4776eb74",
+    "run.py": "64964b36a9e8ebc82fe086c8677557d2154e50c5423611e053ca22fabd068f5b",
+    "runtime.txt": "530baa23ee68c7c59d4b70a1c79e01a19869faf83085e38e45350a2a0507a28e",
+    "scoring.py": "d40a35e98e7f703e40963f8ebdb1a10fff798ecef69df790ab241768c4dcadad",
+    "verify_freeze.py": "62bfd63bfe635d0295e672044b04a36675c5ee666d21d225bec8f7e80f18ce51",
+    "worker.py": "8832fb378e2ac83133564765b1ff2301acf5e7f8cbff0e2f0f1e8c7b26890fc5"
+  },
+  "python_roots": [
+    "."
+  ],
+  "utc": "2026-12-02T00:35:42.396543+00:00"
+}

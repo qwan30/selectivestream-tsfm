@@ -1,0 +1,43 @@
+{
+  "run_id": "amplitude-v1",
+  "executor_session": "codex-study-execution",
+  "protocol": "study/amplitude/PROTOCOL.md",
+  "analysis": "study/amplitude/PROTOCOL.md",
+  "rubric": "study/amplitude/PROTOCOL.md",
+  "lineage": "results/amplitude-v1/lineage.tsv",
+  "pilot_receipts": "results/amplitude-v1/pilot-receipts.jsonl",
+  "expected_attempt_ids": [
+    "oracle-proof",
+    "invariance"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "study/amplitude/PROTOCOL.md": "46e6435433e6a368532ea096ffbc5dcc4af902a8c06f038bc9485479c32be050",
+    "results/amplitude-v1/pilot-receipts.jsonl": "c7c79e009b9db874a246692b3a023e5c17e9d349c5576a21471a52edc7ea625b",
+    "results/matched-budget-v1/fit/receipt.json": "e17990fefebc5a4a94c58ed7a6bfcafe6a73c0796fec8a54dc4ef5e7ecabca96",
+    "results/matched-budget-v1/fit/long/students/kd-401.pt": "44b554112330ee258801fa689dadd3a5b23af0fee1f6767a9b497316ef120108",
+    "results/matched-budget-v1/fit/long/students/kd-402.pt": "5578d47c8177cbb9a16053c848faeb2dc3cadb14528a358cc6bad46a67616c47",
+    "results/matched-budget-v1/fit/long/students/kd-403.pt": "f5f72e7bee2a43dea64b8b3897a0a2fab89d0f84b2a0326e922df36c3d6af083",
+    "results/matched-budget-v1/fit/long/students/kd-404.pt": "fbd245521856e82a15d3a7b940431cbfa04592694194f8569fb4beff3f81df6a",
+    "results/matched-budget-v1/fit/long/students/kd-405.pt": "1392a58f59efbb89acd343364a6f50ef9367e41b32313bb622c7553f5c57324b",
+    "results/amplitude-v1/theory.json": "e56a40ff62a4934081e237930a6bbe7e8ac11df9d6e437f1da2b8801d8c59351",
+    "results/amplitude-v1/pilot-tests.txt": "05bdff6c3fc4446f84015e0c85038f68d926e3935cbe3cd8fd1c3f1f97c0e74a",
+    "study/amplitude/run_study.py": "887507ec85a2c2d9d0ef5ebf2d87b4dfd40302ed9372cf488d7309ee2ccfd216",
+    "study/amplitude/generator.py": "cf95e6b6965362871221302a0211140333b58a793f469b18f68e9ed8cb38851d",
+    "study/amplitude/theory.py": "6d0acbdc80f3d6b872c117b3d06a9ed95594149ecfec23597365f388194ad40d",
+    "study/amplitude/test_generator.py": "7dbc6de76d62602bea18c7795ebdb7a5a71b16e8aeb45669ef832430c5af8985",
+    "study/amplitude/test_scoring.py": "43103cc4f74ff0aaf8d031322781277d7172d7f7cde149a0000e61b382ec26c4",
+    "results/amplitude-v1/registration.json": "4f74999cbff641995e6218984b7aaeaf6a0fa7fb5c27e2c102446e20e47f091e",
+    "results/amplitude-v1/calibration.json": "7ea543d79c0d4da4c55daf38bba78d6d93a92739e198a0bdd648dd2c60263291",
+    "results/amplitude-v1/lineage.tsv": "5c8bc0bdf8ead6394f0db3fac14ca50702c10c3ab1f5734b7c3f2d83ed0b328a",
+    "results/amplitude-v1/dev.csv": "6825995c413c29f1a9e2db964866bfcd2840530c0ba30f2b2442eb57662bd645",
+    "results/amplitude-v1/tune.csv": "2c5040e5d907b21d71fd2be739732a9ef46221b25e00b9163bf55425d2d4dedd",
+    "results/amplitude-v1/verify.csv": "49e1b7bb22c9f8365138c63b89077a5f6ad8ec1ced74e0c5269a5e6182c57a50",
+    "results/amplitude-v1/tuning_curves.csv": "f9125a20973aad6493c6303d5b62f3828c859d3415a168d3978ba7eff782ea77",
+    "evaluation/matched_budget.py": "9fd49a15e39eaeff46587712447f1f67428f03086dfcb1c37fd6c5fdd68f0fbf",
+    "evaluation/score_first_return_pilot.py": "e311145503336f1337f1f40c00ca55f7afd9d936560a0efd21266f3ca9280b47",
+    "colab/first_return_pilot.py": "b4b02787c4c10b373cd06f3ba3842e06ee943bcd82407ab368a77a36e0160d1f",
+    "colab/run_colab_ultra_v1.py": "17bf316649dec8f2143b96be96c102c4c11cdde9848e7459df7f86708af244b5",
+    "study/matched-budget-v1/lineage.tsv": "0856b5b1df4de78bf1302b5745632a9dbcb459a7face2192b49849b20197cff0"
+  }
+}

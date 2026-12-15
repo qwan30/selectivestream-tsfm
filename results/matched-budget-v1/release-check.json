@@ -1,0 +1,64 @@
+{
+  "verified_utc": "2026-12-08T13:02:57.642973+00:00",
+  "prior_zip_sha256": "88898c3e04000a72e7143f660f94b6318bec26a3d0a0f25e0f6869e4b5c35b5f",
+  "archive_sha256": "43327495af9d0afa5b73a5a23589f2b66cd62f50ac06f17240d7c46995a6fad2",
+  "archive_bytes": 28070560,
+  "archive_members": 143,
+  "manifest_files": 142,
+  "pdf_sha256": "e228e56efe715e10f9ece52c89f74c3798e575bf1b7874fd8f9ada631992bd25",
+  "metrics_sha256": "c93b4707497d9683ad8f30284130487642976bc70c6abeaa142c9b57c0ed1fc0",
+  "frozen_policies_byte_identical": true,
+  "forecasts_byte_identical": true,
+  "outcomes_regenerated_byte_identical": true,
+  "metrics_byte_identical": true,
+  "earlier_pilot_metrics_byte_identical": true,
+  "all_files_after_paper_rebuild_byte_identical": true,
+  "checkpoint_replay_device": "cpu",
+  "fit_rerun": false,
+  "stages": {
+    "fit": {
+      "code": 0,
+      "seconds": 0.437
+    },
+    "bound": {
+      "code": 0,
+      "seconds": 0.76
+    },
+    "calibrate": {
+      "code": 0,
+      "seconds": 28.448
+    },
+    "predict": {
+      "code": 0,
+      "seconds": 23.051
+    },
+    "regenerate_outcomes": {
+      "code": 0,
+      "seconds": 6.55
+    },
+    "metrics": {
+      "code": 0,
+      "seconds": 3.824
+    },
+    "pilot_inputs": {
+      "code": 0,
+      "seconds": 0.181
+    },
+    "pilot_metrics": {
+      "code": 0,
+      "seconds": 2.14
+    },
+    "paper_assets": {
+      "code": 0,
+      "seconds": 2.449
+    },
+    "pdf": {
+      "code": 0,
+      "seconds": 2.244
+    },
+    "all_hashes": {
+      "code": 0,
+      "seconds": 0.305
+    }
+  }
+}

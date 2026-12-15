@@ -1,0 +1,8 @@
+D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 4.57.6. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\peft\utils\save_and_load.py:364: UserWarning: Could not find a config file in amazon/chronos-2 - will assume that the vocabulary was not modified.
+  warnings.warn(
+Could not estimate the number of tokens of the input, floating-point operations will not be computed
+D:\projects\research-paper-2\.venv-pilot\Lib\site-packages\peft\utils\save_and_load.py:364: UserWarning: Could not find a config file in amazon/chronos-2 - will assume that the vocabulary was not modified.
+  warnings.warn(
