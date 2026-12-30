@@ -1,0 +1,9 @@
+{
+  "files": {
+    "revisions/R8/R8_LOCK.json": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "revisions/R9/LocalProof.lean": "4d4e2f2831a3b547c66a2cce320af3bd1fed73c1ee5f42ce72bc6804e7499c16",
+    "revisions/R9/SPEC_LOCK.json": "2e3a3fc2277e0e77ee49584ff2559de8de29635ba9d93027a1f9b1ee5b949e38",
+    "revisions/R9/grade.py": "ee02dd1e49a7720ee9b2df5418b2831b9e3e95a7c1123891d4063b3e52ced890"
+  },
+  "version": 1
+}

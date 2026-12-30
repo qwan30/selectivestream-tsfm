@@ -1,0 +1,39 @@
+{
+  "version": "C005Branches-v1",
+  "mode": "frozen Prop fallback",
+  "permitted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "Spec/Claims.lean": "948f15a7e3b2f92a7241749c1b42bd5cfcf95dafe76d790aa125e950dbe7991a",
+    "Audit.lean": "a373c1d7831ec7383f358e5422096a7f12c82c0b0d22b8d173849f44fe5883a4",
+    "Challenge.lean": "0eb0d32b4edeb5b7098537d355975fdbb35152128be157b1562dea9b9c61610b",
+    "lean-toolchain": "f28855f24b5253d7e8949f38027066a06cdde238520086d421ba7ad24c27a691",
+    "lakefile.toml": "2fc4fdabdaec3e2a6333a6563aa53c712dee5bb962177c2878b0703ebe6ee03b",
+    "lake-manifest.json": "63b5849438cea8dd95a0ac77f506c4a0caa9dca9682d7754770599ef7634c11a",
+    "scripts/check.py": "2d05128426c8393051d4c24dce65755e1677e4a41dca588d973d68ebe73e2838",
+    "evidence/protocol.txt": "0439e803c8c87d6d6c05c3ba4c93e3f9d5edd3bd487507b04484278af4f03264",
+    "evidence/inputs.json": "5dc3983ce56dd9b404a66efc944c0618eea76ac7d3ded18b83dbfa44ebc975a3",
+    "SPEC_LOCK.json": "af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a",
+    "Solution.lean": "d136d635d04b78892bda6e82d0b514fdb9764f3de478cce69ae3e785afbe8c92",
+    "extension/Spec.lean": "f820d6e419ee9eb6681f5b05b6b62898c8dc9f2c1d87911dc56a6d6f3f7b2a89",
+    "extension/Mapping.md": "c72d1eea666cfd7d2eebd822a237b41a7c495b5a27bd00b166de0e4d1265029d",
+    "extension/Audit.lean": "cb9e6b0230d17d837452f3eae373dcedafea5ad800b879a52b0c50610afa7b92",
+    "extension/check.py": "d1883640fd487809a6f04925e3b3a4e6dbf1ff08c95c9d9ba3cdc32f33221990",
+    "extension/SPEC_LOCK.json": "040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8",
+    "extension/Proof.lean": "dd570ff646943aebe56b4416aa15fdb79ddd7d8b04df58b973796c699a313d20",
+    "extension/Crossing.lean": "ce9b0470f897afa17a0bd2c48c9ad6396b8b448d45a53eb253d1c233fc1ff860",
+    "crossing/Audit.lean": "2f97cbb8ab12256502d624501d1197d98ae616639b105614df1990a4a7c3b820",
+    "crossing/Targets.lean": "e1b52adc33b689f9c14ec544c5621291b62dcb863591df63106ea16fb6b92af5",
+    "crossing/check.py": "4dc2beeeb0eb7ece356b3e0f3aa0d1c3beef04b6fb27408497dd1e44ce61462f"
+  },
+  "claims": {
+    "C005Branches": [
+      "Candidate.C005Branches",
+      "Proof.branches"
+    ]
+  },
+  "parent": "040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8"
+}

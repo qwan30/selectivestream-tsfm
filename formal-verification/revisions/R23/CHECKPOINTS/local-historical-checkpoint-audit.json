@@ -1,0 +1,41 @@
+{
+  "task_id": "local-historical-checkpoint-audit",
+  "attempt": 1,
+  "timestamp": "2026-12-29T13:55:08.394853+00:00",
+  "status": "BLOCKED_EXTERNAL",
+  "blocker_id": "EXT-HOLDOUT-LABELS",
+  "evidence": {
+    "historical_weights": [
+      {
+        "path": "results/matched-budget-v1/fit/short/teacher/finetuned-ckpt/adapter_model.safetensors",
+        "exists": true,
+        "size": 4854584,
+        "sha256": "026820225a36abfd6ada8bc6ea5c95889403afa70f30088d36d0dab379595b2b"
+      },
+      {
+        "path": "results/matched-budget-v1/fit/long/teacher/finetuned-ckpt/adapter_model.safetensors",
+        "exists": true,
+        "size": 4854584,
+        "sha256": "8a4c4656afa4074d10360b049b59aca90f7a520d37f7634c33c13c4a4f4a25f4"
+      },
+      {
+        "path": "results/first-return-transfer-v2/pilot-20261208/cloud/teacher/finetuned-ckpt/adapter_model.safetensors",
+        "exists": true,
+        "size": 4854584,
+        "sha256": "f6ca624ce590e99a5e749c43ac4b9683f94fe696390b27dce43b5261edd26874"
+      }
+    ],
+    "adapter_config_base_model": "amazon/chronos-2",
+    "public_v9_weight_scan": {
+      "pt": 0,
+      "pth": 0,
+      "ckpt": 0,
+      "safetensors": 0,
+      "bin": 0,
+      "onnx": 0
+    },
+    "factory": "evaluation/predict.py requires a caller-supplied module:factory; no v9 factory was found"
+  },
+  "disposition": "Historical local adapter files exist, but their receipts identify matched-budget-v1 and pilot training rows. They cannot qualify as a v9 deployment scorer or prove sealed-split provenance. No weights were copied or used to generate a holdout score.",
+  "next_action": "Require a compatible frozen scorer factory/checkpoint with deployment provenance and a fresh sealed-split score receipt."
+}

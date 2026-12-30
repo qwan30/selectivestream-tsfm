@@ -1,0 +1,40 @@
+trial 6 freeze matches 513 distinct expected keys
+study 6 freeze matches 3084 distinct expected keys
+C016 256 0.6400722019466656 250 249
+C020 0 ('gaussian', 0.02) gaussian -0.0035267454909567175 0.00026296749914040893
+C020 1 ('gaussian', 0.035) gaussian -0.0009690872751403345 0.00024153256525626804
+C020 2 ('gaussian', 0.05) gaussian -0.0002475207930415224 0.00013363165766193397
+C020 3 ('student_t3', 0.02) gaussian -0.006916358965318836 0.00016484703015112387
+C020 4 ('student_t3', 0.035) gaussian -0.003219726402040768 0.0003995301748347252
+C020 5 ('student_t3', 0.05) gaussian -0.0009583554590318344 0.00032515304281981183
+C020 6 ('gaussian', 0.02) laplace -0.0033569433175294483 0.00024870345356370685
+C020 7 ('gaussian', 0.035) laplace -0.0020402398244596665 0.00032852651622072154
+C020 8 ('gaussian', 0.05) laplace -0.0007905931085241957 0.00021265842012195557
+C020 9 ('student_t3', 0.02) laplace -0.006614082366365404 0.0002209915537994371
+C020 10 ('student_t3', 0.035) laplace -0.005094544588587657 0.0001932796922484853
+C020 11 ('student_t3', 0.05) laplace -0.003016615494352115 0.00026802350324834495
+C036 [(('gaussian', 0.05), {'gaussian': 0.01871626233914533, 'laplace': 0.02176129397408747})]
+C046 [0.0014948867363137918, 0.0014304281740507936, 0.0005507504155551146, 0.000862391643015437, 9.282952860247923e-05, 0.00013398483212835602] 0.013520514233908543 0.015898726335970004
+C047 summaries only {'mean': [[0.034999726640790256, 0.035372502843649824], [0.03499962917017466, 0.03543556719210058], [0.03500341816667239, 0.035577240965755146]], 'sd': [[3.6110532027492264e-05, 0.004856348893136517], [0.0005112191584160466, 0.006482095041939526], [0.000732893324086183, 0.0075406602573321645]]}
+C048 {'s': 0.08747344257535218, 'a_s': 0.8790743576892817, 'q_opt': 0.42000000000000015, 'mae_opt': 0.1889117262618982, 'mae_clip': 0.1988858770410145, 'mae_linear': 0.19888587704101152, 'excess_clip': 0.009974150779116314, 'excess_linear': 0.009974150779113317, 'linear_minus_clip': -2.9976021664879227e-15}
+C021 local review ledger [('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Google', 'NO_BLOCKERS'), ('Phase 1', 'OpenAI', 'SUCCESS'), ('Phase 2', 'Deterministic', 'PASS'), ('Phase 3', 'OpenAI', 'VERDICT: PASS'), ('Phase 3', 'Deterministic', 'PASS')]
+pdf 25154f220a9b942653a7a589c3db201c9e73a69215870dcd39df4ce1d1be50b5 16
+1 3659 Under review as submission to TMLR When does shrinkage beat  567a12644354720e82830070a7d1b8a9534888bb6a294a1aa8cc69ed18a854de
+2 4159 Under review as submission to TMLR novel event (Appendix A). 03d3db35a1ff646c9b0093aaed6fbfbb52d76918493e95e0d88b1ef9d420a761
+3 3779 Under review as submission to TMLR Clipped recall under a sy bb5ce172ac4c1a955b128b33d06d9576c0e5bd266ea617f6e1d683ebe179ca70
+4 3670 Under review as submission to TMLR positive support, so dL a f10a73b9a976f5c1b1a6a36c88cdc0fce83358eb989c01231e0a44e63470e9bc
+5 3213 Under review as submission to TMLR Writing w = 2asφ((m −ds(m 74df1570ccb9c134abfc227b6957bd60fe1bec1374cbf176d426c56d94ce9e90
+6 4254 Under review as submission to TMLR Learning the correction.  1ed0cb65c12656564f2ead8670aa4cb9cb465b27db1b3bd61877a08279dd25d4
+7 4368 Under review as submission to TMLR Return SD .01 .04 .07 .10 ae3ffa162f488b9dc16b33041f80feb6da178a54028c481f674b34b45aae5f9f
+8 2217 Under review as submission to TMLR 0.020 0.035 0.050 Target  93a128275e76f1d5655a66158bf862b0b73c099bb0c6c0d90bdfd4f2dfd92ab4
+9 4122 Under review as submission to TMLR is independent. The targe e2b16e2b93fb017117bd2587a50f64e64490d74de42eb5f28b6ace54c572a74f
+10 1299 Under review as submission to TMLR 0.0 0.5 1.0 1.5 Measured  c265a90451e41bb490640c72c4bf13f3bb688a5c24161e1c503c2ddb8ba50c76
+11 3713 Under review as submission to TMLR MAE under the same popula 2bf138b4820e937d170272e3a38e2d3d2277058cb2894facc006f385b8a422fc
+12 2203 Under review as submission to TMLR A limit without return la 8358bd98fe51fa2e5a75c1c42aaaf9b52d6fcf308008066e2423c3856576857a
+13 3008 Under review as submission to TMLR References BizITObs. n.d. e59f9c1452d6e25f395fdb40d58910b8448110cc692517d57dff33871cb1f00e
+14 4377 Under review as submission to TMLR A Field eligibility and s 8a4dd747a0aac033be27b84987a768f2b23d9e13d51bc229c69ccaf4c6d4863a
+15 3938 Under review as submission to TMLR deviations are 0.000093 a 58906eb3886edbf1e686daef1482b977b3fff40a50098d63868b30768fbdce8a
+16 963 Under review as submission to TMLR E Claim–evidence summary  8bca5c3563133621f3a2eb2192072ff699922390c9f997b33dfef82e4f24d7ce
+C022 overleaf matches 12
+C023 archive member count 234
+field-related filenames []

@@ -1,0 +1,13 @@
+round	material	evidence	decision
+1	v7 anonymous	01-opus/review.md and 01-gemini/review.md	Reject the current framing. Separate the anchor assumptions and compare the same harm.
+2	v8 13 pages	02-gemini/review.md	Disclose tuning and derive the intermediate optimum. Check each cut on the original grid.
+3	v8 14 pages	03-gemini/review.md	Add a fresh direct test of the proposed reversal. Preserve the resolution evidence.
+method	plateau-8260417	method.json and freeze.log	Approve held-out generation only for the frozen primary decision. No change to the old studies.
+4	v8 15 pages	04-gemini/review.md	Quantify the slope restriction, state both half-peak outcomes, clarify the earlier anchor and abstract. Preserve the locked grid.
+5	v8 15 pages	05-final/review.md	Focus the paper on the theorem and empirical reversal. Put historical and restricted-grid diagnostics in appendices.
+6	v8 16 pages	06-release/review.md	Introduce the waveform source, two-level rule, cut search and cost matching before comparing the earlier results.
+7	v8 16 pages	07-check/review.md	State what each MAE difference compares. Identify the scalar model in the title, distinguish two experimental settings from the uniqueness proof and remove secondary history from the abstract.
+8	v8 16 pages	08-audit/review.md	Lead with the two observation models and the field eligibility result. Condense the historical comparison and state calibration brackets.
+9	v8 16 pages	09-final/review.md	Extend the crossing proof to symmetric unimodal novel densities under exact history. Evaluate a broader grid including both endpoints in 128 new simulations at ten noise levels. Report the observed cost difference.
+10	v8 17 pages	10-review/review.md	Remove historical test results from the paper while preserving the archive. Derive the two-world bound and state when conditional label groups suffice. Number the sweep and separate previously overloaded notation.
+11	v8 12 pages	11-focused/review.md	Ready, 7/10. No technical blockers. Keep the reviewed bytes. Record optional caption, scale and visualization suggestions in the author report.

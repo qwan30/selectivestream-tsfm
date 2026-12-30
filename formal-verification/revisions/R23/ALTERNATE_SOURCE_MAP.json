@@ -1,0 +1,32 @@
+{
+  "revision": "R23",
+  "alternates": [
+    {
+      "key": "fsnet",
+      "original_url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+      "alternate_url": "https://arxiv.org/abs/2202.11672v2",
+      "title_match": "exact title match",
+      "provenance_status": "alternate full text available; original venue provenance not independently authenticated",
+      "current_citation_url": "https://arxiv.org/abs/2202.11672v2",
+      "current_citation_status": "CURRENT_MANUSCRIPT_USES_ALTERNATE"
+    },
+    {
+      "key": "dyname",
+      "original_url": "https://doi.org/10.1145/3774904.3792731",
+      "alternate_url": "https://arxiv.org/abs/2603.09062v1",
+      "title_match": "exact title match",
+      "provenance_status": "alternate full text available; original venue provenance not independently authenticated",
+      "current_citation_url": "https://arxiv.org/abs/2603.09062v1",
+      "current_citation_status": "CURRENT_MANUSCRIPT_USES_ALTERNATE"
+    },
+    {
+      "key": "saraf",
+      "original_url": "https://doi.org/10.1145/3770855.3817813",
+      "alternate_url": "https://arxiv.org/abs/2606.04135v1",
+      "title_match": "exact title match",
+      "provenance_status": "alternate full text available; original venue provenance not independently authenticated",
+      "current_citation_url": "https://arxiv.org/abs/2606.04135v1",
+      "current_citation_status": "CURRENT_MANUSCRIPT_USES_ALTERNATE"
+    }
+  ]
+}

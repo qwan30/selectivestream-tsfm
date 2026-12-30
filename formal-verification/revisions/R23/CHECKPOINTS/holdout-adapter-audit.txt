@@ -1,0 +1,15 @@
+# Holdout adapter audit
+
+## Measured repository facts
+
+- evaluation/predict.py requires an explicit adapter factory to convert JSONL histories into predictions.
+- evaluation/score.py requires prediction IDs to exactly match targets.csv forecast IDs and scores point forecasts by endpoint and group.
+- No adapter factory, model checkpoint, or calibration policy in the repository maps sealed inputs to the first-return v9 scalar protocol.
+- RobotShop inputs use 96-value histories with origin and history_times. Its targets use next_observed_calls.
+- Synthetic sealed inputs use history and cue_at. They do not expose the v9 runner's generated mu, old, b, x, u, and return variables.
+- release/first-return-v9/study/run.py accepts only its fixed synthetic protocol and cannot ingest these external files.
+- study-contract.md records zero qualified field events and no established deployment mode labels.
+
+## Disposition
+
+No valid holdout score receipt can be produced. Adding a last-value or zero adapter would invent an evaluation model and would misrepresent the sealed data as a v9 result.

@@ -1,0 +1,8 @@
+Fresh resumed final-blind review attempt
+timestamp: 2026-12-30T01:32:25.353674Z
+command: py -3.12 review/run_final_blind.py --round r23-resumed --only gemini
+artifact: current R23 PDF/ZIP/analysis hashes
+result: BLOCKED_ENVIRONMENT
+failure: agy OAuth authentication timed out after 60 seconds
+verdict: none generated
+policy: timeout is not approval and does not close ENV-FINAL-BLIND-AUTH

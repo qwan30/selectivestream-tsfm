@@ -1,0 +1,8 @@
+step	exit	verdict	command
+precheck	0	ACCEPT	Get-FileHash A0.md and all paths in v9r27/A/source.csv and v9r27/{SPEC_LOCK,PARTIAL_LOCK,R5_LOCK}.json files maps; Get-Content extension/Crossing.lean and v9r27/FullAudit.lean; verify.log
+preliminary	0	ACCEPT_PREFIX	Get-Content Full.lean -First 178, gates.txt, check.py, SPEC_LOCK.json; Get-FileHash seven entries relative to formal-verification; py -3.12 hashlib.sha256(Path('Full.lean').read_bytes().split(b'lemma totalNeg')[0].rstrip()); through.csv through.log prefix.log
+R6-review	1	STATIC	py -3.12 A/review.py; A/review.log; Get-Content Full.lean grade.py execute.py B/pre.md
+R6-review-utf8	0	STATIC	PYTHONUTF8=1 py -3.12 A/review.py; A/review-utf8.log; prior console cp1252 could not decode d05
+publication	0	UPDATED	Get-Content publish.py README.md ANALYSIS.md; Get-FileHash inputs; py -3.12 -B csv.DictReader v9r27/CLAIM_TRACEABILITY.csv on comma-delimited evidence; B/grade.log not yet present
+main	0	REVIEW	PYTHONUTF8=1 py -3.12 A/checklog.py clean.log decision.tsv; A/main.log
+replay	0	REVIEW	PYTHONUTF8=1 py -3.12 A/checklog.py B/grade.log B/replay.tsv; A/B.log

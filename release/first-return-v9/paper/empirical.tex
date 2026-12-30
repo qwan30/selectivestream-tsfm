@@ -1,0 +1,16 @@
+\section{Testing the reversal with empirical calibration}\label{sec:empirical}
+
+The proposition gives a reason to compare the two rules. It does not say whether the change in ranking survives estimation. We therefore vary return noise in a new simulation with uncertain history, an unknown center and Gaussian novel loads. Here harm is measured relative to the same available forecast for every rule. The fit uses samples of novel outcomes without knowing their law.
+
+\paragraph{What the forecaster observes.}
+Each episode has an unobserved center \(\mu\sim\mathrm{Uniform}[5,11]\) and shift \(A\sim\mathrm{Uniform}[-1.5,1.5]\). The observations are the means \(y\) and \(b\) of two successive constant regimes at \(\mu+A\) and \(\mu\). Each mean has independent Gaussian error with SD \(0.15/\sqrt{12}\). After maintenance a tag points back to the first regime. We score each forecast on the returning level \(\mu+A+sN\) and on a novel level \(\mu+U\), with \(N\) standard normal and \(U\sim\mathcal N(0,12)\). All draws are independent within an episode except that we share the episode and \(N\) between \(s=0.01\) and \(s=0.35\). The two noise levels bracket the exact-history example's crossover at 0.08747. That value need not transfer here.
+
+\paragraph{Learning the correction.}
+Write \(x=y-b\). We fit \(b+\operatorname{sign}(x)\min(|x|,c)\) and \(b+\alpha x\) by matching sample mean novel excess absolute error relative to \(b\) to 0.035. In particular the linear forecast is \((1-\alpha)b+\alpha y\). Both rules are translation equivariant. We bisect on \([0,3]\) for the slope and in the first bracket on a grid of spacing 0.1 for the cap. Neither primary fit uses return labels. Choosing a slope by calibration return error in addition to fitting a cap requires those labels (Appendix~\ref{app:grid}).
+
+\paragraph{One joint decision.}
+We fixed the protocol, code, parameters and disjoint random streams locally before generating test episodes. Each of 256 independent replications uses \(8\,192\) calibration episodes and \(4\,096\) fresh test episodes. We compute paired differences within a replication and Student intervals across replications, including refitting variation. The primary decision requires linear minus clipping return MAE to be positive at low noise and negative at high noise, both mean harms below 0.05, and the mean harm difference inside \((-0.005,0.005)\). The last condition uses two one-sided tests \citep{lakens}. All six one-sided tests must pass at 0.05 for this single intersection-union claim. Each endpoint of a central 90\% interval gives a one-sided 95\% bound. Inference is approximate.
+
+\paragraph{Results.}
+\input{empirical-results}
+\input{sensitivity}

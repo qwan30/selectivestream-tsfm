@@ -1,0 +1,17 @@
+{
+  "files": {
+    "extension/Decisions.lean": "a4385a713b1ac9570bee662fa255b789b44a479dc77d66025674e2b5ff1cf5b2",
+    "revisions/R6/R6_LOCK.json": "9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989",
+    "revisions/R7/SPEC_LOCK.json": "37ac0945956e1133d33740fce8167ab12fb11497cd5ca33602a5e9934ab2cc77",
+    "revisions/R8/A/prefreeze.md": "49a5e5799799bfacd664220749d8c1ef629f5cceea617c0ccb0b48766cafa4ce",
+    "revisions/R8/A/source.md": "ddf8a07c4f7cf2d891c369400d947567cf731a5dcb2377e4a33358deb971d94d",
+    "revisions/R8/B/prefreeze.md": "08439b37d21914030765ed91be5806082bf8b5a6bb1318c80364e04052535620",
+    "revisions/R8/B/source.md": "ffd88f80b5eb1368484c8db7b8c475b4b7677f9d075db2e46313d10916b7648c",
+    "revisions/R8/Pair.lean": "d1b22240adff4b98265e6266cb6398bb3456accf247fe76a46d60f3f651e0f45",
+    "revisions/R8/PairAudit.lean": "6267cfe7664e4bda9b56b46e720bfad6e8662233cd20541bc390cc251abb6813",
+    "revisions/R8/gates.txt": "b6e0e80b42b019eba777209400bcf8b065db2fd03ba44bf29d1974d376c814e3",
+    "revisions/R8/map.md": "a98f0ee05dd9c539e9371a55d2ee10cf83f702833877d256585e465aa7dcb163",
+    "revisions/R8/runner.py": "3033311f273e2225e4c1cbf7586d0e748ab418b9f9dd3dc5238ecd81b1bcf53c"
+  },
+  "version": 1
+}

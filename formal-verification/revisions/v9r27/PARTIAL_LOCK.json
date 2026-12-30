@@ -1,0 +1,9 @@
+{
+  "files": {
+    "revisions/v9r27/SPEC_LOCK.json": "fff55ba1ca8b52faaea9823ef40554c6a04ae40ee033e492bc6935b47961e587",
+    "revisions/v9r27/Steps.lean": "c9d7c4d9d762e96275a654405f1b5530f114b0c45b8344f7e0b50820f5df625c",
+    "revisions/v9r27/StepsAudit.lean": "ec18a15f45a198c1d767b9e12d337c4a1e8ff83c46891a6930b404c50b8f4c26",
+    "revisions/v9r27/partial.txt": "39bdf4e1d34e048af2002ed1f1c1211fb3acc1804a5331d7e9f56b5d3910102e"
+  },
+  "version": 1
+}

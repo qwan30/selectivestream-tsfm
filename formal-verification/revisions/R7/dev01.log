@@ -1,0 +1,46 @@
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:838:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:862:41: error: type mismatch
+  hs' ?m.43543
+has type
+  T → ℝ : Type
+but is expected to have type
+  q x ∈ Icc 0 1 : Prop
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:864:43: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  hsel
+has type
+  ℝ → T → X
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:885:9: error: invalid constructor ⟨...⟩, expected type must be an inductive type 
+  AEMeasurable obs ν →
+    Measurable select →
+      (∀ (x : X), select x ∈ Icc 0 1) →
+        let p := ∫ (x : T), hs' s x ∂ν;
+        Measure.map (hsel s) ν = Measure.map (hsel b) ν ∧
+          p = ∫ (x : T), hs' b x ∂ν ∧
+            regret ν (hs' s) (risk μ M (clip M c) s) (risk μ M (line M (Candidate.slope μ M c)) s) =
+                (1 - p) * (risk μ M (line M (Candidate.slope μ M c)) s - risk μ M (clip M c) s) ∧
+              regret ν (hs' b) (risk μ M (clip M c) b) (risk μ M (line M (Candidate.slope μ M c)) b) =
+                  p * (risk μ M (clip M c) b - risk μ M (line M (Candidate.slope μ M c)) b) ∧
+                0 <
+                    (risk μ M (line M (Candidate.slope μ M c)) s - risk μ M (clip M c) s) *
+                        (risk μ M (clip M c) b - risk μ M (line M (Candidate.slope μ M c)) b) /
+                      (risk μ M (line M (Candidate.slope μ M c)) s - risk μ M (clip M c) s +
+                        (risk μ M (clip M c) b - risk μ M (line M (Candidate.slope μ M c)) b)) ∧
+                  (risk μ M (line M (Candidate.slope μ M c)) s - risk μ M (clip M c) s) *
+                        (risk μ M (clip M c) b - risk μ M (line M (Candidate.slope μ M c)) b) /
+                      (risk μ M (line M (Candidate.slope μ M c)) s - risk μ M (clip M c) s +
+                        (risk μ M (clip M c) b - risk μ M (line M (Candidate.slope μ M c)) b)) ≤
+                    max (regret ν (hs' s) (risk μ M (clip M c) s) (risk μ M (line M (Candidate.slope μ M c)) s))
+                      (regret ν (hs' b) (risk μ M (clip M c) b) (risk μ M (line M (Candidate.slope μ M c)) b))
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:886:2: error: no goals to be solved
+D:\projects\research-paper-2\formal-verification\revisions\R7\dev01.lean:918:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (x : ℝ) in ?m.44642..?m.44643, |x - d| - |id x| ∂?m.44615
+W d : ℝ
+hd : |d| ≤ W
+h : Continuous fun u => |u - d|
+hz : ∫ (u : ℝ) in -W..W, |u| = W ^ 2
+⊢ (∫ (u : ℝ) in -W..W, |u - d| - |u|) / (2 * W) = d ^ 2 / (2 * W)
+'Proof.signBound' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.minimax' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

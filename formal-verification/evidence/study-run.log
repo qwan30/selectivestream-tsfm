@@ -1,0 +1,5 @@
+('run.py', 'replay') exit=0
+stdout
+PASS replay sens-9410723
+
+stderr

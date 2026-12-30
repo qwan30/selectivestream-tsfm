@@ -1,0 +1,17 @@
+{
+  "files": {
+    "revisions/R14/R14_LOCK.json": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+    "revisions/R14/SPEC_LOCK.json": "2bed0884aa261c81f854da6bc53aed1c46d6b47ac4cb52b8b4a4c7b68febb92a",
+    "revisions/R15/A/final.md": "3da9fed2e965ee25e07c4afde9ec45777108a1be284171c4e6ba11707261878d",
+    "revisions/R15/A/prefreeze.md": "d836bfaa534d4c5d85f0bcdb5c68b221147f20fa0d784684497db7dd439fd4dd",
+    "revisions/R15/A/source.md": "10ef32b80b8255825463e0d1eeb38ce97c01e5c79e55931e2896b90e6f1fa2c2",
+    "revisions/R15/B/final.md": "000c9930de8a016ac978745e86c6b7c827c8b2b54b136d60e4c6b51a743fc2f2",
+    "revisions/R15/B/prefreeze.md": "c5e3c6fda47d5c975d1b59cd890560371da046198b37903bf994142b8ad93bd5",
+    "revisions/R15/B/source.md": "10ef32b80b8255825463e0d1eeb38ce97c01e5c79e55931e2896b90e6f1fa2c2",
+    "revisions/R15/C006_CORRECTED_SPEC.md": "d209bfca2b0642eecb13168afabac2676c515f3fc1ba4cadf46cb2587351c158",
+    "revisions/R15/README.md": "bea910337fcb132f903cb595e61fa97593f42c74eca943a2d78f9c7d19857714",
+    "revisions/R15/c006_regression.py": "fab1bae760c313f0a686ae436f50f3cba793ec05ed8d7dd198e04c521c5680ba",
+    "revisions/R15/gates.txt": "82c6ed18b896d0d721f613fbf7fa6154fb7d652c4516f1657ac31505629fc86c"
+  },
+  "version": 1
+}

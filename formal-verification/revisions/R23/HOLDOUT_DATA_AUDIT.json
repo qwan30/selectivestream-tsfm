@@ -1,0 +1,28 @@
+{
+  "revision": "R23",
+  "measured": {
+    "robotshop_targets": {"path":"data/episodes/sealed_heldout/robotshop/targets.csv","rows":91,"sha256":"7c0eada4002539d51e274542f5489782ece17dc3b2b39cff969d9ff34d9c36d6"},
+    "synthetic_targets": {"path":"data/episodes/sealed_heldout/synthetic/targets.csv","rows":960,"sha256":"201216a3693bd9dd7db7cf80adc5c9730c6663fcae4ccfd6a154330dca232ad2"},
+    "robotshop_inputs": {"path":"data/episodes/sealed_heldout/robotshop/inputs.jsonl","rows":91,"sha256":"54fbb3bcfb7a1af2f97e14af691c4bd29874c996690e31976dc0e7607344bdf3"},
+    "synthetic_inputs": {"path":"data/episodes/sealed_heldout/synthetic/inputs.jsonl","rows":768,"sha256":"6ca49198b3eae2576693629bb5de00c5d9591ad1165841d3f2ea29390ffd410f"},
+    "robotshop_application": {"path":"data/sealed_heldout/robotshop/Application.csv","rows":8834,"sha256":"eb7599a1b7283cb8872e72a901cec5e77b1bf3602b1e8d2d5b5c3ae236269aa4"}
+  },
+  "qualification": {
+    "data_present": true,
+    "deployment_labels_verified": false,
+    "fresh_holdout_score_receipt": false,
+    "field_validation_status": "ZERO_QUALIFIED_FIELD_EVENTS per release/first-return-v9/study-contract.md",
+    "release_decision": "Do not claim deployment validation or broad external validity. Treat this as sealed local data pending a scoped, reproducible scoring receipt."
+  },
+  "public_repository_probe": {
+    "url": "https://github.com/qwan30/selectivestream-tsfm/tree/181856b9de645a64c0087b16d6b01f47c813e685",
+    "sealed_files_confirmed": true,
+    "adapter_status": "evaluation/predict.py exists, but no public factory maps the frozen sealed inputs to a validated deployment scorer receipt",
+    "checkpoint_status": "No .pt, .pth, .ckpt, .safetensors, or model weight blob found in the public tree",
+    "disposition": "Public repository does not supply deployment labels, a compatible checkpoint, or a qualifying fresh score receipt. EXT-HOLDOUT-LABELS remains OPEN.",
+    "recursive_tree_entries": 7371,
+    "recursive_tree_truncated": false,
+    "weight_extensions_found": {".pt": 0, ".pth": 0, ".ckpt": 0, ".safetensors": 0, ".bin": 0, ".onnx": 0},
+    "independent_recheck": "confirmed by second probe; no compatible checkpoint, factory, deployment labels, or qualifying score receipt"
+  }
+}

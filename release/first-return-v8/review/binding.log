@@ -1,0 +1,18 @@
+01-opus 16 Claude Opus 5.5 (High) f30817b0
+01-gemini 16 Gemini 4 Neon (High) b14f46a8
+02-gemini 13 Gemini 4 Hydrogen (High) 6049632f
+03-gemini 14 Gemini 4 Hydrogen (High) 72be8deb
+04-gemini 15 Gemini 4 Hydrogen (High) b54d215c
+05-final 15 Gemini 4 Hydrogen (High) 60403231
+06-release 16 Gemini 4 Hydrogen (High) 76526dd0
+07-check 16 Gemini 4 Hydrogen (High) a6493b2a
+08-audit 16 Gemini 4 Hydrogen (High) e8506df4
+09-final 16 Gemini 4 Hydrogen (High) 8d6e19f7
+10-review 17 Gemini 4 Hydrogen (High) a638324c
+11-focused 12 Gemini 4 Hydrogen (High) c3feb445
+zip 69715434 0fcda6c749385663c9965c2c358b9436a584d5d133cfb637e96f478ec0988ca9
+pdf 186913 e2b100d99359c867e859733896deda051a06d882a67835246c8391233bfdfc19
+analysis_receipt 32817 3812328877c5db555fc8acb7b670a9641cfdf6e2c67a54a52dc45cd8d708a924
+All evidence digests verified 269
+Anonymous PDF, 9 main pages, references on 10, appendices 11-12, smallest glyph 7.173098087310791
+PASS review chain and artifact integrity

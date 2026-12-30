@@ -66,16 +66,26 @@ if (
     or data["full"]["clip"] <= data["full"]["linear"]
 ):
     raise ValueError("ranking changed")
+
+
+def binned(steps):
+    def apply(x):
+        k = len(steps)
+        d = steps[min(int(abs(x) * k / 1.5), k - 1)]
+        return -d if x < 0 else d
+
+    return apply
+
+
 for k in [1, 2, 4, 8, 16]:
     row = data["levels"][str(k)]
     cuts = [1.5 * i / k for i in range(1, k)]
 
-    def step(x):
-        d = row["steps"][min(int(abs(x) * k / 1.5), k - 1)]
-        return -d if x < 0 else d
-
     check(
-        integrate(step, [-t for t in reversed(cuts)] + [0] + cuts, sx, sd), row["aba"]
+        integrate(
+            binned(row["steps"]), [-t for t in reversed(cuts)] + [0] + cuts, sx, sd
+        ),
+        row["aba"],
     )
     check(row["harm"], 0.035)
     if row["aba"] < data["levels"]["continuous"]["aba"] - 1e-8:
@@ -101,7 +111,7 @@ check(data["counterexample"]["harm"], 0.034748, 5e-7)
 check(len(data["refits"]), 64, 0)
 
 
-def verify_posterior(row):
+def verify_posterior(row, sd=sd, offset=0):
     # Marginal probability of each x times the conditional objective at its minimizer.
     def at(x):
         lo = max(-11, (x - 1.5) / sx)
@@ -135,7 +145,7 @@ def verify_posterior(row):
             points=[1.5 - 8 * sx, 1.5],
             epsabs=1e-10,
         )[0]
-        check(result, row[label])
+        check(result - (offset if label == "harm" else 0), row[label])
 
 
 def verify_refits(rows, deviations):
@@ -181,3 +191,135 @@ for r, h in zip(data["budgets"], [0.01, 0.02, 0.03, 0.035, 0.04, 0.05], strict=T
     check(integrate(lambda x: alpha * x, [0], sx, sd), r["linear"])
     check(integrate(lambda x: min(c, max(-c, x)), [-c, c], sx, sd), r["clip"])
 print("Posterior, 64 refits, six budgets and independent checks passed")
+
+
+# Independent adaptive integration of the matched policies and information ablations.
+decisions = json.loads(Path("decisions.json").read_bytes())
+offset = 0.25**2 / 144
+q = sqrt(sx**2 + 0.25**2 / 3)
+
+
+def verify_rule(case, row, h):
+    cap, slope = row["cap"], row["slope"]
+    hist = q if case == "unknown" else sx
+    noise = sd if case == "restricted" else 0.15
+    beta = -2 * 0.25**2 / (12 * q) if case == "unknown" else 0
+    if beta:
+        noise = sqrt(sd**2 - beta**2)
+    knot = cap / slope
+
+    def conditional(z, novel):
+        def loss(a):
+            d = min(cap, max(-cap, slope * (a + hist * z)))
+            f = d + beta * z
+            if not novel:
+                return risk(a - f, noise)
+            if case == "normal":
+                return risk(f, sqrt(12 + noise**2)) - risk(0, sqrt(12 + sd**2))
+            return (f**2 + noise**2 - sd**2) / 12
+
+        cuts = [j - hist * z for j in (-knot, knot)]
+        return (
+            quad(loss, -1.5, 1.5, points=cuts, epsabs=1e-12)[0]
+            * exp(-z * z / 2)
+            / (3 * sqrt(2 * pi))
+        )
+
+    split = abs(1.5 - knot) / hist
+    for novel in (False, True):
+        val = quad(
+            conditional, -11, 11, args=(novel,), points=[-split, split], epsabs=1e-11
+        )[0]
+        check(val, h if novel else row["aba"])
+    check(row["harm"], h, 1e-10)
+
+
+for case in ["known", "unknown", "restricted", "normal"]:
+    for row in decisions[case].values():
+        verify_rule(case, row, 0.035)
+for h, group in zip(
+    [0.01, 0.02, 0.03, 0.035, 0.04, 0.05], decisions["known_curve"], strict=True
+):
+    for name, row in group.items():
+        if row:
+            verify_rule("known", row, h)
+        elif (name, h) != ("hybrid", 0.05) or 0.82**2 * (
+            0.75 + sx**2
+        ) / 12 - offset >= h:
+            raise ValueError("unexpected missing match")
+
+for name, row in decisions["binary"].items():
+    slope = dict(clip=1, linear=row["parameter"], hybrid=0.82)[name]
+    cap = 2 if name == "linear" else row["parameter"]
+
+    def member(a, novel):
+        def integrand(z):
+            d = min(cap, max(-cap, slope * (a + sx * z)))
+            val = d * d / 12 - offset if novel else risk(a - d, 0.15)
+            return exp(-z * z / 2) * val / sqrt(2 * pi)
+
+        return quad(integrand, -11, 11, epsabs=1e-12)[0]
+
+    check((member(0.1, False) + member(2, False)) / 2, row["aba"])
+    small, large = member(0.1, True), member(2, True)
+    check((small + large) / 2, 0.035)
+    check((small + 3 * large) / 4, row["mixture75_harm"])
+
+for k in [1, 2, 4, 8, 16]:
+    row = decisions["known_bins"][str(k)]
+    cuts = [1.5 * i / k for i in range(1, k)]
+    check(
+        integrate(
+            binned(row["steps"]), [-t for t in reversed(cuts)] + [0] + cuts, sx, 0.15
+        ),
+        row["aba"],
+    )
+    check(row["harm"], 0.035)
+verify_posterior(decisions["known_bins"]["continuous"], 0.15, offset)
+c, a = data["oracle"]["cap"], data["oracle"]["alpha"]
+
+
+def gap(s):
+    return (
+        quad(
+            lambda m: risk((1 - a) * m, s) - risk(max(m - c, 0), s), 0, 1.5, points=[c]
+        )[0]
+        / 1.5
+    )
+
+
+check(brentq(gap, 0.01, 0.5), data["crossing_exact_history"])
+print("Matched policies, mixtures, known-center bins, posterior and crossing passed")
+
+
+def verify_thresholds(rows):
+    np.testing.assert_allclose([row["cut"] for row in rows], np.arange(1, 61) / 40)
+    for row in rows:
+        cut = row["cut"]
+        for j, d in enumerate(row["steps"]):
+
+            def mass(a):
+                right = ndtr((a - cut) / sx)
+                return (right if j else ndtr(a / sx) - right) / 1.5
+
+            def gradient(a):
+                return mass(a) * (
+                    erf((d - a) / (sd * sqrt(2))) + row["penalty"] * d / 6
+                )
+
+            check(quad(gradient, -1.5, 1.5, points=[0, cut], epsabs=1e-12)[0], 0)
+        check(row["harm"], 0.035)
+        if not 0 < row["steps"][0] < row["steps"][1] < 2 or row["penalty"] <= 0:
+            raise ValueError("invalid constrained solution")
+    for row in [min(rows, key=lambda v: v["aba"]), rows[25], rows[29]]:
+        cut = row["cut"]
+
+        def rule(x):
+            return np.sign(x) * row["steps"][int(abs(x) >= cut)]
+
+        check(integrate(rule, [-cut, 0, cut], sx, sd), row["aba"])
+    check(rows[29]["aba"], data["levels"]["2"]["aba"])
+
+
+verify_thresholds(decisions["restricted_two_steps"])
+print("All 60 threshold stationarity checks passed")

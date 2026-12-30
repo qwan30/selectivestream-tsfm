@@ -1,0 +1,23 @@
+{
+  "revision": "R23",
+  "status": "BLOCKED",
+  "verdict": "blocked",
+  "reviewer": "independent-r23-audit-subagent",
+  "review_scope": "R23 orchestration artifacts, current-v9 citation scope, and release gates",
+  "source": "../../formal-verification/revisions/R23/FINAL_REVIEW_RECEIPT.json",
+  "pdf_sha256": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a",
+  "zip_sha256": "20d14302cdfa9cf37ac79f8ce6bd60789bbfc82ca6dd063325eecd106dcee313",
+  "analysis_receipt_sha256": "ea72dc2d9462c853889637a40c16bd810564ecd2a52bfa0cb50dd2bf7dad44b2",
+  "blocking_ids": [
+    "EXT-REVIEW-PROVENANCE",
+    "EXT-HOLDOUT-LABELS",
+    "ENV-FINAL-BLIND-AUTH"
+  ],
+  "environment_attempt": {
+    "command": "py -3.12 review/run_final_blind.py --round r23 --only gemini",
+    "status": "BLOCKED_ENVIRONMENT",
+    "evidence": "formal-verification/revisions/R23/CHECKPOINTS/final-blind-auth-failure.txt"
+  },
+  "release_decision": "private AI-reviewed draft only until external blockers close",
+  "citation_scope": "PASS_CURRENT_V9_SCOPE_9_ENTRIES"
+}

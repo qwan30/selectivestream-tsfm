@@ -1,0 +1,7 @@
+source	0	READ	Get-Content v9 crossing.tex symmetric-novel.tex and extension/Crossing.lean; Select-String manuscript.tex; Import-Csv CLAIM_TRACEABILITY.csv; Get-FileHash per source.csv
+prefreeze	0	ACCEPT_TARGET	Get-Content per pre-input.csv and Get-FileHash; py -3.12 -B compare C006 and localLoad bodies, one difference in restriction of density equality
+audit	0	ACCEPT_TARGET	Get-Content R14/OptimalAudit.lean,R14/map.md; Get-FileHash per audit-input.csv
+py -3.12 -B A/verify.py	0	A/verify.log	0FFF0DF40AD0CAC89E15338F2B528639772F4EFB387D05694A0089B1890C924E
+py -3.12 -B A/checklog.py clean.log decision.tsv	0	A/clean.log	A26ED5D8DCB836859562B2DB74271812719E594A691FBD280FCBC0AB2A24C8B4
+py -3.12 -B A/checklog.py B/grade.log B/replay.tsv	0	A/B-grade.log	B237D1812D7815031D719776F2173F742CEBA4159829DCAF0355E9C37B9060DB
+registry	0	IN_MEMORY_ONLY	py -3.12 -B - using SHA-pinned publish.py registry transformation from rows=list to before --check with R12 inputs; 26 CLOSED 39 BLOCKED 1 OPEN and all prior R14_evidence paths present

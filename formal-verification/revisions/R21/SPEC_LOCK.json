@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    "revisions/R21/COMPLETED_SCOPE_AUDIT.md": "a03f032aa25bb9224552656b33932b7960d71284318f6d78b83eb41405867ae2",
+    "revisions/R21/A.md": "00c5debabe93dea047acdc2e86a8dcad9333bde176c60de2ecf9933fb23418a9",
+    "revisions/R21/B.md": "3dddfe993965b9dcf3c5319c1d29f282360391bd7461deeba15fda74a5d9bc3a",
+    "revisions/R14/CLAIM_REGISTRY.md": "d7dd6e12858fe1e5983e379327af9efa903f603860e6662af33c5296408982e6",
+    "revisions/R14/clean.log": "e0cc68f3614b6b8cf35ee1fcfb504bf0e3c98194ae10285ba9d3f7407b1bf75e",
+    "revisions/R14/B/grade.log": "538825ac35ab8572d2383bb9265538a26f4fc35966c0144a8c0c600184a0bee2",
+    "revisions/R15/c006_regression.py": "fab1bae760c313f0a686ae436f50f3cba793ec05ed8d7dd198e04c521c5680ba",
+    "revisions/R18/FINAL_VERIFICATION_REPORT.md": "57d05ef18ebbbce214ceaee1c47abb3204b6ec3a99678b52cca69cd263d380cf",
+    "revisions/R19/EXTERNAL_BOUNDARY_AUDIT.md": "a71fb524405440d919a8632bd38ac6da08f991f23c38135d38ae41b2760401b9",
+    "revisions/R20_EXACT_AXIOM_AUDIT.md": "e97571603b0c0d1a112ca4ffda93dab1c12a683b9803eba4db5b95ddffdeaa27",
+    "R20_SPEC_LOCK.json": "58e2561426de016a080f7b815e06d7c32bb9dd3d25fcad22ac0e926574a96c1b",
+    "revisions/R21/CONSISTENCY_MANIFEST.md": "4959a1f9a8e1cef26a3a4e75198122d117de1e2ed5bc6a409f2bf11aa3c108a5"
+  }
+}

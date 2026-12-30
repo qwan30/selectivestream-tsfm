@@ -1,0 +1,22 @@
+test_far_denominator (__main__.ArithmeticTests.test_far_denominator) ... ok
+test_macro_micro (__main__.ArithmeticTests.test_macro_micro) ... ok
+test_paired_mae (__main__.ArithmeticTests.test_paired_mae) ... ok
+test_pp_vs_relative (__main__.ArithmeticTests.test_pp_vs_relative) ... ok
+test_empirical_table_not_replication (__main__.GateTests.test_empirical_table_not_replication) ... ok
+test_no_counterexample_not_refutation (__main__.GateTests.test_no_counterexample_not_refutation) ... ok
+test_not_run_cannot_verify (__main__.GateTests.test_not_run_cannot_verify) ... ok
+test_omitted_claim (__main__.GateTests.test_omitted_claim) ... ok
+test_same_votes_wrong_fidelity (__main__.GateTests.test_same_votes_wrong_fidelity) ... ok
+test_stale_revision (__main__.GateTests.test_stale_revision) ... ok
+test_unresolved_disagreement (__main__.GateTests.test_unresolved_disagreement) ... ok
+test_valid_scoped_and_blocked (__main__.GateTests.test_valid_scoped_and_blocked) ... ok
+test_wrong_theorem_name (__main__.GateTests.test_wrong_theorem_name) ... ok
+test_deleted_file (__main__.LockTests.test_deleted_file) ... ok
+test_mutation_and_relock (__main__.LockTests.test_mutation_and_relock) ... ok
+test_rewritten_lock_digest (__main__.LockTests.test_rewritten_lock_digest) ... ok
+test_traversal_and_symlink (__main__.LockTests.test_traversal_and_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.102s
+
+OK

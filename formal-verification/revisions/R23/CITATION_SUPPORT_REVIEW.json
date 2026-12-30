@@ -1,0 +1,94 @@
+{
+  "revision": "R23",
+  "basis": [
+    "CITATION_SENTENCE_SUPPORT.json",
+    "CITATION_CLAIM_MAP.json",
+    "CITATION_FULLTEXT_AUDIT.json"
+  ],
+  "review_rule": "Only the narrow sentence actually used in the manuscript is evaluated. Identity or topical overlap is not used to widen a claim.",
+  "reviews": [
+    {
+      "key": "adaptivecrc",
+      "claim_ids": [
+        "C015",
+        "C055"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work studies conditional/conformal risk control and performance guarantees. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "dyname",
+      "claim_ids": [
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes experts for online forecasting under concept drift. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "lakens",
+      "claim_ids": [
+        "C008"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited primer describes equivalence tests, TOST, and prespecified bounds. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "fsnet",
+      "claim_ids": [
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes fast/slow online forecasting and memory for recurring patterns. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "memcast",
+      "claim_ids": [
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes memory and retrieval of historical patterns for forecasting. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "altt",
+      "claim_ids": [
+        "C015",
+        "C055"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work studies learn-then-test selection with finite-sample risk guarantees. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "cep",
+      "claim_ids": [
+        "C008",
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes a pool for recurring concept drift in online forecasting. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "onenet",
+      "claim_ids": [
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes online ensembling for forecasting under concept drift. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "saraf",
+      "claim_ids": [
+        "C017"
+      ],
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "reason": "The cited work describes retrieval-augmented forecasting under non-stationarity. Sentence-level evidence is recorded in CITATION_SENTENCE_SUPPORT.json."
+    },
+    {
+      "key": "chronos",
+      "claim_ids": [],
+      "support_status": "OUT_OF_SCOPE_CURRENT_MANUSCRIPT",
+      "reason": "Present in the measured v6 gate but absent from current first-return-v9 bibliography."
+    }
+  ],
+  "overall_status": "PASS_CURRENT_SCOPE",
+  "release_effect": "Current-v9 citation support is complete for retained entries. Historical v6 gate extras remain documented as out of scope."
+}

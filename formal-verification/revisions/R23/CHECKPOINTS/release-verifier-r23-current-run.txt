@@ -1,0 +1,14 @@
+Official release verifier current-artifact run
+
+Command
+`PYTHONUTF8=1 py -3.12 C:\Users\NITRO\.codex\skills\wf-research\verify_release.py release/first-return-v9/release-manifest.json --strict-blind-manifest --check-urls`
+
+Measured result
+- Process exit code: 0
+- Output: `PASS release release\\first-return-v9\\release-manifest.json`
+- Bound PDF SHA-256: `89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a`
+- Bound ZIP SHA-256: `20d14302cdfa9cf37ac79f8ce6bd60789bbfc82ca6dd063325eecd106dcee313`
+- Bound analysis receipt SHA-256: `ea72dc2d9462c853889637a40c16bd810564ecd2a52bfa0cb50dd2bf7dad44b2`
+
+Disposition
+The official verifier, strict double-blind manifest gate, and live URL checks pass for the current artifact. This closes the verifier-performance environment issue. External provenance, holdout qualification, and fresh reviewer authentication remain separate blockers.

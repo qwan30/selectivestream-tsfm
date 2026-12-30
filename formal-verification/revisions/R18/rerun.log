@@ -1,0 +1,109 @@
+> py -3.12 -B revisions/v9r27/provenance.py
+snapshot 39 mismatch []
+members 295 checked by receipt 293 mismatch [] unlisted ['analysis-audit.json', 'analysis-receipt.json']
+archive 234 disagree with package.py source 0 []
+manifest direct equality True
+trial/run.py archive path tokens 0
+study/run.py archive path tokens 0
+final-blind-gemini-r1 pdf match True zip match True extracts 23
+final-blind-openai-r1 pdf match True zip match True extracts 23
+Masks and timestamps cannot be authenticated by local file equality.
+EXIT=0
+> py -3.12 -B revisions/v9r27/extracts.py
+receipt byte parity True
+final-blind-gemini-r1 non-archive analysis/trial/study code 12 not in extract list ['analysis/figure.py']
+normalized text missing []
+final-blind-openai-r1 non-archive analysis/trial/study code 12 not in extract list ['analysis/figure.py']
+normalized text missing []
+EXIT=0
+> py -3.12 -B revisions/v9r27/references.py
+["https://github.com/BizITObs/BizITObservabilityData/tree/fec39821ee492aa4874e562d03695ce2e64a39a1", 200, "663ac07dd688c816a0bba5a7b3789baa9b182b96860873756ca4607cb9b94e99", "GitHub - BizITObs/BizITObservabilityData at fec39821ee492aa4874e562d03695ce2e64a39a1 · GitHub", "NO_ABSTRACT"]
+["https://proceedings.mlr.press/v258/blot25a.html", 200, "86b9c5548840c43d1fef41fd2cbfe4b04c4f4ccb4a5ec885be53cf98ce4557ab", "Automatically Adaptive Conformal Risk Control", "Automatically Adaptive Conformal Risk ControlVincent Blot,&nbsp;Anastasios Nikolas Angelopoulos,&nbsp;Michael Jordan,&nbsp;Nicolas J-B. BrunelScience and tec...\">"]
+["https://api.crossref.org/works/10.1145/3774904.3792731", 200, "af7dbf863b28d7e3f48896f426e48d2267051c3f0e66cdd78f37e4fb835bb775", ["Dynamic Multi-period Experts for Online Time Series Forecasting"], {"date-parts": [[2026, 4, 12]]}, ["Proceedings of the ACM Web Conference 2026"], ""]
+["https://api.crossref.org/works/10.1177/1948550617697177", 200, "31ad007207a8880187b02cfe610727f38c1a3a9d9680071a9fa48bad8f228683", ["Equivalence Tests"], {"date-parts": [[2017, 5]]}, ["Social Psychological and Personality Science"], " Scientists should be able to provide support for the absence of a meaningful effect. Currently, researchers often incorrectly conclude an effect is absent based a nonsignificant result. A widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effe"]
+["https://api.crossref.org/works/10.1109/TIT.1982.1056489", 200, "a52ed5c5e8449def94cca8204594c4610f14eb5d336d18f4772f9e418b9d8b5f", ["Least squares quantization in PCM"], {"date-parts": [[1982, 3]]}, ["IEEE Transactions on Information Theory"], ""]
+["https://api.crossref.org/works/10.1609/aaai.v38i21.30336", 200, "00294da3fcee6a086f85925318df61161a4e9749e1d2abb0cd1e028924fc51db", ["AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data"], {"date-parts": [[2024, 3, 24]]}, ["Proceedings of the AAAI Conference on Artificial Intelligence"], " The efficiency of business processes relies on business key performance indicators (Biz-KPIs), that can be negatively impacted by IT failures. Business and IT Observability (BizITObs) data fuses both Biz-KPIs and IT event channels together as multivariate time series data. Forecasting Biz-KPIs in advance can enhance efficiency and revenue through proactive corrective measures. However, BizITObs data generally exhibit both useful and noisy inter-"]
+["https://openreview.net/forum?id=q-PbpHD3EOk", 200, "91d704501ce0b299979ee724b41ab6187ec810757a53adb6d7ac00f33f7e0ffd", "Verifying your browser | OpenReview", "NO_ABSTRACT"]
+["https://proceedings.mlr.press/v306/tao26a.html", 200, "da4ab7ade3aeca601e7594a08c9b029d430982501da568c0e2952c8f1adeb272", "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning", "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned ReasoningXiaoyu Tao,&nbsp;Mingyue Cheng,&nbsp;Ze Guo,&nbsp;Shuo Yu,&nbsp;Yaguo Liu...\">"]
+["https://proceedings.mlr.press/v267/zecchin25a.html", 200, "86ee6270af0a7bec9e255bcf57dfd2e443263fba4641615b2cec117c33261c65", "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection", "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter SelectionMatteo Zecchin,&nbsp;Sangwoo Park,&nbsp;Osvaldo SimeoneWe introduce adapt...\">"]
+["https://arxiv.org/abs/2506.14790v3", 200, "2f2b38307d544a2599e17c489a9c44cd2bcb52a6cd49761014a904d41d4be5f4", "[2506.14790v3] Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting", "Abstract:"]
+["https://arxiv.org/abs/2309.12659", 200, "835e658639da49a94a94577d3566132d2964bdfaa4739da5f9197a96b023c0ab", "[2309.12659] OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling", "Abstract:"]
+["https://api.crossref.org/works/10.1145/3770855.3817813", 200, "68d20cdcfa149fc2c7796cbec71efd8b0898d1a0a4ba824689b50245b32ba948", ["Stationarity-Aware Retrieval-Augmented Time Series Forecasting"], {"date-parts": [[2026, 8, 8]]}, ["Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"], ""]
+EXIT=0
+> py -3.12 -B revisions/v9r27/passages.py
+fsnet https://arxiv.org/abs/2202.11672v1 ca7c67ca89dcc11f7514ac2c052d95045e1c96edcbb4e9896d461e9be74f0608
+Abstract: The fast adaptation capability of deep neural networks in non-stationary environments is critical for online time series forecasting. Successful solutions require handling changes to new and recurring patterns. However, training deep neural forecaster on the fly is notoriously challenging because of their limited ability to adapt to non-stationary environments and the catastrophic forgetting of old knowledge. In this work, inspired by the Complementary Learning Systems (CLS) theory, we propose Fast and Slow learning Networks (FSNet), a holistic framework for online time-series forecasting to simultaneously deal with abrupt changing and repeating patterns. Particularly, FSNet improves the slowly-learned backbone by dynamically balancing fast adaptation to recent changes and retrieving similar old knowledge. FSNet achieves this mechanism via an interaction between two complementary components of an adapter to monitor each layer's contribution to the lost, and an associative memory to support remembering, updating, and recalling repeating events. Extensive experiments on real and synthetic datasets validate FSNet's efficacy and robustness to both new and recurring patterns. Our code will be made publicly available.
+cep https://arxiv.org/abs/2506.14790v3 2f2b38307d544a2599e17c489a9c44cd2bcb52a6cd49761014a904d41d4be5f4
+Abstract: Recurring concept drift is pervasive in real-world online time series, where the underlying data-generating process repeatedly alternates between a small set of regimes, most notably daily or seasonal cycles that dominate energy, traffic, and weather patterns, and is therefore a central obstacle to reliable long-horizon forecasting. This problem poses a dual challenge in online time series forecasting: mitigating catastrophic forgetting while operating under strict constraints that prevent storing or replaying historical raw samples. Existing approaches predominantly rely on parameter updates or experience replay, which inevitably suffer from knowledge overwriting or stale replay buffers. To address this, the Continuous Evolution Pool (CEP), a replay-free framework that maintains a dynamic pool of specialized forecasters, is proposed. Instead of storing raw samples, CEP utilizes lightweight statistical genes to decouple concept identification from forecasting. Specifically, it employs a retrieval mechanism to identify the nearest concept based on gene similarity, an evolution strategy to spawn new forecasters upon detecting distribution shifts, and an elimination policy to prune obsolete models under memory constraints. Experiments on real-world datasets demonstrate that CEP significantly outperforms state-of-the-art baselines, reducing forecasting error by up to 24% on datasets with pronounced recurring drift without accessing historical ground truth.
+onenet https://arxiv.org/abs/2309.12659 835e658639da49a94a94577d3566132d2964bdfaa4739da5f9197a96b023c0ab
+Abstract: Online updating of time series forecasting models aims to address the concept drifting problem by efficiently updating forecasting models based on streaming data. Many algorithms are designed for online time series forecasting, with some exploiting cross-variable dependency while others assume independence among variables. Given every data assumption has its own pros and cons in online time series modeling, we propose \textbf{On}line \textbf{e}nsembling \textbf{Net}work (OneNet). It dynamically updates and combines two models, with one focusing on modeling the dependency across the time dimension and the other on cross-variate dependency. Our method incorporates a reinforcement learning-based approach into the traditional online convex programming framework, allowing for the linear combination of the two models with dynamically adjusted weights. OneNet addresses the main shortcoming of classical online learning methods that tend to be slow in adapting to the concept drift. Empirical results show that OneNet reduces online forecasting error by more than $\mathbf{50\%}$ compared to the State-Of-The-Art (SOTA) method. The code is available at \url{ this https URL }.
+memcast https://proceedings.mlr.press/v306/tao26a.html da4ab7ade3aeca601e7594a08c9b029d430982501da568c0e2952c8f1adeb272
+Time series forecasting (TSF) plays a critical role in decision-making for many real-world applications. Recently, large language model (LLM)- based forecasters have made promising advancements. Despite their effectiveness, existing methods often lack explicit experience accumulation and continual evolution. In this work, we propose MemCast, a learning-to-memory framework that reformulates TSF as an experience-conditioned reasoning task. Specifically, we learn experience from the training set and organize it into a hierarchical memory. This is achieved by summarizing prediction results into historical patterns, distilling inference trajectories into reasoning wisdom, and inducing extracted temporal features into general laws. Furthermore, during inference, we leverage historical patterns to guide the reasoning process and utilize reasoning wisdom to select better trajectories, while general laws serve as criteria for reflective iteration. Additionally, to enable continual evolution, we design a dynamic confidence adaptation strategy that updates the confidence of individual entries without leaking the test set distribution. Extensive experiments on multiple datasets demonstrate that MemCast consistently outperforms previous methods, validating the effectiveness of our approach. Our code is available at https://github.com/Xiaoyu-Tao/MemCast-TS.
+altt https://proceedings.mlr.press/v267/zecchin25a.html 86ee6270af0a7bec9e255bcf57dfd2e443263fba4641615b2cec117c33261c65
+We introduce adaptive learn-then-test (aLTT), an efficient hyperparameter selection procedure that provides finite-sample statistical guarantees on the population risk of AI models. Unlike the existing learn-then-test (LTT) technique, which relies on conventional p-value-based multiple hypothesis testing (MHT), aLTT implements sequential data-dependent MHT with early termination by leveraging e-processes. As a result, aLTT can reduce the number of testing rounds, making it particularly well-suited for scenarios in which testing is costly or presents safety risks. Apart from maintaining statistical validity, in applications such as online policy selection for offline reinforcement learning and prompt engineering, aLTT is shown to achieve the same performance as LTT while requiring only a fraction of the testing rounds.
+adaptivecrc https://proceedings.mlr.press/v258/blot25a.html 86b9c5548840c43d1fef41fd2cbfe4b04c4f4ccb4a5ec885be53cf98ce4557ab
+Science and technology have a growing need for effective mechanisms that ensure reliable, controlled performance from black-box machine learning algorithms. These performance guarantees should ideally hold conditionally on the input—that is the performance guarantees should hold, at least approximately, no matter what the input. However, beyond stylized discrete groupings such as ethnicity and gender, the right notion of conditioning can be difficult to define. For example, in problems such as image segmentation, we want the uncertainty to reflect the intrinsic difficulty of the test sample, but this may be difficult to capture via a conditioning event. Building on the recent work of Gibbs et al. [2023], we propose a methodology for achieving approximate conditional control of statistical risks—the expected value of loss functions—by adapting to the difficulty of test samples. Our framework goes beyond traditional conditional risk control based on user-provided conditioning events to the algorithmic, data-driven determination of appropriate function classes for conditioning. We apply this framework to various regression and segmentation tasks, enabling finer-grained control over model performance and demonstrating that by continuously monitoring and adjusting these parameters, we can achieve superior precision compared to conventional risk-control methods.
+EXIT=0
+> py -3.12 -B revisions/v9r27/lineage.py
+trial 6 freeze matches 513 distinct expected keys
+study 6 freeze matches 3084 distinct expected keys
+C016 256 0.6400722019466656 250 249
+C020 0 ('gaussian', 0.02) gaussian -0.0035267454909567175 0.00026296749914040893
+C020 1 ('gaussian', 0.035) gaussian -0.0009690872751403345 0.00024153256525626804
+C020 2 ('gaussian', 0.05) gaussian -0.0002475207930415224 0.00013363165766193397
+C020 3 ('student_t3', 0.02) gaussian -0.006916358965318836 0.00016484703015112387
+C020 4 ('student_t3', 0.035) gaussian -0.003219726402040768 0.0003995301748347252
+C020 5 ('student_t3', 0.05) gaussian -0.0009583554590318344 0.00032515304281981183
+C020 6 ('gaussian', 0.02) laplace -0.0033569433175294483 0.00024870345356370685
+C020 7 ('gaussian', 0.035) laplace -0.0020402398244596665 0.00032852651622072154
+C020 8 ('gaussian', 0.05) laplace -0.0007905931085241957 0.00021265842012195557
+C020 9 ('student_t3', 0.02) laplace -0.006614082366365404 0.0002209915537994371
+C020 10 ('student_t3', 0.035) laplace -0.005094544588587657 0.0001932796922484853
+C020 11 ('student_t3', 0.05) laplace -0.003016615494352115 0.00026802350324834495
+C036 [(('gaussian', 0.05), {'gaussian': 0.01871626233914533, 'laplace': 0.02176129397408747})]
+C046 [0.0014948867363137918, 0.0014304281740507936, 0.0005507504155551146, 0.000862391643015437, 9.282952860247923e-05, 0.00013398483212835602] 0.013520514233908543 0.015898726335970004
+C047 summaries only {'mean': [[0.034999726640790256, 0.035372502843649824], [0.03499962917017466, 0.03543556719210058], [0.03500341816667239, 0.035577240965755146]], 'sd': [[3.6110532027492264e-05, 0.004856348893136517], [0.0005112191584160466, 0.006482095041939526], [0.000732893324086183, 0.0075406602573321645]]}
+C048 {'s': 0.08747344257535218, 'a_s': 0.8790743576892817, 'q_opt': 0.42000000000000015, 'mae_opt': 0.1889117262618982, 'mae_clip': 0.1988858770410145, 'mae_linear': 0.19888587704101152, 'excess_clip': 0.009974150779116314, 'excess_linear': 0.009974150779113317, 'linear_minus_clip': -2.9976021664879227e-15}
+C021 local review ledger [('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Anthropic', 'NO_BLOCKERS'), ('Phase 1', 'Google', 'NO_BLOCKERS'), ('Phase 1', 'OpenAI', 'SUCCESS'), ('Phase 2', 'Deterministic', 'PASS'), ('Phase 3', 'OpenAI', 'VERDICT: PASS'), ('Phase 3', 'Deterministic', 'PASS')]
+pdf 25154f220a9b942653a7a589c3db201c9e73a69215870dcd39df4ce1d1be50b5 16
+1 3659 Under review as submission to TMLR When does shrinkage beat  567a12644354720e82830070a7d1b8a9534888bb6a294a1aa8cc69ed18a854de
+2 4159 Under review as submission to TMLR novel event (Appendix A). 03d3db35a1ff646c9b0093aaed6fbfbb52d76918493e95e0d88b1ef9d420a761
+3 3779 Under review as submission to TMLR Clipped recall under a sy bb5ce172ac4c1a955b128b33d06d9576c0e5bd266ea617f6e1d683ebe179ca70
+4 3670 Under review as submission to TMLR positive support, so dL a f10a73b9a976f5c1b1a6a36c88cdc0fce83358eb989c01231e0a44e63470e9bc
+5 3213 Under review as submission to TMLR Writing w = 2asφ((m −ds(m 74df1570ccb9c134abfc227b6957bd60fe1bec1374cbf176d426c56d94ce9e90
+6 4254 Under review as submission to TMLR Learning the correction.  1ed0cb65c12656564f2ead8670aa4cb9cb465b27db1b3bd61877a08279dd25d4
+7 4368 Under review as submission to TMLR Return SD .01 .04 .07 .10 ae3ffa162f488b9dc16b33041f80feb6da178a54028c481f674b34b45aae5f9f
+8 2217 Under review as submission to TMLR 0.020 0.035 0.050 Target  93a128275e76f1d5655a66158bf862b0b73c099bb0c6c0d90bdfd4f2dfd92ab4
+9 4122 Under review as submission to TMLR is independent. The targe e2b16e2b93fb017117bd2587a50f64e64490d74de42eb5f28b6ace54c572a74f
+10 1299 Under review as submission to TMLR 0.0 0.5 1.0 1.5 Measured  c265a90451e41bb490640c72c4bf13f3bb688a5c24161e1c503c2ddb8ba50c76
+11 3713 Under review as submission to TMLR MAE under the same popula 2bf138b4820e937d170272e3a38e2d3d2277058cb2894facc006f385b8a422fc
+12 2203 Under review as submission to TMLR A limit without return la 8358bd98fe51fa2e5a75c1c42aaaf9b52d6fcf308008066e2423c3856576857a
+13 3008 Under review as submission to TMLR References BizITObs. n.d. e59f9c1452d6e25f395fdb40d58910b8448110cc692517d57dff33871cb1f00e
+14 4377 Under review as submission to TMLR A Field eligibility and s 8a4dd747a0aac033be27b84987a768f2b23d9e13d51bc229c69ccaf4c6d4863a
+15 3938 Under review as submission to TMLR deviations are 0.000093 a 58906eb3886edbf1e686daef1482b977b3fff40a50098d63868b30768fbdce8a
+16 963 Under review as submission to TMLR E Claim–evidence summary  8bca5c3563133621f3a2eb2192072ff699922390c9f997b33dfef82e4f24d7ce
+C022 overleaf matches 12
+C023 archive member count 234
+field-related filenames []
+EXIT=0
+> py -3.12 -B scripts/tables.py
+Table 1 matched
+Table 2 matched
+Table 3 matched to printed precision, 72 positive component p-values and 12 adjusted values matched. False zero rejected.
+The displayed rounded maximum is not a strict upper bound.
+Tables 4, 5 and 6 match the replayed population and decision outputs.
+EXIT=0
+> py -3.12 -B revisions/v9r27/regression_R5.py
+C033 distinct roots 0.0700000000000016 0.99
+C035 lower bound on E[1/|x|; 2^-n <= |x| <= 1] 1 9131/20000
+C035 lower bound on E[1/|x|; 2^-n <= |x| <= 1] 16 9131/1250
+C035 lower bound on E[1/|x|; 2^-n <= |x| <= 1] 64 18262/625
+C035 lower bound on E[1/|x|; 2^-n <= |x| <= 1] 256 73048/625
+positive tail vs zero rejected
+EXIT=0
+> py -3.12 -B revisions/v9r27/quadrature.py
+C044 q 0.15069284433354269 tail derivative bound 9.011716245243154e-128
+C059 maximum absolute errors: MAE, stationarity, harm vs target 8.881784197001252e-16 1.915134717478395e-12 2.6506574712925612e-15
+C059 best two [(0.27032410306952553, 0.675), (0.2704314245737691, 0.7)]
+C048 s, a, MAE, residuals 0.08747344257535218 0.879074357689281 0.1889117262618982 -6.661338147750939e-16 0.0
+EXIT=0

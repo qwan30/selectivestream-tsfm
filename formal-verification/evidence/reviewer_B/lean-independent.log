@@ -1,0 +1,44 @@
+workdir=C:\Users\NITRO\AppData\Local\Temp\first-return-review-B-ed3333381a6244ad9bfafb29d45ee185\lean-check-359807feb9a144558e2345a83f2dd340
+lock=af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a
+solution=e193cdc88d91369fb888bb1319879555df7190f48df6511b9e0e081bc6e03d88
+command=py -3.12 -B scripts/check.py af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a
+stdout_and_stderr
+('lean', '--version') exit 0
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+
+('lake', '--version') exit 0
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+
+
+('lake', 'build') exit 1
+✖ [697/759] Running Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.SimplexAlgorithm
+error: no such file or directory (error code: 2)
+  file: .\.\.lake/packages\mathlib\.lake\build\lib\lean\Mathlib\Tactic\Linarith\Oracle\SimplexAlgorithm\Datatypes.olean.hash
+✖ [698/759] Running Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Gauss
+error: no such file or directory (error code: 2)
+  file: .\.\.lake/packages\mathlib\.lake\build\lib\lean\Mathlib\Tactic\Linarith\Oracle\SimplexAlgorithm\Datatypes.olean.hash
+✔ [753/759] Built Spec.Claims
+ℹ [758/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+Some required builds logged failures:
+- Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.SimplexAlgorithm
+- Mathlib.Tactic.Linarith.Oracle.SimplexAlgorithm.Gauss
+
+error: build failed
+
+Traceback (most recent call last):
+  File "C:\Users\NITRO\AppData\Local\Temp\first-return-review-B-ed3333381a6244ad9bfafb29d45ee185\lean-check-359807feb9a144558e2345a83f2dd340\scripts\check.py", line 46, in <module>
+    run(base,'lake','build')
+  File "C:\Users\NITRO\AppData\Local\Temp\first-return-review-B-ed3333381a6244ad9bfafb29d45ee185\lean-check-359807feb9a144558e2345a83f2dd340\scripts\check.py", line 25, in run
+    r.check_returncode()
+  File "C:\Users\NITRO\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '('lake', 'build')' returned non-zero exit status 1.
+exit_code=1

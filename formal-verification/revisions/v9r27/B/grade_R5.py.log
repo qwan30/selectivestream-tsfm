@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\NITRO\AppData\Local\Temp\R5B-1a7063\f\revisions\v9r27\grade_R5.py", line 2, in <module>
+    raise RuntimeError('optimization disabled for audit')
+RuntimeError: optimization disabled for audit

@@ -1,0 +1,1 @@
+C005 partial only. Steps.Shape Proof.shape, Steps.Symm Proof.symmRisk, Steps.Ratio Proof.ratio, Steps.Root Proof.root. Same gates as gates.txt. No inference of Candidate.C005 from partial lemmas. A/steps.md and B/steps-prefreeze.md.

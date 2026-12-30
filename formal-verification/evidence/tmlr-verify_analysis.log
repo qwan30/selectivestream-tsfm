@@ -1,0 +1,5 @@
+(WindowsPath('C:/Users/NITRO/.codex/plugins/marketplaces/ecc/skills/wf-research/verify_analysis.py'), 'analysis-audit.json', '--require-sections', 'all') exit=0
+stdout
+PASS analysis analysis-audit sha256:ea2ed91353667a8091c84ead8a417af9e821c78f534811fb903f6b6042d6612e
+
+stderr

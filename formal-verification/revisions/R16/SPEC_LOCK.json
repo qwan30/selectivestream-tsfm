@@ -1,0 +1,25 @@
+{
+  "files": {
+    "evidence/R16/extracts.log": "b3272d35607ddeb543447edb5c83113ab36ce0745c648c151b6da35e9a10d362",
+    "evidence/R16/lineage.log": "7202e4d96515c9252a7accb0407b545eae5ac1523de8cf191cff9ef1fbd1f014",
+    "evidence/R16/passages.log": "65199968ef258e4b57da27e7ceb84516db3531a95e6e68c126bf82e107b85d59",
+    "evidence/R16/provenance.log": "d2ac0cd3c1f79c43cf971e9f2c7fcc0f7b536714373b837ccbc55c70b18ac014",
+    "evidence/R16/provenance_rerun.stdout.txt": "d2ac0cd3c1f79c43cf971e9f2c7fcc0f7b536714373b837ccbc55c70b18ac014",
+    "evidence/R16/quadrature.log": "5db8a7b5fbb8ea5a024e7a82fb6058846b2a4c1df86070eab8ca46ea77f8202e",
+    "evidence/R16/references.log": "e75e82a705973bef436ff58543e92a8a9ee240efcd75c2c077e201dd6e3976ce",
+    "evidence/R16/regression_R5.log": "40b4545e3ea188935cd8d1d9b483496ce72f999e91bce5d08e4778eeeb97505f",
+    "evidence/R16/tables.log": "99bfca2eec790a8991e77c559460f640aadddbe0eadf47609116225796417b1f",
+    "revisions/R14/R14_LOCK.json": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+    "revisions/R14/SPEC_LOCK.json": "2bed0884aa261c81f854da6bc53aed1c46d6b47ac4cb52b8b4a4c7b68febb92a",
+    "revisions/R16/A/final.md": "db1ae3380b17a32950db6f258b3eced402f9ec3652bbf4a9a50f9907315d9e73",
+    "revisions/R16/A/source.md": "82159954c78f8401c6e23834cbc33967a37ae829c4776a97faf62a22665d0668",
+    "revisions/R16/B/final.md": "e430a7b399aec70227a4ac45bef78a7cdb6318ed622687dcba9c6c476c261077",
+    "revisions/R16/B/source.md": "82159954c78f8401c6e23834cbc33967a37ae829c4776a97faf62a22665d0668",
+    "revisions/R16/EMPIRICAL_PROVENANCE_RERUN.md": "a655c36fd68513f35731ec4b954c52443f6cefc67f963aa402a6f10305ed3496",
+    "revisions/R16/FINAL_VERIFICATION_REPORT.md": "d5bac694c4f9f0f344146f7b5a8806b9e29d017666ac62d64b41611f145747dd",
+    "revisions/R16/PATH_CORRECTION.md": "4d81747c848239aa3ccbd89c7a2d3b36efc26c992eb44961b4c0a5a2f987f9bb",
+    "revisions/R16/README.md": "a3919ff151ff504812e5d641f95e3ecdb2bcd807c4551b4760cdfec1abb010b4",
+    "revisions/R16/gates.txt": "df367a14cfa7ec20e88f0b4ab33e9698e0af24e53b1bb4a0d3d04d6b0e956ca8"
+  },
+  "version": 1
+}

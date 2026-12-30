@@ -1,0 +1,3 @@
+D:\projects\research-paper-2\formal-verification\revisions\R12\dev01.lean:43:25: error: ambiguous term, use fully qualified name, possible interpretations [Set.center, Offset.center]
+D:\projects\research-paper-2\formal-verification\revisions\R12\dev01.lean:140:11: error: ambiguous term, use fully qualified name, possible interpretations [Set.center, Offset.center]
+'Proof.gaussianOffset' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

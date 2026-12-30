@@ -1,0 +1,12 @@
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev02.lean:446:30: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev02.lean:518:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Proof.posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.constrained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.capped' depends on axioms: [propext, Classical.choice, Quot.sound]

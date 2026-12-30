@@ -1,0 +1,21 @@
+{
+  "pdf_sha256": "e2b100d99359c867e859733896deda051a06d882a67835246c8391233bfdfc19",
+  "zip_sha256": "0fcda6c749385663c9965c2c358b9436a584d5d133cfb637e96f478ec0988ca9",
+  "analysis_receipt_sha256": "3812328877c5db555fc8acb7b670a9641cfdf6e2c67a54a52dc45cd8d708a924",
+  "pages": 12,
+  "files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ],
+  "verdict": "pass",
+  "reviewer_session": "c3feb445-b62a-4073-ab63-733f93a6508a",
+  "model": "gemini-4-hydrogen-high",
+  "model_label": "Gemini 4 Hydrogen (High)",
+  "score": 7,
+  "scientific_assessment": "Ready, no technical blockers. Optional improvements to captions, scale motivation and visualization.",
+  "scope": "Independent automated pre-submission review of 12 pages and selected extracts. No reviewer-side ZIP extraction or execution. Separate local replay. Not a journal decision.",
+  "prompt_sha256": "5585aa3dc269ad2d83e35ee05f09446de34224839231efcddf958fe309e4c786",
+  "response_sha256": "1d02547d9dddb9f283ffcd3ea95c0d789bc35164771d1950fffd646098d4f6cf",
+  "source": "11-focused/review.md",
+  "replay": "replay-11.log"
+}

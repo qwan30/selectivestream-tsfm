@@ -1,0 +1,34 @@
+Archive parity 258
+tectonic.exe --only-cached manuscript.tex 0 ed ...
+note: Running xdvipdfmx ...
+note: Writing `manuscript.pdf` (166.2392578125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+ Fontconfig error: Cannot load default config file: No such file: (null)
+
+PDF 43823a51816ee1013be1fc4b4ca4ef285fa11c1cfaa14e436521348c3f7ea9fb
+tectonic.exe --only-cached manuscript.tex 0 ed ...
+note: Running xdvipdfmx ...
+note: Writing `manuscript.pdf` (166.2392578125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+ Fontconfig error: Cannot load default config file: No such file: (null)
+
+PDF 43823a51816ee1013be1fc4b4ca4ef285fa11c1cfaa14e436521348c3f7ea9fb
+python.exe population.py 0 1146, 0.0008623916430154371, 9.282952860247923e-05, 0.00013398483212835604]
+refit_columns ['index', 'cap', 'alpha', 'clip_aba', 'linear_aba', 'clip_harm', 'linear_harm']
+ 
+python.exe decisions.py 0 5577240965755146]], 'sd': [[3.6110532027492264e-05, 0.004856348893136517], [0.0005112191584160466, 0.006482095041939526], [0.000732893324086183, 0.0075406602573321645]]}
+ 
+python.exe check.py 0 efits, six budgets and independent checks passed
+Matched policies, mixtures, known-center bins, posterior and crossing passed
+All 60 threshold stationarity checks passed
+ 
+python.exe figure.py 0  
+Replay parity analysis/decisions.json True
+Replay parity analysis/population.json True
+Replay parity paper/noise.pdf True
+python.exe study/clipping/resolution.py replay 0 replay 2222b7015ba2aee35b12f4407b8050a76082c08cff3e8a883a612618b75089d8
+ 
+python.exe study/clipping/audit_resolution.py 0 .033058), ('clip', 0.332121, 0.033359)]
+91 PASS 32768 [('anchor', 0.757272, 0.0), ('sign', 0.400742, 0.052961), ('two', 0.27005, 0.053045), ('clip', 0.240648, 0.053498)]
+ 
+PASS clean replay

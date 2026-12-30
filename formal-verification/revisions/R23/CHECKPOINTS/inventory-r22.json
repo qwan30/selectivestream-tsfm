@@ -1,0 +1,18 @@
+{
+  "revision": "R23",
+  "task_id": "inventory-r22",
+  "attempt": 1,
+  "input_hash": "23289777d0a912a6ea72a662f534ee654934124017b80b8665c5c2a07f4634f6",
+  "command": "Get-ChildItem R22 and hash locked inputs",
+  "output_hash": "c62322ceb623e389b529dae77b50fe656fc1a7f3154a0284c8a18a6fbb35fc89",
+  "status": "PASS",
+  "new_artifact": true,
+  "blocker_id": null,
+  "verification_command": "Get-ChildItem R22 and hash locked inputs",
+  "verification_exit_code": 0,
+  "timestamp": "2026-12-28T12:42:18.199175+00:00",
+  "parent_artifacts": [
+    "R22/HANDOFF.md",
+    "R22/SPEC_LOCK.json"
+  ]
+}

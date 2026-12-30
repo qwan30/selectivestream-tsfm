@@ -1,0 +1,10 @@
+{
+  "pdf_sha256": "b1b3ef99358dbb3e61c47b01f9de9152bf717e4751ff23877a8b7c915522376b",
+  "zip_sha256": "0c6b15c298b3638243dc0a79648526ff2423483497ba0d19792ed5922d718f45",
+  "analysis_receipt_sha256": "3ea58a573e9f8a62fecd0abf881489622a846d6ff46eea38a7436888edfd8c40",
+  "pages": 16,
+  "files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "public-holdout-model-probe",
+  "attempt": 1,
+  "input_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "command": "GitHub API tree inspection for sealed holdout schemas, adapters, and model checkpoints",
+  "output_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_id": "EXT-HOLDOUT-LABELS",
+  "next_action": "Supply deployment labels and a compatible frozen-scorer adapter/checkpoint, then generate a fresh score receipt",
+  "evidence": {
+    "repository": "https://github.com/qwan30/selectivestream-tsfm/tree/181856b9de645a64c0087b16d6b01f47c813e685",
+    "sealed_inputs": [
+      "data/episodes/sealed_heldout/robotshop/inputs.jsonl",
+      "data/episodes/sealed_heldout/robotshop/targets.csv",
+      "data/episodes/sealed_heldout/synthetic/inputs.jsonl",
+      "data/episodes/sealed_heldout/synthetic/targets.csv"
+    ],
+    "adapter": "evaluation/predict.py exists, but no public factory maps the frozen sealed inputs to a validated deployment scorer receipt",
+    "checkpoint_scan": "No .pt, .pth, .ckpt, .safetensors, or model weight blob was present in the public Git tree. Only model.py definitions and adapter_config.json files were found.",
+    "disposition": "Public repository confirms sealed files exist but does not supply the missing deployment labels, compatible checkpoint, or qualifying fresh score receipt."
+  }
+}

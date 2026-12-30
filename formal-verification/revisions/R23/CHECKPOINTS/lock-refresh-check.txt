@@ -1,0 +1,12 @@
+R23 continuation lock refresh
+
+Measured
+- evidence/inputs.json SHA-256 0c7818d8eb4653cd25031b69a5424875aa50198da10cdab64ab1a0f27090d84b
+- SPEC_LOCK.json records the same evidence snapshot hash.
+- Hash-only SPEC_LOCK verification passed for every listed file.
+- Fresh `scripts/check.py` passed with Lean 4.19.0 and Lake 5.0.0-6caaee8.
+- The Audit build reported C026 through C032 with only permitted axioms. Mutation and `sorryAx` controls were rejected as expected.
+
+Environment result
+- The required toolchain was found in the adjacent research-paper workspace and used without modifying that workspace.
+- No proof result was fabricated.

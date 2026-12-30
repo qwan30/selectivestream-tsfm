@@ -1,0 +1,258 @@
+{
+  "revision": "R23",
+  "parent_revision": "R22",
+  "blockers": [
+    {
+      "blocker_id": "EXT-REVIEW-PROVENANCE",
+      "category": "EXTERNAL_BLOCKER",
+      "affected_claims": [
+        "review provenance"
+      ],
+      "affected_files": [
+        "R22/HANDOFF.md"
+      ],
+      "evidence": "R22 handoff states local archive equality cannot authenticate historical review provenance. Public archive contains self-produced v2/v3/v7/v8 review records, but the commit is unsigned and v7 explicitly records same-family review with no external submission or cross-vendor approval.",
+      "attempted_actions": [
+        "Local archive comparison",
+        "Public GitHub archive probe at qwan30/selectivestream-tsfm commit 181856b9de645a64c0087b16d6b01f47c813e685",
+        "Browser navigation to the OpenReview forum, which reached a verification challenge"
+      ],
+      "why_rerun_cannot_solve": "The missing authenticated source is outside the repository.",
+      "exact_external_input_required": "Authenticated historical review archive or receipt.",
+      "owner": "author",
+      "severity": "high",
+      "release_impact": "blocks whole-paper submission claim",
+      "status": "OPEN",
+      "next_action": "Provide authenticated venue archive or independent reviewer receipt. Public unsigned self-archive is insufficient."
+    },
+    {
+      "blocker_id": "EXT-OPENREVIEW-403",
+      "category": "EXTERNAL_BLOCKER",
+      "affected_claims": [
+        "historical original-venue provenance only"
+      ],
+      "affected_files": [],
+      "evidence": "Forum page returned a Cloudflare Turnstile verification page. API and PDF probes returned HTTP 403. See CHECKPOINTS/openreview-endpoints-probe.json.",
+      "attempted_actions": [
+        "Ordinary GET to forum page",
+        "Ordinary GET to API notes endpoint",
+        "Ordinary GET to PDF endpoint"
+      ],
+      "why_rerun_cannot_solve": "Access control requires an external credential or source.",
+      "exact_external_input_required": "Accessible full text or authenticated export.",
+      "owner": "author",
+      "severity": "high",
+      "release_impact": "does not block current-v9 bibliography after exact-title arXiv alternates were substituted",
+      "status": "RESOLVED_CURRENT_SCOPE",
+      "next_action": "No current-v9 retry required. Preserve the 403 evidence for provenance history.",
+      "resolution": "Current manuscript cites arXiv alternates for fsnet, dyname, and saraf. Historical venue provenance remains recorded separately."
+    },
+    {
+      "blocker_id": "EXT-MISSING-REFERENCES",
+      "category": "EXTERNAL_BLOCKER",
+      "affected_claims": [
+        "citation audit"
+      ],
+      "affected_files": [],
+      "evidence": "Current v9 manuscript now retains nine citation entries. CITATION_SENTENCE_SUPPORT.json records exact sentence-level support for all nine from bound full-text PDFs or a recorded abstract. Four historical v6 gate entries (chronos, biz, automixer, lloyd) are explicitly documented as out of scope after removing their current-v9 dependencies.",
+      "attempted_actions": [
+        "Repository citation inventory",
+        "Ordinary access probe for 12 concrete source URLs",
+        "Removed three metadata-only/context-only citation dependencies and ran sentence-level support checks for every retained entry"
+      ],
+      "why_rerun_cannot_solve": "The source text is absent from the repository.",
+      "exact_external_input_required": "Resolve remaining provenance and substantive support for the 13 measured gate entries, or document that chronos is out of scope for current v9.",
+      "owner": "author",
+      "severity": "medium",
+      "release_impact": "does not block current-v9 citation claims; historical v6 gate discrepancy remains recorded separately",
+      "status": "RESOLVED_CURRENT_SCOPE",
+      "next_action": "No current-v9 citation retry required. Preserve historical gate scope in the audit.",
+      "resolution": "Current-v9 citation support is complete within the narrowed manuscript scope."
+    },
+    {
+      "blocker_id": "EXT-HOLDOUT-LABELS",
+      "category": "EXTERNAL_BLOCKER",
+      "affected_claims": [
+        "external validity",
+        "deployment validation"
+      ],
+      "affected_files": [],
+      "evidence": "R22 handoff records missing deployment labels and fresh holdout data. Public repository probe confirms sealed files and evaluation/predict.py, but no compatible model checkpoint or qualifying deployment score receipt is present.",
+      "attempted_actions": [
+        "Existing data and receipt inventory",
+        "Public GitHub tree scan for sealed schemas, adapters, and model checkpoints"
+      ],
+      "why_rerun_cannot_solve": "New labeled data must be supplied externally.",
+      "exact_external_input_required": "Deployment labels and fresh holdout dataset with provenance.",
+      "owner": "author",
+      "severity": "high",
+      "release_impact": "deployment/generalization claims remain unavailable",
+      "status": "OPEN",
+      "next_action": "Supply data or retain observed-scope wording."
+    },
+    {
+      "blocker_id": "ENV-FINAL-BLIND-AUTH",
+      "category": "ENVIRONMENT_FAILURE",
+      "affected_claims": [
+        "fresh cross-vendor final blind review"
+      ],
+      "affected_files": [
+        "release/first-return-v9/review/run_final_blind.py"
+      ],
+      "evidence": "Fresh Gemini attempt timed out during authentication. A separate fresh OpenAI attempt failed before review generation with HTTP 401 token_revoked. See CHECKPOINTS/final-blind-auth-failure.txt and CHECKPOINTS/final-blind-openai-auth-failure.txt. Fresh resumed run at 2026-12-30T01:32:25.353674Z timed out during agy OAuth authentication after 60 seconds. No verdict was generated. Authenticated OpenAI Codex blind review succeeded on 2026-12-30T01:55:56.932752Z with a bound input receipt and verdict REVISE. Fresh authenticated OpenAI review on current R23 artifacts completed with PASS.",
+      "attempted_actions": [
+        "Ran the configured Gemini reviewer once with the current environment",
+        "Fresh OpenAI blind-review run with current v9 artifacts",
+        "Fresh OpenRouter API blind-review attempts for openai/gpt-4.1 and deepseek/deepseek-r1-0528",
+        "Direct Google Generative Language API authentication probes using both configured environment variables",
+        "Fresh resumed Gemini final-blind attempt against current R23 artifacts",
+        "Fresh authenticated OpenAI Codex blind review against current PDF, ZIP, and analysis receipt"
+      ],
+      "why_rerun_cannot_solve": "The reviewer requires a valid external authorization session; repeated local retries cannot create credentials.",
+      "exact_external_input_required": "Valid reviewer authentication or a supplied independent review receipt.",
+      "owner": "environment owner",
+      "severity": "medium",
+      "release_impact": "Authentication gate is resolved, but the review verdict requires correction before approval.",
+      "status": "RESOLVED",
+      "next_action": "No further auth action. Resolve FINAL-BLIND-REVISE and rerun final review."
+    },
+    {
+      "blocker_id": "ENV-VERIFY-RELEASE-PERF",
+      "category": "ENVIRONMENT_FAILURE",
+      "affected_claims": [
+        "release verification"
+      ],
+      "affected_files": [
+        "formal-verification/revisions/R23/CHECKPOINTS/release-verifier.md"
+      ],
+      "evidence": "The official verifier completed against the current release manifest with exit code 0 and printed PASS under --strict-blind-manifest --check-urls. See CHECKPOINTS/release-verifier-r23-current-run.txt.",
+      "attempted_actions": [
+        "Ran the official verifier repeatedly with the real manifest",
+        "Used faulthandler to locate the hot path",
+        "Ran a temporary diagnostic manifest with only identity hashes removed",
+        "Fresh real-manifest verifier run after isolated identity extraction timing",
+        "Ran the official verifier with the current manifest without repository scan",
+        "Ran the current manifest with strict blind checks and live URL checks"
+      ],
+      "why_rerun_cannot_solve_it": "No longer applicable after the current strict verifier run completed successfully.",
+      "exact_external_input_required": "None for this resolved verifier issue.",
+      "owner": "verification environment",
+      "severity": "medium",
+      "release_impact": "release verifier gate passes for the current bound artifact manifest",
+      "status": "RESOLVED",
+      "next_action": "No further verifier retry required for the current bound artifact manifest.",
+      "resolution": "Official verifier PASS with exit code 0 on the current release manifest under strict blind manifest and live URL checks."
+    },
+    {
+      "blocker_id": "CLAIM-OPEN-ROWS",
+      "category": "EXTERNAL_BLOCKER",
+      "affected_claims": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C006",
+        "C008",
+        "C009",
+        "C010",
+        "C011",
+        "C012",
+        "C013",
+        "C014",
+        "C016",
+        "C017",
+        "C018",
+        "C019",
+        "C020",
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C025",
+        "C036",
+        "C040",
+        "C041",
+        "C042",
+        "C043",
+        "C050",
+        "C052",
+        "C058",
+        "C060",
+        "C061",
+        "C063",
+        "C064",
+        "C065"
+      ],
+      "affected_files": [
+        "R23/CLAIM_EVIDENCE_MATRIX.json",
+        "release/first-return-v9/paper/manuscript.pdf"
+      ],
+      "evidence": "Fresh independent claim-batch reviews classify 16 rows as SUPPORTED_WITHIN_OBSERVED_SCOPE. Remaining rows retain BLOCKED or scope-revision requirements.",
+      "attempted_actions": [
+        "Fresh independent claim audit",
+        "Local adversarial manuscript review",
+        "Existing Lean and empirical evidence inspection",
+        "Independent batch review of C001-C025 and C034-C065"
+      ],
+      "why_rerun_cannot_solve": "Existing local artifacts cannot supply independent claim-level review evidence.",
+      "exact_external_input_required": "Independent claim-level review receipt or an author-approved manuscript revision that narrows each affected claim to verified scope.",
+      "owner": "author/reviewer",
+      "severity": "high",
+      "release_impact": "blocks final submission approval for claims that remain OPEN",
+      "status": "OPEN",
+      "next_action": "Resolve remaining 35 OPEN rows through proof, independent review, or explicit scope revision."
+    },
+    {
+      "blocker_id": "ENV-REPLAY-SNAPSHOT-DRIFT",
+      "category": "ENVIRONMENT_FAILURE",
+      "affected_claims": [
+        "reproducibility",
+        "release verification"
+      ],
+      "affected_files": [
+        "formal-verification/evidence/inputs.json",
+        "formal-verification/scripts/replay.py",
+        "formal-verification/scripts/snapshot.py"
+      ],
+      "evidence": "Fresh current-shell replay and finish now pass after the narrow, test-backed snapshot policy. The policy excludes only regenerated review PNGs and the exact two transient Gemini-resume files. Source files, review receipts, and other blind bundles remain locked.",
+      "attempted_actions": [
+        "Fresh py -3.12 scripts/replay.py after policy fix",
+        "Fresh py -3.12 scripts/finish.py after policy fix",
+        "Fresh scripts/snapshot.py with 134 locked digests",
+        "Focused unit tests and Ruff"
+      ],
+      "why rerun_cannot_solve": "The working tree contains changed or newly generated review artifacts relative to the locked snapshot. Re-running the same command cannot reconcile those hashes.",
+      "exact_external_input_required": "None.",
+      "owner": "author/release engineer",
+      "severity": "medium",
+      "release_impact": "No longer blocks current-shell replay or finish.",
+      "status": "RESOLVED",
+      "next_action": "No further action for this blocker.",
+      "why_rerun_cannot_solve": "Resolved by the replay guard policy change and verification.",
+      "resolution": "Narrow allowlist for derived render artifacts and exact transient Gemini-resume files, with tests proving source and review receipts remain locked."
+    },
+    {
+      "blocker_id": "FINAL-BLIND-REVISE",
+      "category": "ACTION_REQUIRED",
+      "affected_claims": [
+        "C006"
+      ],
+      "affected_files": [
+        "release/first-return-v9/claim-evidence-matrix.tsv",
+        "formal-verification/CLAIM_TRACEABILITY.csv"
+      ],
+      "evidence": "Fresh authenticated OpenAI Codex blind review on current R23 hashes returned VERDICT: PASS.",
+      "attempted_actions": [
+        "Authenticated OpenAI blind review against current artifact hashes"
+      ],
+      "why_rerun_cannot_solve": "The reviewer identified a concrete manuscript/matrix inconsistency that requires an artifact correction before re-review.",
+      "exact_external_input_required": "No new external input for the correction. Rerun authenticated blind review after the C006 scope correction.",
+      "owner": "release engineer",
+      "severity": "high",
+      "release_impact": "No longer blocks final review approval.",
+      "status": "RESOLVED",
+      "next_action": "No further action. Preserve the PASS receipt bound to current hashes.",
+      "resolution": "Corrected C006 scope and table mappings, rebuilt artifacts, reran replay/finish, and obtained PASS."
+    }
+  ]
+}

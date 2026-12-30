@@ -1,0 +1,8 @@
+{
+  "run_id": "plateau-8260417",
+  "manifest_sha256": "e1ec7248db446dee2ec9f0f5e109a900a787a0470e813261789b052f96b5f658",
+  "reviewer_session": "e580bfee-e141-4102-b02f-89aeddaab8a0",
+  "model": "gemini-4-hydrogen-high",
+  "verdict": "pass",
+  "scope": "Independent read-only pre-evaluation review of design and implementation. Local verifier checks the digests. Inference is approximate and restricted to synthetic data."
+}

@@ -1,0 +1,64 @@
+\section{Does more precise information improve the decision?}\label{sec:population}
+To see how estimation changes the clipping versus shrinkage comparison, we compare three ways to estimate a shift from a periodic signal. Its average weight is half its peak weight, so an error in the estimated center enters the amplitude estimate twice.
+
+The signed amplitude \(A\) is uniform on \([-1.5,1.5]\). A waveform with mean weight \(1/2\) and peak weight 1 gives historical mean \(\bar y=8+A/2+\epsilon\), with \(\epsilon\sim\mathcal N(0,0.15^2/48)\). The maintenance mean \(b\sim\mathcal N(8,0.25^2/12)\) is independent. The targets are \(Y_A=8+A+\eta\) and \(Y_C=8+U+\eta\), with \(\eta\sim\mathcal N(0,0.15^2)\) and \(U\) uniform on \([-6,6]\). The primitive draws are independent. We measure novel harm relative to \(b\) in every row. All comparisons here are exploratory population integrals under the unrounded law.
+
+\subsection{The cost of requiring a noisy anchor}
+
+For any shift \(D(x)\) based on \(x=2(\bar y-8)\), replacing \(b+D(x)\) by \(8+D(x)\) strictly improves both mean errors. Indeed, \(b-8\) is independent of the two residuals at 8 and has mean zero. Jensen's inequality applies conditional on each residual, with strict inequality since the added Gaussian crosses both sides of zero. Thus the known-center rule has room to spend more of the same budget. For example, reusing the restricted linear slope in \(8+0.74740x\) gives return MAE 0.22044 at harm about 0.03457, already below the best MAE of 0.22506 in the restricted class \(b+\operatorname{sign}(x)d(|x|)\), with \(0\le d\le2\), at harm 0.035.
+
+We compare three inputs and anchors. The restricted rule \(b+D(x)\) uses the true center to extract a feature but must add its shift to the noisy anchor. We include this deliberately inefficient restriction to isolate the cost of the anchor. The known-center rule uses \(8+D(x)\). When the center is unknown the rule uses \(b+D(x_b)\) with \(x_b=2(\bar y-b)\). Only the evaluator uses the true center in that case. Before saturation, \(b+\alpha x_b=(1-2\alpha)b+2\alpha\bar y\). The proxy error then includes the anchor error with opposite sign. This can offset some of the noise in the forecast (Appendix~\ref{app:numerics}).
+
+For signed input \(v\) we use \(D(v)=\operatorname{sign}(v)\min(a|v|,c)\). Clipping fixes \(a=1\), linear shrinkage fixes \(c=2\), and clipped shrinkage fixes \(a=0.82\). We chose 0.82 after seeing the near-origin slope of the restricted posterior rule. This is a favorable design choice for this simulator. It is kept fixed across sources. We solve for the other parameter by matching population harm. The upper bound of 2 on the linear correction affects only extreme tails here.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{lrrr}\toprule
+Model & Clipping & Linear & Clipped shrinkage\\\midrule
+Restricted anchor & 0.24200 & 0.22718 & 0.22591\\
+Known center & 0.23080 & 0.21756 & 0.21530\\
+Unknown center & 0.23640 & 0.22001 & 0.21924\\
+Known center, Gaussian novel load & 0.29594 & 0.28966 & 0.28367\\
+Known center, two-point returns & 0.60443 & 0.60387 & 0.60299\\
+\bottomrule\end{tabular}
+\caption{Exploratory population return MAE under the synthetic periodic-signal model at mean ABC harm 0.035 relative to \(b\). Each row is rematched; clipped shrinkage uses fixed slope \(a=0.82\), an oracle-informed choice selected after inspecting the restricted posterior slope for this simulator. The first three rows share the continuous source. The last two change one distribution from the known-center row, replacing \(U\) by \(\mathcal N(0,12)\) of equal variance or replacing \(M\) by an equal mixture of 0.1 and 2.}\label{tab:noise}
+\end{table}
+
+At a known center the matched linear slope is 0.75202. The clipping and clipped-shrinkage caps are 0.81712 and 0.92186. The latter rule gives up some correction at small magnitudes to spend more at large ones. Its gain over linear shrinkage falls from 0.00226 to 0.00076 when the center is unknown. At a 75\% large-load frequency with parameters retained from the last row of Table~\ref{tab:noise}, mean harms rise to 0.05222, 0.05261 and 0.05238 in column order. All exceed 0.05.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{noise.pdf}
+\caption{Exploratory population calculations under the simulator law. Left, noisy measurements with the known center at mean harm 0.035 relative to \(b\) (clipped shrinkage uses posterior-informed slope \(a=0.82\), and \emph{Four bins} uses population-optimal steps). Right, the exact-history proposition with \(M\) uniform on \([0,1.5]\), noiseless novel load and cost 0.035 relative to the true baseline. Linear minus clipping MAE changes sign at \(s\simeq0.08747\).}\label{fig:noise}
+\end{figure}
+
+\subsection{Changing the budget and the information}
+
+For exact history with a known baseline, the MAEs at zero return noise are 0.15864 for clipping and 0.18875 for linear shrinkage. With noise, the marginal return gain at step \(d\) is \(2\Phi((M-d)/s)-1\), which approaches zero as \(d\) approaches \(M\). The marginal cost at positive \(d\) stays positive. Figure~\ref{fig:noise} shows the resulting crossover. With noisy history we also find a reversal as the budget changes (Table~\ref{tab:budgets}). At tight budgets many large residuals remain in the nearly linear part of expected absolute loss. A larger budget brings more residuals into the curved region near zero. The proposition does not imply this second reversal.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Mean ABC harm & 0.010 & 0.020 & 0.030 & 0.035 & 0.040 & 0.050\\\midrule
+Clipping & 0.45119 & 0.34116 & 0.26279 & 0.23080 & 0.20259 & 0.15641\\
+Linear & 0.45679 & 0.33965 & 0.25303 & 0.21756 & 0.18710 & 0.14310\\
+Clipped shrinkage & 0.44590 & 0.33123 & 0.24884 & 0.21530 & 0.18635 & ---\\
+\bottomrule\end{tabular}
+\caption{Exploratory population integrals for known-center return MAE under noisy history and targets in the synthetic model. Clipping beats linear shrinkage at the tightest budget; clipped shrinkage uses the oracle-informed fixed slope \(a=0.82\). At 0.050 the fixed slope 0.82 cannot exhaust the budget, so there is no matched entry.}\label{tab:budgets}
+\end{table}
+
+To vary only the precision of the observation, keep the sign of \(x\) and reveal the bin of \(|x|\) with cuts \(1.5j/K\) for \(j=1,\ldots,K-1\). The last bin extends to infinity. For each bin choose a step in \([0,2]\) minimizing return MAE under the same population budget. The continuous reference conditions on \(x\) alone. All steps use the simulator law. A finer partition can repeat a coarser decision in this nested sequence, so the optimum cannot deteriorate. The result need not survive estimation on finite samples.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+Magnitude bins & 1 & 2 & 4 & 8 & 16 & Continuous\\\midrule
+Known center & 0.39702 & 0.26369 & 0.22777 & 0.21820 & 0.21568 & 0.21483\\
+Restricted anchor & 0.40102 & 0.27155 & 0.23716 & 0.22818 & 0.22585 & 0.22506\\
+\bottomrule\end{tabular}
+\caption{Exploratory population-optimal return MAE (computed from the exact simulator law) at mean harm 0.035 relative to \(b\). One bin retains sign alone. The cuts are fixed. The restricted row permits \(b\) only as an additive anchor.}\label{tab:bins}
+\end{table}
+
+Appendix~\ref{app:quant} gives the noiseless approximation rate. At a known center, four steps (0.15169, 0.45108, 0.73471 and 0.96672) beat clipping with continuous input, yet fall short of linear shrinkage. Clipped shrinkage differs by about 0.000475 from the continuous posterior decision on this source. The ordering depends on the information set, the loss and the distribution.
+
+\paragraph{Choosing the cut.}
+We searched 60 cuts from 0.025 to 1.5 and 41 step ratios from zero to one, both spaced by 0.025. The smallest absolute proxy reconstruction error gave a cut of 0.65. The restricted two-bin entry in Table~\ref{tab:bins} instead optimizes return loss at a fixed cut of 0.75. To isolate the cut, we repeat this population optimization at every threshold on the original 60-point grid, allowing both steps to vary continuously at harm 0.035. At 0.65 the MAE is 0.27053. The best grid value is 0.27032 at 0.675, with steps 0.27198 and 0.83852. Thus even with knowledge of the law the grid search leaves a gap of 0.02833 to restricted clipping. This comparison covers the specified threshold grid only.
+
+\paragraph{Missing the peak.}
+Keeping the restricted clipping and linear rules at their original population settings, we change the targets to \(Y_A=8+A/2+\eta\) and \(Y_C=8+U/2+\eta\). Return MAEs become 0.24534 and 0.22404. Both incur harm 0.07000 because the novel signal also halves. If only the return misses its peak, the same ABA errors accompany unchanged harm 0.035.

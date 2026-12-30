@@ -1,0 +1,12 @@
+Official release verifier run
+
+Command
+`py -3.12 C:\Users\NITRO\.codex\skills\wf-research\verify_release.py release/first-return-v9/release-manifest.json`
+
+Measured result
+- The isolated `extract_identity_candidate_hashes` function completed in 0.42 seconds on the 52,842-character PDF text and matched no forbidden identity hash.
+- The unchanged official verifier with the real manifest completed successfully and printed `PASS release release\first-return-v9\release-manifest.json`.
+- Process exit code was 0.
+
+Disposition
+`ENV-VERIFY-RELEASE-PERF` is resolved for this artifact-only verifier invocation. The verifier gate is PASS. The prior repository-scan timeout remains preserved in the previous checkpoint history and is not used as current release evidence.

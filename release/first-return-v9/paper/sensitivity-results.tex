@@ -1,0 +1,28 @@
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{sensitivity.pdf}
+\caption{Frozen 12-cell confirmatory sensitivity study ($R=128$ replications per cell, 90\% Student-$t_{127}$ intervals for linear minus clipping return MAE). Clipping wins in all 12 cells at low noise ($s=0.01$, left) and linear shrinkage wins in all 12 cells at high noise ($s=0.35$, right), with smaller high-noise margins under heavy-tailed $t_3/\sqrt{3}$ return noise and Laplace novel loads.}\label{fig:sensitivity}
+\end{figure}
+
+All 12 cells rejected the intersection-union null after Holm--Bonferroni correction, with the largest displayed Holm-adjusted p-value reported to three significant figures as $p_{\mathrm{Holm}}=3.02\times 10^{-11}$ (Table~\ref{tab:sensitivity} and Figure~\ref{fig:sensitivity}). Positive low-noise differences held in 108 to 127 of 128 replications per cell, and negative high-noise differences held in 97 to 128 replications. Mean harm differences remained between $-0.00029$ and $+0.00053$, well inside the $(-0.005,+0.005)$ margin, and every upper harm bound fell below $h+0.015$. Consistent with the main trial, per-replication harm still exceeded $h+0.015$ in up to 19 of 128 test draws (Gaussian novel, Gaussian return, $h=0.050$).
+
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lllrrrrr}\toprule
+Novel & Return & $h$ & Low diff (90\% CI) & High diff (90\% CI) & Harm gap & Max upper & $p_{\mathrm{Holm}}$\\\midrule
+Gauss & Gauss & .020 & $+.02398$ $[.02186,.02611]$ & $-.01515$ $[-.01686,-.01344]$ & $+.00044$ & .02110 & $1.02\times 10^{-28}$ \\
+Gauss & Gauss & .035 & $+.01823$ $[.01666,.01981]$ & $-.02068$ $[-.02180,-.01957]$ & $+.00001$ & .03693 & $1.48\times 10^{-30}$ \\
+Gauss & Gauss & .050 & $+.00953$ $[.00819,.01087]$ & $-.01872$ $[-.01953,-.01790]$ & $+.00002$ & .05265 & $5.47\times 10^{-22}$ \\
+Gauss & $t_3$ & .020 & $+.02261$ $[.02068,.02453]$ & $-.00739$ $[-.00910,-.00568]$ & $+.00041$ & .02169 & $3.02\times 10^{-11}$ \\
+Gauss & $t_3$ & .035 & $+.01882$ $[.01731,.02032]$ & $-.01400$ $[-.01521,-.01278]$ & $-.00020$ & .03638 & $1.48\times 10^{-30}$ \\
+Gauss & $t_3$ & .050 & $+.01073$ $[.00945,.01201]$ & $-.01621$ $[-.01705,-.01538]$ & $-.00024$ & .05238 & $2.87\times 10^{-25}$ \\
+Lapl & Gauss & .020 & $+.01965$ $[.01813,.02117]$ & $-.01345$ $[-.01478,-.01212]$ & $+.00014$ & .02174 & $2.49\times 10^{-33}$ \\
+Lapl & Gauss & .035 & $+.02177$ $[.02045,.02309]$ & $-.01767$ $[-.01872,-.01662]$ & $-.00029$ & .03574 & $1.13\times 10^{-39}$ \\
+Lapl & Gauss & .050 & $+.01886$ $[.01758,.02013]$ & $-.02176$ $[-.02267,-.02085]$ & $+.00048$ & .05074 & $2.46\times 10^{-34}$ \\
+Lapl & $t_3$ & .020 & $+.02037$ $[.01913,.02161]$ & $-.00465$ $[-.00570,-.00359]$ & $+.00008$ & .02160 & $2.62\times 10^{-11}$ \\
+Lapl & $t_3$ & .035 & $+.02118$ $[.01987,.02248]$ & $-.00949$ $[-.01061,-.00837]$ & $+.00053$ & .03586 & $3.55\times 10^{-27}$ \\
+Lapl & $t_3$ & .050 & $+.01861$ $[.01745,.01977]$ & $-.01387$ $[-.01482,-.01292]$ & $+.00004$ & .05282 & $4.25\times 10^{-30}$ \\
+\bottomrule\end{tabular}
+\caption{Frozen 12-cell confirmatory results ($R=128$ per cell). Diff columns show linear minus clipping return MAE; Harm gap is linear minus clipping test harm; Max upper is the larger 95\% upper harm bound of clipping and linear shrinkage (all below $h+0.015$).}\label{tab:sensitivity}
+\end{table}
+
+Two distributional findings refine the scope of the reversal. First, sharper Laplace novel loads lower the calibrated unconstrained slope ($\hat\alpha$ median 0.371--0.597 versus 0.479--0.760 under Gaussian novel loads), and heavy-tailed $t_3/\sqrt{3}$ return noise shrinks the high-noise advantage of linear shrinkage at $h=0.020$ to $-0.00739$ (Gaussian novel) and $-0.00465$ (Laplace novel). Second, in the descriptive return-labeled adaptive arm, optimizing across the full grid yields larger high-noise MAE gains specifically in those tight-budget $t_3$ cells ($-0.00692\pm 0.00048$ and $-0.00661\pm 0.00037$ relative to linear shrinkage, selecting uncapped linear shrinkage in only 10 and 3 of 128 fits, respectively), while inducing a small positive out-of-sample harm drift of $+0.00002$ to $+0.00040$ across all 24 cell-by-noise comparisons (paired SE 0.00004 to 0.00011).

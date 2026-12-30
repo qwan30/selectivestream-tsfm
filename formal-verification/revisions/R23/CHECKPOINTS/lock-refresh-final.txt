@@ -1,0 +1,10 @@
+Final lock refresh
+
+Measured
+- `evidence/inputs.json` snapshot now contains 147 release files, including the two measured final-blind auth artifacts created during R23.
+- `SPEC_LOCK.json` evidence/inputs.json hash is `9654792f7da7d4ac17139ef0780372f3ae56a02170df6f844b82ed07149ec453`.
+- `py -3.12 scripts/replay.py` passed with `input hashes True` and `original files unchanged True`.
+- `PYTHONUTF8=1 PATH=D:\\fvlean419\\lean-4.19.0-windows\\bin;...; py -3.12 scripts/check.py <SPEC_LOCK hash>` passed build, Audit, permitted-axiom audit, mutation controls, and sorryAx rejection.
+
+Disposition
+The R23 lock snapshot is synchronized and verified.

@@ -1,0 +1,200 @@
+inputs 140 registry 68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71 branches 4daa22060a838fda21f7c2cdb2f5ec867c75709cf65de396170feb0ac2e6726d
+PROOF Counter({'NOT_APPLICABLE': 37, 'UNPROVED': 18, 'KERNEL_VERIFIED': 9, 'REFUTED': 2})
+EMPIRICAL Counter({'NOT_TESTABLE': 41, 'PARTIALLY_REPRODUCED': 18, 'REPRODUCED': 5, 'NOT_REPRODUCED': 2})
+REVIEW Counter({'BLOCKED': 57, 'CLOSED': 9})
+{'lakefile.toml': '2fc4fdabdaec3e2a6333a6563aa53c712dee5bb962177c2878b0703ebe6ee03b', 'lake-manifest.json': '63b5849438cea8dd95a0ac77f506c4a0caa9dca9682d7754770599ef7634c11a', 'lean-toolchain': 'f28855f24b5253d7e8949f38027066a06cdde238520086d421ba7ad24c27a691', 'Spec/Claims.lean': '948f15a7e3b2f92a7241749c1b42bd5cfcf95dafe76d790aa125e950dbe7991a', 'Challenge.lean': '0eb0d32b4edeb5b7098537d355975fdbb35152128be157b1562dea9b9c61610b', 'Solution.lean': 'd136d635d04b78892bda6e82d0b514fdb9764f3de478cce69ae3e785afbe8c92', 'Audit.lean': 'a373c1d7831ec7383f358e5422096a7f12c82c0b0d22b8d173849f44fe5883a4', 'Spec/Crossing.lean': 'ce9b0470f897afa17a0bd2c48c9ad6396b8b448d45a53eb253d1c233fc1ff860', 'Spec/Targets.lean': 'e1b52adc33b689f9c14ec544c5621291b62dcb863591df63106ea16fb6b92af5', 'Spec/Stability.lean': 'f820d6e419ee9eb6681f5b05b6b62898c8dc9f2c1d87911dc56a6d6f3f7b2a89', 'Solution/Stability.lean': 'dd570ff646943aebe56b4416aa15fdb79ddd7d8b04df58b973796c699a313d20', 'Solution/Branches.lean': '4daa22060a838fda21f7c2cdb2f5ec867c75709cf65de396170feb0ac2e6726d', 'BranchesAudit.lean': '2f97cbb8ab12256502d624501d1197d98ae616639b105614df1990a4a7c3b820', 'StabilityAudit.lean': 'cb9e6b0230d17d837452f3eae373dcedafea5ad800b879a52b0c50610afa7b92', 'Spec/Single.lean': '561d7217c2cc4d2ca0cb95be101528f42b7cc1b82097f28418c260b490cfa8d6', 'Solution/Single.lean': 'aa844ac5be4d8600320089ecf8faee5995873fd486fdf7d624f27dcf8a91e2f0', 'SingleAudit.lean': 'dcd6a93285999a302c16d6f403eca2677560b91dab09eebe9165fcc654009cf0', 'Spec/Shift.lean': 'bbdee3fb46a5021dfe212e2dcd9b6d90c97bbe434a1e5dd8f3e19aa344d492ba', 'Solution/Shift.lean': '6dd2155e6e4d6cb2fc2364814c65d33f863f53cb7f4162672acb3b206ca8bba6', 'ShiftAudit.lean': '0e2f7c3fa4809de53c5af00c350c91c46c4347e924e21724401ade61c6164972', 'Spec/Steps.lean': 'c9d7c4d9d762e96275a654405f1b5530f114b0c45b8344f7e0b50820f5df625c', 'Solution/Steps.lean': 'fc0b166ee310ab2e50303a5ea33bdf59b3e3272bd95eb0aebbb36e932594287c', 'StepsAudit.lean': 'ec18a15f45a198c1d767b9e12d337c4a1e8ff83c46891a6930b404c50b8f4c26', 'Solution/Full.lean': '1602101f4e246ee5847a34f4d931e6b43e0e9b2e368f36e7387d8d3b6563446a', 'FullAudit.lean': '4ed0b9d211f216fd5e56da8c64076e2687cb8b195d9a301a6315a45b83ae4c52', 'Spec/Decisions.lean': 'a4385a713b1ac9570bee662fa255b789b44a479dc77d66025674e2b5ff1cf5b2', 'Spec/Next.lean': 'cdba74913b77538dcd9e67b606344770f1ec8f79b79ce5f96e2d0211795b1f22', 'Solution/Next.lean': 'd3c758bfc9e34a2604e304c4c1cfe94dedfa613890aaef3196d3d3a93202cf8e', 'NextAudit.lean': '6c54607c74363e66e68b1ff5cfa0db6b3a6b30bbc79698dfe37666514c3a54dd', 'Spec/Pair.lean': 'd1b22240adff4b98265e6266cb6398bb3456accf247fe76a46d60f3f651e0f45', 'Solution/Pair.lean': '8d6808dc39b6d4d9910d8c816004b8893f5efbbc9ec5d9f90351a94c6e9bff11', 'PairAudit.lean': '6267cfe7664e4bda9b56b46e720bfad6e8662233cd20541bc390cc251abb6813', 'Spec/Local.lean': '6439d21bf0601236cc83e5d9e1ba68523ba42f600fe44e0fd19b4d1d766ef506', 'Solution/Local.lean': '4d4e2f2831a3b547c66a2cce320af3bd1fed73c1ee5f42ce72bc6804e7499c16', 'LocalAudit.lean': 'b7664c49bd19d55f7cb420a0a09fa65a344e1e94368b93eab14b28b73f0e3f52', 'Spec/Risk.lean': '84fd2e36296276e0e4106080b091f925b2562b303c041461b0e7fcfe1bf2cb8f', 'Solution/Risk.lean': 'fb3b0f705dcb3cea49590281115d7d6895f7b1fd5eb65ddf05d84949d540e536', 'RiskAudit.lean': '06a94b2bfc588f3d83a1c94cce32d7f2f328cf38c340c06fca2886b88a1ed373', 'Solution/Quant.lean': 'b0b76de8600b02ff01f8eac7da8f3149d05e2a55949ec6f9c94b2c732d4fefc7', 'QuantAudit.lean': '5fe62b3c9c7c87027dacb652d2955a781f80a71853fdf2a970654d2c616ce1b7', 'Spec/Offset.lean': 'b25e566c1539b02dd4fbe77214b3f0aec1320c9f7c5f2a840bf5617e89761323', 'Solution/Offset.lean': 'e1d094f67a66bfc4e906de7008215d8c3f593220c61abc8b0b6ef6f434947d13', 'OffsetAudit.lean': '188150a13ea64e421e6eadbaacdce921a740c6f50136f83f1d59991c24485ea4', 'Spec/Load.lean': 'ee7c1ca61dc52667c2741948fefc3cde36d94bc9e422a810474ec4467af79fa6', 'Solution/Load.lean': '8d3ec766294505182fc57da7670559d7ac3288d43e7b8f6714149d6fad7c8b2a', 'LoadAudit.lean': 'd5655bd65e0ac6527de6d9bd227c1f21901344b68f21e126c2f2c8ff6dca90ac', 'Solution/Optimal.lean': 'd5210bad494241d683e52795f0be249830832d5e1c854b6e35fdc12281755937', 'OptimalAudit.lean': '122454cc0a9b403e153090727b2bfc707616fcaad05980d098b389dbb41ff068'}
+lake build
+exit 0 ✔ [684/693] Built Spec.Claims
+ℹ [688/694] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✔ [756/759] Built Solution
+ℹ [758/759] Built Audit
+info: .\.\.\.\Audit.lean:3:0: 'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:5:0: 'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:7:0: 'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:9:0: 'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:11:0: 'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:13:0: 'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:15:0: 'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+lake build Solution.Steps Solution.Single Solution.Shift Solution.Stability Solution.Branches Solution.Full Solution.Next Solution.Pair Solution.Local Solution.Risk Solution.Quant Solution.Offset Solution.Load Solution.Optimal
+exit 0 ✔ [2531/2547] Built Spec.Stability
+✔ [2533/2552] Built Solution.Stability
+✔ [2537/2557] Built Spec.Decisions
+✔ [2538/2557] Built Spec.Risk
+✔ [2539/2558] Built Spec.Crossing
+⚠ [2540/2558] Built Solution.Risk
+warning: .\.\.\.\Solution\Risk.lean:308:30: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: .\.\.\.\Solution\Risk.lean:380:0: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2541/2561] Built Spec.Local
+✔ [2542/2561] Built Spec.Pair
+✔ [2543/2561] Built Spec.Next
+✔ [2544/2561] Built Spec.Targets
+✔ [2545/2561] Built Spec.Shift
+✔ [2546/2561] Built Spec.Single
+✔ [2547/2561] Built Spec.Steps
+✔ [2548/2563] Built Spec.Offset
+✔ [2550/2563] Built Solution.Branches
+✔ [2551/2563] Built Solution.Shift
+✔ [2553/2564] Built Solution.Single
+✔ [2554/2564] Built Solution.Steps
+✔ [2556/2564] Built Spec.Load
+✔ [2557/2564] Built Solution.Full
+✔ [2558/2564] Built Solution.Offset
+⚠ [2559/2564] Built Solution.Load
+warning: .\.\.\.\Solution\Load.lean:22:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.mass':
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:211:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.lineGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:217:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:222:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capLt':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:230:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.strictMean':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:324:8: automatically included section variable(s) unused in theorem '_private.Solution.Load.0.Proof.LoadCalc.supportEq':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Load.lean:349:0: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.residualGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2560/2564] Built Solution.Local
+✔ [2561/2564] Built Solution.Next
+⚠ [2562/2564] Built Solution.Optimal
+warning: .\.\.\.\Solution\Optimal.lean:235:0: automatically included section variable(s) unused in theorem 'Proof.Opt.goodAction':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Optimal.lean:354:0: automatically included section variable(s) unused in theorem 'Proof.Opt.goodSmall':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Optimal.lean:445:0: automatically included section variable(s) unused in theorem 'Proof.Opt.liftSupport':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: .\.\.\.\Solution\Optimal.lean:481:0: automatically included section variable(s) unused in theorem 'Proof.Opt.capData':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2563/2564] Built Solution.Pair
+⚠ [2564/2564] Built Solution.Quant
+warning: .\.\.\.\Solution\Quant.lean:92:0: automatically included section variable(s) unused in theorem 'Proof.Quant.lawBound':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully.
+
+combined 1643c501e47300947869f6855d4177974ce20f551abd9cf251849e991626b4a4
+lake env lean Combined.lean
+exit 0 'Proof.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.symmRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c039' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.signBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.gaussianCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.constrained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.quant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.gaussianOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.globalLoad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TYPED ['shape', 'symmRisk', 'ratio', 'root', 'single', 'shift', 'c039', 'branches', 'full', 'signBound', 'mix', 'bins', 'minimax', 'pairExample', 'pairOptimal', 'gaussianCost', 'posterior', 'constrained', 'endpoints', 'clipped', 'capped', 'quant', 'gaussianOffset', 'unimodal', 'globalLoad', 'optimum', 'c026', 'c027', 'c028', 'c029', 'c030', 'c031', 'c032']
+REJECT Spec/Load.lean
+REJECT Solution/Load.lean
+REJECT LoadAudit.lean
+REJECT Solution/Optimal.lean
+REJECT OptimalAudit.lean
+REJECT Spec/Offset.lean
+REJECT Solution/Offset.lean
+REJECT OffsetAudit.lean
+REJECT QuantAudit.lean
+REJECT Solution/Quant.lean
+REJECT Spec/Risk.lean
+REJECT RiskAudit.lean
+REJECT Solution/Risk.lean
+REJECT Spec/Local.lean
+REJECT LocalAudit.lean
+REJECT Solution/Local.lean
+REJECT Spec/Pair.lean
+REJECT PairAudit.lean
+REJECT Solution/Pair.lean
+REJECT Spec/Decisions.lean
+REJECT Spec/Next.lean
+REJECT Solution/Next.lean
+REJECT NextAudit.lean
+REJECT FullAudit.lean
+REJECT Solution/Full.lean
+REJECT Spec/Steps.lean
+REJECT Spec/Single.lean
+REJECT Spec/Crossing.lean
+REJECT ShiftAudit.lean
+lake env lean Bad.lean
+exit 0 Bad.lean:2:8: warning: declaration uses 'sorry'
+'Proof.bad' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.falseClaim' depends on axioms: [forged, propext, Classical.choice, Quot.sound]
+
+REJECT sorryAx and forged
+inputs 140 registry 68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71 branches 4daa22060a838fda21f7c2cdb2f5ec867c75709cf65de396170feb0ac2e6726d
+PROOF Counter({'NOT_APPLICABLE': 37, 'UNPROVED': 18, 'KERNEL_VERIFIED': 9, 'REFUTED': 2})
+EMPIRICAL Counter({'NOT_TESTABLE': 41, 'PARTIALLY_REPRODUCED': 18, 'REPRODUCED': 5, 'NOT_REPRODUCED': 2})
+REVIEW Counter({'BLOCKED': 57, 'CLOSED': 9})
+PASS local type and axiom checks including R14

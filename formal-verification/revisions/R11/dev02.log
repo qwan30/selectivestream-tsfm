@@ -1,0 +1,6 @@
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev02.lean:1261:0: warning: automatically included section variable(s) unused in theorem 'Proof.Quant.lawBound':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Proof.quant' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+receipt artifact entries / members 293 295
+all nonarchive scripts ['analysis/adaptation.py', 'analysis/check.py', 'analysis/decisions.py', 'analysis/figure.py', 'analysis/figure_optimal.py', 'analysis/optimal_rule.py', 'analysis/population.py', 'study/audit.py', 'study/figure_sensitivity.py', 'study/run.py', 'trial/audit.py', 'trial/run.py']
+final-blind-gemini-r1 38acb851d2285875673a234b3313e9db442cbf726baa0cba72635bd807432641 extracts 23 script text absent {'analysis/figure.py'}
+final-blind-openai-r1 38acb851d2285875673a234b3313e9db442cbf726baa0cba72635bd807432641 extracts 23 script text absent {'analysis/figure.py'}

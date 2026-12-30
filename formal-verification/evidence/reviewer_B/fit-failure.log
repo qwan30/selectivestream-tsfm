@@ -1,0 +1,4 @@
+command=py -3.12 -B fit_failure.py <clean-root>
+stdout_and_stderr
+n 8192 range -0.009 0.009 cap max harm <= 0.009 linear max harm <= 0.026999999999999996 h=.035 ValueError missing primary fit
+exit_code=0

@@ -1,0 +1,29 @@
+{
+  "label": "final-blind-openai-r23-resumed-openai",
+  "utc": "2026-12-30T01:53:37.305162+00:00",
+  "status": "SUCCESS",
+  "backend": "codex",
+  "requested": "gpt-6.1-sol",
+  "requestedModel": "gpt-6.1-sol",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "selectedModelLabel": "OpenAI Codex (gpt-6.1-sol)",
+  "threadId": "01a2c4a0-4d9e-7ba1-a965-77602a36278f",
+  "conversation_id": "01a2c4a0-4d9e-7ba1-a965-77602a36278f",
+  "duration_seconds": 447.765,
+  "num_turns": 1,
+  "usage": {
+    "input_tokens": 115902,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21916,
+    "reasoning_output_tokens": 21236
+  },
+  "cwd_files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ],
+  "prompt_sha256": "37f674e57b8adc5c437dca12d7d10b4b1c2d6b14a747995b78ca245a15bf2524",
+  "response_sha256": "a7c73ce732c1f08ea7da732c0b94ce70fb96130ef2fcaa177bbe3c2b219db631",
+  "content": "## Materials Read & Archive Access\n\nI reviewed the supplied manuscript accessibility extract page by page, including equations, figures, tables, proofs, and Appendices A–E. I also reviewed all provided verbatim supplement extracts: `README.md`, `trial/`, `study/`, `analysis/`, `claim-evidence-matrix.tsv`, and `archive/RESOLUTION.md`. I used the extracts rather than opening `supplement.zip` directly. I did not execute code, run shell commands, search externally, or modify files.\n\n## Substantive Assessment (Math, Statistics, Sensitivity Study, Scope/Disclosures)\n\nThe scaling note, sign-only bound, two-point example, symmetric-novel clipping result, noisy-history oracle equation, quadratic stability lemma, single-reversal proof, finite-noise rule \\(d_s(m)\\), asymptotic limits, minimax regret argument, and Appendix C quantization bounds are internally coherent under their stated uniform-load and exact-history assumptions. Figure 1 values agree with `optimal_rule.json` and the stated quadrature check.\n\nThe primary trial is clearly specified: \\(R=256\\), \\(df=255\\), six-test intersection-union decision, paired replication-level inference, and re-fitting variation. Reported means, intervals, harm gaps, and replication spread agree with the supplied `trial/results.json` and `trial/audit.json`. The per-replication harm exceedance caveat is appropriately stated.\n\nThe exploratory sweep is chronologically disclosed as post-inspection and return-label dependent. Its slightly higher test harm is reported, so it does not establish equal-harm dominance.\n\nThe frozen 12-cell study specifies \\(R=128\\), \\(df=127\\), six tests per cell, Holm–Bonferroni adjustment across 12 cell-level IUT p-values, and the adaptive arm’s descriptive status. Table 3 values, Holm-adjusted p-values, tight-budget Student-\\(t_3\\) reductions, and adaptive harm drift agree with the supplied study artifacts. Approximate Student intervals and per-replication harm exceedances are disclosed.\n\nThe oracle-informed \\(a=0.82\\) choice, zero eligible BizITObs events, scope limitations, integrated-versus-sampled harm distinction, Appendix D floor diagnostic, and archive exclusion notice are all appropriately disclosed. The supplied replay, hash, lineage, and independent-audit artifacts provide a coherent verification trail.\n\n## `VERIFIABLE_BLOCKERS`\n\n- **Section 2.1, page 4 versus `claim-evidence-matrix.tsv` C06:** The manuscript explicitly states that the unique-reversal theorem is established only for the uniform novel-load model and that extension to Gaussian or other unimodal loads is left open because of an omitted atom term. C06 instead claims a verified theorem extending the result to symmetric unimodal densities, including Gaussian loads. This is a direct scope and evidence contradiction. Either the extension must be supplied and proved, or C06 must be corrected and the claim removed.\n\n## `OPTIONAL_EDITORIAL`\n\n- Clarify whether the parenthetical table numbers in C10–C12 refer to source-local numbering; they appear one lower than the final manuscript Tables 4–6.\n- Keep the uniform-only theorem scope prominent wherever the Gaussian and Laplace simulations are discussed.\n\nVERDICT: REVISE"
+}

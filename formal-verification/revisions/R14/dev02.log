@@ -1,0 +1,34 @@
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1240:30: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1312:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1664:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.goodAction':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1783:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.goodSmall':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1874:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.liftSupport':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1910:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.capData':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1932:54: error: expected no space before
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1945:6: warning: declaration uses 'sorry'
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1945:18: warning: unused variable `hs`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev02.lean:1960:4: warning: 'linarith [(abs_le.mp (noiseGap hs (M ω - d ω))).1, (abs_le.mp (noiseGap hs (M ω - C ω))).2]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'Proof.optimum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

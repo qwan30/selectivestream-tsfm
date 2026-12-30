@@ -1,0 +1,24 @@
+{
+  "task_id": "public-review-archive-probe",
+  "attempt": 1,
+  "input_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "command": "GitHub API repository, commit, and tree inspection",
+  "output_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_id": "EXT-REVIEW-PROVENANCE",
+  "next_action": "Supply authenticated venue archive or independent reviewer receipt",
+  "evidence": {
+    "url": "https://github.com/qwan30/selectivestream-tsfm/commit/181856b9de645a64c0087b16d6b01f47c813e685",
+    "commit_verification": "unsigned",
+    "archive_paths": [
+      "release/first-return-v2/review/final-review.json",
+      "release/first-return-v3/review/final-review.json",
+      "release/first-return-v7/review-stage/AUTO_REVIEW.md",
+      "release/first-return-v7/review-stage/REVIEW_STATE.json",
+      "release/first-return-v8/review/01-gemini/review.md",
+      "release/first-return-v8/review/01-opus/review.md"
+    ],
+    "measured_disposition": "Self-produced review archive is publicly reproducible, but the commit is unsigned and the archive does not authenticate original-venue provenance or an independent human reviewer."
+  }
+}

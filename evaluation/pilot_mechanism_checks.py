@@ -14,6 +14,58 @@ import first_return_pilot as pilot
 import run_colab_ultra_v1 as legacy
 
 
+LEGACY = legacy
+
+
+def ordering(forecast, target):
+    """Return directional agreement with half credit for ties."""
+    forecast = np.asarray(forecast, dtype=float)
+    target = np.asarray(target, dtype=float)
+    if forecast.shape != target.shape or forecast.ndim != 1 or len(forecast) < 2:
+        raise ValueError("ordering expects equal one-dimensional sequences of length at least two")
+    forecast_delta = np.diff(forecast)
+    target_delta = np.diff(target)
+    return float(np.mean((forecast_delta * target_delta > 0) + 0.5 * (forecast_delta == 0)))
+
+
+def scenario(pair, shape, independent=False):
+    """Build shared and optional independent-noise source interventions."""
+    rows, labels = legacy.build_split(pair, 1, shape)
+    by_id = {row["id"]: row for row in rows}
+    targets = {(label["forecast_id"], label["endpoint"]): label["y"] for label in labels}
+    result = {}
+    for member in (0, 1):
+        def source(endpoint):
+            origin = "return" if endpoint.startswith("first") else endpoint
+            return legacy.opaque(f"cu/{shape}/{pair}/{member}/{origin}")
+
+        for endpoint in ("first_ABA", "first_ABC", "after_A3", "after_C3"):
+            fid = source(endpoint)
+            result[("shared", member, endpoint)] = (by_id[fid], targets[fid, endpoint])
+        if not independent:
+            continue
+        for branch, end in (("first_ABA", "after_A3"), ("first_ABC", "after_C3")):
+            first_id = source(branch)
+            end_id = source(end)
+            y0 = targets[first_id, branch]
+            y3 = targets[end_id, end]
+            epsilon = 2 * y3 - y0 - 8
+            rng = np.random.default_rng([pair, member, int(end == "after_C3"), 701])
+            epsilon_new = rng.normal(0, 0.15, size=3)
+            history = by_id[end_id]["history"]
+            independent_row = dict(
+                by_id[end_id],
+                history=history[:-2]
+                + [value - epsilon + noise for value, noise in zip(history[-2:], epsilon_new[:2], strict=True)],
+            )
+            result[("independent", member, branch)] = (by_id[first_id], y0)
+            result[("independent", member, end)] = (
+                independent_row,
+                y3 - epsilon + epsilon_new[2],
+            )
+    return result
+
+
 def bench(history, tags, cue, model, scale, neural):
     """Time each state update, including one readout at the final return, in microseconds."""
     features = legacy.features(torch.tensor(history), torch.tensor(tags))

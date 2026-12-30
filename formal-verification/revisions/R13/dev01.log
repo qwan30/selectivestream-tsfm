@@ -1,0 +1,65 @@
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1240:30: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1312:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1466:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.mass':
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1558:9: error: ambiguous term, use fully qualified name, possible interpretations [Price.loss, GaussianCost.loss]
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1646:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ‖?r‖
+ν : Measure ℝ
+inst✝ : IsProbabilityMeasure ν
+f : ℝ → ℝ
+h : Law ν f
+x : ℝ
+hx : x ∈ Icc 0 6
+i : Integrable (fun u => |u - x| - |u|) ν
+u : ℝ
+⊢ (fun a => ‖|a - x| - |a|‖) u ≤ (fun x => 6) u
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1654:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.lineGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1660:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1665:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capLt':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1680:12: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), Y a - X a ∂μ
+Ω : Type
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+X Y : Ω → ℝ
+ix : Integrable X μ
+iy : Integrable Y μ
+le : ∀ᵐ (ω : Ω) ∂μ, X ω ≤ Y ω
+ne : ¬∀ᵐ (ω : Ω) ∂μ, X ω = Y ω
+e : ∫ (ω : Ω), X ω ∂μ = ∫ (ω : Ω), Y ω ∂μ
+nn : 0 ≤ᶠ[ae μ] Y - X
+⊢ ∫ (x : Ω), (Y - X) x ∂μ = 0
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1767:8: warning: automatically included section variable(s) unused in theorem '_private.revisions.R13.dev01.0.Proof.LoadCalc.supportEq':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev01.lean:1792:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.residualGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Proof.unimodal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.globalLoad' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

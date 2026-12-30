@@ -1,0 +1,10 @@
+{
+  "files": {
+    "revisions/R10/R10_LOCK.json": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+    "revisions/R10/SPEC_LOCK.json": "4a21b8b7ae0f1a202e9fe33cf545c45e2e4f2f58ce8c893c1a8fdbf067bc02de",
+    "revisions/R11/QuantProof.lean": "b0b76de8600b02ff01f8eac7da8f3149d05e2a55949ec6f9c94b2c732d4fefc7",
+    "revisions/R11/SPEC_LOCK.json": "ff1274eeb776dfccd9e9b8f8fad426816971cc8836010edc24cbb6e22bc0bda6",
+    "revisions/R11/grade.py": "6dc30de2acfa07f2f1a4d92e30c1a72b586c7d79998bdf084e054a6a9f08e26b"
+  },
+  "version": 1
+}

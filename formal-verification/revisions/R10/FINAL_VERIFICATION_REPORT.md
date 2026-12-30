@@ -1,0 +1,9 @@
+# SelectiveStream v9 · R10
+
+**23 dòng đã đóng, tăng 14 so với 9 dòng ban đầu. Tổng thể INCONCLUSIVE.** [Bảng đối chiếu](CLAIM_TRACEABILITY.csv) có 66 dòng chồng lấn. C006, C007, C015, C044 còn UNPROVED tại R10. C033 và C035 vẫn REFUTED theo cách hiểu không hạn chế. Có 37 dòng NOT_APPLICABLE trên trục chứng minh. Xem [registry](CLAIM_REGISTRY.md) và [đồ thị](dependencies.dot).
+
+[Chứng minh mới](RiskProof.lean) đóng C003 với và không có trần, C042 ở hai đầu ngân sách, C004 với điều kiện một phía khi có nguyên tử hoặc biên, và C063 khi đã có các luật điều kiện, hệ số phạt chung không âm và ràng buộc đạt dấu bằng. [Phạm vi chi tiết](ANALYSIS.md). C005 đầy đủ đã đóng ở [R6](../R6/FINAL_VERIFICATION_REPORT.md).
+
+[Lượt chính](clean.log) và [lượt độc lập](B/grade.log) cùng kiểm tra 38 tệp nguồn, 28 khai báo kể cả chín chứng minh ban đầu và từ chối 19 thay đổi byte cùng hai tiên đề ngoài danh sách. [A](A/final.md) và [B](B/final.md) đồng ý trên cùng [khóa](R10_LOCK.json) 000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282. Cả hai reviewer dùng GPT-6.3 Astra Medium. Phiên chính không có công cụ xác nhận hoặc đổi model. Comparator không hỗ trợ. Kiểm tra trực tiếp kiểu và tiên đề bắc cầu với Lean 4.19.0 trên cache tin cậy, chỉ cho phép propext, Classical.choice và Quot.sound. [Nhật ký](decision.tsv), [hướng dẫn](README.md) và [sự cố đã khôi phục](RECOVERY.md).
+
+Giữ [đối soát R5](../v9r27/FINAL_VERIFICATION_REPORT.md) cho 140 đầu vào, 6 bảng và 12/12 quyết định Holm, sai số cận p, giới hạn diễn giải cận tin cậy, thiếu dữ liệu và nguồn gốc. Không chạy lại thí nghiệm vì thay đổi chỉ liên quan đến chứng minh. Giữ [đề xuất sửa riêng](../v9r27/CORRECTED_SPEC.md). C006 giữ AMBIGUOUS_SPEC ở văn bản gốc, chọn mật độ cục bộ theo ủy quyền, cho phép nguyên tử ở 0, ±6 và ngoài đoạn. Không sửa bản thảo, dữ liệu hay protocol.

@@ -1,0 +1,8 @@
+# Reviewer B independent comparison rules
+
+These rules were written after reading the version 9 manuscript and its published protocol, before running the first recalculation. Work from fresh TEMP copies of paper/, analysis/, study/, trial/. Only load released per-replication summaries, calibration files and fit parameters. Use the public audit.py commands. Do not generate either study's split 2. Field review uses only public inventory and text evidence within the final package. Do not open the workspace's sealed data or alter published inputs.
+
+- Require exact count, checksum and split-membership agreement. Require absolute error <= 1e-12 for reproduction of released means and public confidence limits, relative error <= 1e-7 (zero absolute tolerance) for positive tail probabilities. Report full p-values separately from the paper's rounding.
+- Compare printed numbers at half a unit in the final printed digit under ordinary nearest-digit rounding. Separate a printed inequality from reporting a rounded point estimate. Check a categorical comparative caption using all matched pairs in the corresponding factor grid.
+- Use Student t across replications, ddof=1, paired differences, linear minus clipping, two-sided 90% intervals, one-sided 5% endpoints, and the six-test intersection-union maximum. For sensitivity apply Holm across twelve cells; do not change any inferential decision.
+- For independently integrated exploratory scalar losses use published tolerances where specified (1e-8 integration agreement); check rounded displays as above. Counterexamples are exact analytical arguments. Finite grids and floating-point experiments are diagnostics only.

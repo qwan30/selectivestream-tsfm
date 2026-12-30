@@ -1,0 +1,35 @@
+All fits completed (Table~\ref{tab:trial}). At low noise the mean difference was \(+0.01887\) with 90\% interval \([0.01770,0.02004]\). At high noise it was \(-0.02044\) with interval \([-0.02125,-0.01963]\). The common harm difference was \(-0.00016\) with interval \([-0.00045,0.00014]\); translated to MAE units under the simulator penalty slope \(\lambda\approx 6\), the equivalence margin \(\pm 0.005\) corresponds to roughly \(\pm 0.030\) MAE, confirming that finite-sample harm calibration transfers nearly identically between the two rules. The upper harm bounds were 0.03612 for clipping and 0.03596 for linear shrinkage. All six conditions held.
+
+Across the 256 replications, the paired low-noise MAE difference (linear minus clipping) is positive in 246 of 256 replications (replication SD 0.01137), and the high-noise difference is negative in 255 of 256 replications (SD 0.00783). Test harm varies across replications with SD 0.01084 for clipping (range 0.01141--0.07270, exceeding 0.05 in 22 of 256 replications) and SD 0.01083 for linear shrinkage (range 0.01034--0.06984, exceeding 0.05 in 21 of 256 replications). Thus the upper harm bounds guarantee expected harm across calibration-and-evaluation draws rather than a per-deployment safety guarantee.
+
+\begin{table}[!htbp]\centering
+\small
+\begin{tabular}{lrrrr}\toprule
+& \multicolumn{2}{c}{Return MAE} & \multicolumn{2}{c}{Novel harm}\\
+& Low noise & High noise & Low noise & High noise\\\midrule
+Maintenance mean & 0.75043 & 0.79153 & 0 & 0\\
+Clipping & 0.25224 & 0.40124 & 0.03500 & 0.03500\\
+Linear shrinkage & 0.27111 & 0.38080 & 0.03484 & 0.03484\\
+\bottomrule\end{tabular}
+\caption{Mean errors across 256 independent fits on the plateau model. Low and high denote return noise SD 0.01 and 0.35. Both rules use the same novel observations at either noise level.}\label{tab:trial}
+\end{table}
+
+The bounds average over fits and episodes. Two noise levels show a reversal but cannot locate a crossing or establish uniqueness.
+
+\subsection{Learning when to shrink}\label{sec:adaptation}
+
+If an archive contains outcomes labeled by branch, a forecaster can choose how much to shrink without estimating \(s\). In a separate exploratory simulation conducted after inspecting the frozen trial and its truncated secondary grid (Appendix~\ref{app:grid}), we kept the plateau model and sample sizes, using 128 new calibration and test batches independent of the primary study. We used the same episodes across ten return noise levels. Each fit used calibration returns from the corresponding noise condition. This design assumes that the labeled history is representative of the next episode.
+
+First fit the linear slope \(\hat\alpha\) to sample harm 0.035. Include this uncapped forecast and each slope \(a\) on the grid \(0.01,0.02,\ldots,1\) above \(\hat\alpha\). For each such slope choose a cap \(c\) on \(a|x|\) by root finding at the same empirical harm. At zero cap the harm is zero. At cap \(a\max|x|\) it exceeds the target by convexity of sample harm along the linear path. The set includes both primary rules, with slope 1 giving clipping. Select the candidate with lowest calibration return MAE. This is a grid search over risk-matched candidates, not a global optimum. Appendix~\ref{app:grid} records a narrower diagnostic from the original design.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{lrrrrrrrrrr}\toprule
+Return SD & .01 & .04 & .07 & .10 & .13 & .16 & .20 & .25 & .30 & .35\\\midrule
+Clipping & .2468 & .2525 & .2619 & .2730 & .2853 & .2985 & .3172 & .3422 & .3690 & .3974\\
+Linear & .2674 & .2689 & .2720 & .2769 & .2835 & .2918 & .3055 & .3264 & .3509 & .3783\\
+Selected & .2422 & .2465 & .2539 & .2629 & .2730 & .2842 & .3006 & .3236 & .3492 & .3772\\
+\bottomrule\end{tabular}
+\caption{Mean test return MAE in the exploratory sweep. Each column uses 128 fits. Selection uses labeled calibration returns at the indicated noise level.}\label{tab:sweep}
+\end{table}
+
+In Table~\ref{tab:sweep}, linear minus clipping changes sign between SD 0.10 and 0.13. Its paired Monte Carlo standard error ranges from 0.00068 to 0.00100. The selected rule gives the smallest observed error in every column. Its mean test harm ranges from 0.03639 to 0.03661, slightly above clipping (0.036265) and linear shrinkage (0.036256). Thus these results do not establish strict dominance at equal population harm: for example, at SD 0.35 the selected rule's 0.0011 MAE reduction over linear shrinkage is accompanied by 0.00024 higher test harm (0.03649 versus 0.03626, comparable to roughly 0.0014 MAE units at \(\lambda\approx 6\)). At SD 0.35 the selected rule used the uncapped fit in 42 of 128 batches. The comparison illustrates what extra labels can buy. Without labeled returns one can calibrate the two primary rules from novel outcomes but cannot choose between them by this procedure.

@@ -1,0 +1,8 @@
+C006 correction rebuild hash binding
+timestamp: 2026-12-30T01:57:28.097006Z
+PDF: 89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a
+ZIP: 7a2bacbced9c84e5884397421d232b79a35ae2a07c872698376284a0d53f416a
+analysis receipt: 250e3fefadcce65af1cfd85d230ab401eef180228a68d34d2380f1cd87823b5c
+evidence inputs snapshot: a0f06cd940e9e18f2190d1676cd84c223ca6e33469f8de9d01b4bc9f00b07798
+formal SPEC_LOCK updated: true
+prior OpenAI blind receipt: stale after rebuild and must be rerun

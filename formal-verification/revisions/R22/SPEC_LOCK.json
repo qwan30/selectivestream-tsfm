@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "files": {
+    "revisions/R22/HANDOFF.md": "53ba6b9a228cde38caf1374ee5621586b569cc2de0f16340eee34661e8ef3a6b",
+    "revisions/R21/COMPLETED_SCOPE_AUDIT.md": "a03f032aa25bb9224552656b33932b7960d71284318f6d78b83eb41405867ae2",
+    "revisions/R21/CONSISTENCY_MANIFEST.md": "4959a1f9a8e1cef26a3a4e75198122d117de1e2ed5bc6a409f2bf11aa3c108a5",
+    "revisions/R21/SPEC_LOCK.json": "3912c2ce2cbc018a02d6dde6d69301593f6e9ea00c99bd811e3928e8618042fb",
+    "revisions/R19/EXTERNAL_BOUNDARY_AUDIT.md": "a71fb524405440d919a8632bd38ac6da08f991f23c38135d38ae41b2760401b9",
+    "revisions/R20_EXACT_AXIOM_AUDIT.md": "e97571603b0c0d1a112ca4ffda93dab1c12a683b9803eba4db5b95ddffdeaa27"
+  }
+}

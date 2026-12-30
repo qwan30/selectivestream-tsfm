@@ -1,0 +1,7 @@
+D:\projects\research-paper-2\formal-verification\revisions\R12\dev02.lean:139:2: error: unsolved goals
+case refine_4
+hp : 0 < q
+hs : q ^ 2 = 109 / 4800
+z : ℝ
+⊢ 2 * ↑v * (q * z) * q = 2 * ↑v * z * q ^ 2
+'Proof.gaussianOffset' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

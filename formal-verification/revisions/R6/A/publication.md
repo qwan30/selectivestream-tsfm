@@ -1,0 +1,8 @@
+# R6 prepublication review A
+
+Publication code inspection only. No builds, publication or final verdict issued. Input digests in pub-input.csv and pub-updated.csv.
+
+1. Initial publish.py 8E28C685… referred to undefined registry after writing the CSV, risking incomplete output. It accepted verdict substrings even in a negation. Updated 2101ED22… uses reg and an exact affirmative line tied to R6_LOCK in each separately supplied verdict digest. Both issues RESOLVED. C005 metadata now contains binding and nonbinding scopes. Counts 12/2/15/37 are appropriate only after both complete reviews.
+2. Minor evidence-link issue in 2101ED22…. C033 and C035 have two relative v9r27 paths. Prepend ../v9r27/ separately to each comma-delimited name so regression_R5.log resolves. The explicit counterexample_evidence field already points to the correct file.
+3. The structural gate checks an internally recorded exit and digest, 15 Lean command exits, names, typed count and allowed axioms for both logs. The staged hashes are checked as a subset of locked values, with exact mapping for Full.lean and FullAudit.lean. This is appropriate as a supplement to direct inspection of the two runs, not authentication of a reviewer or a substitute for the grader. --preflight checks the main log only. --check covers JSON and CSV, not regeneration parity of the DOT or Markdown. README should retain separately trusted final verdict digests rather than derive accepted digests from the files being checked. An artifact digest list outside the mutable outputs is preferable for detection.
+4. ANALYSIS.md agrees with the source, including full-box normalization, natural subsequence, strict propagation and ALTERNATIVE_PROOF. Explicitly keep the cache trust disclosure in README.

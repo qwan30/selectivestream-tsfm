@@ -1,0 +1,17 @@
+step	exit	decision	command_or_log
+source	0	READ	Get-Content *.tex in release/first-return-v9/paper + Get-FileHash, source.csv
+PDF-tool	1	FALLBACK	Get-Command pdftotext
+PDF	0	READ	py -3.12 fitz page containing 'survival function', pdf.log
+A0	0	SEALED	Get-FileHash A0.md, A0.sha256.csv
+check	0	READ	Get-Content formal-verification/crossing/Targets.lean,formal-verification/crossing/LOCK_V2.json,formal-verification/PAPER_CORRECTIONS.md,formal-verification/extension/ARGUMENT_AUDIT.md
+lock	0	MATCH	Get-FileHash each crossing/LOCK_V2.json files key under formal-verification and each source.csv path; lock.log
+audit	0	READ	Get-Content extension/Crossing.lean,crossing/Proof.lean,extension/Decisions.lean,Spec/Claims.lean,extension/Spec.lean,counterexamples/README.md; Import-Csv CLAIM_TRACEABILITY.csv; audit-input.csv
+pre	0	ACCEPT	Get-Content and Get-FileHash Single.lean FullAudit.lean SingleAudit.lean in v9r27; pre.log pre.csv
+shift	0	ACCEPT	Get-Content and Get-FileHash Shift.lean ShiftAudit.lean; trial/run.py lines 46-86; shift.log shift.csv fit.log
+budget	0	REVIEW	Get-Content formal-verification/decision.tsv,formal-verification/reviews/repair_history.md; budget.log
+cross	0	COMPARE	py -3.12 formal-verification/revisions/v9r27/A/cross.py; cross.log
+steps	0	ACCEPT_PARTIAL	Get-Content Steps.lean StepsAudit.lean SingleProof.lean ShiftProof.lean grade.py run.py gates.txt SPEC_LOCK.json; steps-input.csv
+grade	0	REPAIR	py -3.12 AST compile(grade.py,optimize=1) inspect co_consts; optimization.log
+R5-static	0	ACCEPT_STATIC	Get-FileHash R5_LOCK.json and all files keys of R5_LOCK, PARTIAL_LOCK, SPEC_LOCK; Get-Content ANALYSIS.md CORRECTED_SPEC.md regression_R5.py grade_R5.py StepsProof_R5.lean optimized.log regression_R5.log; R5-hashes.log
+R5-final	0	AUDIT	py -3.12 A/finalcheck.py; A/finalcheck.log
+parity	0	CHECK	py -3.12 A/parity.py; A/parity.log

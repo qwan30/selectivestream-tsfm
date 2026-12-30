@@ -1,0 +1,10 @@
+{
+  "files": {
+    "revisions/R6/SHA256SUMS.txt": "63a28a20eb6f14ca93f2591499c1df3fc47364d5ec0c53f6def761dec0fb1177",
+    "revisions/R7/NextProof.lean": "d3c758bfc9e34a2604e304c4c1cfe94dedfa613890aaef3196d3d3a93202cf8e",
+    "revisions/R8/PairProof.lean": "8d6808dc39b6d4d9910d8c816004b8893f5efbbc9ec5d9f90351a94c6e9bff11",
+    "revisions/R8/SPEC_LOCK.json": "79a5a5c2d8d0cb9d874e79c77b104328e96aafde61f2ff51a53c2503b2e30e35",
+    "revisions/R8/grade.py": "f87ffe1b161b761840142f382c3cbc6dee6b9f8a9ff53d34cb5199cc5e0e2c0c"
+  },
+  "version": 1
+}

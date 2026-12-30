@@ -1,0 +1,215 @@
+{
+  "run_id": "sens-9410723",
+  "replications_per_cell": 128,
+  "n_cal": 8192,
+  "n_test": 4096,
+  "measurements_sha256": "28279c899bfb132472cba1e410c8ed588df377a6aa18d815aeba3c044f25be8b",
+  "n_passed_holm": 12,
+  "passed_all_holm": true,
+  "cells": [
+    {
+      "cell_idx": 0,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.02,
+      "one_sided_p": {
+        "low": 1.4926197215608202e-38,
+        "high": 1.706619790726955e-29,
+        "equivalence_lower": 1.2122098510373335e-48,
+        "equivalence_upper": 5.98430071422595e-41,
+        "clip_limit": 3.138787416662361e-50,
+        "linear_limit": 4.2024465643284633e-47
+      },
+      "iut_p": 1.706619790726955e-29,
+      "holm_p": 1.0239718744361731e-28,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 1,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.035,
+      "one_sided_p": {
+        "low": 1.3819926881216452e-39,
+        "high": 6.707022602757932e-61,
+        "equivalence_lower": 1.3020812064703973e-45,
+        "equivalence_upper": 1.6156056518518108e-45,
+        "clip_limit": 1.6433660897408188e-31,
+        "linear_limit": 5.260568482955104e-32
+      },
+      "iut_p": 1.6433660897408188e-31,
+      "holm_p": 1.479029480766737e-30,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 2,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.05,
+      "one_sided_p": {
+        "low": 1.8243325434006425e-22,
+        "high": 1.932566722678103e-71,
+        "equivalence_lower": 2.2214585716307563e-47,
+        "equivalence_upper": 5.75369847292062e-47,
+        "clip_limit": 7.425973485361416e-26,
+        "linear_limit": 3.894055379142624e-27
+      },
+      "iut_p": 1.8243325434006425e-22,
+      "holm_p": 5.472997630201928e-22,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 3,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.02,
+      "one_sided_p": {
+        "low": 3.712864550633217e-40,
+        "high": 3.024044095483393e-11,
+        "equivalence_lower": 5.029320861531918e-52,
+        "equivalence_upper": 1.148377466281546e-44,
+        "clip_limit": 8.287895203741405e-47,
+        "linear_limit": 6.941791203011321e-46
+      },
+      "iut_p": 3.024044095483393e-11,
+      "holm_p": 3.024044095483393e-11,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 4,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.035,
+      "one_sided_p": {
+        "low": 5.845642675571862e-43,
+        "high": 2.1216205908636285e-39,
+        "equivalence_lower": 1.5595484061757646e-42,
+        "equivalence_upper": 5.1533021594546016e-46,
+        "clip_limit": 1.7955233367159185e-31,
+        "linear_limit": 6.508333115543206e-33
+      },
+      "iut_p": 1.7955233367159185e-31,
+      "holm_p": 1.479029480766737e-30,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 5,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.05,
+      "one_sided_p": {
+        "low": 1.7366717851244487e-27,
+        "high": 2.6254371514453693e-63,
+        "equivalence_lower": 3.1886385429556213e-44,
+        "equivalence_upper": 1.5242147721184795e-48,
+        "clip_limit": 7.175404721996654e-26,
+        "linear_limit": 5.992339261685707e-26
+      },
+      "iut_p": 7.175404721996654e-26,
+      "holm_p": 2.8701618887986618e-25,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 6,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.02,
+      "one_sided_p": {
+        "low": 3.0156690815432597e-44,
+        "high": 2.4908720580998168e-34,
+        "equivalence_lower": 1.1358289343394923e-46,
+        "equivalence_upper": 3.792219449694038e-44,
+        "clip_limit": 3.167986429480863e-54,
+        "linear_limit": 2.2380612549283074e-55
+      },
+      "iut_p": 2.4908720580998168e-34,
+      "holm_p": 2.4908720580998167e-33,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 7,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.035,
+      "one_sided_p": {
+        "low": 3.6307362617540996e-55,
+        "high": 2.8714045855933186e-56,
+        "equivalence_lower": 9.42672179209559e-41,
+        "equivalence_upper": 1.1669719742048375e-45,
+        "clip_limit": 4.69158314544486e-44,
+        "linear_limit": 1.3661402486996585e-45
+      },
+      "iut_p": 9.42672179209559e-41,
+      "holm_p": 1.1312066150514709e-39,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 8,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.05,
+      "one_sided_p": {
+        "low": 2.3961897908903605e-50,
+        "high": 1.0417476356937951e-73,
+        "equivalence_lower": 3.397089848718741e-43,
+        "equivalence_upper": 2.2371002809066198e-35,
+        "clip_limit": 3.381512835617484e-41,
+        "linear_limit": 9.596814243818548e-41
+      },
+      "iut_p": 2.2371002809066198e-35,
+      "holm_p": 2.460810308997282e-34,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 9,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.02,
+      "one_sided_p": {
+        "low": 4.290899114495304e-55,
+        "high": 1.3102217218193793e-11,
+        "equivalence_lower": 2.3991526800174764e-53,
+        "equivalence_upper": 6.467462841067166e-52,
+        "clip_limit": 3.469467149271551e-61,
+        "linear_limit": 1.6491405555923562e-59
+      },
+      "iut_p": 1.3102217218193793e-11,
+      "holm_p": 2.6204434436387586e-11,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 10,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.035,
+      "one_sided_p": {
+        "low": 1.6617099077327242e-54,
+        "high": 7.0956088101359735e-28,
+        "equivalence_lower": 1.3784263899881782e-51,
+        "equivalence_upper": 3.5822655702236126e-42,
+        "clip_limit": 1.2938095549392851e-45,
+        "linear_limit": 8.606336343217739e-43
+      },
+      "iut_p": 7.0956088101359735e-28,
+      "holm_p": 3.5478044050679866e-27,
+      "passed_holm": true
+    },
+    {
+      "cell_idx": 11,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.05,
+      "one_sided_p": {
+        "low": 3.6268370201822676e-54,
+        "high": 9.870997379325972e-50,
+        "equivalence_lower": 1.916580316981955e-41,
+        "equivalence_upper": 1.0154885094013186e-40,
+        "clip_limit": 1.504638474940885e-31,
+        "linear_limit": 6.068295685988767e-31
+      },
+      "iut_p": 6.068295685988767e-31,
+      "holm_p": 4.2478069801921366e-30,
+      "passed_holm": true
+    }
+  ]
+}

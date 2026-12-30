@@ -1,0 +1,36 @@
+('lean', '--version') exit 0
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+
+('lake', '--version') exit 0
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+
+
+('lake', 'build') exit 1
+✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✖ [756/759] Building Solution
+trace: .> LEAN_PATH=.\.\.lake/packages\Cli\.lake\build\lib\lean;.\.\.lake/packages\batteries\.lake\build\lib\lean;.\.\.lake/packages\Qq\.lake\build\lib\lean;.\.\.lake/packages\aesop\.lake\build\lib\lean;.\.\.lake/packages\proofwidgets\.lake\build\lib\lean;.\.\.lake/packages\importGraph\.lake\build\lib\lean;.\.\.lake/packages\LeanSearchClient\.lake\build\lib\lean;.\.\.lake/packages\plausible\.lake\build\lib\lean;.\.\.lake/packages\mathlib\.lake\build\lib\lean;.\.\.lake\build\lib\lean d:\fvlean419\lean-4.19.0-windows\bin\lean.exe .\.\.\.\Solution.lean -R .\.\.\. -o .\.\.lake\build\lib\lean\Solution.olean -i .\.\.lake\build\lib\lean\Solution.ilean -c .\.\.lake\build\ir\Solution.c --json
+info: stderr:
+libc++abi: terminating due to uncaught exception of type std::bad_alloc: std::bad_alloc
+error: Lean exited with code 3221226505
+Some required builds logged failures:
+- Solution
+
+error: build failed
+
+Traceback (most recent call last):
+  File "D:\projects\research-paper-2\formal-verification\scripts\check.py", line 46, in <module>
+    run(base,'lake','build')
+  File "D:\projects\research-paper-2\formal-verification\scripts\check.py", line 25, in run
+    r.check_returncode()
+  File "C:\Users\NITRO\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '('lake', 'build')' returned non-zero exit status 1.

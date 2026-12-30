@@ -1,0 +1,19 @@
+{
+  "task_id": "openrouter-final-blind-auth",
+  "attempt": 1,
+  "input_hash": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a|20d14302cdfa9cf37ac79f8ce6bd60789bbfc82ca6dd063325eecd106dcee313|ea72dc2d9462c853889637a40c16bd810564ecd2a52bfa0cb50dd2bf7dad44b2",
+  "command": "Fresh blind review via OpenRouter API for openai/gpt-4.1 and deepseek/deepseek-r1-0528",
+  "output_hash": null,
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": false,
+  "blocker_id": "ENV-FINAL-BLIND-AUTH",
+  "evidence": {
+    "bundle_pdf_sha256": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a",
+    "bundle_zip_sha256": "20d14302cdfa9cf37ac79f8ce6bd60789bbfc82ca6dd063325eecd106dcee313",
+    "analysis_receipt_sha256": "ea72dc2d9462c853889637a40c16bd810564ecd2a52bfa0cb50dd2bf7dad44b2",
+    "models": ["openai/gpt-4.1", "deepseek/deepseek-r1-0528"],
+    "http_statuses": [401, 401],
+    "disposition": "Both fresh API attempts failed authentication before generating a reviewer response or receipt."
+  },
+  "next_action": "Obtain valid reviewer authentication or a supplied independent review receipt."
+}

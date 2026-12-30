@@ -1,0 +1,2 @@
+assertions 10
+lake build command constant under -O False

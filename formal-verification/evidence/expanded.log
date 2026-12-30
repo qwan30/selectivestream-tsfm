@@ -1,0 +1,7 @@
+extension\Crossing.lean ce9b0470f897afa17a0bd2c48c9ad6396b8b448d45a53eb253d1c233fc1ff860
+stdout  stderr  exit 0
+extension\Decisions.lean a4385a713b1ac9570bee662fa255b789b44a479dc77d66025674e2b5ff1cf5b2
+stdout  stderr  exit 0
+extension\Spec.lean f820d6e419ee9eb6681f5b05b6b62898c8dc9f2c1d87911dc56a6d6f3f7b2a89
+stdout  stderr  exit 0
+Candidate types only. No proof or independent review implied.

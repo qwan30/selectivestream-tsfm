@@ -1,0 +1,32 @@
+{
+  "revision": "R23",
+  "status": "blocked",
+  "ready_for_submission": false,
+  "reason": "Unresolved external review provenance, holdout-label/score, and claim-level scope blockers remain. Current artifact and blind-review gates pass.",
+  "required_gates": {
+    "pdf_build": "BUILT_IN_R23",
+    "zip_build": "BUILT_IN_R23",
+    "pdf_hash": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a",
+    "zip_hash": "377811ab4b075fa820018e3beec5aa9f890108cf7159df9f780be374afe8067a",
+    "analysis_receipt": "0289870019aea2e011889fc8fe6fcf5d138645be85b8a6e321c48df29088e121",
+    "final_review_receipt": "R23/FINAL_REVIEW_RECEIPT.json",
+    "regression": "PASS: validator, unit test, metrics, tables",
+    "replay": "PASS_CURRENT_SHELL: scripts/replay.py and scripts/finish.py passed after narrow snapshot policy; input hashes and PDF parity passed",
+    "lean_status": "PASS_FRESH_CURRENT_SHELL: workspace Lean 4.19.0 build, Audit, permitted-axiom audit, mutation controls, and sorryAx rejection passed with PYTHONUTF8=1",
+    "citation_audit": "PASS_CURRENT_V9_SCOPE_9_ENTRIES;_4_HISTORICAL_V6_ENTRIES_EXPLICITLY_OUT_OF_SCOPE",
+    "claim_evidence_matrix": "PRESENT_66_REGISTRY_ROWS_PLUS_WHOLE_PAPER_ROW; 16 bounded rows independently batch-reviewed",
+    "claim_matrix_status_counts": "34 OPEN, 16 SUPPORTED_WITHIN_OBSERVED_SCOPE, 13 KERNEL_VERIFIED, 2 REFUTED, 1 SCOPED_OUT, 1 WHOLE-PAPER BLOCKED_EXTERNAL across 67 rows",
+    "unresolved_blockers": [
+      "EXT-REVIEW-PROVENANCE",
+      "EXT-HOLDOUT-LABELS",
+      "CLAIM-OPEN-ROWS"
+    ],
+    "holdout": "LOCAL_SEALED_FILES_PRESENT_BUT_NO_QUALIFYING_SCORE_RECEIPT",
+    "adversarial_review": "PASS_AUTHENTICATED_BLIND_REVIEW; external blockers remain",
+    "release_manifest_final_review": "BOUND_PASS_CURRENT_R23_BLIND_RECEIPT",
+    "fresh_blind_review": "PASS_CURRENT_HASHES: final-blind-openai-r23-table-mapping-corrected",
+    "release_verifier": "PASS_CURRENT_ARTIFACT: official verifier, strict blind manifest, and live URL checks exited 0",
+    "openreview_current_scope": "RESOLVED_BY_EXACT_TITLE_ARXIV_ALTERNATES"
+  },
+  "local_reproduction": "PASS"
+}

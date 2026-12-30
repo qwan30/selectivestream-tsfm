@@ -1,0 +1,17 @@
+input hashes True
+3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] 2.3.5 1.18.1 3.11.1 1.27.2.3
+181856b9de645a64c0087b16d6b01f47c813e685
+
+16 []
+archive CRC True
+loose-only manuscript.pdf
+trial-verify_freeze 0
+study-verify_freeze 0
+tmlr-verify_analysis 0
+trial-audit 0
+study-audit 0
+trial-run 0
+study-run 0
+analysis-population 0
+analysis-decisions 0
+analysis-optimal_rule 0

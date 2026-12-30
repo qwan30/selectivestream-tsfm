@@ -1,0 +1,44 @@
+from pathlib import Path
+import os,sys,hashlib,json,subprocess
+if not __debug__:raise RuntimeError('no optimization')
+Q=Path(__file__).resolve().parent
+R=Q.parent/'R6'
+S=Q.parent/'v9r27'
+F=Q.parents[1]
+sys.path.insert(0,str(R))
+from check import sha,verify as previous
+os.chdir(F)
+os.environ.update(LEAN_NUM_THREADS='1',PYTHONUTF8='1')
+def locked(path,h):
+    assert sha(path)==h,path
+    for f,k in json.loads(path.read_bytes())['files'].items():assert sha(f)==k,f
+def base():
+    previous()
+    locked(R/'R6_LOCK.json','9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989')
+    locked(R/'SPEC_LOCK.json','58d5ccffc11cf2b9eccf83b80251b7c2df60079d7c6326475e69256e3b5349de')
+def run(tag,cmd):
+    base()
+    log=Q/(tag+'.log')
+    with log.open('xb') as fp:
+        proc=subprocess.run(cmd,stdout=fp,stderr=subprocess.STDOUT)
+    with (Q/'decision.tsv').open('a',encoding='utf8') as fp:
+        print(tag,subprocess.list2cmdline(cmd),proc.returncode,sha(log),sep='\t',file=fp)
+    base()
+    return proc.returncode
+if __name__=='__main__':
+    tag=sys.argv[1]
+    if tag=='freeze':
+        paths=['Next.lean','NextAudit.lean','map.md','gates.txt','runner.py','A/source.md','B/source.md','A/prefreeze.md','B/prefreeze.md']
+        sys.exit(run(tag,['py','-3.12','-B','C:/Users/NITRO/.codex/skills/lean-paper-audit/scripts/spec_lock.py','create','.','revisions/R7/SPEC_LOCK.json','extension/Decisions.lean','revisions/R6/R6_LOCK.json',*['revisions/R7/'+p for p in paths]]))
+    locked(Q/'SPEC_LOCK.json',sys.argv[2])
+    if tag.startswith('dev'):
+        p=Q/(tag+'.lean')
+        with p.open('x',encoding='utf8') as fp:
+            fp.write('import Spec.Targets\nimport Solution.Stability\nimport Solution\nimport Mathlib.Analysis.SpecialFunctions.Integrals\nimport Mathlib.Analysis.Calculus.Deriv.Basic\n')
+            for f in [S/'Steps.lean',S/'StepsProof_R5.lean',F/'crossing/Proof.lean',R/'Full.lean',F/'extension/Decisions.lean',Q/'Next.lean',Q/'NextProof.lean',Q/'NextAudit.lean']:
+                fp.write('\n'.join(l for l in f.read_text(encoding='utf-8-sig').splitlines() if not l.startswith('import '))+'\n')
+        print(sha(p),sha(Q/'NextProof.lean'),flush=True)
+        code=run(tag,['lake','env','lean',str(p)])
+    else:code=run(tag,sys.argv[3:])
+    locked(Q/'SPEC_LOCK.json',sys.argv[2])
+    sys.exit(code)

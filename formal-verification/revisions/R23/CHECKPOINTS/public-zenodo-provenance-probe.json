@@ -1,0 +1,26 @@
+{
+  "task_id": "public-zenodo-provenance-probe",
+  "attempt": 1,
+  "input_hash": "10.5281/zenodo.25198528",
+  "command": "Zenodo record API and file metadata probe",
+  "output_hash": "10.5281/zenodo.25198528",
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_id": "EXT-REVIEW-PROVENANCE",
+  "evidence": {
+    "url": "https://zenodo.org/api/records/25198528",
+    "doi": "10.5281/zenodo.25198528",
+    "concept_doi": "10.5281/zenodo.25198527",
+    "title": "Magnitude resolution in first-return forecasting",
+    "version": "v6",
+    "publication_date": "2026-12-14",
+    "resource_type": "preprint",
+    "creator": "Tran, Thanh Quan",
+    "files": [
+      {"key": "Magnitude-resolution-in-first-return-forecasting-v6-preprint.pdf", "size": 152557, "checksum": "md5:ed868cf0e56c8921b738aa6fbfaad324"},
+      {"key": "selectivestream-first-return-v6-tmlr.zip", "size": 68236463, "checksum": "md5:0a373accadcd514cda2ef00ecbd0802b"}
+    ],
+    "measured_disposition": "Public self-archived preprint and reproducibility archive. The record contains no venue review receipt, reviewer attestation, or independently authenticated review provenance."
+  },
+  "next_action": "Keep EXT-REVIEW-PROVENANCE open and require an authenticated venue archive or independent reviewer receipt."
+}

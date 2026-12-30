@@ -1,0 +1,37 @@
+{
+  "revision": "R23",
+  "authoritative_gate": "release/v6-audit/cx_gate.json",
+  "measured_escalate_count": 13,
+  "measured_keys": [
+    "chronos",
+    "biz",
+    "adaptivecrc",
+    "dyname",
+    "lakens",
+    "lloyd",
+    "automixer",
+    "fsnet",
+    "memcast",
+    "altt",
+    "cep",
+    "onenet",
+    "saraf"
+  ],
+  "current_first_return_v9_bibliography_count": 9,
+  "extra_gate_entry": {
+    "key": "chronos",
+    "reason": "present in v6 audit gate, absent from first-return-v9 manuscript bibliography"
+  },
+  "pasted_prompt_count": 94,
+  "pasted_prompt_count_status": "NOT_CORROBORATED_BY_CURRENT_GATE_ARTIFACT",
+  "disposition": "Use 13 as measured historical v6 gate scope and 9 as current v9 manuscript scope. Current retained citations have sentence-level support receipts. Do not report 94 as a repository-measured count.",
+  "extra_gate_entries": {
+    "keys": [
+      "chronos",
+      "biz",
+      "automixer",
+      "lloyd"
+    ],
+    "reason": "measured v6 gate entries absent from the current v9 manuscript after scope narrowing"
+  }
+}

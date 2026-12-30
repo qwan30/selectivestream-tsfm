@@ -1,0 +1,8 @@
+{
+  "run_id": "sens-9410723",
+  "manifest_sha256": "e66287cd60a50b337981affe707d819afffbff15f2b013ea11cf23d5bfea9c9f",
+  "reviewer_session": "01a27ff1-9eab-7240-9bec-c959a9320b0c",
+  "model": "gpt-6.1-sol",
+  "verdict": "pass",
+  "scope": "Independent read-only pre-evaluation review of the 12-cell synthetic sensitivity protocol prior to held-out generation. Student-t inference is approximate and restricted to the synthetic plateau simulator."
+}

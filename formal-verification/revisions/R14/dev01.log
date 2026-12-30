@@ -1,0 +1,139 @@
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1240:30: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1312:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1509:55: error: no goals to be solved
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1594:38: error: unexpected token '|*'; expected '|' or '|ₘ'
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1621:4: error: no goals to be solved
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1623:32: error: invalid argument name 'y' for function 'continuousWithinAt_const'
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1624:32: error: invalid argument name 'y' for function 'continuousWithinAt_const'
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1648:58: error: application type mismatch
+  StrictMonoOn.monotoneOn (actionInc hs ha) ?m.88904 (le_max_right ?m.88925 ?m.88926)
+argument
+  le_max_right ?m.88925 ?m.88926
+has type
+  ?m.88926 ≤ max ?m.88925 ?m.88926 : Prop
+but is expected to have type
+  max y 0 ∈ Ici 0 : Prop
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1664:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.goodAction':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1783:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.goodSmall':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1825:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a_1 : Ω),
+    ?m.96490 * ((fun ω => loss s (M ω - e ω)) - fun ω => loss s (M ω - action s a (M ω))) a_1 +
+      ((fun ω => e ω ^ 2) - fun ω => action s a (M ω) ^ 2) a_1 ∂μ
+s a : ℝ
+Ω : Type
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+M : Ω → ℝ
+hs : 0 < s
+ha : 0 < a
+hm : magnitude μ M
+e : Ω → ℝ
+he : admissible μ e (energy μ fun ω => action s a (M ω))
+d : Ω → ℝ := fun ω => action s a (M ω)
+g : good μ fun ω => action s a (M ω)
+ed : small μ e
+id : Integrable (fun ω => action s a (M ω)) μ ∧ Integrable (fun ω => action s a (M ω) ^ 2) μ
+ie : Integrable e μ ∧ Integrable (fun ω => e ω ^ 2) μ
+ld : Integrable (fun ω => loss s (M ω - action s a (M ω))) μ
+le : Integrable (fun ω => loss s (M ω - e ω)) μ
+ix : Integrable (fun ω => (d ω - e ω) ^ 2) μ
+l :
+  ∫ (x : Ω), (d x - e x) ^ 2 ∂μ ≤
+    ∫ (x : Ω), 2 * a * (loss s (M x - e x) - loss s (M x - action s a (M x))) + (e x ^ 2 - action s a (M x) ^ 2) ∂μ
+⊢ let d := fun ω => action s a (M ω);
+  risk μ M d s ≤ risk μ M e s ∧ (risk μ M d s = risk μ M e s → ∀ᵐ (ω : Ω) ∂μ, d ω = e ω)
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1872:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.liftSupport':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1904:59: error: no goals to be solved
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1908:0: warning: automatically included section variable(s) unused in theorem 'Proof.Opt.capData':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1930:52: error: unexpected token '≤'; expected term
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1958:26: error: unknown identifier 'noiseGap'
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1959:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), ((fun ω => loss s (M ω - d ω)) - fun ω => loss s (M ω - clip M c ω)) a + ?m.100814 ∂μ
+case intro
+s : ℝ
+Ω : Type
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+M : Ω → ℝ
+c : ℝ
+hs : 0 < s
+hm : magnitude μ M
+hb : binding μ M c
+d : Ω → ℝ
+gd : good μ d
+e : energy μ d = energy μ (clip M c)
+k : risk μ M d s ≤ risk μ M (clip M c) s
+gc : good μ (clip M c)
+c6 : c ≤ 6
+bound : (∫ (ω : Ω), (d ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤ ∫ (ω : Ω), |M ω - d ω| - |M ω - min (M ω) c| ∂μ
+im : Integrable M μ
+C : Ω → ℝ := clip M c
+id : Integrable (fun a => |(M - d) a|) μ
+ic : Integrable (fun a => |(M - clip M c) a|) μ
+ld : Integrable (fun ω => loss s (M ω - d ω)) μ
+lc : Integrable (fun ω => loss s (M ω - clip M c ω)) μ
+l :
+  ∫ (x : Ω), ((fun a => |(M - d) a|) - fun a => |(M - clip M c) a|) x ∂μ ≤
+    ∫ (x : Ω), (((fun ω => loss s (M ω - d ω)) - fun ω => loss s (M ω - clip M c ω)) + fun x => 2 * err s) x ∂μ
+⊢ (energy μ fun ω => d ω - clip M c ω) ≤ 2 * err s * (2 * c)
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:1974:2: error: linarith failed to find a contradiction
+case a
+s : ℝ
+hs : 0 < s
+r : ℝ
+hr : |r| ≤ 6
+l : r ^ 2 ≤ 36
+a✝ : (r ^ 2 * s ^ 2 - 648) / s ^ 2 > r ^ 2 * (-r ^ 2 + 2 * s ^ 2) / (2 * s ^ 2)
+⊢ False failed
+D:\projects\research-paper-2\formal-verification\revisions\R14\dev01.lean:2033:59: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), (d a - L a) ^ 2 + ?m.108556 * ((fun ω => d ω ^ 2) - fun ω => line M (Candidate.slope μ M c) ω ^ 2) a ∂μ
+case intro
+Ω : Type
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+M : Ω → ℝ
+c : ℝ
+hm : magnitude μ M
+hb : binding μ M c
+d : Ω → ℝ
+gd : good μ d
+e : energy μ d = energy μ (clip M c)
+b : ℝ := Candidate.slope μ M c
+L : Ω → ℝ := line M b
+gl : good μ (line M (Candidate.slope μ M c))
+el : energy μ (line M (Candidate.slope μ M c)) = energy μ (clip M c)
+il : Integrable (fun ω => line M (Candidate.slope μ M c) ω ^ 2) μ
+id : Integrable (fun ω => d ω ^ 2) μ
+gap : Integrable (fun ω => (M ω - d ω) ^ 2) μ
+ii : Integrable (fun ω => (d ω - L ω) ^ 2) μ
+algebra :
+  b * (∫ (a : Ω), (M a - d a) ^ 2 ∂μ - ∫ (a : Ω), (M a - line M (Candidate.slope μ M c) a) ^ 2 ∂μ) =
+    ∫ (ω : Ω), (d ω - L ω) ^ 2 + (b - 1) * (d ω ^ 2 - L ω ^ 2) ∂μ
+⊢ let b := Candidate.slope μ M c;
+  let L := line M b;
+  (energy μ fun ω => d ω - L ω) = b * ((energy μ fun ω => M ω - d ω) - energy μ fun ω => M ω - L ω)
+'Proof.optimum' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

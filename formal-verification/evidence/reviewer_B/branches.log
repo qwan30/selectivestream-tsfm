@@ -1,0 +1,45 @@
+working_directory=D:\projects\research-paper-2\formal-verification
+project_build=fresh TemporaryDirectory created by the pinned check_v2.py
+command=py -3.12 -u crossing/check_v2.py cd6c6a669ea8677af949c1b9fc35d712d6b31c645f57c8b3eb2dab95a77bd935
+lock=cd6c6a669ea8677af949c1b9fc35d712d6b31c645f57c8b3eb2dab95a77bd935
+proof_sha256=4daa22060a838fda21f7c2cdb2f5ec867c75709cf65de396170feb0ac2e6726d
+stdout_and_stderr
+anchor cd6c6a669ea8677af949c1b9fc35d712d6b31c645f57c8b3eb2dab95a77bd935 solution 4daa22060a838fda21f7c2cdb2f5ec867c75709cf65de396170feb0ac2e6726d
+('lake', 'build') 0 stdout ✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✔ [756/759] Built Solution
+ℹ [758/759] Built Audit
+info: .\.\.\.\Audit.lean:3:0: 'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:5:0: 'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:7:0: 'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:9:0: 'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:11:0: 'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:13:0: 'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:15:0: 'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+ stderr 
+('lake', 'build', 'Solution.Branches') 0 stdout ✔ [2536/2540] Built Spec.Stability
+✔ [2537/2540] Built Spec.Crossing
+✔ [2538/2540] Built Solution.Stability
+✔ [2539/2540] Built Spec.Targets
+✔ [2540/2540] Built Solution.Branches
+Build completed successfully.
+ stderr 
+('lake', 'env', 'lean', 'BranchesAudit.lean') 0 stdout 'Proof.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+ stderr 
+REJECT Spec/Targets.lean
+REJECT BranchesAudit.lean
+REJECT Spec/Crossing.lean
+('lake', 'env', 'lean', 'Bad.lean') 0 stdout Bad.lean:2:8: warning: declaration uses 'sorry'
+'Proof.branches' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ stderr 
+REJECT sorryAx
+PASS C005Branches
+exit_code=0

@@ -61,7 +61,7 @@ class Grid:
     def harm(self, d, s=S, width=6):
         return self.mass @ increment(d, s, width)
 
-    def solve(self, k):
+    def solve(self, k, noise=S, target=H):
         # Fixed signed bins or a separate action at each x. Common penalty on ABC.
         if k:
             group = np.minimum((self.x * k / L).astype(int), k - 1)
@@ -73,16 +73,23 @@ class Grid:
             lo, hi = np.zeros_like(prob), np.full_like(prob, 2.0)
             for _ in range(42):
                 d = (lo + hi) / 2
-                cdf = (self.weights * ndtr((d[group, None] - self.a) / S)).sum(axis=1)
+                cdf = (self.weights * ndtr((d[group, None] - self.a) / noise)).sum(
+                    axis=1
+                )
                 grad = 2 * np.bincount(group, weights=cdf) / prob - 1 + lam * d / 6
                 lo, hi = np.where(grad < 0, d, lo), np.where(grad >= 0, d, hi)
             return (lo + hi) / 2
 
         lam = brentq(
-            lambda penalty: self.harm(policy(penalty)[group]) - H, 0, 30, xtol=1e-10
+            lambda penalty: self.harm(policy(penalty)[group], noise) - target,
+            0,
+            30,
+            xtol=1e-10,
         )
         d = policy(lam)
-        r = dict(harm=self.harm(d[group]), aba=self.aba(d[group]), penalty=lam)
+        r = dict(
+            harm=self.harm(d[group], noise), aba=self.aba(d[group], noise), penalty=lam
+        )
         if k:
             r["steps"] = d.tolist()
         return r

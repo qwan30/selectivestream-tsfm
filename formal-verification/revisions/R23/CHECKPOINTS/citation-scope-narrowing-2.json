@@ -1,0 +1,28 @@
+{
+  "revision": "R23",
+  "timestamp": "2026-12-28T19:08:13.371353+00:00",
+  "artifact": "release/first-return-v9/paper/manuscript.tex",
+  "before_sha256": null,
+  "removed_citation_keys": [
+    "biz",
+    "lloyd",
+    "automixer"
+  ],
+  "changes": [
+    "removed citations used only for historical field-design context",
+    "removed unsupported external quantization citation and retained internal scalar-quantization connection",
+    "removed the three now-unused bibliography entries"
+  ],
+  "reason": "current claims no longer depend on metadata-only or source-identity-only support",
+  "current_remaining_keys": [
+    "adaptivecrc",
+    "dyname",
+    "lakens",
+    "fsnet",
+    "memcast",
+    "altt",
+    "cep",
+    "onenet",
+    "saraf"
+  ]
+}

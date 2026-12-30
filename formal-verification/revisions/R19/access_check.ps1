@@ -1,0 +1,2 @@
+$urls=@('https://api.openreview.net/notes?id=q-PbpHD3EOk','https://api2.openreview.net/notes?q=forum:q-PbpHD3EOk','https://openreview.net/pdf?id=q-PbpHD3EOk','https://arxiv.org/search/?query=SelectiveStream&searchtype=all')
+foreach($u in $urls){try{$x=Invoke-WebRequest -Uri $u -UseBasicParsing -TimeoutSec 30; Write-Output "$u STATUS=$($x.StatusCode) LEN=$($x.Content.Length)"}catch{Write-Output "$u ERROR=$($_.Exception.Response.StatusCode.value__)"}}

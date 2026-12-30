@@ -1,0 +1,18 @@
+{
+  "files": {
+    "extension/Decisions.lean": "a4385a713b1ac9570bee662fa255b789b44a479dc77d66025674e2b5ff1cf5b2",
+    "revisions/R6/R6_LOCK.json": "9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989",
+    "revisions/R7/SPEC_LOCK.json": "37ac0945956e1133d33740fce8167ab12fb11497cd5ca33602a5e9934ab2cc77",
+    "revisions/R8/R8_LOCK.json": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "revisions/R9/A/prefreeze.md": "1b734c9486ca06752002154aaa6fda14e460f21d041fb3d2a043e29c9a310f4c",
+    "revisions/R9/A/source.md": "a3ccc2c639d3809ed2c2d003aea6c6a01c030b54ab8e3126c37b6d06dfd5a2f4",
+    "revisions/R9/B/prefreeze.md": "a4e267aabcf85da5385fe1ed9d56d1583fae285c239245b7ab7c35fe43ca89c2",
+    "revisions/R9/B/source.md": "55330a1ac5351a021a99ea0e748f862f13381a803266dfbc3626ab1dd231edbb",
+    "revisions/R9/Local.lean": "6439d21bf0601236cc83e5d9e1ba68523ba42f600fe44e0fd19b4d1d766ef506",
+    "revisions/R9/LocalAudit.lean": "b7664c49bd19d55f7cb420a0a09fa65a344e1e94368b93eab14b28b73f0e3f52",
+    "revisions/R9/gates.txt": "f4cedafaff5ff621753ef8092400846036bb01837dcb07f987a014703e33c61e",
+    "revisions/R9/map.md": "746550a1bf50fb907e1ae164a04d6839115cfc94d36a0e1f88912032484d0241",
+    "revisions/R9/runner.py": "624e2ecae9337bdad8bfdf88800f38cfd06d8e2855709b2cceebd03a5f122759"
+  },
+  "version": 1
+}

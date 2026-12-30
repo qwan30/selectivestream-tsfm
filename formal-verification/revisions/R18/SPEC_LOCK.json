@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "files": {
+    "revisions/R18/C006_AUTHOR_DECISION.md": "9f63a21aaf4bc2e83ea1a82cfc2080e9f2351174b3d413af6bd3b0438bafe06b",
+    "revisions/R18/DECISION_AUDIT.md": "65285041ca339593c481683f67eafe0e756a271c892ce6b143a7c446d90a2ba0",
+    "revisions/R18/CLAIM_DELTA.md": "01d9cfdc895e30c3b2056d84cbfba48b39cdaa65ad121d5b9387dedee9ff4c53",
+    "revisions/R18/FINAL_VERIFICATION_REPORT.md": "57d05ef18ebbbce214ceaee1c47abb3204b6ec3a99678b52cca69cd263d380cf",
+    "revisions/R18/A.md": "4c02a61604b5a391f74e18b8934ec657bb1753c2745d232af8c9b31c69a8f487",
+    "revisions/R18/B.md": "b5fb7ea2e52e5d08927d5a9a0897568adc4bd79868dda3b37baf64b1ec3a36ea",
+    "revisions/R18/rerun.log": "9c6fda3e6ba76c32057ab49c09c4aa1e1b4471a9ad71638423e5d32ca8268032",
+    "revisions/R15/C006_CORRECTED_SPEC.md": "d209bfca2b0642eecb13168afabac2676c515f3fc1ba4cadf46cb2587351c158",
+    "revisions/R15/c006_regression.py": "fab1bae760c313f0a686ae436f50f3cba793ec05ed8d7dd198e04c521c5680ba",
+    "revisions/R13/LoadProof.lean": "8d3ec766294505182fc57da7670559d7ac3288d43e7b8f6714149d6fad7c8b2a",
+    "revisions/R15/SPEC_LOCK.json": "4f17fc44baee52a78bef63780aedf8e996549234d3c39acf2d04ad8aeb40d135",
+    "revisions/R16/SPEC_LOCK.json": "20d6a84ee039c690f1b6410ebcc4a366425e83b277102b5a2bd272a557c0ac34",
+    "revisions/R17/SPEC_LOCK.json": "da7869ffc8dab8e293185b0b9e01001864e4837e78dc17a0d05a165a09597e94"
+  }
+}

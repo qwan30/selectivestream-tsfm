@@ -1,0 +1,96 @@
+{
+  "adaptivecrc": {
+    "risk": {
+      "count": 36,
+      "excerpt": "Automatically Adaptive Conformal Risk Control Vincent Blot Anastasios N. Angelopoulos Paris-Saclay University, CNRS, Laboratoire Interdisciplinaire des Sciences du Numerique, 91405, Orsay, France, Capgemini Invent France University of California, Berkeley Michael I. Jordan Nicolas J-B. Brunel University of California, Berkeley, INR"
+    },
+    "guarantee": {
+      "count": 22,
+      "excerpt": "re reliable, controlled performance from black-box ma- chine learning algorithms. These performance guarantees should ideally hold conditionally on the input—that is the performance guar- antees should hold, at least approximately, no matter what the input. However, beyond styl- ized discrete groupings such as ethnicity and gender, the right notion of conditioning can be difficult to define. For e"
+    },
+    "conformal": {
+      "count": 44,
+      "excerpt": "Automatically Adaptive Conformal Risk Control Vincent Blot Anastasios N. Angelopoulos Paris-Saclay University, CNRS, Laboratoire Interdisciplinaire des Sciences du Numerique, 91405, Orsay, France, Capgemini Invent France University of California, Berkeley Michael I. Jordan Nicolas J-B. Brunel University of California, Ber"
+    },
+    "selection": {
+      "count": 2,
+      "excerpt": "ck a function class F in Gibbs et al. (2023) by pro- viding a theoretically motivated algorithm for selection of F, and (2) it extends the arguments of Gibbs et al. (2023) for conformal prediction to conformal risk con- trol. We also extend Gibbs et al. (2023) to handle label- conditional coverage. Auto-adaptive CRC thus adapts more carefully to the difficulty of the input sample, and the resultin"
+    }
+  },
+  "altt": {
+    "risk": {
+      "count": 32,
+      "excerpt": "rparameter selection procedure that provides finite-sample statistical guarantees on the population risk of AI models. Unlike the exist- ing learn-then-test (LTT) technique, which relies on conventional p-value-based multiple hypothe- sis testing (MHT), aLTT implements sequential data-dependent MHT with early termination by leveraging e-processes. As a result, aLTT can re- duce the number of testi"
+    },
+    "guarantee": {
+      "count": 25,
+      "excerpt": "est (aLTT), an efficient hyperparameter selection procedure that provides finite-sample statistical guarantees on the population risk of AI models. Unlike the exist- ing learn-then-test (LTT) technique, which relies on conventional p-value-based multiple hypothe- sis testing (MHT), aLTT implements sequential data-dependent MHT with early termination by leveraging e-processes. As a result, aLTT can"
+    },
+    "online": {
+      "count": 17,
+      "excerpt": "ly or presents safety risks. Apart from main- taining statistical validity, in applications such as online policy selection for offline reinforcement learning and prompt engineering, aLTT is shown to achieve the same performance as LTT while requiring only a fraction of the testing rounds. 1. Introduction 1.1. Context and Motivation The safe and reliable deployment of AI applications, or apps for "
+    },
+    "conformal": {
+      "count": 11,
+      "excerpt": ". 1.2. Related Work Finite-sample statistical guarantees on inferential outputs can be obtained via conformal prediction methods (Shafer & Vovk, 2008; Angelopoulos et al., 2023) and, more generally, via conformal risk control and risk-controlling set-valued predictions (Angelopoulos et al., 2022; Bates et al., 2021). 1 Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Sel"
+    },
+    "selection": {
+      "count": 54,
+      "excerpt": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection Matteo Zecchin 1 Sangwoo Park 1 Osvaldo Simeone 1 Abstract We introduce adaptive learn-then-test (aLTT), an efficient hyperparameter selection procedure that provides finite-sample statistical guarantees on the population risk of AI models. Unlike the exist- ing learn-then-test (LTT) techn"
+    }
+  },
+  "memcast": {
+    "risk": {
+      "count": 6,
+      "excerpt": " [𝑟3] 𝑆𝑡𝑒𝑝3: Adjust prediction down by 10% (Negative) Time Series Instance [𝑟1] ℛ𝑢𝑙𝑒1: Peak > 0.98 →Risk [𝑟2] ℛ𝑢𝑙𝑒2: Valley > 0.12 →Normal [𝑟3] ℛ𝑢𝑙𝑒3: |Slope| > 2 → Reversal LLM Induction Experience Memory Utilization Testing Set Look-back Window Contextual Feature Rollout * m Wisdom-Driven Trajectory Exploration Prediction (Candidate) Case Retrieval Reasoning Wisdom History Pattern CoT Traje"
+    },
+    "online": {
+      "count": 1,
+      "excerpt": "mpetitive performance with high efficiency. These methods improve forecasting accuracy by learning nonlinear dynamics from historical observations. However, they often require large-scale la- beled data (Wang et al., 2025) and struggle to incorporate contextual features. 2.2. LLM-based Time Series Forecasting Recently, LLMs have attracted growing interest for TSF due to their contextual modeling a"
+    },
+    "selection": {
+      "count": 5,
+      "excerpt": "s. During inference, historical patterns guide the reasoning process, reasoning wisdom supports the selection of effective reasoning tra- jectories, and general laws provide criteria for reflective iteration. To further support continual evolution without retraining, we introduce a dynamic confidence adaptation strategy that updates entry-level confidence while avoid- ing test set distribution lea"
+    }
+  },
+  "cep": {
+    "risk": {
+      "count": 3,
+      "excerpt": "onmental monitoring, empowers better decision- making, optimized resource allocation, and effective risk management [2]. In many of these applications, data does not arrive as a static, complete dataset but as a continuous stream, which gives rise to the problem of online time series forecasting: the model must predict future values as new observations arrive, and update itself incrementally witho"
+    },
+    "online": {
+      "count": 57,
+      "excerpt": "1 Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting Tianxiang Zhan, Ming Jin, Yuanpeng He, Yuxuan Liang, and Shirui Pan Abstract—Recurring concept drift is pervasive in real-world online time series, where the underlying data-generating process repeatedly alternates between a small set of regimes, most notably daily or "
+    },
+    "concept drift": {
+      "count": 27,
+      "excerpt": "1 Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting Tianxiang Zhan, Ming Jin, Yuanpeng He, Yuxuan Liang, and Shirui Pan Abstract—Recurring concept drift is pervasive in real-world online time series, where the underlying data-generating process repeatedly alternates between a small set of regimes, most "
+    },
+    "selection": {
+      "count": 1,
+      "excerpt": "no. 10, pp. 1517–1531, 2011. [11] M. Kim, S.-H. Hwang, and S. E. Whang, “Quilt: robust data segment selection against concept drifts,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 38, no. 19, 2024, pp. 21 249–21 257. [12] P. M. Gonc¸alves Jr and R. S. M. de Barros, “Rcd: A recurring concept drift framework,” Pattern Recognition Letters, vol. 34, no. 9, pp. 1018– 1025, 201"
+    }
+  },
+  "onenet": {
+    "risk": {
+      "count": 2,
+      "excerpt": " Wang, Jian Liang, Zhang Zhang, Baosheng Yu, Liang Wang, Dacheng Tao, and Xing Xie. Domain-specific risk minimization for out-of-distribution generalization, 2022b. Yi-Fan Zhang, Zhang Zhang, Da Li, Zhen Jia, Liang Wang, and Tieniu Tan. Learning domain invariant representations for generalizable person re-identification. IEEE Transactions on Image Processing, 32:509–523, 2022c. Yi-Fan Zhang, Xue W"
+    },
+    "guarantee": {
+      "count": 6,
+      "excerpt": " −y ∥2 −inf u T X t=1 L(u) ≤ p 2T log(d) (3) That is, the exponentially weighted average forecaster guarantees that the forecaster’s cumulative expected loss is not much larger than the cumulative loss of the best decision. However, an expo- nentially weighted average forecaster is widely known to respond very slowly to drastic changes in the distribution [Cesa-Bianchi and Lugosi, 2006]. This phen"
+    },
+    "online": {
+      "count": 118,
+      "excerpt": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling Yi-Fan Zhang1,2∗, Qingsong Wen3†, Xue Wang3, Weiqi Chen3, Liang Sun3, Zhang Zhang1,2, Liang Wang1,2, Rong Jin3‡, Tieniu Tan1,2 1State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation 2School of Artificial Intelligence, University of Chine"
+    },
+    "concept drift": {
+      "count": 31,
+      "excerpt": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling Yi-Fan Zhang1,2∗, Qingsong Wen3†, Xue Wang3, Weiqi Chen3, Liang Sun3, Zhang Zhang1,2, Liang Wang1,2, Rong Jin3‡, Tieniu Tan1,2 1State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institute of Automation 2School of Artificial Intelligence, Un"
+    },
+    "selection": {
+      "count": 7,
+      "excerpt": "nline concept drifts. Therefore, we need a data-dependent strategy to continuously change the model selection policy. In other words, online time series forecasting should go beyond parameter updating. In this paper, we address the limitation of a single model for online time series forecasting by intro- ducing an ensemble of models that share different data biases. We then learn to dynamically co"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-30T01:33:28.787118Z",
+  "github": {
+    "releases_url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/releases",
+    "status": 200,
+    "count": 0,
+    "tags_url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/tags",
+    "tags_status": 200,
+    "tags_count": 0,
+    "contents_status": 200,
+    "disposition": "No new public release or tag containing review receipt, checkpoint, or holdout scorer."
+  },
+  "openreview": {
+    "url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+    "status": 200,
+    "page_title": "Verifying your browser | OpenReview",
+    "content_length": 4789,
+    "disposition": "Cloudflare verification challenge remains. No authenticated forum or PDF content was obtained."
+  },
+  "result": "No new qualifying external evidence"
+}

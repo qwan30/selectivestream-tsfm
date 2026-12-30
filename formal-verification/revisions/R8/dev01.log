@@ -1,0 +1,111 @@
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1069:23: error: unsolved goals
+b : ℝ := √(119 / 100)
+hb : b < 2
+bl : 1 / 10 < b
+e : pairGain (1 / 10) b = (1 / 10 + b) / 2
+bd : |b| ≤ 6
+⊢ |1 / 10| ≤ 6
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1099:10: error: unknown constant 'Set.indicator_of_notMem'
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1152:53: error: expected no space before
+Try this: ring_nf
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1130:19: error: unsolved goals
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M : Ω → ℝ
+m : AEMeasurable M μ
+hm : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x
+cb : ∀ (c : ℝ), 0 ≤ c → (∀ᵐ (x : Ω) ∂μ, clip M c x ≤ 6) → ∀ᵐ (x : Ω) ∂μ, |clip M c x| ≤ 6
+hs : ∀ᵐ (x : Ω) ∂μ, M x = 1 / 10 ∨ M x = 2
+hp : μ.real {x | M x = 1 / 10} = 1 / 2
+c : ℝ := √(119 / 100)
+C : Ω → ℝ := clip M c
+cl : 1 / 10 < c
+cu : c < 2
+cp : 0 < c
+cs : c ^ 2 = 119 / 100
+hc : ∀ᵐ (x : Ω) ∂μ, |C x| ≤ 6
+ec : energy μ C = 6 / 10
+e : ∫ (x : Ω), |M x| - |M x - min (M x) c| ∂μ = (|1 / 10| - |1 / 10 - 1 / 10| + (|2| - (2 - c))) / 2
+⊢ |1 / 10| * (1 / 2) + c * (1 / 2) = 1 / 20 + c * (1 / 2)
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1152:35: error: failed to synthesize
+  MeasureSpace Ω
+
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1152:2: error: missing cases:
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev01.lean:1106:38: error: unsolved goals
+case refine_2
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M : Ω → ℝ
+m : AEMeasurable M μ
+hm : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x
+cb : ∀ (c : ℝ), 0 ≤ c → (∀ᵐ (x : Ω) ∂μ, clip M c x ≤ 6) → ∀ᵐ (x : Ω) ∂μ, |clip M c x| ≤ 6
+hs : ∀ᵐ (x : Ω) ∂μ, M x = 1 / 10 ∨ M x = 2
+hp : μ.real {x | M x = 1 / 10} = 1 / 2
+c : ℝ := √(119 / 100)
+C : Ω → ℝ := clip M c
+cl : 1 / 10 < c
+cu : c < 2
+cp : 0 < c
+cs : c ^ 2 = 119 / 100
+hc : ∀ᵐ (x : Ω) ∂μ, |C x| ≤ 6
+ec : energy μ C = 6 / 10
+gc : gain μ M C = (1 / 10 + c) / 2
+d : Ω → ℝ
+md : AEMeasurable d μ
+hd : ∀ᵐ (x : Ω) ∂μ, |d x| ≤ 6
+cost : price μ d 6 ≤ 1 / 20
+mb : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x ∧ M x ≤ 6
+eb : (energy μ fun x => |d x|) ≤ energy μ C
+stab :
+  (∫ (ω : Ω), ((fun x => |d x|) ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤
+    ∫ (ω : Ω), |M ω - (fun x => |d x|) ω| - |M ω - min (M ω) c| ∂μ
+im : Integrable M μ
+ic : Integrable C μ
+id' : Integrable d μ
+cmp : ∫ (x : Ω), |M x - C x| ∂μ ≤ ∫ (x : Ω), |M x - |d x||
+⊢ gain μ M d ≤ gain μ M (clip M √(119 / 100))
+
+case refine_1
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M : Ω → ℝ
+m : AEMeasurable M μ
+hm : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x
+cb : ∀ (c : ℝ), 0 ≤ c → (∀ᵐ (x : Ω) ∂μ, clip M c x ≤ 6) → ∀ᵐ (x : Ω) ∂μ, |clip M c x| ≤ 6
+hs : ∀ᵐ (x : Ω) ∂μ, M x = 1 / 10 ∨ M x = 2
+hp : μ.real {x | M x = 1 / 10} = 1 / 2
+c : ℝ := √(119 / 100)
+C : Ω → ℝ := clip M c
+cl : 1 / 10 < c
+cu : c < 2
+cp : 0 < c
+cs : c ^ 2 = 119 / 100
+hc : ∀ᵐ (x : Ω) ∂μ, |C x| ≤ 6
+ec : energy μ C = 6 / 10
+gc : gain μ M C = (1 / 10 + c) / 2
+d : Ω → ℝ
+md : AEMeasurable d μ
+hd : ∀ᵐ (x : Ω) ∂μ, |d x| ≤ 6
+cost : price μ d 6 ≤ 1 / 20
+mb : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x ∧ M x ≤ 6
+eb : (energy μ fun x => |d x|) ≤ energy μ C
+stab :
+  (∫ (ω : Ω), ((fun x => |d x|) ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤
+    ∫ (ω : Ω), |M ω - (fun x => |d x|) ω| - |M ω - min (M ω) c| ∂μ
+im : Integrable M μ
+ic : Integrable C μ
+id' : Integrable d μ
+⊢ MeasureSpace Ω
+'Proof.signBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairExample' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.pairOptimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

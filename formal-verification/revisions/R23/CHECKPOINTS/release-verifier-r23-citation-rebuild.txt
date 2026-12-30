@@ -1,0 +1,14 @@
+Official release verifier after citation-scope rebuild
+
+Command
+`py -3.12 C:\Users\NITRO\.codex\skills\wf-research\verify_release.py release/first-return-v9/release-manifest.json`
+
+Measured result
+- Official verifier printed `PASS release release\\first-return-v9\\release-manifest.json` and exited 0.
+- Bound PDF SHA-256: `a90260de735a9a9a460fdd7f2d5791ae317125b4f14778f145adc4af83b03434`
+- Bound ZIP SHA-256: `75844a78c4a1e87410bb352b34e9b358b29c1f4257e13defd498e147d2b7bf3c`
+- Bound analysis receipt SHA-256: `62aef82dc47d7403657df565ae036efacabed5e43efb79a41cdf2842f86ad971`
+- Citation scope now retains nine sentence-supported entries.
+
+Disposition
+Verifier gate PASS after the citation-scope rebuild. External historical provenance, holdout labels, and reviewer authentication remain open.

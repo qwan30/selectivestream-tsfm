@@ -1,0 +1,6 @@
+'Proof.signBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,142 @@
+{
+  "revision": "R23",
+  "source": "formal-verification/evidence/R16/references.log",
+  "measured": {
+    "source_records": 12,
+    "ordinary_accessible_records": 11,
+    "openreview_forum_records": 1,
+    "openreview_api_or_pdf_records": 0,
+    "accessible_metadata_is_not_claim_support": true,
+    "v6_gate_records": 13,
+    "v6_gate_escalate_records": 13,
+    "current_v9_bibliography_records": 9,
+    "current_v9_retained_entries": 9,
+    "current_v9_removed_context_entries": 3
+  },
+  "accessible": [
+    {
+      "url": "https://github.com/BizITObs/BizITObservabilityData/tree/fec39821ee492aa4874e562d03695ce2e64a39a1",
+      "status": 200,
+      "evidence": "GitHub landing page",
+      "abstract_or_full_text": "NO_ABSTRACT"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v258/blot25a.html",
+      "status": 200,
+      "evidence": "PMLR landing page",
+      "abstract_or_full_text": "present"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3774904.3792731",
+      "status": 200,
+      "evidence": "Crossref metadata",
+      "abstract_or_full_text": "absent"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1177/1948550617697177",
+      "status": 200,
+      "evidence": "Crossref metadata and abstract",
+      "abstract_or_full_text": "abstract present"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+      "status": 200,
+      "evidence": "Crossref metadata",
+      "abstract_or_full_text": "absent"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+      "status": 200,
+      "evidence": "Crossref metadata and abstract",
+      "abstract_or_full_text": "abstract present"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/tao26a.html",
+      "status": 200,
+      "evidence": "PMLR landing page",
+      "abstract_or_full_text": "present"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "status": 200,
+      "evidence": "PMLR landing page",
+      "abstract_or_full_text": "present"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.14790v3",
+      "status": 200,
+      "evidence": "arXiv abstract page",
+      "abstract_or_full_text": "abstract present"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.12659",
+      "status": 200,
+      "evidence": "arXiv abstract page",
+      "abstract_or_full_text": "abstract present"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817813",
+      "status": 200,
+      "evidence": "Crossref metadata",
+      "abstract_or_full_text": "absent"
+    }
+  ],
+  "blocked": [
+    {
+      "url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+      "forum_status": 200,
+      "page_content": "Cloudflare browser verification challenge",
+      "api_status": 403,
+      "pdf_status": 403
+    }
+  ],
+  "disposition": "Current retained citations have sentence-level support receipts. Historical/context-only entries removed from current manuscript remain documented separately.",
+  "note": "The v6 gate includes chronos, biz, automixer, and lloyd, which are absent from current first-return-v9 after scope narrowing.",
+  "public_review_archive_probe": {
+    "url": "https://github.com/qwan30/selectivestream-tsfm/commit/181856b9de645a64c0087b16d6b01f47c813e685",
+    "commit_sha": "181856b9de645a64c0087b16d6b01f47c813e685",
+    "commit_message": "feat: initial SelectiveStream TSFM research codebase, benchmarks, study results, and TMLR artifacts",
+    "commit_verification": "unsigned",
+    "archive_paths": [
+      "release/first-return-v2/review/final-review.json",
+      "release/first-return-v3/review/final-review.json",
+      "release/first-return-v7/review-stage/AUTO_REVIEW.md",
+      "release/first-return-v7/review-stage/REVIEW_STATE.json",
+      "release/first-return-v8/review/01-gemini/review.md",
+      "release/first-return-v8/review/01-opus/review.md"
+    ],
+    "measured_disposition": "Public archive confirms self-produced historical review artifacts and their stated scope. It does not authenticate an original venue archive or independent human reviewer. The v7 state explicitly records same-family review and no external submission/cross-vendor approval.",
+    "release_effect": "EXT-REVIEW-PROVENANCE remains OPEN",
+    "recursive_tree_entries": 7371,
+    "recursive_tree_truncated": false,
+    "commit_verification_reason": "unsigned",
+    "independent_recheck": "confirmed by second probe; no authenticated venue archive or independent human receipt"
+  },
+  "public_zenodo_probe": {
+    "url": "https://zenodo.org/api/records/25198528",
+    "doi": "10.5281/zenodo.25198528",
+    "concept_doi": "10.5281/zenodo.25198527",
+    "version": "v6",
+    "resource_type": "preprint",
+    "files": [
+      {
+        "key": "Magnitude-resolution-in-first-return-forecasting-v6-preprint.pdf",
+        "size": 152557,
+        "checksum": "md5:ed868cf0e56c8921b738aa6fbfaad324"
+      },
+      {
+        "key": "selectivestream-first-return-v6-tmlr.zip",
+        "size": 68236463,
+        "checksum": "md5:0a373accadcd514cda2ef00ecbd0802b"
+      }
+    ],
+    "measured_disposition": "Public self-archived preprint/reproducibility record. No venue review receipt or independently authenticated reviewer provenance was found. EXT-REVIEW-PROVENANCE remains OPEN."
+  },
+  "openreview_browser_probe": {
+    "requested_url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+    "observed_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3Dq-PbpHD3EOk",
+    "page_title": "Verifying your browser | OpenReview",
+    "visible_text": "Complete the check below to continue to OpenReview",
+    "disposition": "Browser surface also requires verification. No CAPTCHA or credential bypass was attempted. Historical venue provenance remains unauthenticated."
+  }
+}

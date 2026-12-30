@@ -1,0 +1,18 @@
+{
+  "revision": "R23",
+  "task_id": "claim-matrix",
+  "attempt": 1,
+  "input_hash": "f8c7ea28403542e08ab2f211dffa8184448e2de8edadd5dfac7c12b6398c5121",
+  "command": "build claim-evidence matrix",
+  "output_hash": "eeec91f780a0a93188d52b9bd0bbf893a555b3070019c8f14eec935a978da46c",
+  "status": "PASS",
+  "new_artifact": true,
+  "blocker_id": null,
+  "verification_command": "build claim-evidence matrix",
+  "verification_exit_code": 0,
+  "timestamp": "2026-12-28T12:42:18.316023+00:00",
+  "parent_artifacts": [
+    "R14/registry.json",
+    "R21/CONSISTENCY_MANIFEST.md"
+  ]
+}

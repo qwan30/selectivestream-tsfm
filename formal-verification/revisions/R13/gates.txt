@@ -1,0 +1,1 @@
+Both independent reviews before freeze and on exact revision, typed clean builds and independent replay with prior regressions, mutations and axiom controls. Preserve all original specs, results and protocol.

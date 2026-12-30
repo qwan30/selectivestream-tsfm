@@ -1,0 +1,5 @@
+source	0	READ	Get-Content manuscript.tex L164-185 and extension/Decisions.lean L8-13,75-90; Import-Csv CLAIM_TRACEABILITY.csv C015; Get-FileHash per source.csv
+prefreeze	0	ACCEPT_TARGET	Get-Content QuantAudit.lean,map.md,B/source.md; compare Decisions.C015 and A/source.md; Get-FileHash per pre-input.csv
+py -3.12 -B A/verify.py	0	A/verify.log	CF2E9BD73AC260E965ED18D142914FF052F420313993389086AA3155D42B9192
+py -3.12 -B A/checklog.py clean.log decision.tsv	0	A/clean.log	BF02379CC3B6B2602114895413AA40CCA7BC04AABA04777B441C230E29F03A05
+py -3.12 -B A/checklog.py B/grade.log B/replay.tsv	0	A/B-grade.log	90E9AAAB6D0A454D8781A22898DC3F58FD7A3193D574CBA78FD9E2DCFF2AA8B9

@@ -1,0 +1,180 @@
+{
+  "revision": "R23",
+  "timestamp": "2026-12-28T19:10:36.055642+00:00",
+  "scope": "current first-return-v9 bibliography after citation narrowing",
+  "rule": "Each retained citation is checked against the exact manuscript sentence and a bound full-text PDF or recorded abstract. This records topical/substantive support for the narrow sentence only.",
+  "entries": [
+    {
+      "key": "adaptivecrc",
+      "manuscript_location": "paper/manuscript.tex:L41",
+      "claim": "The cited work studies conditional/conformal risk control and performance guarantees.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/adaptivecrc.pdf",
+      "source_sha256": "f36ec91d16836dc2ac3911dfacd10f5bff90f90ac84903311fc0c6efff94e944",
+      "matched_terms": [
+        "conformal risk control"
+      ],
+      "evidence_excerpts": [
+        "Automatically Adaptive Conformal Risk Control Vincent Blot Anastasios N. Angelopoulos Paris-Saclay University, CNRS, Laboratoire Interdisciplinaire des Sciences du Numerique, 91405, Orsay, France, Capgemini Invent F"
+      ]
+    },
+    {
+      "key": "dyname",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes experts for online forecasting under concept drift.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/dyname.pdf",
+      "source_sha256": "6c27b3cbda5c7e46754e3d3a8c779f20239380991accd75bd2856b3172f87844",
+      "matched_terms": [
+        "online time series forecasting",
+        "concept drift",
+        "experts"
+      ],
+      "evidence_excerpts": [
+        "Dynamic Multi-period Experts for Online Time Series Forecasting Seungha Hong shhong97@postech.ac.kr Pohang University of Science and Technology Pohang, Republic of Korea Sukang Chae chaesgng2@postech.ac.kr Pohang University of Scienc",
+        "Abstract Online Time Series Forecasting (OTSF) requires models to contin- uously adapt to concept drift. However, existing methods often treat concept drift as a monolithic phenomenon. To address this limitation, we first redefine concept drift by categorizing it into two ",
+        "Dynamic Multi-period Experts for Online Time Series Forecasting Seungha Hong shhong97@postech.ac.kr Pohang University of Science and Technology Pohang, Republic of Korea Sukang Chae chaesgng2@postec"
+      ]
+    },
+    {
+      "key": "lakens",
+      "manuscript_location": "paper/empirical.tex:L12",
+      "claim": "The cited primer describes equivalence tests, TOST, and prespecified bounds.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "abstract",
+      "source_path": "https://api.crossref.org/works/10.1177/1948550617697177",
+      "source_sha256": "a6f5059d01513afd9083014777322cb7465b95e8032889f1847d8c116f510d51",
+      "matched_terms": [
+        "equivalence tests",
+        "two one-sided tests",
+        "equivalence bound"
+      ],
+      "evidence_excerpts": [
+        "widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of inter",
+        "hin a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be us",
+        "as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered "
+      ]
+    },
+    {
+      "key": "fsnet",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes fast/slow online forecasting and memory for recurring patterns.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/fsnet.pdf",
+      "source_sha256": "3973c8efbb00ea3a1a8b98642b2b3e7b923777c71f5e9927a092196144966c93",
+      "matched_terms": [
+        "online time series forecasting",
+        "fast adaptation",
+        "associative memory"
+      ],
+      "evidence_excerpts": [
+        "Preprint LEARNING FAST AND SLOW FOR ONLINE TIME SERIES FORECASTING Quang Pham1∗, Chenghao Liu2, Doyen Sahoo2, Steven C.H. Hoi 1,2 1 Singapore Management University hqpham.2017@smu.edu.sg 2 Salesforce Research Asia {chenghao.liu, dsahoo,",
+        "y to adapt to non-stationary environments and remem- ber old knowledge. We argue that the fast adaptation capability of deep neural networks is critical and successful solutions require handling changes to both new and recurring patterns effectively. In this work, inspired b",
+        "nts: (i) a per-layer adapter to support fast learning from individual layers, and (ii) an associative memory to support remembering, updating, and recalling repeating events. Extensive experiments on real and synthetic datasets validate FSNet’s efﬁcacy and robustness to both ne"
+      ]
+    },
+    {
+      "key": "memcast",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes memory and retrieval of historical patterns for forecasting.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/memcast.pdf",
+      "source_sha256": "eae6a5c05211eeccacab773374ebc2620748480ae4395a991d4d0dc8707a21f1",
+      "matched_terms": [
+        "memory",
+        "historical patterns",
+        "forecasting"
+      ],
+      "evidence_excerpts": [
+        "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning Xiaoyu Tao 1 Mingyue Cheng 1 * Ze Guo 1 Shuo Yu 1 Yaguo Liu 1 Qi Liu 1 Shijin Wang 2 Abstract Time s",
+        "acted tempo- ral features into general laws. Furthermore, dur- ing inference, we leverage historical patterns to guide the reasoning process and utilize reason- ing wisdom to select better trajectories, while general laws serve as criteria for reflective iter- ation. Additionall",
+        "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning Xiaoyu Tao 1 Mingyue Cheng 1 * Ze Guo 1 Shuo Yu 1 Yaguo Liu 1 Qi Liu 1 Shijin Wang 2 Abstract Time series forecasting (TSF) plays a"
+      ]
+    },
+    {
+      "key": "altt",
+      "manuscript_location": "paper/manuscript.tex:L41",
+      "claim": "The cited work studies learn-then-test selection with finite-sample risk guarantees.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/altt.pdf",
+      "source_sha256": "6f1b0396474cd778df9b6ce2b71b6a0d3a1bf7a74910b553c62f9e743af0163d",
+      "matched_terms": [
+        "learn-then-test",
+        "finite-sample statistical guarantees"
+      ],
+      "evidence_excerpts": [
+        "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection Matteo Zecchin 1 Sangwoo Park 1 Osvaldo Simeone 1 Abstract We introduce adaptive learn-then-test (aLTT), an e",
+        "ive learn-then-test (aLTT), an efficient hyperparameter selection procedure that provides finite-sample statistical guarantees on the population risk of AI models. Unlike the exist- ing learn-then-test (LTT) technique, which relies on conventional p-value-based multiple hypothe- sis testing (MHT"
+      ]
+    },
+    {
+      "key": "cep",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes a pool for recurring concept drift in online forecasting.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/cep.pdf",
+      "source_sha256": "e789d3359ecc4a9f8b5cc35006716f4cd3bec8a2a312c2b58b87de83a7300f86",
+      "matched_terms": [
+        "recurring concept drift",
+        "online time series forecasting",
+        "pool"
+      ],
+      "evidence_excerpts": [
+        "1 Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting Tianxiang Zhan, Ming Jin, Yuanpeng He, Yuxuan Liang, and Shirui Pan Abstract—Recurring concept drift is pervasive in real-world online ",
+        "ral obstacle to reliable long-horizon forecasting. This problem poses a dual challenge in online time series forecasting: mitigating catastrophic forgetting while operating under strict constraints that prevent storing or replaying historical raw samples. Existing approaches predominantly ",
+        "1 Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting Tianxiang Zhan, Ming Jin, Yuanpeng He, Yuxuan Liang, and Shirui Pan Abstract—Recurring concept drift is"
+      ]
+    },
+    {
+      "key": "onenet",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes online ensembling for forecasting under concept drift.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/onenet.pdf",
+      "source_sha256": "46e1fe9570ac7101e90d3c4c5eb4230ecda94c34e878b81c1628b8a74bf9e1ad",
+      "matched_terms": [
+        "online ensembling",
+        "concept drift",
+        "online time series forecasting"
+      ],
+      "evidence_excerpts": [
+        "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling Yi-Fan Zhang1,2∗, Qingsong Wen3†, Xue Wang3, Weiqi Chen3, Liang Sun3, Zhang Zhang1,2, Liang Wang1,2, Rong Jin3‡, Tieniu Tan1,2 1State Key Laboratory of Multimodal Artifi",
+        "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling Yi-Fan Zhang1,2∗, Qingsong Wen3†, Xue Wang3, Weiqi Chen3, Liang Sun3, Zhang Zhang1,2, Liang Wang1,2, Rong Jin3‡, Tieniu Tan1,2 1State Key Laboratory",
+        "tly updating forecasting models based on streaming data. Many algorithms are designed for online time series forecasting, with some exploiting cross-variable dependency while others assume independence among variables. Given every data assumption has its own pros and cons in online time se"
+      ]
+    },
+    {
+      "key": "saraf",
+      "manuscript_location": "paper/manuscript.tex:L39",
+      "claim": "The cited work describes retrieval-augmented forecasting under non-stationarity.",
+      "support_status": "SUPPORTED_WITHIN_SCOPE",
+      "evidence_type": "full_text",
+      "source_path": "formal-verification/revisions/R23/CHECKPOINTS/citation-pdfs/saraf.pdf",
+      "source_sha256": "233b3f115207ded537514d50b512ec56e2161f29f0ac8ace7ff9e644d20ec0bd",
+      "matched_terms": [
+        "retrieval-augmented",
+        "non-stationarity",
+        "historical"
+      ],
+      "evidence_excerpts": [
+        "Stationarity-Aware Retrieval-Augmented Time Series Forecasting Shiqiao Zhou University of Birmingham Birmingham, United Kingdom sxz363@student.bham.ac.uk Holger Schöner Siemens AG Munich, Germany holger.schoe",
+        "ime series forecasting relies on historical patterns, but real-world series often exhibit non-stationarity and regime shifts that chal- lenge fully parametric forecasters. Inspired by Retrieval-Augmented Generation (RAG), recent work augments forecasters by retrieving relevan",
+        "Birmingham, United Kingdom s.wang.2@bham.ac.uk Abstract Time series forecasting relies on historical patterns, but real-world series often exhibit non-stationarity and regime shifts that chal- lenge fully parametric forecasters. Inspired by Retrieval-Augmented Generatio"
+      ]
+    }
+  ],
+  "overall_status": "PASS_CURRENT_SCOPE",
+  "excluded_context_entries": {
+    "biz": "removed from manuscript because field-zero claim is internal audit evidence",
+    "automixer": "removed from manuscript because field-zero claim is internal audit evidence",
+    "lloyd": "removed from manuscript because quantization connection is stated as the present paper's internal formulation"
+  },
+  "release_effect": "EXT-MISSING-REFERENCES resolved for current v9 scope. Historical v6 gate discrepancy remains recorded as out-of-scope."
+}

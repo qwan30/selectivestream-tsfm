@@ -1,0 +1,7 @@
+step	exit	decision	command
+source	0	SEALED	Get-Content symmetric-novel.tex, numerics.tex 8–12, manuscript.tex 32; Get-FileHash per source.csv
+pre	0	ACCEPT	Get-Content Local.lean LocalAudit.lean map.md B/source.md; Get-FileHash per pre-input.csv
+static	0	ACCEPT_STATIC	Get-Content LocalProof.lean and dev01.log tail; Get-FileHash LocalProof.lean Local.lean LocalAudit.lean
+locks	0	STATIC	PYTHONUTF8=1 py -3.12 -B A/verify.py; A/verify.log
+py -3.12 -B A/checklog.py clean.log decision.tsv	0	A/clean.log	15C1B9983C23AA8C55F47D3E6005A91DEB6193DC148739A0D9AEFCB80B881AD8
+py -3.12 -B A/checklog.py B/grade.log B/replay.tsv	0	A/B-grade.log	D316C2D26FBA0830860C92BE00AC1EE6901DA46B466BA6E5A63EDFC72C404886

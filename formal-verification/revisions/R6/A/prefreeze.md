@@ -1,0 +1,7 @@
+# R6 pre-proof review A
+
+ACCEPT unchanged Candidate.C005 and revisions/v9r27/FullAudit.lean under the previous SPEC_LOCK.json. Reused independent A0 SHA256 FFB4BCFF219FBAF97D8B13A4C0B7C7D0BB8092164595A9705E3408A250A49A0A. All A/source.csv hashes and 43 entries across R5_LOCK, SPEC_LOCK and PARTIAL_LOCK match, including extension/Crossing.lean ce9b0470… and FullAudit.lean 4ed0b9d2….
+
+For every probability measure on any measurable Ω : Type, a.e.-measurable M : Ω → ℝ with 0≤M≤6 a.s. and two distinct positive support points (every open neighborhood has positive mass), and every real c. C=min(M,c), L=aM, a=√(E C²/E M²). The independent standard Gaussian enters return loss only via the nested expectation of |M−d+sN|. Independent uniform novel load is encoded through fixed energy matching, not a new restriction on the law of M.
+
+When c>0 and P(M>c)>0 require a positive tie t, strict clipping superiority for 0≤s<t, and strict linear superiority for all s>t. This implies uniqueness. If M≤c a.s., including equality at the essential supremum, require a=1 and a.s. action equality with risk equality for all s≥0. No density, finite support, no-atom, continuity of law, or strict single zero of J is allowed as an added premise. A0 witnesses apply. FullAudit must import Solution.Full and check Proof.full : Candidate.C005 with its transitive axioms. Earlier partial lemmas are not closure. No Lean run or R6 proof verdict here.

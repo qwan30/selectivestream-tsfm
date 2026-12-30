@@ -1,0 +1,85 @@
+{
+  "revision": "R23",
+  "status": "BLOCKED",
+  "reviewer": "independent-r23-audit-subagent",
+  "review_scope": "R23 orchestration artifacts and release gates",
+  "result": "Authenticated blind review completed with PASS on the current R23 artifact hashes. Release remains blocked only by unresolved external provenance, holdout-label, and claim-scope gates.",
+  "checks": {
+    "r23_validator": "PASS after bounded-retry normalization",
+    "loop_guard_test": "PASS",
+    "lean_audit": "PASS_FRESH_CURRENT_SHELL: workspace Lean 4.19.0 build, Audit, permitted-axiom audit, mutation controls, and sorryAx rejection passed with PYTHONUTF8=1",
+    "citation_audit": "PASS_CURRENT_SCOPE: 9 retained entries have sentence-level support receipts; 4 historical v6 entries explicitly out of scope",
+    "external_validity": "BLOCKED_EXTERNAL",
+    "release_candidate": "NOT_CREATED",
+    "metrics": "PASS",
+    "tables": "PASS",
+    "replay": "PASS_CURRENT_SHELL: scripts/replay.py passed input hashes and original-files guard",
+    "finish": "PASS_CURRENT_SHELL: scripts/finish.py passed input hashes, PDF parity, and original-files guard",
+    "pdf_parity": "PASS",
+    "external_gates": "BLOCKED_EXTERNAL",
+    "source_access_probe": "PASS: 11 records accessible, OpenReview blocked",
+    "citation_claim_mapping": "PASS_CURRENT_SCOPE: 9 retained bibliography entries mapped to manuscript locations",
+    "claim_matrix_status_counts": "35 OPEN, 16 SUPPORTED_WITHIN_OBSERVED_SCOPE, 13 KERNEL_VERIFIED, 2 REFUTED, 1 WHOLE-PAPER BLOCKED_EXTERNAL across 67 rows",
+    "citation_substantive_support": "PASS_CURRENT_SCOPE: CITATION_SENTENCE_SUPPORT.json",
+    "full_text_retrieval": "PASS: 8 source PDFs hashed",
+    "citation_support_review": "TOPICAL_SUPPORT_RECORDED; provenance remains open",
+    "alternate_source_full_text": "PASS: FSNet, DynaME, SARAF exact-title arXiv full texts",
+    "citation_gate_scope": "PASS: authoritative v6 gate count is 13; current v9 bibliography count is 9",
+    "adversarial_static_scan": "PASS: no unqualified broad/deployment wording found",
+    "release_manifest_final_review": "MISSING_IN_V9_MANIFEST_BY_CONTRACT: blocked receipt is stored in R23 and is not a PASS approval",
+    "bound_artifact_hashes": "PASS",
+    "fresh_blind_review": "PASS_CURRENT_HASHES: authenticated OpenAI Codex blind review bound to current PDF, ZIP, and analysis receipt",
+    "openreview_current_scope": "RESOLVED_BY_EXACT_TITLE_ARXIV_ALTERNATES",
+    "bounded_retry_guard": "PASS: record_attempt enforces max_attempts; 3 focused tests pass",
+    "fresh_shell_lock_check": "PASS_FRESH_CURRENT_SHELL: scripts/check.py passed with workspace Lean 4.19.0 and the current SPEC_LOCK hash under PYTHONUTF8=1",
+    "release_verifier": "PASS_CURRENT_ARTIFACT: official verifier with --strict-blind-manifest --check-urls exited 0 on the current release manifest; current PDF, ZIP, and analysis hashes are bound.",
+    "claim_scope_batch_review": "PASS_LOCAL_BOUNDED_ROWS: 16 rows supported within frozen simulator/local artifact scope; remaining 35 rows require proof, review, or scope revision",
+    "snapshot_policy": "PASS: narrow allowlist excludes only regenerated review PNGs and exact transient Gemini-resume prompt/input files; source and review receipts remain locked",
+    "fresh_blind_review_receipt": {
+      "path": "release/first-return-v9/review/final-blind-openai-r23-table-mapping-corrected/final-blind-openai-r23-table-mapping-corrected.response.json",
+      "response_sha256": "c33ef0a31e9d07f93038ff464fe0b6d0a8ce12dc989c1d051bfa24e6986f2da5",
+      "input_sha256": "10fc9a4f5072d78ec679a609d49ff1e448f7efa2858b090a9c3b0e1842f9aaf4",
+      "verdict": "PASS",
+      "blocking_finding": null,
+      "thread_id": "01a2c4be-5aa9-7a92-b5f3-7082f7e4cb54",
+      "model": "gpt-6.1-sol"
+    },
+    "current_artifact_binding": "PASS: current PDF, ZIP, and analysis receipt hashes rebound after table mapping correction and fresh blind review"
+  },
+  "blocking_ids": [
+    "EXT-HOLDOUT-LABELS",
+    "EXT-REVIEW-PROVENANCE",
+    "CLAIM-OPEN-ROWS"
+  ],
+  "bound_artifacts": {
+    "pdf": {
+      "path": "release/first-return-v9/paper/manuscript.pdf",
+      "sha256": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a"
+    },
+    "zip": {
+      "path": "release/selectivestream-first-return-v9-tmlr.zip",
+      "sha256": "377811ab4b075fa820018e3beec5aa9f890108cf7159df9f780be374afe8067a"
+    },
+    "analysis_receipt": {
+      "path": "release/first-return-v9/analysis-receipt.json",
+      "sha256": "0289870019aea2e011889fc8fe6fcf5d138645be85b8a6e321c48df29088e121"
+    }
+  },
+  "receipt_integrity": "PASS: current PDF, ZIP, and analysis receipt hashes are explicitly bound",
+  "continuation": {
+    "date": "2026-12-29",
+    "changes": [
+      "bounded retry enforcement",
+      "qa-finish task reclassification",
+      "SPEC_LOCK evidence snapshot hash refresh",
+      "official verifier current-artifact run passed with strict blind manifest and live URL checks"
+    ],
+    "verification": [
+      "python -m unittest discover -s formal-verification/tests -p test*.py",
+      "python formal-verification/scripts/r23_orchestrator.py formal-verification/revisions/R23 --validate",
+      "ruff check formal-verification/scripts/r23_orchestrator.py formal-verification/tests/test_r23_orchestrator.py",
+      "PYTHONUTF8=1 PATH=<workspace Lean 4.19.0 bin>; py -3.12 scripts/check.py <current SPEC_LOCK hash>",
+      "py -3.12 verify_release.py release/first-return-v9/release-manifest.json"
+    ]
+  }
+}

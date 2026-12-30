@@ -1,0 +1,12 @@
+R8_LOCK.json 5 96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e
+SPEC_LOCK.json 12 79a5a5c2d8d0cb9d874e79c77b104328e96aafde61f2ff51a53c2503b2e30e35
+../R7/SPEC_LOCK.json 11 37ac0945956e1133d33740fce8167ab12fb11497cd5ca33602a5e9934ab2cc77
+../R6/R6_LOCK.json 4 9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989
+../R6/SPEC_LOCK.json 7 58d5ccffc11cf2b9eccf83b80251b7c2df60079d7c6326475e69256e3b5349de
+../v9r27/R5_LOCK.json 10 ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103
+../v9r27/SPEC_LOCK.json 29 fff55ba1ca8b52faaea9823ef40554c6a04ae40ee033e492bc6935b47961e587
+../v9r27/PARTIAL_LOCK.json 4 2800a5b62348d6186029bd3c95a7fec42c0972311011504bfbb441b2734af99e
+../R6 89 prior checks
+../v9r27 182 prior checks
+Combined.lean windows bytes 1709 a13ccd9f4bc3b514ed6a22ed884145c5c02795a45eaa3af20573966755cb1076
+declarations ['shape', 'symmRisk', 'ratio', 'root', 'single', 'shift', 'c026', 'c027', 'c028', 'c029', 'c030', 'c031', 'c032', 'c039', 'branches', 'full', 'signBound', 'mix', 'bins', 'minimax', 'pairExample', 'pairOptimal']

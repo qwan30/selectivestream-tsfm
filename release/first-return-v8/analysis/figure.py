@@ -27,11 +27,28 @@ for axis in (ax, bx):
     axis.grid(axis="y", color=".88", linewidth=0.55)
     axis.set_axisbelow(True)
     axis.tick_params(length=3)
+known = json.loads(Path("decisions.json").read_text())
 x = np.linspace(0, 1.5, 301)
-ax.plot(x, np.minimum(x, data["full"]["cap"]), color=blue, lw=1.6, label="Clipping")
-ax.plot(x, x * data["full"]["alpha"], color=red, lw=1.6, ls="--", label="Linear")
+ax.plot(
+    x,
+    np.minimum(x, known["known"]["clip"]["cap"]),
+    color=blue,
+    lw=1.6,
+    label="Clipping",
+)
+ax.plot(
+    x, x * known["known"]["linear"]["slope"], color=red, lw=1.6, ls="--", label="Linear"
+)
+ax.plot(
+    x,
+    np.minimum(0.82 * x, known["known"]["hybrid"]["cap"]),
+    color="#71368b",
+    lw=1.3,
+    ls=":",
+    label="Clipped shrinkage",
+)
 ax.stairs(
-    data["levels"]["4"]["steps"],
+    known["known_bins"]["4"]["steps"],
     np.linspace(0, 1.5, 5),
     baseline=None,
     color=green,
@@ -86,8 +103,8 @@ bx.set(
     ylim=(-0.022, 0.034),
     yticks=[-0.02, 0, 0.02],
     xticks=[0, 0.05, 0.1, 0.15, 0.2],
-    xlabel="Target and anchor noise SD",
-    ylabel="Return MAE difference",
+    xlabel="Return noise SD",
+    ylabel="MAE (linear − clipping)",
 )
 bx.set_title("Exact history", loc="left", fontsize=10)
 fig.savefig("../paper/noise.pdf", metadata={"CreationDate": None, "ModDate": None})

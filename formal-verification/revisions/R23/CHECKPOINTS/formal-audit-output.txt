@@ -1,0 +1,7 @@
+'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]

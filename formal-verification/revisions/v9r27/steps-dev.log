@@ -1,0 +1,18 @@
+revisions/v9r27/StepsDev.lean:94:2: error: linarith failed to find a contradiction
+case h
+s t u v : ℝ
+hs : 0 < s
+hst : s < t
+hu : 0 ≤ u
+huv : u < v
+ht : 0 < t
+hh : s ^ 2 < t ^ 2
+hv : u ^ 2 < v ^ 2
+a✝ :
+  (-(u ^ 2 * (2 * s ^ 2)) + 2 * t ^ 2 * u ^ 2) / (2 * t ^ 2 * (2 * s ^ 2)) ≥
+    (-(v ^ 2 * (2 * s ^ 2)) + 2 * t ^ 2 * v ^ 2) / (2 * t ^ 2 * (2 * s ^ 2))
+⊢ False failed
+'Proof.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.symmRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.ratio' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.root' depends on axioms: [propext, Classical.choice, Quot.sound]

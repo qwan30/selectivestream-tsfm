@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "files": {
+    "revisions/R20_EXACT_AXIOM_AUDIT.md": "e97571603b0c0d1a112ca4ffda93dab1c12a683b9803eba4db5b95ddffdeaa27",
+    "revisions/R20/projection_build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "revisions/R14/clean.log": "e0cc68f3614b6b8cf35ee1fcfb504bf0e3c98194ae10285ba9d3f7407b1bf75e",
+    "revisions/R14/B/grade.log": "538825ac35ab8572d2383bb9265538a26f4fc35966c0144a8c0c600184a0bee2",
+    "revisions/R18/SPEC_LOCK.json": "7c355fa1ae63d3bb111fac41b7ee6a9db1bcfa560500e7c5e0ec53ffd1dda71e",
+    "revisions/R19/SPEC_LOCK.json": "af33761cf05e2ef2570d97a25d5b5d7a6c40d2e6dfc22e9c81c7cd214a654d62"
+  }
+}

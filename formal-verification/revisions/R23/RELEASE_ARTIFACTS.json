@@ -1,0 +1,22 @@
+{
+  "revision": "R23",
+  "artifact_source": "R23-local rebuild from release/first-return-v9 sources",
+  "artifacts": {
+    "pdf": {
+      "path": "release/first-return-v9/paper/manuscript.pdf",
+      "sha256": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a",
+      "status": "BUILT_IN_R23"
+    },
+    "zip": {
+      "path": "release/selectivestream-first-return-v9-tmlr.zip",
+      "sha256": "377811ab4b075fa820018e3beec5aa9f890108cf7159df9f780be374afe8067a",
+      "status": "BUILT_IN_R23"
+    },
+    "analysis_receipt": {
+      "path": "release/first-return-v9/analysis-receipt.json",
+      "sha256": "0289870019aea2e011889fc8fe6fcf5d138645be85b8a6e321c48df29088e121",
+      "status": "VERIFIED_CURRENT"
+    }
+  },
+  "gate_note": "Current artifacts pass local replay, PDF parity, strict release verification, and authenticated blind review. External review provenance, fresh holdout labels/score, and unresolved claim-scope rows remain open."
+}

@@ -1,0 +1,19 @@
+crossing/Proof.lean:18:8: warning: automatically included section variable(s) unused in theorem '_private.crossing.Proof.0.Proof.posEnergy':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+crossing/Proof.lean:29:8: warning: automatically included section variable(s) unused in theorem '_private.crossing.Proof.0.Proof.notzero':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+crossing/Proof.lean:39:8: warning: automatically included section variable(s) unused in theorem '_private.crossing.Proof.0.Proof.fixedSupport':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+crossing/Proof.lean:179:10: error: ambiguous, possible interpretations 
+  _root_.slope : (?m.47361 → ?m.47364) → ?m.47361 → ?m.47361 → ?m.47363
+  
+  Candidate.slope : Measure ?m.47836 → (?m.47836 → ℝ) → ℝ → ℝ

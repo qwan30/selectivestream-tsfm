@@ -1,0 +1,23 @@
+input hashes True
+3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)] 2.3.5 1.18.1 3.11.1 1.27.2.3
+181856b9de645a64c0087b16d6b01f47c813e685
+
+16 []
+analysis-population 0
+analysis-decisions 0
+analysis-optimal_rule 0
+analysis-check 0
+analysis-adaptation 0
+analysis-figure 0
+analysis-figure_optimal 0
+study-figure_sensitivity 0
+adaptation.json True
+decisions.json True
+optimal_rule.json True
+population.json True
+noise.pdf True
+optimal-rule.pdf True
+sensitivity.pdf True
+paper-pdf_export 0
+PDF parity True
+original files unchanged True

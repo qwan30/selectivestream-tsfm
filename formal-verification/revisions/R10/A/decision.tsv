@@ -1,0 +1,6 @@
+pre	0	ACCEPT	Get-Content Risk.lean RiskAudit.lean map.md extension/Decisions.lean R9/A/source.md R9/B/source.md; Get-FileHash per pre-input.csv and compare against prefreeze.md
+initial	0	STATIC_ONLY	Get-Content RiskProof.lean and ../R9/publish.py; inspect pinned Mathlib Integrable.mono', IsClosed.csSup_mem, slope and FTC; Get-FileHash per initial.csv and initial-recheck.csv
+py -3.12 -B A/verify.py	0	A/verify.log	135A54FD7E8CA38FC1EE01CF7A2E12B8220781DAC99DF843AA3AA3F67A449698
+publish	0	STATIC_ONLY	Get-Content publish.py; compare R9/registry.json, report.json, CLAIM_TRACEABILITY.csv, locks, hashes in pub-input.csv
+py -3.12 -B A/checklog.py clean.log decision.tsv	0	A/clean.log	4FC48A1B69384CF7651E72E53D6A4C3B5FA8A1BA864B896A35EFE3E97347457A
+py -3.12 -B A/checklog.py B/grade.log B/replay.tsv	0	A/B-grade.log	D405851E4E3755B5044472BA3DA1E370D9F26E50E2D34607D75EE37DB2280FEA

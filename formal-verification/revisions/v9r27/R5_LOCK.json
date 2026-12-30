@@ -1,0 +1,15 @@
+{
+  "files": {
+    "revisions/v9r27/ANALYSIS.md": "11cb02524452925e4570af23a6eecbad6f709e4a755adc1b89a4187ca7ab3ad7",
+    "revisions/v9r27/CORRECTED_SPEC.md": "113b0b253328c44fdbf6a78f6be2f46e07ff8ee5a0b261a776a8f79ced45be67",
+    "revisions/v9r27/PARTIAL_LOCK.json": "2800a5b62348d6186029bd3c95a7fec42c0972311011504bfbb441b2734af99e",
+    "revisions/v9r27/SPEC_LOCK.json": "fff55ba1ca8b52faaea9823ef40554c6a04ae40ee033e492bc6935b47961e587",
+    "revisions/v9r27/ShiftProof.lean": "6dd2155e6e4d6cb2fc2364814c65d33f863f53cb7f4162672acb3b206ca8bba6",
+    "revisions/v9r27/SingleProof.lean": "aa844ac5be4d8600320089ecf8faee5995873fd486fdf7d624f27dcf8a91e2f0",
+    "revisions/v9r27/StepsProof_R5.lean": "fc0b166ee310ab2e50303a5ea33bdf59b3e3272bd95eb0aebbb36e932594287c",
+    "revisions/v9r27/grade_R5.py": "365fe3daa2afe4bdc459fb410fc71293b13cbbc202df31fcdc0a86fa4c36315b",
+    "revisions/v9r27/regression_R5.py": "89fcc1ac0a7953232915bdf9144f569aa44ee8e49f0e939e1d34141990873cad",
+    "revisions/v9r27/run.py": "b5043953ba8482360bec7220bb0a1886d732dfc7ee0af19b32bfa372f1edafab"
+  },
+  "version": 1
+}

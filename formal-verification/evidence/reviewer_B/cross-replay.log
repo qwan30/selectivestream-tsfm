@@ -1,0 +1,10 @@
+command=py -3.12 -B cross_replay.py <clean-root> <locked-project>
+stdout_and_stderr
+novel2 0.8 primary alpha/cap 0.9942857142857235 0.0700000000000016
+exploratory slope-one cap 0.99
+novel2 1.0 primary alpha/cap 1.2228571428571513 0.0700000000000016
+exploratory fit raised AssertionError
+exact harm at two roots 7/200 7/200
+lock af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a solution e193cdc88d91369fb888bb1319879555df7190f48df6511b9e0e081bc6e03d88 9 locked inputs 7 declarations
+A7 W=1 M=2 h=2 max attainable gain <=W=1; bound = 2.0
+exit_code=0

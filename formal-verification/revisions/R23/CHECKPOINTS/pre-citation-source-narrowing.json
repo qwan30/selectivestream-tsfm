@@ -1,0 +1,13 @@
+{
+  "revision": "R23",
+  "purpose": "pre-citation-source-narrowing",
+  "files": {
+    "release/first-return-v9/paper/manuscript.tex": "0ab6ed49b0c2e0ad126beed102153f95a4b7ef455751348a277dcb203b300d89",
+    "release/first-return-v9/release-manifest.json": "5c34d11ef883c11ae352dc5ef99f80ea53097dfc9a594d598c716be6988bcb9f",
+    "release/first-return-v9/analysis-receipt.json": "ec5805d7913567bc0f9f6fd7e8df239ff36545a758a467b3d7c7c50000017dda",
+    "release/selectivestream-first-return-v9-tmlr.zip": "90404524388996381a95e1e834a521fcbdc1acc9ef9cc5289a5850caadd767af",
+    "release/first-return-v9/paper/manuscript.pdf": "25154f220a9b942653a7a589c3db201c9e73a69215870dcd39df4ce1d1be50b5"
+  },
+  "decision": "Replace blocked original-venue URLs for FSNet, DynaME, and SARAF with official exact-title arXiv alternates before rebuild. Preserve scope and do not widen claims.",
+  "timestamp": "2026-12-28T00:00:00Z"
+}

@@ -1,0 +1,52 @@
+✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✖ [756/759] Building Solution
+trace: .> LEAN_PATH=.\.\.lake/packages\Cli\.lake\build\lib\lean;.\.\.lake/packages\batteries\.lake\build\lib\lean;.\.\.lake/packages\Qq\.lake\build\lib\lean;.\.\.lake/packages\aesop\.lake\build\lib\lean;.\.\.lake/packages\proofwidgets\.lake\build\lib\lean;.\.\.lake/packages\importGraph\.lake\build\lib\lean;.\.\.lake/packages\LeanSearchClient\.lake\build\lib\lean;.\.\.lake/packages\plausible\.lake\build\lib\lean;.\.\.lake/packages\mathlib\.lake\build\lib\lean;.\.\.lake\build\lib\lean d:\fvlean419\lean-4.19.0-windows\bin\lean.exe .\.\.\.\Solution.lean -R .\.\.\. -o .\.\.lake\build\lib\lean\Solution.olean -i .\.\.lake\build\lib\lean\Solution.ilean -c .\.\.lake\build\ir\Solution.c --json
+error: .\.\.\.\Solution.lean:29:4: linarith failed to find a contradiction
+case inl.a
+m c d : ℝ
+a✝⁵ : 0 ≤ m
+a✝⁴ : m ≤ 6
+hc : 0 < c
+a✝³ : c ≤ 6
+a✝² : 0 ≤ d
+a✝¹ : d ≤ 6
+pos : 0 < 2 * c
+h : m ≤ c
+a✝ : (m ^ 2 + (d - m) ^ 2) / (2 * c) > (|m - d| * (2 * c) + d ^ 2) / (2 * c)
+⊢ False failed
+error: .\.\.\.\Solution.lean:34:4: linarith failed to find a contradiction
+case inr.a
+m c d : ℝ
+a✝⁵ : 0 ≤ m
+a✝⁴ : m ≤ 6
+hc : 0 < c
+a✝³ : c ≤ 6
+a✝² : 0 ≤ d
+a✝¹ : d ≤ 6
+pos : 0 < 2 * c
+h : c ≤ m
+a✝ : ((m - c) * (2 * c) + c ^ 2 + (d - c) ^ 2) / (2 * c) > (|m - d| * (2 * c) + d ^ 2) / (2 * c)
+⊢ False failed
+error: .\.\.\.\Solution.lean:44:2: linarith failed to find a contradiction
+case a
+m c d : ℝ
+hc : 0 < c
+a✝² : c ≤ 6
+hm : 0 ≤ m
+h : m ≤ c / 2
+hd : 0 ≤ d
+a✝¹ : d ≤ 6
+k : m ^ 2 - d ^ 2 ≤ c * |m - d|
+a✝ : |m - d| / 2 > (|m - d| * (2 * c) + (d ^ 2 - m ^ 2)) / (2 * c)
+⊢ False failed
+error: Lean exited with code 1
+Some required builds logged failures:
+- Solution

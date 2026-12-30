@@ -1,0 +1,60 @@
+\subsection{A single reversal as return noise increases}\label{sec:crossing}
+
+The comparison between clipping and linear shrinkage has a sharp answer when the old amplitude is known. Keep the true baseline and the independent uniform novel load on \([-6,6]\). Add independent \(sN\) only to the returning target, with \(N\) standard normal. Thus the cost remains \(\mathbb E d^2/12\) as \(s\) changes. This separates the effect of return noise from changes in the price of a correction.
+
+\paragraph{Proposition.}
+Let \(0\le M\le6\) with at least two distinct positive values in its support. Fix \(0<c<\operatorname{ess\,sup}M\). In the known direction compare
+\[
+ d_C=\min(M,c),\qquad d_L=\alpha M,\qquad
+ \alpha=\sqrt{\mathbb E d_C^2/\mathbb E M^2}.
+\]
+There is exactly one \(s_*>0\) where their return MAEs agree. Clipping has smaller MAE below \(s_*\) and linear shrinkage has smaller MAE above it. If \(c\ge\operatorname{ess\,sup}M\), then \(\alpha=1\) and the two actions coincide at all noise levels.
+
+\emph{Proof.}
+Write \(r_j=M-d_j\) and define the MAE difference \(\Delta(s)=\mathbb E[|r_L+sN|-|r_C+sN|]\). By the hypotheses (\(0<c<\operatorname{ess\,sup}M\) and at least two distinct positive support values), \(d_C\) is not proportional to \(M\) on its positive support, so \(d_L\) and \(d_C\) differ with positive probability. At \(s=0\) clipping is strictly better by the quadratic-cost stability bound below. On the other hand, Cauchy--Schwarz gives
+\[
+ \mathbb E[M d_C]<\sqrt{\mathbb E M^2\,\mathbb E d_C^2}=\mathbb E[M d_L],
+ \qquad \mathbb E r_L^2<\mathbb E r_C^2 .
+\]
+Strictness follows because clipping is not proportional to \(M\) on its positive support.
+
+For \(t\ge0\), let \(q(t)=\Pr(r_L>t)-\Pr(r_C>t)\). The two probabilities are the survival function of \(M\) at \(t/(1-\alpha)\) and \(c+t\), respectively. Thus \(q\) is nonnegative up to \(c(1-\alpha)/\alpha\) and nonpositive thereafter. Put \(J(u)=\int_u^6 q(t)\,dt\). It starts at \(\Delta(0)>0\), decreases weakly and then increases weakly to zero. It must become negative because
+\(\int_0^6 J(u)\,du=(\mathbb E r_L^2-\mathbb E r_C^2)/2<0\).
+
+With \(\Phi\) the standard normal CDF and \(s>0\), the derivative of \(\mathbb E|t+sN|\) in \(t\) is \(2\Phi(t/s)-1\). Integrating first against the residual survival functions and then exchanging the two bounded integrals gives
+\[
+ \Delta(s)=\int_0^6 q(t)\{2\Phi(t/s)-1\}\,dt
+ =\frac{\sqrt{2/\pi}}{s}\int_0^6 J(u)e^{-u^2/(2s^2)}\,du .
+\]
+The last integral tends to \(\int_0^6 J(u)\,du<0\) as \(s\to\infty\), so continuity gives a root. For \(s_2>s_1>0\) the ratio of the exponential weights at \(s_2\) and \(s_1\) increases strictly in \(u>0\). Relative to its value at a sign change of \(J\), this ratio downweights the positive part and upweights the negative part. Hence once the integral is nonpositive it is strictly negative at every larger \(s\). This proves uniqueness. \hfill\(\square\)
+
+With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign and the survival comparison need not hold.
+
+\paragraph{Lemma (quadratic-cost stability).}
+For any \(0\le M\le 6\), \(0<c\le 6\), independent uniform novel load on \([-6,6]\), and action \(0\le d\le 6\) with \(\mathbb E d^2\le \mathbb E d_C^2\), the noiseless return MAE difference obeys \(\mathbb E[|M-d|-|M-d_C|]\ge \mathbb E[(d-d_C)^2]/(2c)\) (matching the first inequality of~\eqref{eq:two} in Appendix~\ref{app:quant}, whose proof requires only \(1/c\)-strong concavity and \(\mathbb E d^2\le \mathbb E d_C^2\), not uniformity of \(M\)).
+
+\paragraph{Scope of the extension.}
+The unique-reversal result above is established here for the uniform novel-load model. An extension to Gaussian or other unimodal novel loads would require resolving the omitted atom term identified in the formal audit, so we leave that extension open.
+
+\paragraph{The optimal action between these limits.}
+Return to uniform novel loads and put \(Q=\mathbb E d_C^2\). Under the Proposition's hypotheses (at least two distinct positive magnitudes in the support of \(M\) and \(0<c<\operatorname{ess\,sup}M\)), for \(s>0\) neither comparator is optimal. The unique optimal step up to null sets satisfies
+\[
+ d_s(m)=a_s\{2\Phi((m-d_s(m))/s)-1\},\qquad
+ \mathbb E d_s(M)^2=Q .
+\]
+Indeed, for fixed \(a_s>0\) this equation minimizes expected absolute loss at \(m\) plus \(d^2/(2a_s)\). The root lies strictly between zero and \(m\) for \(m>0\), increasing continuously from zero to \(m\) as \(a_s\) ranges from zero to infinity. Hence the budget determines a unique multiplier. Integrating the pointwise inequalities proves constrained optimality.
+
+Writing \(w=2a_s\varphi((m-d_s(m))/s)/s\), with \(\varphi\) the standard normal density, implicit differentiation gives \(d_s'=w/(1+w)\). The residual increases with \(m\), so the slope decreases strictly for \(m>0\). The action lies below both \(a_s\) and its tangent at the origin, suggesting a clipped linear approximation. Strict concavity rules out proportionality at two distinct positive magnitudes. Clipping also differs, since it either copies a positive magnitude exactly or assigns the same step to distinct magnitudes.
+
+As \(s\downarrow0\), expected absolute loss converges uniformly to noiseless loss with error at most \(s\mathbb E|N|\). Optimality and the stability bound above give \(d_s\to d_C\) in mean square. As \(s\to\infty\), integrating \(2\Phi(t/s)-1\) from zero to \(r\) gives (by evenness in \(r\)), uniformly for \(|r|\le6\),
+\[
+ s(\mathbb E|r+sN|-\mathbb E|sN|)=\varphi(0)r^2+O(s^{-2}).
+\]
+For any matched step \(d\in[0,M]\) (so \(r=M-d\ge0\), applying to both \(d_s\) and \(d_L\)), expansion using \(\mathbb E d^2=Q\) gives
+\(\mathbb E[(M-d)^2-(M-d_L)^2]=\mathbb E(d-d_L)^2/\alpha\).
+Comparing the optimum to \(d_L\) therefore gives \(d_s\to d_L\) in mean square. Figure~\ref{fig:optimal} illustrates this smooth transition for \(M\sim\mathrm{Uniform}[0,1.5]\) at budget \(h=0.035\), where the concave optimum transitions between the clipped and linear rules and reduces return MAE at the crossing \(s_*\simeq 0.08747\) from \(0.19889\) to \(0.18891\).
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{optimal-rule.pdf}
+\caption{Optimal constrained step \(d_s(m)\) under \(M\sim\mathrm{Uniform}[0,1.5]\), uniform novel load, and harm budget \(h=0.035\) relative to the true baseline. Left, policy curves at \(s=0.01\), at the crossing \(s_*\simeq 0.08747\), and at \(s=0.35\) alongside clipping and linear shrinkage. Right, expected return MAE verified by adaptive Gauss--Kronrod quadrature (maximum quadrature difference \(7.35\times 10^{-12}\)): at \(s_*\), clipping and linear shrinkage tie at \(0.19889\), whereas \(d_{s_*}\) (\(a_{s_*}=0.87907\)) attains \(0.18891\), a gain of \(0.00997\).}\label{fig:optimal}
+\end{figure}

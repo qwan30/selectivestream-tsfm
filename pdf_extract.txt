@@ -1,0 +1,1025 @@
+Under review as submission to TMLR
+When does shrinkage beat clipping?
+A scalar model of ﬁrst-return forecasting
+Anonymous authors
+Paper under double-blind review
+Abstract
+We study a scalar forecast made before observing whether a cue signals a returning load
+or a novel one. The objective is to minimize mean absolute error (MAE) on returns under
+a budget on mean excess MAE on novel loads. With known signed amplitude, uniform
+novel loads and Gaussian noise on returns alone, we prove that the ranking of clipping and
+proportional shrinkage reverses exactly once as noise increases.
+This requires a binding
+cap and at least two distinct positive magnitudes in the support. In a separate simulation
+with an unknown center, noisy history and Gaussian novel loads, we calibrate both rules
+on sampled outcomes. Across 256 independent ﬁts, clipping has 0.01887 lower return MAE
+than linear shrinkage at noise SD 0.01. At SD 0.35, linear shrinkage has 0.02044 lower
+return MAE than clipping. The 90% interval for the mean novel cost diﬀerence lies inside
+the prespeciﬁed margin of ±0.005. These two simulated conditions establish a reversal in
+ordering, and a frozen 12-cell sensitivity study replicates this reversal across Laplace novel
+loads, standardized Student-t3 return noise, and three harm budgets (pHolm ≤3.02×10−11),
+with smaller high-noise margins under heavy tails. Uniqueness is a result for the idealized
+model alone. All numerical results come from theoretical analysis or synthetic simulations;
+zero eligible ﬁeld events were available for empirical evaluation.
+1
+The ﬁrst forecast after maintenance
+Suppose a predictor can move a baseline forecast toward a remembered value. Should it copy small deviations
+exactly and cap large ones, or shrink every deviation by the same fraction? We compare these allocations
+at a ﬁxed expected cost when the memory is irrelevant. The unit of analysis is a scalar correction to an
+existing prediction.
+A workload tag illustrates the decision. Two services undergo the same maintenance procedure after diﬀerent
+historical workloads. At the end of maintenance their recent telemetry is identical. A previously observed
+tag is announced before the ﬁrst new observation. If the old load returns, a forecast can beneﬁt from recalling
+its historical amplitude. If the tag is reused for a new load, the same correction can increase error. We call
+these paths ABA and ABC. A denotes the old load, B the maintenance period and C a new load.
+Gaussian noise makes expected absolute loss locally quadratic near zero, while large errors still cost nearly
+their absolute size. Clipping copies small amplitudes and limits large corrections. Linear shrinkage reserves
+more of the budget for large amplitudes. Which allocation helps depends on how sharply the return loss
+penalizes errors near zero.
+We prove a unique change in ranking as Gaussian return noise grows, ﬁrst for uniform novel loads and then
+for a class including Gaussian novel loads. The crossing separates two familiar rules. For a quadratic cost
+and positive ﬁnite noise we also derive the optimal intermediate rule and its limits. This distinction matters
+when learning a correction from data: a risk-budgeted rule can appear safely calibrated on novel outcomes
+while inverting its return accuracy as return-regime noise shifts, and novel outcomes identify its cost without
+identifying which shrinkage shape predicts returns better.
+All results are theoretical or simulated in a one-dimensional scalar model. An audit of the archived BizITObs
+ﬁeld logs found zero eligible events because no timely cue could be joined to an independently labeled return or
+1
+
+Under review as submission to TMLR
+novel event (Appendix A). We use two complementary models. Section 3 varies return noise while estimating
+both the center and the policy from samples. Section 4 holds noise ﬁxed and varies the information available
+to the decision rule.
+Related decisions.
+Online forecasters adapt to drift using fast and slow updates (Pham et al., 2023),
+ensembles (Zhang et al., 2023), a pool of forecasters (Zhan et al., 2026) or separate experts for recurring and
+emerging patterns (Hong et al., 2026). Memory and retrieval can reuse related histories (Tao et al., 2026;
+Zhou et al., 2026). These approaches typically evaluate one observed trajectory. A paired simulator lets us
+hold the history and forecast ﬁxed and separately measure the cost of a misleading cue. The target is a
+one-step decision before feedback.
+The ﬁnite-action case (Appendix C) connects this decision to scalar quantization. Here the information
+retained about a load aﬀects both return error and a budget on another outcome. Section 3 estimates harm
+from samples. Section 4 integrates a speciﬁed law. Neither provides the distribution-free selection guarantees
+studied in Learn-then-Test procedures (Zecchin et al., 2025) or conditional risk control (Blot et al., 2025).
+2
+Allocating a ﬁxed budget under absolute loss
+A sharp bound for sign-only recall.
+Consider the noiseless ﬁrst-return experiment with the true baseline
+µ. Here [−6, 6], |A| ≥2, and h = 0.05 serve as dimensionless reference scales matching the variance-12
+simulator in later sections; for general U ∼Uniform[−W, W] with |D| ≤W and |A| ≥amin, the bound scales
+to G ≤
+√
+2Wh for 0 ≤h ≤a2
+min/(2W). For a given history and cue, the returning target is µ + A and the
+novel target is µ + U, where U ∼Uniform[−6, 6] is independent of all information used to form the forecast.
+Score the same forecast µ + D on both branches, with |D| ≤6. Let G = E[|A| −|A −D|] be the reduction
+in returning MAE relative to µ, and let H = E[|U −D| −|U|] be the increase in novel MAE. Then every
+policy with H ≤h satisﬁes
+G ≤
+√
+12h.
+(1)
+If the sign of A is known from the preﬁx and |A| ≥2 almost surely, the bound is attained for every
+0 ≤h ≤1/3.
+Proof. Conditional on D = d, integrating |u−d| on [−6, 6] gives E[|U−d|] = ((6+d)2+(6−d)2)/24 = 3+d2/12.
+Thus H = E[D2]/12. By the triangle inequality and Cauchy–Schwarz, G ≤E|D| ≤
+√
+E[D2]. For equality
+choose D = c sign(A) with c =
+√
+12h ≤2. Every returning error falls by exactly c, and the novel cost is
+c2/12 = h.
+□
+At the population harm limit h = 0.05, an oracle knowing only the sign gains
+√
+0.6 ≃0.775 MAE units.
+Under these assumptions, learning the magnitude cannot further improve ﬁrst-return MAE at that limit.
+The simulated ﬁnite-sample calibration experiments in Section 3—using Gaussian novel loads N(0, 12), an
+unknown center, and target harm 0.035 under limit 0.05—estimate the anchor from noisy observations, infer
+the sign from history, and calibrate harm on ﬁnite samples. Their return MAEs and conﬁdence intervals
+describe those simulated ﬁtted operating points rather than the noiseless oracle bound above.
+A near-zero return for which magnitude helps.
+Keep the known baseline and independent uniform
+novel target. Let the old magnitude M = |A| be equally likely to be 0.1 or 2, independently of the sign. For
+a sign-only policy let d = D sign(A) be its signed action toward the old target. Conditional on that action,
+the gain is
+g(d) = 1
+2(0.1 −|0.1 −d| + 2 −|2 −d|) ≤0.1.
+Indeed, |0.1 −d| + |2 −d| ≥1.9 for every d, with equality throughout [0.1, 2]. Averaging also bounds any
+randomized sign-only policy whose private randomness is independent of the joint pair (M, sign(A)). The
+constant d =
+√
+0.6 attains gain 0.1 at harm 0.05. A magnitude-aware policy can instead choose d = 0.1
+for the small return and d =
+√
+1.19 for the larger one. Neither action overshoots its target. Its gain is
+(0.1 +
+√
+1.19)/2 ≃0.5954 at the same harm (0.12 + 1.19)/24 = 0.05. This is an attainable improvement for
+the two-point distribution, with the true sign and magnitude available.
+2
+
+Under review as submission to TMLR
+Clipped recall under a symmetric novel load.
+Take the baseline as known and suppose the noiseless
+old target has known sign and magnitude M, with EM < ∞. Let the novel amplitude U be independent
+of the forecast information, with a continuous CDF FU symmetric about zero and E|U| < ∞. Its excess
+absolute loss for a shift of magnitude d ≥0 is
+ϕ(d) = E|U −d| −E|U| =
+∫d
+0
+(2FU(t) −1) dt.
+(2)
+If there is a ﬁxed action bound, truncate the admissible maximum M at that bound throughout the allocation
+below. An optimal action under Eϕ(d) ≤h shifts in the old direction by d∗(M) = min{M, c}. For a positive
+budget below the cost of recalling all admissible magnitudes, choose c so that Eϕ(min{M, c}) = h. At zero
+budget, clip at the end of the zero-cost interval of ϕ. When the budget covers full admissible recall, use the
+full admissible magnitudes.
+Proof. Symmetry gives the same novel risk for either sign, and diﬀerentiation of the expected absolute loss
+gives ϕ′(d) = 2FU(d) −1. This derivative is nonnegative and nondecreasing. Reﬂecting a shift toward the
+old target and clipping it to the smaller of the old magnitude and the action bound can only improve the
+objective and weakly reduce risk. On the remaining interval 0 ≤d ≤M the ABA gain is d. The expected
+risk of the clipped rule varies continuously from zero to the full admissible recall risk as c increases to inﬁnity.
+At a positive interior budget, ϕ′(c) > 0. With λ = 1/ϕ′(c), convexity implies that min{M, c} maximizes
+d −λϕ(d) on [0, M], for each M. Taking expectations and using the binding budget proves optimality. The
+endpoint rules follow from nonnegative risk and the pointwise bound on d. Flat sections can allow ties.
+□
+When every admissible magnitude reaches c, the clipped action is a constant in the old direction, so
+the sign suﬃces. Under uniform U on [−6, 6], for actions bounded by 6 the budget equation reduces to
+E min{M, c}2/12 = h. The preceding two-point example is the solution at h = 0.05 in that case.
+A rule for noisy historical measurements.
+If the forecaster knows the sign but infers M from a noisy
+preﬁx X that includes the known sign, the risk-penalized oracle minimizes E[|M −d| | X] + λϕ(d) over
+admissible d ≥0. At a diﬀerentiable interior optimum it satisﬁes
+2FM|X(d) −1 + λ(2FU(d) −1) = 0.
+(3)
+At atoms or boundaries the minimum is characterized by the subgradient and the action constraint. With
+λ = 0, this reduces to a conditional median, clipped to the action space. If the returning target itself is noisy,
+the relevant conditional distribution is that of the signed target deviation. The policies in the prespeciﬁed
+experiment use neither a posterior distribution of the old magnitude nor this risk penalty.
+2.1
+A single reversal as return noise increases
+The comparison between clipping and linear shrinkage has a sharp answer when the old amplitude is known.
+Keep the true baseline and the independent uniform novel load on [−6, 6]. Add independent sN only to the
+returning target, with N standard normal. Thus the cost remains Ed2/12 as s changes. This separates the
+eﬀect of return noise from changes in the price of a correction.
+Proposition.
+Let 0 ≤M ≤6 with at least two distinct positive values in its support. Fix 0 < c < ess sup M.
+In the known direction compare
+dC = min(M, c),
+dL = αM,
+α =
+√
+Ed2
+C/EM2.
+There is exactly one s∗> 0 where their return MAEs agree. Clipping has smaller MAE below s∗and linear
+shrinkage has smaller MAE above it. If c ≥ess sup M, then α = 1 and the two actions coincide at all noise
+levels.
+Proof. Write rj = M −dj and deﬁne the MAE diﬀerence ∆(s) = E[|rL +sN|−|rC +sN|]. By the hypotheses
+(0 < c < ess sup M and at least two distinct positive support values), dC is not proportional to M on its
+3
+
+Under review as submission to TMLR
+positive support, so dL and dC diﬀer with positive probability. At s = 0 clipping is strictly better by the
+quadratic-cost stability bound below. On the other hand, Cauchy–Schwarz gives
+E[MdC] <
+√
+EM2 Ed2
+C = E[MdL],
+Er2
+L < Er2
+C.
+Strictness follows because clipping is not proportional to M on its positive support.
+For t ≥0, let q(t) = Pr(rL > t) −Pr(rC > t). The two probabilities are the survival function of M at
+t/(1 −α) and c + t, respectively. Thus q is nonnegative up to c(1 −α)/α and nonpositive thereafter. Put
+J(u) =
+∫6
+u q(t) dt. It starts at ∆(0) > 0, decreases weakly and then increases weakly to zero. It must become
+negative because
+∫6
+0 J(u) du = (Er2
+L −Er2
+C)/2 < 0.
+With Φ the standard normal CDF and s > 0, the derivative of E|t + sN| in t is 2Φ(t/s) −1. Integrating ﬁrst
+against the residual survival functions and then exchanging the two bounded integrals gives
+∆(s) =
+∫6
+0
+q(t){2Φ(t/s) −1} dt =
+√
+2/π
+s
+∫6
+0
+J(u)e−u2/(2s2) du.
+The last integral tends to
+∫6
+0 J(u) du < 0 as s →∞, so continuity gives a root. For s2 > s1 > 0 the ratio
+of the exponential weights at s2 and s1 increases strictly in u > 0. Relative to its value at a sign change
+of J, this ratio downweights the positive part and upweights the negative part. Hence once the integral is
+nonpositive it is strictly negative at every larger s. This proves uniqueness.
+□
+With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign
+and the survival comparison need not hold.
+Lemma (quadratic-cost stability).
+For any 0 ≤M ≤6, 0 < c ≤6, independent uniform novel load
+on [−6, 6], and action 0 ≤d ≤6 with Ed2 ≤Ed2
+C, the noiseless return MAE diﬀerence obeys E[|M −d| −
+|M −dC|] ≥E[(d−dC)2]/(2c) (matching the ﬁrst inequality of (4) in Appendix C, whose proof requires only
+1/c-strong concavity and Ed2 ≤Ed2
+C, not uniformity of M).
+Extension to Gaussian and other unimodal novel loads.
+The same unique reversal holds for inde-
+pendent symmetric novel loads with ﬁnite ﬁrst moment and a density positive and nonincreasing on (0, 6).
+Keep dC and choose β so that Eϕ(βM) = Eϕ(dC), using (2). The slope now matches harm directly. It need
+not match the second moment.
+Proof. The function g(v) = ϕ(√v) is strictly increasing and concave on [0, 36]. Its derivative at v > 0 is the
+average novel density on [0, √v], which decreases weakly with v. Write vL = α2M2 for the second-moment
+match above and vC = d2
+C. If vL < vC, then vL < vC ≤c2. If vL > vC, then vL > vC = c2. Thus in both
+cases
+g(vL) −g(vC) ≤g′(c2)(vL −vC).
+Taking expectations gives Eϕ(αM) ≤Eϕ(dC). Continuity and strict increase give a unique α ≤β < 1. The
+linear rule therefore still has strictly smaller mean squared residual. At zero noise clipping remains strictly
+better by the clipped-recall argument, since ϕ is strictly convex and the two actions diﬀer with positive
+probability. The survival and weight-ratio arguments now apply with β in place of α.
+□
+The optimal action between these limits.
+Return to uniform novel loads and put Q = Ed2
+C. Under
+the Proposition’s hypotheses (at least two distinct positive magnitudes in the support of M and 0 < c <
+ess sup M), for s > 0 neither comparator is optimal. The unique optimal step up to null sets satisﬁes
+ds(m) = as{2Φ((m −ds(m))/s) −1},
+Eds(M)2 = Q.
+Indeed, for ﬁxed as > 0 this equation minimizes expected absolute loss at m plus d2/(2as). The root lies
+strictly between zero and m for m > 0, increasing continuously from zero to m as as ranges from zero to
+inﬁnity. Hence the budget determines a unique multiplier. Integrating the pointwise inequalities proves
+constrained optimality.
+4
+
+Under review as submission to TMLR
+Writing w = 2asφ((m −ds(m))/s)/s, with φ the standard normal density, implicit diﬀerentiation gives
+d′
+s = w/(1 + w). The residual increases with m, so the slope decreases strictly for m > 0. The action lies
+below both as and its tangent at the origin, suggesting a clipped linear approximation. Strict concavity rules
+out proportionality at two distinct positive magnitudes. Clipping also diﬀers, since it either copies a positive
+magnitude exactly or assigns the same step to distinct magnitudes.
+As s ↓0, expected absolute loss converges uniformly to noiseless loss with error at most sE|N|. Optimality
+and the stability bound above give ds →dC in mean square. As s →∞, integrating 2Φ(t/s) −1 from zero
+to r gives (by evenness in r), uniformly for |r| ≤6,
+s(E|r + sN| −E|sN|) = φ(0)r2 + O(s−2).
+For any matched step d ∈[0, M] (so r = M −d ≥0, applying to both ds and dL), expansion using Ed2 = Q
+gives E[(M −d)2 −(M −dL)2] = E(d −dL)2/α. Comparing the optimum to dL therefore gives ds →dL
+in mean square. Figure 1 illustrates this smooth transition for M ∼Uniform[0, 1.5] at budget h = 0.035,
+where the concave optimum transitions between the clipped and linear rules and reduces return MAE at the
+crossing s∗≃0.08747 from 0.19889 to 0.18891.
+0.0
+0.5
+1.0
+1.5
+Historical magnitude m
+0.0
+0.4
+0.8
+1.2
+Action d(m)
+Exact-history actions
+Clipping
+Linear
+Optimum (s=0.01)
+Optimum (s=0.0875)
+Optimum (s=0.35)
+0.0
+0.1
+0.2
+0.3
+Return noise SD s
+0.00
+0.01
+0.02
+0.03
+Excess MAE over optimum
+s* = 0.0875
+(+0.0100)
+Suboptimality relative to optimum
+Clipping - optimum
+Linear - optimum
+Figure 1: Optimal constrained step ds(m) under M ∼Uniform[0, 1.5], uniform novel load, and harm budget
+h = 0.035 relative to the true baseline. Left, policy curves at s = 0.01, at the crossing s∗≃0.08747, and at
+s = 0.35 alongside clipping and linear shrinkage. Right, expected return MAE veriﬁed by adaptive Gauss–
+Kronrod quadrature (maximum quadrature diﬀerence 7.35 × 10−12): at s∗, clipping and linear shrinkage tie
+at 0.19889, whereas ds∗(as∗= 0.87907) attains 0.18891, a gain of 0.00997.
+3
+Testing the reversal with empirical calibration
+The proposition gives a reason to compare the two rules. It does not say whether the change in ranking
+survives estimation. We therefore vary return noise in a new simulation with uncertain history, an unknown
+center and Gaussian novel loads. Here harm is measured relative to the same available forecast for every
+rule. The ﬁt uses samples of novel outcomes without knowing their law.
+What the forecaster observes.
+Each episode has an unobserved center µ ∼Uniform[5, 11] and shift
+A ∼Uniform[−1.5, 1.5]. The observations are the means y and b of two successive constant regimes at µ+A
+and µ. Each mean has independent Gaussian error with SD 0.15/
+√
+12. After maintenance a tag points back
+to the ﬁrst regime. We score each forecast on the returning level µ+A+sN and on a novel level µ+U, with
+N standard normal and U ∼N(0, 12). All draws are independent within an episode except that we share
+the episode and N between s = 0.01 and s = 0.35. The two noise levels bracket the exact-history example’s
+crossover at 0.08747. That value need not transfer here.
+5
+
+Under review as submission to TMLR
+Learning the correction.
+Write x = y −b. We ﬁt b + sign(x) min(|x|, c) and b + αx by matching sample
+mean novel excess absolute error relative to b to 0.035. In particular the linear forecast is (1 −α)b + αy.
+Both rules are translation equivariant. We bisect on [0, 3] for the slope and in the ﬁrst bracket on a grid of
+spacing 0.1 for the cap. Neither primary ﬁt uses return labels. Choosing a slope by calibration return error
+in addition to ﬁtting a cap requires those labels (Appendix D).
+One joint decision.
+We ﬁxed the protocol, code, parameters and disjoint random streams locally before
+generating test episodes. Each of 256 independent replications uses 8 192 calibration episodes and 4 096 fresh
+test episodes. We compute paired diﬀerences within a replication and Student intervals across replications,
+including reﬁtting variation. The primary decision requires linear minus clipping return MAE to be positive
+at low noise and negative at high noise, both mean harms below 0.05, and the mean harm diﬀerence inside
+(−0.005, 0.005). The last condition uses two one-sided tests (Lakens, 2017). All six one-sided tests must pass
+at 0.05 for this single intersection-union claim. Each endpoint of a central 90% interval gives a one-sided
+95% bound. Inference is approximate.
+Results.
+All ﬁts completed (Table 1). At low noise the mean diﬀerence was +0.01887 with 90% interval
+[0.01770, 0.02004]. At high noise it was −0.02044 with interval [−0.02125, −0.01963]. The common harm
+diﬀerence was −0.00016 with interval [−0.00045, 0.00014]; translated to MAE units under the simulator
+penalty slope λ ≈6, the equivalence margin ±0.005 corresponds to roughly ±0.030 MAE, conﬁrming that
+ﬁnite-sample harm calibration transfers nearly identically between the two rules. The upper harm bounds
+were 0.03612 for clipping and 0.03596 for linear shrinkage. All six conditions held.
+Across the 256 replications, the paired low-noise MAE diﬀerence (linear minus clipping) is positive in 246 of
+256 replications (replication SD 0.01137), and the high-noise diﬀerence is negative in 255 of 256 replications
+(SD 0.00783). Test harm varies across replications with SD 0.01084 for clipping (range 0.01141–0.07270,
+exceeding 0.05 in 22 of 256 replications) and SD 0.01083 for linear shrinkage (range 0.01034–0.06984, ex-
+ceeding 0.05 in 21 of 256 replications).
+Thus the upper harm bounds guarantee expected harm across
+calibration-and-evaluation draws rather than a per-deployment safety guarantee.
+Return MAE
+Novel harm
+Low noise
+High noise
+Low noise
+High noise
+Maintenance mean
+0.75043
+0.79153
+0
+0
+Clipping
+0.25224
+0.40124
+0.03500
+0.03500
+Linear shrinkage
+0.27111
+0.38080
+0.03484
+0.03484
+Table 1: Mean errors across 256 independent ﬁts on the plateau model. Low and high denote return noise
+SD 0.01 and 0.35. Both rules use the same novel observations at either noise level.
+The bounds average over ﬁts and episodes. Two noise levels show a reversal but cannot locate a crossing or
+establish uniqueness.
+3.1
+Learning when to shrink
+If an archive contains outcomes labeled by branch, a forecaster can choose how much to shrink without esti-
+mating s. In a separate exploratory simulation conducted after inspecting the frozen trial and its truncated
+secondary grid (Appendix D), we kept the plateau model and sample sizes, using 128 new calibration and test
+batches independent of the primary study. We used the same episodes across ten return noise levels. Each
+ﬁt used calibration returns from the corresponding noise condition. This design assumes that the labeled
+history is representative of the next episode.
+First ﬁt the linear slope ˆα to sample harm 0.035. Include this uncapped forecast and each slope a on the grid
+0.01, 0.02, . . . , 1 above ˆα. For each such slope choose a cap c on a|x| by root ﬁnding at the same empirical
+harm. At zero cap the harm is zero. At cap a max |x| it exceeds the target by convexity of sample harm along
+the linear path. The set includes both primary rules, with slope 1 giving clipping. Select the candidate with
+lowest calibration return MAE. This is a grid search over risk-matched candidates, not a global optimum.
+Appendix D records a narrower diagnostic from the original design.
+6
+
+Under review as submission to TMLR
+Return SD
+.01
+.04
+.07
+.10
+.13
+.16
+.20
+.25
+.30
+.35
+Clipping
+.2468
+.2525
+.2619
+.2730
+.2853
+.2985
+.3172
+.3422
+.3690
+.3974
+Linear
+.2674
+.2689
+.2720
+.2769
+.2835
+.2918
+.3055
+.3264
+.3509
+.3783
+Selected
+.2422
+.2465
+.2539
+.2629
+.2730
+.2842
+.3006
+.3236
+.3492
+.3772
+Table 2: Mean test return MAE in the exploratory sweep. Each column uses 128 ﬁts. Selection uses labeled
+calibration returns at the indicated noise level.
+In Table 2, linear minus clipping changes sign between SD 0.10 and 0.13. Its paired Monte Carlo standard
+error ranges from 0.00068 to 0.00100. The selected rule gives the smallest observed error in every column.
+Its mean test harm ranges from 0.03639 to 0.03661, slightly above clipping (0.036265) and linear shrinkage
+(0.036256). Thus these results do not establish strict dominance at equal population harm: for example, at
+SD 0.35 the selected rule’s 0.0011 MAE reduction over linear shrinkage is accompanied by 0.00024 higher
+test harm (0.03649 versus 0.03626, comparable to roughly 0.0014 MAE units at λ ≈6). At SD 0.35 the
+selected rule used the uncapped ﬁt in 42 of 128 batches. The comparison illustrates what extra labels can
+buy. Without labeled returns one can calibrate the two primary rules from novel outcomes but cannot choose
+between them by this procedure.
+3.2
+Frozen sensitivity to heavy-tailed return noise and non-Gaussian novel loads
+To test whether the calibrated reversal persists beyond Gaussian novel loads and Gaussian return noise,
+we pre-registered and froze a factorial 12-cell conﬁrmatory sensitivity study (study/protocol.md, seed
+9410723) prior to generating held-out episodes. Keeping the unknown-center plateau DGP, we crossed two
+equal-variance novel laws (U ∼N(0, 12) versus Laplace Laplace(0,
+√
+6)), two unit-variance return noise laws
+(N ∼N(0, 1) versus heavy-tailed standardized Student t3/
+√
+3), and three target calibration harm budgets
+(h ∈{0.020, 0.035, 0.050}). Each cell uses R = 128 independent replications (ncal = 8 192, ntest = 4 096) and
+runs the same six-test intersection-union protocol with upper harm limit h + 0.015 and approximate t127
+intervals. Family-wise error across all 12 cells is controlled via Holm–Bonferroni step-down adjusted p-values
+(pHolm). We also report a pre-registered descriptive adaptive arm searching the full risk-matched slope grid
+a ∈{0.02, 0.04, . . . , 1.00} above ˆα together with uncapped linear shrinkage.
+All 12 cells rejected the intersection-union null after Holm–Bonferroni correction (pHolm ≤3.02 × 10−11;
+Table 3 and Figure 2). Positive low-noise diﬀerences held in 108 to 127 of 128 replications per cell, and
+negative high-noise diﬀerences held in 97 to 128 replications.
+Mean harm diﬀerences remained between
+−0.00029 and +0.00053, well inside the (−0.005, +0.005) margin, and every upper harm bound fell below
+h + 0.015. Consistent with the main trial, per-replication harm still exceeded h + 0.015 in up to 19 of 128
+test draws (Gaussian novel, Gaussian return, h = 0.050).
+Two distributional ﬁndings reﬁne the scope of the reversal. First, sharper Laplace novel loads lower the
+calibrated unconstrained slope (ˆα median 0.371–0.597 versus 0.479–0.760 under Gaussian novel loads), and
+heavy-tailed t3/
+√
+3 return noise shrinks the high-noise advantage of linear shrinkage at h = 0.020 to −0.00739
+(Gaussian novel) and −0.00465 (Laplace novel).
+Second, in the descriptive return-labeled adaptive arm,
+optimizing across the full grid yields larger high-noise MAE gains speciﬁcally in those tight-budget t3 cells
+(−0.00692±0.00048 and −0.00661±0.00037 relative to linear shrinkage, selecting uncapped linear shrinkage
+in only 10 and 3 of 128 ﬁts, respectively), while inducing a small positive out-of-sample harm drift of +0.00002
+to +0.00040 across all 24 cell-by-noise comparisons (paired SE 0.00004 to 0.00011).
+4
+Does more precise information improve the decision?
+To see how estimation changes the clipping versus shrinkage comparison, we compare three ways to estimate
+a shift from a periodic signal. Its average weight is half its peak weight, so an error in the estimated center
+enters the amplitude estimate twice.
+The signed amplitude A is uniform on [−1.5, 1.5]. A waveform with mean weight 1/2 and peak weight 1
+gives historical mean ¯y = 8 + A/2 + ϵ, with ϵ ∼N(0, 0.152/48). The maintenance mean b ∼N(8, 0.252/12)
+7
+
+Under review as submission to TMLR
+0.020
+0.035
+0.050
+Target novel harm budget h
+−0.02
+−0.01
+0.00
+0.01
+0.02
+Paired MAE diff (Linear - Clip)
+Low noise (s = 0.01)
+0.020
+0.035
+0.050
+Target novel harm budget h
+High noise (s = 0.35)
+Gaussian novel, Gaussian return
+Gaussian novel, Student-t3 return
+Laplace novel, Gaussian return
+Laplace novel, Student-t3 return
+Figure 2: Frozen 12-cell conﬁrmatory sensitivity study (R = 128 replications per cell, 90% Student-t127
+intervals for linear minus clipping return MAE). Clipping wins in all 12 cells at low noise (s = 0.01, left) and
+linear shrinkage wins in all 12 cells at high noise (s = 0.35, right), with smaller high-noise margins under
+heavy-tailed t3/
+√
+3 return noise and Laplace novel loads.
+Novel
+Return h
+Low diﬀ(90% CI)
+High diﬀ(90% CI) Harm gap Max upper
+pHolm
+Gauss Gauss
+.020 +.02398 [.02186, .02611] −.01515 [−.01686, −.01344]
++.00044
+.02110 1.02 × 10−28
+Gauss Gauss
+.035 +.01823 [.01666, .01981] −.02068 [−.02180, −.01957]
++.00001
+.03693 1.48 × 10−30
+Gauss Gauss
+.050 +.00953 [.00819, .01087] −.01872 [−.01953, −.01790]
++.00002
+.05265 5.47 × 10−22
+Gauss t3
+.020 +.02261 [.02068, .02453] −.00739 [−.00910, −.00568]
++.00041
+.02169 3.02 × 10−11
+Gauss t3
+.035 +.01882 [.01731, .02032] −.01400 [−.01521, −.01278]
+−.00020
+.03638 1.48 × 10−30
+Gauss t3
+.050 +.01073 [.00945, .01201] −.01621 [−.01705, −.01538]
+−.00024
+.05238 2.87 × 10−25
+Lapl
+Gauss
+.020 +.01965 [.01813, .02117] −.01345 [−.01478, −.01212]
++.00014
+.02174 2.49 × 10−33
+Lapl
+Gauss
+.035 +.02177 [.02045, .02309] −.01767 [−.01872, −.01662]
+−.00029
+.03574 1.13 × 10−39
+Lapl
+Gauss
+.050 +.01886 [.01758, .02013] −.02176 [−.02267, −.02085]
++.00048
+.05074 2.46 × 10−34
+Lapl
+t3
+.020 +.02037 [.01913, .02161] −.00465 [−.00570, −.00359]
++.00008
+.02160 2.62 × 10−11
+Lapl
+t3
+.035 +.02118 [.01987, .02248] −.00949 [−.01061, −.00837]
++.00053
+.03586 3.55 × 10−27
+Lapl
+t3
+.050 +.01861 [.01745, .01977] −.01387 [−.01482, −.01292]
++.00004
+.05282 4.25 × 10−30
+Table 3: Frozen 12-cell conﬁrmatory results (R = 128 per cell). Diﬀcolumns show linear minus clipping
+return MAE; Harm gap is linear minus clipping test harm; Max upper is the larger 95% upper harm bound
+of clipping and linear shrinkage (all below h + 0.015).
+8
+
+Under review as submission to TMLR
+is independent. The targets are YA = 8 + A + η and YC = 8 + U + η, with η ∼N(0, 0.152) and U uniform
+on [−6, 6]. The primitive draws are independent. We measure novel harm relative to b in every row. All
+comparisons here are exploratory population integrals under the unrounded law.
+4.1
+The cost of requiring a noisy anchor
+For any shift D(x) based on x = 2(¯y −8), replacing b + D(x) by 8 + D(x) strictly improves both mean
+errors. Indeed, b −8 is independent of the two residuals at 8 and has mean zero. Jensen’s inequality applies
+conditional on each residual, with strict inequality since the added Gaussian crosses both sides of zero. Thus
+the known-center rule has room to spend more of the same budget. For example, reusing the restricted
+linear slope in 8 + 0.74740x gives return MAE 0.22044 at harm about 0.03457, already below the best MAE
+of 0.22506 in the restricted class b + sign(x)d(|x|), with 0 ≤d ≤2, at harm 0.035.
+We compare three inputs and anchors. The restricted rule b + D(x) uses the true center to extract a feature
+but must add its shift to the noisy anchor. We include this deliberately ineﬃcient restriction to isolate
+the cost of the anchor. The known-center rule uses 8 + D(x). When the center is unknown the rule uses
+b + D(xb) with xb = 2(¯y −b). Only the evaluator uses the true center in that case. Before saturation,
+b + αxb = (1 −2α)b + 2α¯y. The proxy error then includes the anchor error with opposite sign. This can
+oﬀset some of the noise in the forecast (Appendix B).
+For signed input v we use D(v) = sign(v) min(a|v|, c). Clipping ﬁxes a = 1, linear shrinkage ﬁxes c = 2, and
+clipped shrinkage ﬁxes a = 0.82. We chose 0.82 after seeing the near-origin slope of the restricted posterior
+rule. This is a favorable design choice for this simulator. It is kept ﬁxed across sources. We solve for the
+other parameter by matching population harm. The upper bound of 2 on the linear correction aﬀects only
+extreme tails here.
+Model
+Clipping
+Linear
+Clipped shrinkage
+Restricted anchor
+0.24200
+0.22718
+0.22591
+Known center
+0.23080
+0.21756
+0.21530
+Unknown center
+0.23640
+0.22001
+0.21924
+Known center, Gaussian novel load
+0.29594
+0.28966
+0.28367
+Known center, two-point returns
+0.60443
+0.60387
+0.60299
+Table 4: Exploratory population return MAE under the synthetic periodic-signal model at mean ABC harm
+0.035 relative to b. Each row is rematched; clipped shrinkage uses ﬁxed slope a = 0.82, an oracle-informed
+choice selected after inspecting the restricted posterior slope for this simulator. The ﬁrst three rows share
+the continuous source. The last two change one distribution from the known-center row, replacing U by
+N(0, 12) of equal variance or replacing M by an equal mixture of 0.1 and 2.
+At a known center the matched linear slope is 0.75202. The clipping and clipped-shrinkage caps are 0.81712
+and 0.92186. The latter rule gives up some correction at small magnitudes to spend more at large ones. Its
+gain over linear shrinkage falls from 0.00226 to 0.00076 when the center is unknown. At a 75% large-load
+frequency with parameters retained from the last row of Table 4, mean harms rise to 0.05222, 0.05261 and
+0.05238 in column order. All exceed 0.05.
+4.2
+Changing the budget and the information
+For exact history with a known baseline, the MAEs at zero return noise are 0.15864 for clipping and 0.18875
+for linear shrinkage. With noise, the marginal return gain at step d is 2Φ((M −d)/s) −1, which approaches
+zero as d approaches M.
+The marginal cost at positive d stays positive.
+Figure 3 shows the resulting
+crossover. With noisy history we also ﬁnd a reversal as the budget changes (Table 5). At tight budgets
+many large residuals remain in the nearly linear part of expected absolute loss. A larger budget brings more
+residuals into the curved region near zero. The proposition does not imply this second reversal.
+To vary only the precision of the observation, keep the sign of x and reveal the bin of |x| with cuts 1.5j/K
+for j = 1, . . . , K −1. The last bin extends to inﬁnity. For each bin choose a step in [0, 2] minimizing return
+9
+
+Under review as submission to TMLR
+0.0
+0.5
+1.0
+1.5
+Measured magnitude
+0.00
+0.25
+0.50
+0.75
+1.00
+1.25
+Step size
+Noisy history
+Clipping
+Linear
+Clipped shrinkage
+Four bins
+0.00
+0.05
+0.10
+0.15
+0.20
+Return noise SD
+−0.02
+0.00
+0.02
+MAE (linear − clipping)
+0.0875
+Clipping better
+Linear better
+Exact history
+Figure 3: Exploratory population calculations under the simulator law. Left, noisy measurements with the
+known center at mean harm 0.035 relative to b (clipped shrinkage uses posterior-informed slope a = 0.82, and
+Four bins uses population-optimal steps). Right, the exact-history proposition with M uniform on [0, 1.5],
+noiseless novel load and cost 0.035 relative to the true baseline. Linear minus clipping MAE changes sign at
+s ≃0.08747.
+Mean ABC harm
+0.010
+0.020
+0.030
+0.035
+0.040
+0.050
+Clipping
+0.45119
+0.34116
+0.26279
+0.23080
+0.20259
+0.15641
+Linear
+0.45679
+0.33965
+0.25303
+0.21756
+0.18710
+0.14310
+Clipped shrinkage
+0.44590
+0.33123
+0.24884
+0.21530
+0.18635
+—
+Table 5: Exploratory population integrals for known-center return MAE under noisy history and targets
+in the synthetic model. Clipping beats linear shrinkage at the tightest budget; clipped shrinkage uses the
+oracle-informed ﬁxed slope a = 0.82. At 0.050 the ﬁxed slope 0.82 cannot exhaust the budget, so there is no
+matched entry.
+10
+
+Under review as submission to TMLR
+MAE under the same population budget. The continuous reference conditions on x alone. All steps use the
+simulator law. A ﬁner partition can repeat a coarser decision in this nested sequence, so the optimum cannot
+deteriorate. The result need not survive estimation on ﬁnite samples.
+Magnitude bins
+1
+2
+4
+8
+16
+Continuous
+Known center
+0.39702
+0.26369
+0.22777
+0.21820
+0.21568
+0.21483
+Restricted anchor
+0.40102
+0.27155
+0.23716
+0.22818
+0.22585
+0.22506
+Table 6: Exploratory population-optimal return MAE (computed from the exact simulator law) at mean
+harm 0.035 relative to b. One bin retains sign alone. The cuts are ﬁxed. The restricted row permits b only
+as an additive anchor.
+Appendix C gives the noiseless approximation rate. At a known center, four steps (0.15169, 0.45108, 0.73471
+and 0.96672) beat clipping with continuous input, yet fall short of linear shrinkage.
+Clipped shrinkage
+diﬀers by about 0.000475 from the continuous posterior decision on this source. The ordering depends on
+the information set, the loss and the distribution.
+Choosing the cut.
+We searched 60 cuts from 0.025 to 1.5 and 41 step ratios from zero to one, both spaced
+by 0.025. The smallest absolute proxy reconstruction error gave a cut of 0.65. The restricted two-bin entry
+in Table 6 instead optimizes return loss at a ﬁxed cut of 0.75. To isolate the cut, we repeat this population
+optimization at every threshold on the original 60-point grid, allowing both steps to vary continuously at
+harm 0.035. At 0.65 the MAE is 0.27053. The best grid value is 0.27032 at 0.675, with steps 0.27198 and
+0.83852. Thus even with knowledge of the law the grid search leaves a gap of 0.02833 to restricted clipping.
+This comparison covers the speciﬁed threshold grid only.
+Missing the peak.
+Keeping the restricted clipping and linear rules at their original population settings,
+we change the targets to YA = 8 + A/2 + η and YC = 8 + U/2 + η. Return MAEs become 0.24534 and
+0.22404. Both incur harm 0.07000 because the novel signal also halves. If only the return misses its peak,
+the same ABA errors accompany unchanged harm 0.035.
+5
+Interpretation and limitations
+For a misleading-cue probability p independent of the preﬁx, minimizing expected absolute loss over both
+branches is equivalent to minimizing return MAE plus λ times novel harm, with λ = p/(1 −p) for 0 ≤p < 1.
+The baseline loss is constant across rules. A multiplier chosen to meet a budget gives an equivalent weight,
+not an estimate of cue reliability.
+Clipping spends the budget on accurately copying small shifts. Linear shrinkage spends more on large shifts.
+When noise makes small discrepancies hard to distinguish, the second allocation can reduce return error.
+This ranking reversed even with empirical calibration. A continuous input alone is no guarantee of low error.
+In Section 4 four optimized steps beat clipping with continuous input but lose to linear shrinkage.
+What labels identify.
+For a ﬁxed forecast f(X) and baseline b(X), let J record whether an observed
+outcome Y is novel or returning. On representative labeled data, estimate
+H(f) = E[|Y −f(X)| −|Y −b(X)| | J = novel],
+R(f) = E[|Y −f(X)| | J = return].
+Each mean uses its own subset. The two predictions are computed from the same pre-outcome features,
+so no event needs two observed futures. These conditional means match the paired estimands when the
+two groups have the same preﬁx law as the simulator and the respective outcome laws agree. If the mix of
+preﬁxes diﬀers, direct averages describe the observed groups. Transport to a common mix requires overlap
+and a justiﬁed adjustment for selection. The forecasts must not change the outcomes being scored.
+11
+
+Under review as submission to TMLR
+A limit without return labels (minimax regret bound).
+Suppose the learner observes histories and
+labeled novel outcomes alone. Take two models from Section 2.1 on opposite sides of the crossing. Their
+training data have identical laws, so any selector chooses clipping with the same probability q in both. Let
+the absolute gaps in return MAE be g−and g+, respectively. Expected regrets relative to the better of the
+two rules are (1 −q)g−and qg+. The larger is at least g−g+/(g−+ g+) > 0, whatever the sample size. A
+noise model or additional return data are needed to resolve the choice.
+Scope limitations.
+All theoretical and experimental conclusions are scoped to a one-dimensional scalar
+forecast making a single pre-feedback correction under synthetic plateau or periodic-signal laws. Our sim-
+ulation assumes a timely informative tag; our audit of the BizITObs ﬁeld logs found zero eligible events
+(Appendix A). Even with labels, sampled costs can be noisy. Using one novel observation per case in place of
+integration raised the SD of a ﬁxed clipping cost estimate from 0.00051 to 0.00648 (Appendix B). Section 3
+includes reﬁtting in its uncertainty calculation. Neither calculation provides distribution-free selection or
+cost guarantees under distribution shift.
+Future work.
+Empirical deployment would require production telemetry logging pre-KPI cues alongside
+independently labeled returning and novel outcomes, distribution-free ﬁnite-sample risk control across regime
+shifts (cf. Zecchin et al., 2025; Blot et al., 2025), and extensions to multivariate and multi-step trajectories.
+Reproducibility and use
+The supplement contains local protocols, ﬁtted parameters, split records, arrays and CPU replay code. The
+archive retains an earlier quantization study that omitted linear shrinkage; its test scores do not enter the
+comparison here. AI systems assisted implementation, code veriﬁcation, literature search, drafting and pre-
+submission critique across distinct model families under blind prompts isolated from execution; deterministic
+veriﬁcation scripts and claim–evidence traceability checks (Appendix E) validate every artifact independently.
+12
+
+Under review as submission to TMLR
+References
+V. Blot, A. N. Angelopoulos, M. Jordan, and N. J.-B. Brunel. Automatically Adaptive Conformal Risk Control. In
+Proceedings of the 28th International Conference on Artiﬁcial Intelligence and Statistics, 2025.
+https://proceedings.mlr.press/v258/blot25a.html
+S. Hong, S. Chae, S. Kim, S. Jang, and H. Yu. Dynamic Multi-period Experts for Online Time Series Forecasting.
+arXiv preprint arXiv:2603.09062v1, 2026. https://arxiv.org/abs/2603.09062v1
+D. Lakens. Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses. Social Psychological
+and Personality Science, 8(4):355–362, 2017. https://doi.org/10.1177/1948550617697177
+Q. Pham, C. Liu, D. Sahoo, and S. C. H. Hoi. Learning Fast and Slow for Online Time Series Forecasting. arXiv
+preprint arXiv:2202.11672v2, 2023. https://arxiv.org/abs/2202.11672v2
+X. Tao, M. Cheng, Z. Guo, S. Yu, Y. Liu, Q. Liu, and S. Wang. MemCast: Memory-Driven Time Series Forecasting
+with Experience-Conditioned Reasoning. In Proceedings of the 43rd International Conference on Machine
+Learning, 2026. https://proceedings.mlr.press/v306/tao26a.html
+M. Zecchin, S. Park, and O. Simeone. Adaptive Learn-then-Test: Statistically Valid and Eﬃcient Hyperparameter
+Selection. In Proceedings of the 42nd International Conference on Machine Learning, 2025.
+https://proceedings.mlr.press/v267/zecchin25a.html
+T. Zhan, M. Jin, Y. He, Y. Liang, and S. Pan. Continuous Evolution Pool: Taming Recurring Concept Drift in
+Online Time Series Forecasting. arXiv preprint arXiv:2506.14790v3, version dated 2026.
+https://arxiv.org/abs/2506.14790v3
+Y.-F. Zhang, Q. Wen, X. Wang, W. Chen, L. Sun, Z. Zhang, L. Wang, R. Jin, and T. Tan. OneNet: Enhancing
+Time Series Forecasting Models under Concept Drift by Online Ensembling. In Advances in Neural Information
+Processing Systems (NeurIPS), 2023. https://arxiv.org/abs/2309.12659
+S. Zhou, H. Schöner, Z. Wu, E. Fouché, I. A. G. Wilson, and S. Wang. Stationarity-Aware Retrieval-Augmented
+Time Series Forecasting. arXiv preprint arXiv:2606.04135v1, 2026. https://arxiv.org/abs/2606.04135v1
+13
+
+Under review as submission to TMLR
+A
+Field eligibility and scope
+A previous design listed 91 RobotShop application episodes alongside synthetic tasks. That eﬀort stopped
+before the required joint scoring. The count describes planned episodes. To assess eligibility for the present
+question we inspected KPI matrices, alerts and event logs in the archived BizITObs revision. We found no
+way to join a cue observed before the KPI to a deployment and an independently labeled old or novel load.
+Zero events qualiﬁed. No ﬁeld outcomes enter our comparison.
+B
+Population calculations and sensitivity
+Information and risk.
+Write E = b −8, vE = 0.252/12, ξ = x −A, and σx = 0.30/
+√
+48. Under the
+restricted anchor, Z = η −E is independent of (A, x, U), with variance τ 2 = 0.152 + vE. For the known
+center use Z = η, τ = 0.15. In that case subtract the loss saved by centering, vE/12 ≃0.000434, from
+uniform-law harm relative to 8 to express it relative to b. This identity neglects Gaussian tails beyond the
+uniform support, below the reported precision. For Gaussian novel loads we evaluate both absolute losses
+with their Gaussian variances directly.
+For the unknown center, write xb = A + V , V = ξ −2E. The proxy SD is q =
+√
+σ2x + 4vE ≃0.1507.
+Conditional on V = qz, E has mean −2vEz/q and variance vE −4v2
+E/q2. We integrate the forecast using
+this mean oﬀset and add the conditional variance to the target noise variance. Treating E as independent
+of xb would miss the cancellation.
+Let R = sign(x) and I be the magnitude bin or the exact |x|. Set T = R(A + Z). A shift Rd incurs
+conditional return loss E[|T −d| | I] by symmetry, including the probability that R is wrong. Its novel cost
+relative to its own center is ψτ(d) = E[|U + Z −d| −|U + Z|]. Conditional on I, the penalized objective is
+convex, with interior equation
+2FT|I(d) −1 + λ{2FU+Z(d) −1} = 0.
+We solve in [0, 2], using the corresponding endpoint if the derivative has no interior zero. A common λ ≥0
+that gives a binding budget yields a constrained optimum by averaging the conditional inequalities. At
+h = 0.035 the continuous multiplier is about 6.09242. This multiplier refers to the restricted anchor. Neither
+posterior rule inspects the 48 individual observations.
+Numerical method.
+For τ > 0, the expected absolute error at residual v is 2τφ(v/τ) + v(2Φ(v/τ) −1),
+where φ is the standard normal density. We integrate this function over the uniform novel amplitude to
+check harm. For the noisy posterior we use d/6 for the novel derivative, since |d| ≤2 stays more than 24
+noise standard deviations from the support edges. The approximation comes from ignoring Gaussian tails.
+For Tables 4 and 5 we solve the integrated harm equation to within 10−10. We integrate over a standard
+normal variable on [−10, 10] and uniform signed amplitude, splitting the latter at the input thresholds for
+saturation and the former where these thresholds reach the amplitude endpoints. For the binary source we
+average the two Gaussian integrals. In the separate restricted-anchor calculation we also verify the quadratic
+proxy equation c2 −2c3/(3L) = 12h against the integrated cost.
+For the nonnegative half of x, integrate over z = (x −A)/σx subject to |A| ≤L and |z| ≤10, with joint
+weight φ(z)/L. Split the outer integral at policy knots and L. We use Gauss–Legendre quadrature with 48
+and 80 nodes per interval and solve for the multiplier by root ﬁnding. Reported MAEs agree within 10−7.
+A separate adaptive integration conditions ﬁrst on the historical noise and splits the amplitude integral at
+shifted knots. It agrees within 10−8 for Table 4 and the ﬁnite bins in Table 6. These checks concern numerical
+precision, not sampling uncertainty.
+Reﬁtting.
+For a separate sensitivity check, we draw 64 independent calibration sets of 32 768 opposite-sign
+pairs with shared Gaussian anchor errors and independent magnitudes and historical errors. We solve the
+empirical calibration equation mean[(D2 +2(b−8)D)/12] = 0.035 for restricted clipping and linear shrinkage
+(using exact integrated uniform-law harm rather than the sampled Gaussian novel outcomes of Section 3),
+then integrate population losses for each ﬁt. Across these ﬁts the sample standard deviations of c and α
+are 0.00149 and 0.00143. Return MAE standard deviations are 0.00055 and 0.00086, and harm standard
+14
+
+Under review as submission to TMLR
+deviations are 0.000093 and 0.000134, respectively. The paired MAE diﬀerence (clipping minus linear) ranges
+from 0.01352 to 0.01590. These exploratory calculations use the continuous law.
+What if novel outcomes must be sampled?
+For 512 independent development samples of 1,024 pairs
+each, we estimated the harm of ﬁxed restricted sign, clipping and linear rules at population harm 0.035.
+Across samples the SDs of the integrated estimates were 0.00004, 0.00051 and 0.00073. With one realized
+novel outcome per member and a shared novel amplitude within pair, they rose to 0.00486, 0.00648 and
+0.00754. These estimates measure uncertainty at ﬁxed policies. They do not validate a selection procedure
+or supply a risk guarantee.
+C
+How many steps approximate the noiseless optimum?
+A lower bound for quantized actions.
+Return to the noiseless case of Section 2, with known baseline
+and U uniform on [−6, 6].
+Suppose M is uniform on [0, L], L ≤6, with binding cap 0 < c < L.
+Let
+d ∈[0, 6] denote a correction magnitude in the known direction. Any feasible rule using at most K ≥1 ﬁxed
+magnitudes satisﬁes
+G∗−G ≥E[(d −min(M, c))2]
+2c
+≥
+c2
+24LK2 .
+(4)
+Proof. For ﬁxed M, M −|M −d| −d2/(2c) is 1/c-strongly concave and maximized at d∗= min(M, c). Its
+loss from using d is at least (d −d∗)2/(2c). Feasibility gives Ed2 ≤E(d∗)2, proving the ﬁrst inequality;
+notice this step holds for any 0 ≤M ≤6 and 0 ≤d ≤6 (used in the quadratic-cost stability lemma of
+Section 2.1). On [0, c], assigning each magnitude to the nearest available step minimizes squared error, even
+allowing randomization. The resulting intervals have lengths ui summing to c, including zeros for unused
+steps. Their midpoints minimize the integrated squared error, giving at least ∑
+i u3
+i /12 ≥c3/(12K2) by
+convexity. Multiply by 1/L, discard the nonnegative error above c and divide by 2c.
+□
+For L = 1.5 and h = 0.035, the budget equation c2 −2c3/(3L) = 12h gives c ≃0.8101, so Eq. (4) gives a
+two-step lower bound of 0.00456 MAE units and the sharper O(1/K) rate below gives 0.00684 MAE units at
+K = 2. With only two possible magnitudes, two steps can instead implement the oracle exactly. Equation (4)
+concerns the idealized problem. The posterior calculations in Section 4 use noisy observations, so the bound
+does not apply there.
+The noiseless rate.
+In fact the best feasible K-step regret for this uniform source has order 1/K. For
+M ≤c/2, the penalized loss relative to d∗= M is
+|M −d| + (d2 −M2)/(2c) ≥|M −d|/2.
+On an interval of length u, the best constant has integrated absolute error u2/4. Applying the same nearest-
+step argument on [0, c/2] gives G∗−G ≥c2/(32LK). Conversely, for K ≥2, round d∗down to the grid
+0, c/(K −1), . . . , c. This preserves feasibility and loses at most c/(K −1) pointwise. Noise smooths the
+absolute loss, so this lower bound need not apply to the noisy problem.
+D
+A diagnostic on a restricted slope grid
+In Section 3 we also recorded a secondary policy to ask how much a modest reduction in the slope of clipping
+could help. This grid was locked before evaluation. It tests only slopes a = 0.75, 0.80, . . . , 1. We calibrated a
+separate cap for each feasible slope by matching empirical harm and selected the smallest calibration return
+MAE, breaking ties toward smaller slopes. Unlike the primary policies, this selection uses labeled returns
+for each noise condition.
+Low- and high-noise return MAEs were 0.24761 and 0.38450, respectively. Mean harms were 0.03510 and
+0.03489. The following diagnostics were calculated after evaluation. At high noise 249 of 256 selections hit
+the lower endpoint of 0.75. The unconstrained linear ﬁt had median slope 0.640 and fell below 0.75 in 250
+ﬁts. The grid thus omitted most ﬁtted linear slopes. Its high-noise result cannot establish a disadvantage of
+capped shrinkage relative to linear shrinkage. We did not expand the grid after seeing test results.
+15
+
+Under review as submission to TMLR
+E
+Claim–evidence summary
+Claim ID
+Location
+Evidence type
+Primary key / artifact
+C01–C04
+Section 2
+Analytic theorems
+Proofs; scale note ([−W, W])
+C05–C07
+Section 2.1
+Reversal & ds(m)
+Fig. 1, optimal_rule.py
+C08
+Section 3
+Conﬁrmatory (t255 IUT)
+trial/run.py, results.json
+C09
+Section 3.1
+Post-unblinding sweep
+analysis/adaptation.py
+C10–C13
+Section 4
+Population integrals (a = 0.82)
+population.py, decisions.py
+C14–C15
+Sec. 5, App. C
+Minimax & O(1/K) bounds
+Proofs (0.00684 at K = 2)
+C16
+Appendix D
+Restricted grid diagnostic
+trial/fits.json, audit.py
+C17
+Sec. 1, App. A
+Field audit (0 events)
+BizITObs fec3982; synthetic
+C18–C20
+Section 3.2
+Frozen 12-cell sensitivity
+study/run.py, results.json (12/12 Holm)
+Table 7: Traceability summary mapping paper claims to evidentiary modes, veriﬁcation artifacts, and scope
+caveats.
+Exploratory, post-hoc, and archived results (including archive/study/clipping/) are tagged
+explicitly.
+16

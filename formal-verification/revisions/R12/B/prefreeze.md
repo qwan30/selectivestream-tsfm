@@ -1,0 +1,10 @@
+# R12 Reviewer B prefreeze
+
+ACCEPT Offset.C044 as the registered conditional Gaussian offset and variance, with the scope in map.md. ACCEPT A/source.md, independently consistent with B/source.md. No proof or build verdict here.
+
+The left product integral represents independent primitive E and xi, with V=xi-2E, after the elementary Gaussian scaling xi=2 epsilon. The right ranges over that same joint law via every nonnegative measurable test. Indicators of rectangles identify both the marginal and the conditional version without division by zero at V=qz. Gaussian.lean lines 195-206 of the installed mathlib confirm the second argument is variance and gaussianReal supplies normalized measures. W is strictly positive and the shift is affine, so these laws define a measurable family via the jointly measurable density. The proposition does not separately package a kernel measurability theorem. Integrability and both moments are explicit. The negative sign, every real z, exact variances, and rounding interval agree with the source. No assumed independence of a derived residual, vacuous restriction on z or substitution of x_b for V. Additional independent eta variance, calibration and quadrature are outside this registered conclusion. The audit requests the exact declaration and its axioms.
+B25E566C1539B02DD4FBE77214B3F0AEC1320C9F7C5F2A840BF5617E89761323 D:\projects\research-paper-2\formal-verification\revisions\R12\Offset.lean
+188150A13EA64E421E6EADBAACDCE921A740C6F50136F83F1D59991C24485EA4 D:\projects\research-paper-2\formal-verification\revisions\R12\OffsetAudit.lean
+E7BEF1009D0D41187A3C2AB26949E599C535629D58C66F56E948F4EF68AA2E43 D:\projects\research-paper-2\formal-verification\revisions\R12\map.md
+705C34BBED6F0E6592234427B0AD6437349DCE05C8C6DCA01825A13D8851F802 D:\projects\research-paper-2\formal-verification\revisions\R12\A\source.md
+CD10F46A02ECBA404CAD4E18068FE5D4475E343258FC4D3F0CE893327C254E9F D:\projects\research-paper-2\formal-verification\revisions\R12\B\source.md

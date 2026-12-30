@@ -1,0 +1,12 @@
+{
+  "files": {
+    "revisions/R12/R12_LOCK.json": "f9168c7f6bef138048d16da9d548a1909d22ea7049a442e63197f177b641f6ca",
+    "revisions/R12/SPEC_LOCK.json": "77969c7caa6a12a50e83db5830cd7730e8ac29a86c87157b2de65405b3f5522a",
+    "revisions/R13/LoadProof.lean": "8d3ec766294505182fc57da7670559d7ac3288d43e7b8f6714149d6fad7c8b2a",
+    "revisions/R13/SPEC_LOCK.json": "240b9b0bd7c48ee1c36f24830543c565dd7f1f74f58bc8b16e6e9bb09c4d76e2",
+    "revisions/R14/OptimalProof.lean": "d5210bad494241d683e52795f0be249830832d5e1c854b6e35fdc12281755937",
+    "revisions/R14/SPEC_LOCK.json": "2bed0884aa261c81f854da6bc53aed1c46d6b47ac4cb52b8b4a4c7b68febb92a",
+    "revisions/R14/grade.py": "e7e7a585a1e713ad0b1db7622cb851a6dfb3a69c5bcb842cb530b4812abc57f1"
+  },
+  "version": 1
+}

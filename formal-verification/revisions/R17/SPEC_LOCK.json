@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "files": {
+    "revisions/R17/COMPLETION_AUDIT.md": "add8dedd5af6afa43bcb536ce946c161de74c8f093ae30f9ac4a3169227a5b96",
+    "revisions/R17/LOCK_CORRECTION.md": "0549e52a0f7a1619abb0234ba316865c8296f3b957ef929099e87311c8499725",
+    "revisions/R17/A.md": "ec918f988214af37e286c9379fe3c36799fd98384333852accd74614cca592bc",
+    "revisions/R17/B.md": "eecf22309cf0449f6ac33125008d9a94e5090bddf57542aa3e3a190ecdefdbad",
+    "revisions/R17/A2.md": "b6139e12b10f26cd7ea2c6dd91da57f4983adafadf81bca54701e08e3155de60",
+    "revisions/R17/B2.md": "83c271e6b62165d72117afe9389c7411cf433bb292f0841a7cd0a58ad29fde60",
+    "revisions/R17/FINAL_VERIFICATION_REPORT.md": "9b7a1130ad69c92109d0e9470bff63b7836f9a3215dc21cfa5b8ec4a03f0eb46",
+    "revisions/R14/FINAL_VERIFICATION_REPORT.md": "bc375d52c8274f90205eee2028b3116547b1dafe3ebc0da0726c9012fa3a935a",
+    "revisions/R15/README.md": "bea910337fcb132f903cb595e61fa97593f42c74eca943a2d78f9c7d19857714",
+    "revisions/R16/FINAL_VERIFICATION_REPORT.md": "d5bac694c4f9f0f344146f7b5a8806b9e29d017666ac62d64b41611f145747dd",
+    "revisions/R16/EMPIRICAL_PROVENANCE_RERUN.md": "a655c36fd68513f35731ec4b954c52443f6cefc67f963aa402a6f10305ed3496",
+    "revisions/R16/README.md": "a3919ff151ff504812e5d641f95e3ecdb2bcd807c4551b4760cdfec1abb010b4",
+    "revisions/R14/SPEC_LOCK.json": "2bed0884aa261c81f854da6bc53aed1c46d6b47ac4cb52b8b4a4c7b68febb92a",
+    "revisions/R15/SPEC_LOCK.json": "4f17fc44baee52a78bef63780aedf8e996549234d3c39acf2d04ad8aeb40d135",
+    "revisions/R16/SPEC_LOCK.json": "20d6a84ee039c690f1b6410ebcc4a366425e83b277102b5a2bd272a557c0ac34"
+  }
+}

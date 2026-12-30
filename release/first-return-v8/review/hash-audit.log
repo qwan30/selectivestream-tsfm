@@ -1,0 +1,10 @@
+01-opus 16 claude-opus-5-5-high f30817b0
+prompt True
+01-gemini 16 gemini-4-neon-high b14f46a8
+prompt True
+02-gemini 13 gemini-4-hydrogen-high 6049632f
+03-gemini 14 gemini-4-hydrogen-high 72be8deb
+04-gemini 15 gemini-4-hydrogen-high b54d215c
+274 entries 69734854
+all 272 bound artifacts verified
+ 15

@@ -1,0 +1,10 @@
+D:\projects\research-paper-2\formal-verification\revisions\R6\d03.lean:497:55: error: unknown identifier 'tendsto_natCast_atTop'
+D:\projects\research-paper-2\formal-verification\revisions\R6\d03.lean:501:6: error: type mismatch, term
+  Tendsto.const_mul (J u) (Tendsto.exp ht)
+after simplification has type
+  Tendsto (fun k => J u * NormedSpace.exp ?m.26572 (-|u| ^ 2 / (2 * ↑k ^ 2))) atTop
+    (𝓝 (J u * NormedSpace.exp ?m.26572 0)) : Prop
+but is expected to have type
+  Tendsto (fun n => J u * Real.exp (-|u| ^ 2 / (2 * ↑n ^ 2))) atTop (𝓝 (J u)) : Prop
+D:\projects\research-paper-2\formal-verification\revisions\R6\d03.lean:505:28: error: unknown identifier 'Proof.full'
+D:\projects\research-paper-2\formal-verification\revisions\R6\d03.lean:506:14: error: unknown constant 'Proof.full'

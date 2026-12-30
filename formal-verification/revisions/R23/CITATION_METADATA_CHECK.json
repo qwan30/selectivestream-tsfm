@@ -1,0 +1,91 @@
+{
+  "revision": "R23",
+  "source_hash": "e75e82a705973bef436ff58543e92a8a9ee240efcd75c2c077e201dd6e3976ce",
+  "checks": [
+    {
+      "key": "biz",
+      "expected_title": "Business and IT Observability Data, RobotShop application time series",
+      "probe_record_contains_expected_title": false,
+      "probe_hint": "github.com/BizITObs",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "adaptivecrc",
+      "expected_title": "Automatically Adaptive Conformal Risk Control",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "proceedings.mlr.press/v258",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "dyname",
+      "expected_title": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "3774904",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "lakens",
+      "expected_title": "Equivalence Tests: A Practical Primer",
+      "probe_record_contains_expected_title": false,
+      "probe_hint": "1948550617697177",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "lloyd",
+      "expected_title": "Least squares quantization in PCM",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "1056489",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "automixer",
+      "expected_title": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "30336",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "fsnet",
+      "expected_title": "Learning Fast and Slow for Online Time Series Forecasting",
+      "probe_record_contains_expected_title": false,
+      "probe_hint": "q-PbpHD3EOk",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "memcast",
+      "expected_title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "v306/tao26a",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "altt",
+      "expected_title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "v267/zecchin25a",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "cep",
+      "expected_title": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "2506.14790",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "onenet",
+      "expected_title": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "2309.12659",
+      "substantive_support": "not_assessed"
+    },
+    {
+      "key": "saraf",
+      "expected_title": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+      "probe_record_contains_expected_title": true,
+      "probe_hint": "3770855",
+      "substantive_support": "not_assessed"
+    }
+  ],
+  "result": "identity metadata check only; no substantive citation support claim"
+}

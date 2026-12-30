@@ -1,0 +1,16 @@
+D:\projects\research-paper-2\formal-verification\revisions\R6\d01.lean:360:0: warning: automatically included section variable(s) unused in theorem 'Proof.Cross.hZero':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R6\d01.lean:393:10: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (x : ℝ) in ?m.13473..?m.13474, ?m.13182 - id x ∂?m.13435
+r : ℝ
+hr : r ∈ Icc 0 6
+h : Continuous (tent r)
+trim : ∫ (u : ℝ) in Icc (-6) 6, tent r u = ∫ (u : ℝ), tent r u
+small : ∫ (u : ℝ) in Icc (-r) r, tent r u = ∫ (u : ℝ), tent r u
+e : ∫ (u : ℝ) in 0 ..r, tent r u = ∫ (u : ℝ) in 0 ..r, r - u
+⊢ ∫ (u : ℝ) in 0 ..r, r - u = r ^ 2 / 2
+D:\projects\research-paper-2\formal-verification\revisions\R6\d01.lean:414:28: error: unknown identifier 'Proof.full'
+D:\projects\research-paper-2\formal-verification\revisions\R6\d01.lean:415:14: error: unknown constant 'Proof.full'

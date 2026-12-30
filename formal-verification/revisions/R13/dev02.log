@@ -1,0 +1,44 @@
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1240:30: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1312:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainLe':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1466:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.mass':
+  [IsProbabilityMeasure ν]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure ν] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1655:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.lineGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1661:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1666:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.capLt':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1674:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.strictMean':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1768:8: warning: automatically included section variable(s) unused in theorem '_private.revisions.R13.dev02.0.Proof.LoadCalc.supportEq':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R13\dev02.lean:1793:0: warning: automatically included section variable(s) unused in theorem 'Proof.LoadCalc.residualGood':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'Proof.unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.globalLoad' depends on axioms: [propext, Classical.choice, Quot.sound]

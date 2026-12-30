@@ -1,0 +1,119 @@
+{
+  "revision": "R23",
+  "source_manuscript": "release/first-return-v9/paper/manuscript.tex",
+  "source_traceability_sha256": "acb5a8c6ae514e041af250762fbba1714f1353840e5398d59bca2fae9d3204db",
+  "citations": [
+    {
+      "key": "adaptivecrc",
+      "title": "Automatically Adaptive Conformal Risk Control",
+      "url": "https://proceedings.mlr.press/v258/blot25a.html",
+      "citation_locations": [
+        "paper/manuscript.tex:L41"
+      ],
+      "claim_ids": [
+        "C015",
+        "C055"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "dyname",
+      "title": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+      "url": "https://doi.org/10.1145/3774904.3792731",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "lakens",
+      "title": "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses",
+      "url": "https://doi.org/10.1177/1948550617697177",
+      "citation_locations": [
+        "paper/empirical.tex:L12"
+      ],
+      "claim_ids": [
+        "C008"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "fsnet",
+      "title": "Learning Fast and Slow for Online Time Series Forecasting",
+      "url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "memcast",
+      "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "url": "https://proceedings.mlr.press/v306/tao26a.html",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "altt",
+      "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+      "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "citation_locations": [
+        "paper/manuscript.tex:L41"
+      ],
+      "claim_ids": [
+        "C015",
+        "C055"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "cep",
+      "title": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2506.14790v3",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C008",
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "onenet",
+      "title": "OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+      "url": "https://arxiv.org/abs/2309.12659",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    },
+    {
+      "key": "saraf",
+      "title": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+      "url": "https://doi.org/10.1145/3770855.3817813",
+      "citation_locations": [
+        "paper/manuscript.tex:L39"
+      ],
+      "claim_ids": [
+        "C017"
+      ],
+      "access_status": "SEE_SOURCE_ACCESS_AUDIT"
+    }
+  ],
+  "note": "Current-v9 map contains only citations used by manuscript claims. Historical/context-only entries biz, automixer, and lloyd were removed during R23 scope narrowing."
+}

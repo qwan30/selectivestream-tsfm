@@ -1,0 +1,17 @@
+Current-shell replay guard verification
+timestamp: 2026-12-29T16:57:02.506942Z
+policy: formal-verification/scripts/replay_snapshot_policy.py
+commands:
+  py -3.12 scripts/replay.py
+  py -3.12 scripts/finish.py
+results:
+  replay: PASS, input hashes True, original files unchanged True
+  finish: PASS, input hashes True, PDF parity True, original files unchanged True
+  snapshot: PASS, 134 locked digests, zero deviations
+  unit: PASS, 6 tests
+  ruff: PASS
+derived exclusions:
+  regenerated review final-p*.png
+  review/pages-v9-final.png
+  exact transient final-blind-gemini-resume prompt.txt and input.json
+source and review receipt locks: retained

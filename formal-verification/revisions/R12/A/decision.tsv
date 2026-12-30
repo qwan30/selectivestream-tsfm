@@ -1,0 +1,5 @@
+source	0	READ	Get-Content sources in source.csv, Import-Csv CLAIM_TRACEABILITY.csv C044; py -3.12 -B fractions.Fraction for v=1/192, s²=3/1600, q²=s²+4v and v−4v²/q²
+prefreeze	0	ACCEPT_TARGET	Get-Content Offset.lean OffsetAudit.lean map.md B/source.md; compare A/source.md; query pinned Gaussian and MGF theorem names; Get-FileHash per pre-input.csv
+py -3.12 -B A/verify.py	0	A/verify.log	6A3A671872504FCE2E4A2E6CC004306E4DF442261A28059D11DE12CCE3CF738B
+py -3.12 -B A/checklog.py clean.log decision.tsv	0	A/clean.log	D91DF339EBBFD99C53048689EA278599E241EFA27BC3F7642A11D1C3A219E191
+py -3.12 -B A/checklog.py B/grade.log B/replay.tsv	0	A/B-grade.log	D794FF8BF0BF51E023AB9466E4735676B2C70C0BDCD1CB212743E704B7FA4524

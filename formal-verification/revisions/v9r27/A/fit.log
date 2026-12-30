@@ -1,0 +1,41 @@
+def fit(data):
+    x, u, returns = data
+
+    def cost(d):
+        return np.mean(abs(u - d) - abs(u)) - 0.035
+
+    def solve(slope):
+        def step(p):
+            return x * p if slope is None else np.clip(x * slope, -p, p)
+
+        lo = 0.0
+        for hi in [3.0] if slope is None else np.arange(1, 31) / 10:
+            if cost(step(hi)) >= 0:
+                break
+            lo = hi
+        else:
+            return None
+        for _ in range(45):
+            mid = (lo + hi) / 2
+            if cost(step(mid)) < 0:
+                lo = mid
+            else:
+                hi = mid
+        if abs(cost(step(hi))) > 1e-11:
+            raise ArithmeticError("cost root")
+        return float(hi)
+
+    alpha = solve(None)
+    candidates = [(a, c) for a in SLOPES if (c := solve(a)) is not None]
+    if alpha is None or not candidates or candidates[-1][0] != 1.0:
+        raise ValueError("missing primary fit")
+    errors = np.stack(
+        [abs(returns - np.clip(a * x, -c, c)).mean(axis=1) for a, c in candidates]
+    )
+    return dict(
+        alpha=alpha,
+        cap=candidates[-1][1],
+        selected=[candidates[j] for j in errors.argmin(axis=0)],
+    )
+
+

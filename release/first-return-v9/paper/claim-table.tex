@@ -1,0 +1,16 @@
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}\toprule
+Claim ID & Location & Evidence type & Primary key / artifact\\\midrule
+C01--C04 & Section 2 & Analytic theorems & Proofs; scale note ($[-W,W]$) \\
+C05--C07 & Section~\ref{sec:crossing} & Reversal \& $d_s(m)$ & Fig.~\ref{fig:optimal}, \texttt{optimal\_rule.py} \\
+C08 & Section~\ref{sec:empirical} & Confirmatory ($t_{255}$ IUT) & \texttt{trial/run.py}, \texttt{results.json} \\
+C09 & Section~\ref{sec:adaptation} & Post-unblinding sweep & \texttt{analysis/adaptation.py} \\
+C10--C13 & Section~\ref{sec:population} & Population integrals ($a=0.82$) & \texttt{population.py}, \texttt{decisions.py} \\
+C14--C15 & Sec.~5, App.~\ref{app:quant} & Minimax \& $O(1/K)$ bounds & Proofs (0.00684 at $K=2$) \\
+C16 & Appendix~\ref{app:grid} & Restricted grid diagnostic & \texttt{trial/fits.json}, \texttt{audit.py} \\
+C17 & Sec.~1, App.~\ref{app:field} & Field audit (0 events) & BizITObs \texttt{fec3982}; synthetic \\
+C18--C20 & Section~\ref{sec:sensitivity} & Frozen 12-cell sensitivity & \texttt{study/run.py}, \texttt{results.json} ($12/12$ Holm) \\
+\bottomrule\end{tabular}
+\caption{Traceability summary mapping paper claims to evidentiary modes, verification artifacts, and scope caveats. Exploratory, post-hoc, and archived results (including \texttt{archive/study/clipping/}) are tagged explicitly.}\label{tab:claims}
+\end{table}

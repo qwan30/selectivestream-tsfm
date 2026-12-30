@@ -1,0 +1,37 @@
+{
+  "revision": "R23",
+  "timestamp": "2026-12-29T16:14:22.9579898Z",
+  "probes": [
+    {
+      "url": "https://api.openalex.org/works?search=When%20does%20shrinkage%20beat%20clipping%20A%20scalar%20model%20of%20first-return%20forecasting&per-page=5",
+      "status": 200,
+      "bytes": 95827,
+      "result": "no project-specific qualifying record"
+    },
+    {
+      "url": "https://api.crossref.org/works?query.bibliographic=When%20does%20shrinkage%20beat%20clipping&rows=5",
+      "status": 200,
+      "bytes": 22836,
+      "result": "no project-specific qualifying record"
+    },
+    {
+      "url": "https://huggingface.co/api/models?search=selectivestream",
+      "status": 200,
+      "bytes": 2,
+      "result": "no project-specific qualifying record"
+    },
+    {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/releases",
+      "status": 200,
+      "bytes": 2,
+      "result": "no project-specific qualifying record"
+    },
+    {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/tags",
+      "status": 200,
+      "bytes": 2,
+      "result": "no project-specific qualifying record"
+    }
+  ],
+  "disposition": "No authenticated review provenance, project-specific model checkpoint, or release receipt found."
+}

@@ -1,0 +1,10 @@
+Final manuscript overclaim scan
+
+Measured
+- PDF has 16 pages and 51,950 extracted characters.
+- No occurrences of `generalizes broadly`, `deployment validated`, `universally verified`, `production-ready`, or `whole-paper validity` were found.
+- One occurrence of `cost guarantees under distribution shift` appears in the limitations disclosure, where the manuscript explicitly states that the calculations do not provide those guarantees.
+- Current citation keys are adaptivecrc, altt, cep, dyname, fsnet, lakens, memcast, onenet, and saraf. Removed biz, automixer, and lloyd entries are absent from the PDF.
+
+Disposition
+No broad or deployment claim was introduced by the citation-scope rebuild.

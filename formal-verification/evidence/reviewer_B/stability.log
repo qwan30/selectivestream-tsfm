@@ -1,0 +1,41 @@
+working_directory=D:\projects\research-paper-2\formal-verification
+project_build=fresh TemporaryDirectory created by the pinned check.py
+command=py -3.12 -u -B extension/check.py 040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8
+lock=040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8
+proof_sha256=dd570ff646943aebe56b4416aa15fdb79ddd7d8b04df58b973796c699a313d20
+stdout_and_stderr
+anchor 040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8 solution dd570ff646943aebe56b4416aa15fdb79ddd7d8b04df58b973796c699a313d20
+('lake', 'build') 0 stdout ✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✔ [756/759] Built Solution
+ℹ [758/759] Built Audit
+info: .\.\.\.\Audit.lean:3:0: 'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:5:0: 'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:7:0: 'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:9:0: 'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:11:0: 'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:13:0: 'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:15:0: 'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+ stderr 
+('lake', 'build', 'Solution.Stability') 0 stdout ✔ [2164/2165] Built Spec.Stability
+✔ [2165/2165] Built Solution.Stability
+Build completed successfully.
+ stderr 
+('lake', 'env', 'lean', 'StabilityAudit.lean') 0 stdout 'Proof.c039' depends on axioms: [propext, Classical.choice, Quot.sound]
+ stderr 
+REJECT Spec/Stability.lean
+REJECT StabilityAudit.lean
+('lake', 'env', 'lean', 'Bad.lean') 0 stdout Bad.lean:2:8: warning: declaration uses 'sorry'
+'Proof.c039' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+ stderr 
+REJECT sorryAx
+PASS C039
+exit_code=0

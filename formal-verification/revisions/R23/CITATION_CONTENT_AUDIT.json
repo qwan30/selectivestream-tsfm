@@ -1,0 +1,125 @@
+{
+  "revision": "R23",
+  "sources": [
+    {
+      "key": "biz",
+      "url": "https://github.com/BizITObs/BizITObservabilityData/tree/fec39821ee492aa4874e562d03695ce2e64a39a1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "8561cb11b3e591e15eed9134f51f05e3103a041f5b83790322cef761ac0fc67d",
+      "title": "GitHub - BizITObs/BizITObservabilityData at fec39821ee492aa4874e562d03695ce2e64a39a1 · GitHub",
+      "abstract_or_description": "Repository containing Time Series and Event Log data for Business and IT Observability. - GitHub - BizITObs/BizITObservabilityData at fec39821ee492aa4874e562d03695ce2e64a39a1",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "adaptivecrc",
+      "url": "https://proceedings.mlr.press/v258/blot25a.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "86b9c5548840c43d1fef41fd2cbfe4b04c4f4ccb4a5ec885be53cf98ce4557ab",
+      "title": "Automatically Adaptive Conformal Risk Control",
+      "abstract_or_description": "Automatically Adaptive Conformal Risk ControlVincent Blot, Anastasios Nikolas Angelopoulos, Michael Jordan, Nicolas J-B. BrunelScience and tec...",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "dyname",
+      "url": "https://arxiv.org/pdf/2603.09062v1",
+      "status": 200,
+      "content_type": "application/pdf",
+      "response_sha256": "6c27b3cbda5c7e46754e3d3a8c779f20239380991accd75bd2856b3172f87844",
+      "title": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+      "abstract_or_description": null,
+      "support_disposition": "official exact-title arXiv full text is the current manuscript source; claim support still requires sentence-level review"
+    },
+    {
+      "key": "lakens",
+      "url": "https://api.crossref.org/works/10.1177/1948550617697177",
+      "status": 200,
+      "content_type": "application/json",
+      "response_sha256": "a6f5059d01513afd9083014777322cb7465b95e8032889f1847d8c116f510d51",
+      "title": "Equivalence Tests",
+      "abstract_or_description": "Scientists should be able to provide support for the absence of a meaningful effect. Currently, researchers often incorrectly conclude an effect is absent based a nonsignificant result. A widely recommended approach within a frequentist framework is to test for equivalence. In equivalence tests, such as the two one-sided tests (TOST) procedure discussed in this article, an upper and lower equivalence bound is specified based on the smallest effect size of interest. The TOST procedure can be used to statistically reject the presence of effects large enough to be considered worthwhile. This practical primer with accompanying spreadsheet and R package enables psychologists to easily perform equivalence tests (and power analyses) by setting equivalence bounds based on standardized effect sizes and provides recommendations to prespecify equivalence bounds. Extending your statistical tool kit with equivalence tests is an easy way to improve your statistical and theoretical inferences.",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "lloyd",
+      "url": "https://api.crossref.org/works/10.1109/TIT.1982.1056489",
+      "status": 200,
+      "content_type": "application/json",
+      "response_sha256": "a52ed5c5e8449def94cca8204594c4610f14eb5d336d18f4772f9e418b9d8b5f",
+      "title": "Least squares quantization in PCM",
+      "abstract_or_description": null,
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "automixer",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v38i21.30336",
+      "status": 200,
+      "content_type": "application/json",
+      "response_sha256": "00294da3fcee6a086f85925318df61161a4e9749e1d2abb0cd1e028924fc51db",
+      "title": "AutoMixer for Improved Multivariate Time-Series Forecasting on Business and IT Observability Data",
+      "abstract_or_description": "The efficiency of business processes relies on business key performance indicators (Biz-KPIs), that can be negatively impacted by IT failures. Business and IT Observability (BizITObs) data fuses both Biz-KPIs and IT event channels together as multivariate time series data. Forecasting Biz-KPIs in advance can enhance efficiency and revenue through proactive corrective measures. However, BizITObs data generally exhibit both useful and noisy inter-channel interactions between Biz-KPIs and IT events that need to be effectively decoupled. This leads to suboptimal forecasting performance when existing multivariate forecasting models are employed. To address this, we introduce AutoMixer, a time-series Foundation Model (FM) approach, grounded on the novel technique of channel-compressed pretrain and finetune workflows. AutoMixer leverages an AutoEncoder for channel-compressed pretraining and integrates it with the advanced TSMixer model for multivariate time series forecasting. This fusion greatly enhances the potency of TSMixer for accurate forecasts and also generalizes well across several downstream tasks. Through detailed experiments and dashboard analytics, we show AutoMixer's capability to consistently improve the Biz-KPI's forecasting accuracy (by 11-15%) which directly translates to actionable business insights.",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "memcast",
+      "url": "https://proceedings.mlr.press/v306/tao26a.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "da4ab7ade3aeca601e7594a08c9b029d430982501da568c0e2952c8f1adeb272",
+      "title": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning",
+      "abstract_or_description": "MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned ReasoningXiaoyu Tao, Mingyue Cheng, Ze Guo, Shuo Yu, Yaguo Liu...",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "altt",
+      "url": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "dbf6ca5da5706a7f9963b56ac5dd5a51907dd187c362b7cc75fa117b342f63b1",
+      "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+      "abstract_or_description": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter SelectionMatteo Zecchin, Sangwoo Park, Osvaldo SimeoneWe introduce adapt...",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "cep",
+      "url": "https://arxiv.org/abs/2506.14790v3",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "2f2b38307d544a2599e17c489a9c44cd2bcb52a6cd49761014a904d41d4be5f4",
+      "title": "[2506.14790v3] Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+      "abstract_or_description": "Abstract page for arXiv paper 2506.14790v3: Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "onenet",
+      "url": "https://arxiv.org/abs/2309.12659",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "response_sha256": "835e658639da49a94a94577d3566132d2964bdfaa4739da5f9197a96b023c0ab",
+      "title": "[2309.12659] OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+      "abstract_or_description": "Abstract page for arXiv paper 2309.12659: OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling",
+      "support_disposition": "identity and source-text metadata captured; claim support requires substantive review"
+    },
+    {
+      "key": "saraf",
+      "url": "https://arxiv.org/pdf/2606.04135v1",
+      "status": 200,
+      "content_type": "application/pdf",
+      "response_sha256": "233b3f115207ded537514d50b512ec56e2161f29f0ac8ace7ff9e644d20ec0bd",
+      "title": "Stationarity-Aware Retrieval-Augmented Time Series Forecasting",
+      "abstract_or_description": null,
+      "support_disposition": "official exact-title arXiv full text is the current manuscript source; claim support still requires sentence-level review"
+    },
+    {
+      "key": "fsnet",
+      "url": "https://arxiv.org/pdf/2202.11672v2",
+      "status": 200,
+      "content_type": "application/pdf",
+      "response_sha256": "3973c8efbb00ea3a1a8b98642b2b3e7b923777c71f5e9927a092196144966c93",
+      "title": "Learning Fast and Slow for Online Time Series Forecasting",
+      "abstract_or_description": "official exact-title arXiv full text",
+      "support_disposition": "official exact-title arXiv full text is the current manuscript source; claim support still requires sentence-level review"
+    }
+  ]
+}

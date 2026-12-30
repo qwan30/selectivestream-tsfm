@@ -1,0 +1,10 @@
+{
+  "files": {
+    "revisions/R11/R11_LOCK.json": "f8e2c4de2d920691ea076158186ba009b847cf4c1fcd13d55fc7ca74906595b5",
+    "revisions/R11/SPEC_LOCK.json": "ff1274eeb776dfccd9e9b8f8fad426816971cc8836010edc24cbb6e22bc0bda6",
+    "revisions/R12/OffsetProof.lean": "e1d094f67a66bfc4e906de7008215d8c3f593220c61abc8b0b6ef6f434947d13",
+    "revisions/R12/SPEC_LOCK.json": "77969c7caa6a12a50e83db5830cd7730e8ac29a86c87157b2de65405b3f5522a",
+    "revisions/R12/grade.py": "ef98b4ff2ac79b93e86b1a5829352a62269d91dc24bb35acd77ecd77d1688007"
+  },
+  "version": 1
+}

@@ -1,0 +1,3 @@
+# R16 prefreeze review request
+
+Review the rerun summary against evidence/R16 and the current v9r27 logs. Confirm that the measured findings do not overclaim provenance or empirical certainty, and that no claim is promoted without a new accepted specification.

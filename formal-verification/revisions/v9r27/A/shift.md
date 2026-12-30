@@ -1,0 +1,5 @@
+# C050 pre-freeze and budget
+
+ACCEPT Shift.lean and ShiftAudit.lean at shift.csv digests. empirical.tex 8–9, trial/run.py 46–85 use primary fitted values determined by residuals x=y−b,u=novel−b. Instantiate g p x with p*x and sign(x) min(|x|,p), p≥0 for clipping. The fit may be extended arbitrarily off its success domain since both residual arrays are identical under common translation. The result concerns exact reals and primary forecasts. It neither proves root existence or numeric convergence nor implies bitwise floating-point translation invariance or return-labeled adaptive policy selection. Test with single episode y=2,b=1,u=3,t=−1 and constant cap .5. Both forecasts differ by t and both excesses are −.5.
+
+budget.log documents three historical proof repair groups (C028/029 together, C039, C066). Include the old analysis repairs in the first campaign and disclose separate checker V2 before the C066 proof. Count at most two further council repair batches on this interpretation. Decision rows are not themselves a count of repairs. The records do not establish an exact count of all micro-edits.

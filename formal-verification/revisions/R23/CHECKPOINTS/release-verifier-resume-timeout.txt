@@ -1,0 +1,10 @@
+Fresh current-shell verifier attempt
+
+Command
+py -3.12 C:\Users\NITRO\.codex\skills\wf-research\verify_release.py release/first-return-v9/release-manifest.json --strict-blind-manifest --check-urls
+
+Measured result
+The process produced no completion output within 40 seconds and was terminated. A faulthandler diagnostic located the hot path in `extract_identity_candidate_hashes` at verify_release.py:101 while scanning the reproducibility ZIP. The largest text members are `analysis-audit.json` (17,759,676 bytes), `archive/analysis-audit.json` (17,729,058 bytes), and `archive/results/resolution/lineage.tsv` (14,843,946 bytes).
+
+Disposition
+This is a verifier-performance timeout in the current shell. It is not evidence of a release failure or a release pass. The prior recorded official verifier PASS remains historical evidence. The current release remains blocked by external gates regardless of verifier performance.

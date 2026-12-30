@@ -1,0 +1,9 @@
+{
+  "revision": "R23",
+  "parent_revision": "R22",
+  "created_for": "bounded orchestration and evidence-gated release tracking",
+  "immutable_parents": ["R22", "R21", "R20"],
+  "working_directory": "formal-verification/revisions/R23",
+  "marker_status": "ACTIVE_BLOCKED",
+  "created_at": "2026-12-28T00:00:00Z"
+}

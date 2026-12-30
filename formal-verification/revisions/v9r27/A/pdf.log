@@ -1,0 +1,75 @@
+16
+Under review as submission to TMLR
+positive support, so dL and dC diﬀer with positive probability. At s = 0 clipping is strictly better by the
+quadratic-cost stability bound below. On the other hand, Cauchy–Schwarz gives
+E[MdC] <
+√
+EM2 Ed2
+C = E[MdL],
+Er2
+L < Er2
+C.
+Strictness follows because clipping is not proportional to M on its positive support.
+For t ≥0, let q(t) = Pr(rL > t) −Pr(rC > t). The two probabilities are the survival function of M at
+t/(1 −α) and c + t, respectively. Thus q is nonnegative up to c(1 −α)/α and nonpositive thereafter. Put
+J(u) =
+∫6
+u q(t) dt. It starts at ∆(0) > 0, decreases weakly and then increases weakly to zero. It must become
+negative because
+∫6
+0 J(u) du = (Er2
+L −Er2
+C)/2 < 0.
+With Φ the standard normal CDF and s > 0, the derivative of E|t + sN| in t is 2Φ(t/s) −1. Integrating ﬁrst
+against the residual survival functions and then exchanging the two bounded integrals gives
+∆(s) =
+∫6
+0
+q(t){2Φ(t/s) −1} dt =
+√
+2/π
+s
+∫6
+0
+J(u)e−u2/(2s2) du.
+The last integral tends to
+∫6
+0 J(u) du < 0 as s →∞, so continuity gives a root. For s2 > s1 > 0 the ratio
+of the exponential weights at s2 and s1 increases strictly in u > 0. Relative to its value at a sign change
+of J, this ratio downweights the positive part and upweights the negative part. Hence once the integral is
+nonpositive it is strictly negative at every larger s. This proves uniqueness.
+□
+With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign
+and the survival comparison need not hold.
+Lemma (quadratic-cost stability).
+For any 0 ≤M ≤6, 0 < c ≤6, independent uniform novel load
+on [−6, 6], and action 0 ≤d ≤6 with Ed2 ≤Ed2
+C, the noiseless return MAE diﬀerence obeys E[|M −d| −
+|M −dC|] ≥E[(d−dC)2]/(2c) (matching the ﬁrst inequality of (4) in Appendix C, whose proof requires only
+1/c-strong concavity and Ed2 ≤Ed2
+C, not uniformity of M).
+Extension to Gaussian and other unimodal novel loads.
+The same unique reversal holds for inde-
+pendent symmetric novel loads with ﬁnite ﬁrst moment and a density positive and nonincreasing on (0, 6).
+Keep dC and choose β so that Eϕ(βM) = Eϕ(dC), using (2). The slope now matches harm directly. It need
+not match the second moment.
+Proof. The function g(v) = ϕ(√v) is strictly increasing and concave on [0, 36]. Its derivative at v > 0 is the
+average novel density on [0, √v], which decreases weakly with v. Write vL = α2M2 for the second-moment
+match above and vC = d2
+C. If vL < vC, then vL < vC ≤c2. If vL > vC, then vL > vC = c2. Thus in both
+cases
+g(vL) −g(vC) ≤g′(c2)(vL −vC).
+Taking expectations gives Eϕ(αM) ≤Eϕ(dC). Continuity and strict increase give a unique α ≤β < 1. The
+linear rule therefore still has strictly smaller mean squared residual. At zero noise clipping remains strictly
+better by the clipped-recall argument, since ϕ is strictly convex and the two actions diﬀer with positive
+probability. The survival and weight-ratio arguments now apply with β in place of α.
+□
+The optimal action between these limits.
+Return to uniform novel loads and put Q = Ed2
+C. Under
+the Proposition’s hypotheses (at least two distinct positive magnitudes in the support of M and 0 < c <
+ess sup M), for s > 0 neither comparator is optimal. The unique optimal step up to null sets satisﬁes
+ds(m) = as{2Φ((m −ds(m))/s) −1},
+Eds(M)2 = Q.
+Indeed, for ﬁxed as > 0 this equation minimizes expected absolute loss at m plus d2/(2as). The root lies
+strictly between zero and m for m > 0, increasing continuously f

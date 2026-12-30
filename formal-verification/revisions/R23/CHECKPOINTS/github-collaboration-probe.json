@@ -1,0 +1,27 @@
+{
+  "task_id": "github-collaboration-probe",
+  "attempt": 1,
+  "timestamp": "2026-12-29T10:09:36.956376+00:00",
+  "status": "BLOCKED_EXTERNAL",
+  "blocker_id": "EXT-REVIEW-PROVENANCE",
+  "evidence": {
+    "issues": {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/issues?state=all&per_page=100",
+      "status": 200,
+      "count": 0
+    },
+    "pulls": {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/pulls?state=all&per_page=100",
+      "status": 200,
+      "count": 0
+    },
+    "commits": {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/commits?per_page=100",
+      "status": 200,
+      "count": 2,
+      "signed_parent_only": true
+    }
+  },
+  "disposition": "No public issue, pull request, or independent collaboration record provides authenticated review provenance.",
+  "next_action": "Keep historical review provenance open."
+}

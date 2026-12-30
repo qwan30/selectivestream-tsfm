@@ -1,0 +1,77 @@
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev02.lean:1130:76: error: no goals to be solved
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev02.lean:1154:8: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), |(M - fun a => |d a|) a| ∂μ - ∫ (a : Ω), |(M - C) a| ∂μ
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M : Ω → ℝ
+m : AEMeasurable M μ
+hm : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x
+cb : ∀ (c : ℝ), 0 ≤ c → (∀ᵐ (x : Ω) ∂μ, clip M c x ≤ 6) → ∀ᵐ (x : Ω) ∂μ, |clip M c x| ≤ 6
+hs : ∀ᵐ (x : Ω) ∂μ, M x = 1 / 10 ∨ M x = 2
+hp : μ.real {x | M x = 1 / 10} = 1 / 2
+c : ℝ := √(119 / 100)
+C : Ω → ℝ := clip M c
+cl : 1 / 10 < c
+cu : c < 2
+cp : 0 < c
+cs : c ^ 2 = 119 / 100
+hc : ∀ᵐ (x : Ω) ∂μ, |C x| ≤ 6
+ec : energy μ C = 6 / 10
+gc : gain μ M C = (1 / 10 + c) / 2
+d : Ω → ℝ
+md : AEMeasurable d μ
+hd : ∀ᵐ (x : Ω) ∂μ, |d x| ≤ 6
+cost : price μ d 6 ≤ 1 / 20
+mb : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x ∧ M x ≤ 6
+eb : (energy μ fun x => |d x|) ≤ energy μ C
+stab :
+  (∫ (ω : Ω), ((fun x => |d x|) ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤
+    ∫ (ω : Ω), |M ω - (fun x => |d x|) ω| - |M ω - min (M ω) c| ∂μ
+im : Integrable M μ
+ic : Integrable C μ
+id' : Integrable d μ
+⊢ 0 ≤ ∫ (x : Ω), |M x - |d x|| ∂μ - ∫ (x : Ω), |M x - C x| ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R8\dev02.lean:1162:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), |M a| - |(M - d) a| ∂μ
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M : Ω → ℝ
+m : AEMeasurable M μ
+hm : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x
+cb : ∀ (c : ℝ), 0 ≤ c → (∀ᵐ (x : Ω) ∂μ, clip M c x ≤ 6) → ∀ᵐ (x : Ω) ∂μ, |clip M c x| ≤ 6
+hs : ∀ᵐ (x : Ω) ∂μ, M x = 1 / 10 ∨ M x = 2
+hp : μ.real {x | M x = 1 / 10} = 1 / 2
+c : ℝ := √(119 / 100)
+C : Ω → ℝ := clip M c
+cl : 1 / 10 < c
+cu : c < 2
+cp : 0 < c
+cs : c ^ 2 = 119 / 100
+hc : ∀ᵐ (x : Ω) ∂μ, |C x| ≤ 6
+ec : energy μ C = 6 / 10
+gc : gain μ M C = (1 / 10 + c) / 2
+d : Ω → ℝ
+md : AEMeasurable d μ
+hd : ∀ᵐ (x : Ω) ∂μ, |d x| ≤ 6
+cost : price μ d 6 ≤ 1 / 20
+mb : ∀ᵐ (x : Ω) ∂μ, 0 ≤ M x ∧ M x ≤ 6
+eb : (energy μ fun x => |d x|) ≤ energy μ C
+stab :
+  (∫ (ω : Ω), ((fun x => |d x|) ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤
+    ∫ (ω : Ω), |M ω - (fun x => |d x|) ω| - |M ω - min (M ω) c| ∂μ
+im : Integrable M μ
+ic : Integrable C μ
+id' : Integrable d μ
+cmp : ∫ (x : Ω), |M x - C x| ∂μ ≤ ∫ (x : Ω), |M x - |d x|| ∂μ
+le : ∫ (x : Ω), |M x - |d x|| ∂μ ≤ ∫ (x : Ω), |M x - d x| ∂μ
+⊢ ∫ (ω : Ω), |M ω| - |M ω - d ω| ∂μ ≤ ∫ (ω : Ω), |M ω| - |M ω - C ω| ∂μ
+'Proof.signBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.pairOptimal' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

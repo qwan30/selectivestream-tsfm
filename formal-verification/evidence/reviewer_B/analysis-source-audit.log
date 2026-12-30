@@ -1,0 +1,18 @@
+workdir=C:\Users\NITRO\AppData\Local\Temp\first-return-review-B-ed3333381a6244ad9bfafb29d45ee185\analysis
+command=py -3.12 -B check.py
+stdout_and_stderr
+oracle OK
+target_anchor OK
+full OK
+fixed_cap OK
+centered OK
+1 bins OK
+2 bins OK
+4 bins OK
+8 bins OK
+16 bins OK
+Posterior, 64 refits, six budgets and independent checks passed
+Matched policies, mixtures, known-center bins, posterior and crossing passed
+All 60 threshold stationarity checks passed
+All optimal_rule d_s(m) adaptive quad checks passed
+exit_code=0

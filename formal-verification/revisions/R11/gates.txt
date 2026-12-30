@@ -1,0 +1,1 @@
+Original Decisions.C015 and approved exact audit, grade all inequalities and existential upper together. Both clean runs, byte and axiom controls, unchanged prior proofs, re-review after freeze. No empirical retuning. No standalone partial lemma counts.

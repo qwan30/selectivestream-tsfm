@@ -1,0 +1,149 @@
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:174:58: error: application type mismatch
+  sub_nonpos.mpr (hr hu)
+argument
+  hr hu
+has type
+  u ∈ Iic d : Prop
+but is expected to have type
+  u ≤ x : Prop
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:293:18: error: linarith failed to find a contradiction
+case left.a
+ρ ν : Measure ℝ
+inst✝¹ : IsProbabilityMeasure ρ
+inst✝ : IsProbabilityMeasure ν
+h : Integrable id ρ
+n : novel ν
+w : ℝ
+hw : 0 ≤ w
+d x : ℝ
+e : w * ((2 * (ν (Iic d)).toReal - 1) * (x - d)) ≤ w * (loss ν x - loss ν d)
+a : (2 * (ρ (Iio d)).toReal - 1) * (x - d) ≤ loss ρ x - loss ρ d
+b : (2 * (ρ (Iic d)).toReal - 1) * (x - d) ≤ loss ρ x - loss ρ d
+a✝ :
+  (2 * ρ.real (Iio d) - 1 + w * (2 * (ν (Iic d)).toReal - 1)) * (x - d) >
+    loss ρ x + w * (loss ν x - loss ν 0) - (loss ρ d + w * (loss ν d - loss ν 0))
+⊢ False failed
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:350:38: error: invalid field 'comp_aemeasurable', the environment does not contain 'Continuous.comp_aemeasurable'
+  cont
+has type
+  Continuous (phi ν)
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:440:4: error: invalid field 'not_ge', the environment does not contain 'GT.gt.not_ge'
+  ht
+has type
+  t > sSup E
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:440:4: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  ht
+has type
+  sSup E < t
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:440:4: error: invalid field 'not_ge', the environment does not contain '_private.Mathlib.Data.Real.Basic.0.Real.lt.not_ge'
+  ht
+has type
+  Real.lt✝ (sSup E) t
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:445:15: error: invalid field 'comp_aemeasurable', the environment does not contain 'Continuous.comp_aemeasurable'
+  cont n
+has type
+  Continuous (phi ν)
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:449:43: error: invalid field 'min', the environment does not contain 'MeasureTheory.Integrable.min'
+  i
+has type
+  Integrable M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:449:43: error: invalid field 'min', the environment does not contain 'And.min'
+  i
+has type
+  AEStronglyMeasurable M μ ∧ HasFiniteIntegral M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:451:0: warning: automatically included section variable(s) unused in theorem 'Proof.Price.capEdge':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:505:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainInt':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:508:0: warning: automatically included section variable(s) unused in theorem 'Proof.gainEq':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:508:14: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:508:35: warning: unused variable `j`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:517:40: error: invalid field 'min', the environment does not contain 'MeasureTheory.Integrable.min'
+  i
+has type
+  Integrable M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:517:40: error: invalid field 'min', the environment does not contain 'And.min'
+  i
+has type
+  AEStronglyMeasurable M μ ∧ HasFiniteIntegral M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:526:46: error: invalid field 'min', the environment does not contain 'MeasureTheory.Integrable.min'
+  i
+has type
+  Integrable M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:526:46: error: invalid field 'min', the environment does not contain 'And.min'
+  i
+has type
+  AEStronglyMeasurable M μ ∧ HasFiniteIntegral M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:541:30: error: invalid field 'min', the environment does not contain 'MeasureTheory.Integrable.min'
+  i
+has type
+  Integrable M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:541:30: error: invalid field 'min', the environment does not contain 'And.min'
+  i
+has type
+  AEStronglyMeasurable M μ ∧ HasFiniteIntegral M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:576:65: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  e
+has type
+  h < total μ ν M
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:576:65: error: invalid field 'not_ge', the environment does not contain '_private.Mathlib.Data.Real.Basic.0.Real.lt.not_ge'
+  e
+has type
+  Real.lt✝ h (total μ ν M)
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:583:27: error: invalid field 'not_ge', the environment does not contain 'GT.gt.not_ge'
+  hf
+has type
+  total μ ν M > 0
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:583:27: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  hf
+has type
+  0 < total μ ν M
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:583:27: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  hf
+has type
+  0 < total μ ν M
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:583:27: error: invalid field 'not_ge', the environment does not contain '_private.Mathlib.Data.Real.Basic.0.Real.lt.not_ge'
+  hf
+has type
+  Real.lt✝ 0 (total μ ν M)
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:589:52: error: invalid field 'min', the environment does not contain 'MeasureTheory.Integrable.min'
+  i
+has type
+  Integrable M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:589:52: error: invalid field 'min', the environment does not contain 'And.min'
+  i
+has type
+  AEStronglyMeasurable M μ ∧ HasFiniteIntegral M μ
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:595:27: error: invalid field 'not_ge', the environment does not contain 'GT.gt.not_ge'
+  hf
+has type
+  total μ ν M > h✝
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:595:27: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  hf
+has type
+  h✝ < total μ ν M
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:595:27: error: invalid field 'not_ge', the environment does not contain 'LT.lt.not_ge'
+  hf
+has type
+  h✝ < total μ ν M
+D:\projects\research-paper-2\formal-verification\revisions\R10\dev01.lean:595:27: error: invalid field 'not_ge', the environment does not contain '_private.Mathlib.Data.Real.Basic.0.Real.lt.not_ge'
+  hf
+has type
+  Real.lt✝ h✝ (total μ ν M)
+'Proof.posterior' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.constrained' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.endpoints' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.clipped' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Proof.capped' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

@@ -1,0 +1,30 @@
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1252:41: error: unknown identifier 'integrable_finsetSum'
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1246:46: error: unsolved goals
+K p : ℕ
+r a : ℝ
+hr : 0 ≤ r
+ha : 0 ≤ a
+v : Fin K → ℝ
+i : ∀ j ∈ Finset.univ, IntegrableOn (deficit p r (v j)) (Icc 0 a) ℙ
+sum : ∑ i, ∫ (x : ℝ) in Icc 0 a, deficit p r (v i) x ≤ ↑K * (2 * (r * r ^ p - r ^ (p + 1) / (↑p + 1)))
+⊢ a * r ^ p - ↑K * (2 * (r * r ^ p - r ^ (p + 1) / (↑p + 1))) ≤ ∫ (x : ℝ) in Icc 0 a, r ^ p - ∑ i, deficit p r (v i) x
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1266:8: error: unknown identifier 'ae_smul_measure'
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1268:0: warning: automatically included section variable(s) unused in theorem 'Proof.Quant.lower':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1317:0: warning: automatically included section variable(s) unused in theorem 'Proof.Quant.price':
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsProbabilityMeasure μ] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1338:59: error: `fun_prop` was unable to prove `Measurable fun t => ↑⌊t / r⌋₊ * r`
+
+Issues:
+  No theorems found for `Nat.floor` in order to prove `Measurable fun x4 => ⌊x4⌋₊`
+  No theorems found for `Nat.floor` in order to prove `Measurable fun x => ⌊x / r⌋₊`
+  No theorems found for `NatCast.natCast` in order to prove `Measurable fun x2 => ↑x2`
+  No theorems found for `NatCast.natCast` in order to prove `Measurable fun x => ↑⌊x / r⌋₊`
+D:\projects\research-paper-2\formal-verification\revisions\R11\dev01.lean:1349:44: error: unknown identifier 'hh'
+'Proof.quant' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

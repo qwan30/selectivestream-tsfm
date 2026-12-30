@@ -1,0 +1,7 @@
+# R7 initial static inspection
+
+At hashes in initial.csv. No build. Core mathematics of all four proofs matches the pre-read. Explicit paired-gain integrability avoids requiring E|A| finite. The directed witness is measurable because it selects constants by the sign of an a.e.-measurable real. The mixed ordering uses positive 1−p. csInf_le_csInf takes the below-bound of the fine set and nonemptiness of the coarse one, as supplied. C014 uses the common observation projection by construction, applying the two fixed population scores to a random choice before fresh evaluation.
+
+Potential elaboration issues. No occurrence of mul_le_mul_iff_right₀ found in the pinned Mathlib. The alias for positive common left factor is mul_le_mul_iff_of_pos_left at Algebra/Order/GroupWithZero/Unbundled/Defs.lean:246. Check whether field_simp leaves reassociation and whether simp only [Pi.add_apply] at cmp actually simplifies the inferred form. Do not count a static reading as successful elaboration.
+
+The runner checks the R6 and prior locks. grade.py stages 8 audit modules into a combined audit with imports moved to the beginning. This is acceptable for these bodies of typed examples and axiom queries. Pin both external lock hashes. The generated combined file hash is printed only. Reconstruct it independently from the locked sources before approving a run. The new output has 4 local command exits, not the 15 in R6. Keep ten byte change controls and two forbidden-axiom controls distinct. Same shared cache caveat as R6.

@@ -1,0 +1,29 @@
+{
+  "label": "final-blind-openai-r23-c006-corrected",
+  "utc": "2026-12-30T02:13:18.411054+00:00",
+  "status": "SUCCESS",
+  "backend": "codex",
+  "requested": "gpt-6.1-sol",
+  "requestedModel": "gpt-6.1-sol",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "selectedModelLabel": "OpenAI Codex (gpt-6.1-sol)",
+  "threadId": "01a2c4b3-9ebe-70b0-bfb8-efef0d2d25a8",
+  "conversation_id": "01a2c4b3-9ebe-70b0-bfb8-efef0d2d25a8",
+  "duration_seconds": 362.875,
+  "num_turns": 1,
+  "usage": {
+    "input_tokens": 115915,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 17713,
+    "reasoning_output_tokens": 17092
+  },
+  "cwd_files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ],
+  "prompt_sha256": "2f5db55a74482f98c53e2fa43785dfb1b54f6e7b569fb8f7bb1780aafb999781",
+  "response_sha256": "f7839f99edf16d379efeef7806e7a6ca44f50695b2e31a439c2c20ed3e55113c",
+  "content": "## Materials Read & Archive Access\n\nI reviewed the supplied manuscript accessibility extract (including equations, figures, tables, proofs, and Appendices A–E) and all verbatim supplement extracts: protocols, code, JSON snapshots, README, claim-evidence matrix, and archive notice. I did not open `supplement.zip` directly, execute code, run replays, or modify files. The supplied manuscript enumeration ends at page 15 despite the prompt’s 16-page description.\n\n## Substantive Assessment (Math, Statistics, Sensitivity Study, Scope/Disclosures)\n\nThe mathematical development is internally sound. The scaling note, sign-only bound, symmetric-novel clipping result, conditional oracle equation, single-reversal proposition, quadratic stability lemma, finite-noise optimum, Figure 1 values, minimax regret argument, and Appendix C quantization bounds are mutually consistent. The Gaussian/unimodal extension is explicitly excluded rather than overstated.\n\nThe primary trial is coherent: `R=256`, `df=255`, six intersection-union tests, paired replication-level inference, harm equivalence, and the per-replication harm exceedance caveat agree across the manuscript, protocol, code, and snapshots. The exploratory sweep is clearly post-unblinding and reports its harm drift. The frozen 12-cell study correctly specifies the factorial design, `t3` scaling, Holm adjustment across 12 cells, tight-budget margins, and adaptive-arm harm drift.\n\nScope and disclosure requirements are met. The oracle-informed `a=0.82` choice is disclosed; zero eligible BizITObs events appears upfront and in Appendix A; scope limitations are separated from future work; Appendix B distinguishes integrated from sampled harm; Appendix D explains the slope-grid floor; and Appendix E provides claim traceability. No double-blind leak or visual figure defect is evident from the supplied material.\n\nThe reproducibility design is strong on paper: frozen protocols, disjoint RNG streams, manifests, replay checks, independent audits, and archive provenance are aligned. This assessment is based on the supplied extracts rather than an executed replay.\n\n## `VERIFIABLE_BLOCKERS`\n\n- **Appendix E traceability table-number mismatch.** The rendered manuscript labels the population tables as **Table 4** (Section 4.1, page 9), **Table 5** (budget comparison, page 10), and **Table 6** (magnitude bins, page 10); the README also says Tables 4–6 use the population analyses. However, `claim-evidence-matrix.tsv` points C10 to `paper/population.tex (Table 3)`, C11 to Table 4, and C12 to Table 5. These references are shifted by one table and make the claim-evidence mapping inaccurate.\n\n## `OPTIONAL_EDITORIAL`\n\n- Reconcile the stated 16-page manuscript length with the supplied extract, which enumerates pages 1–15.\n- After correcting the matrix, use rendered table numbers consistently in all traceability artifacts.\n\nVERDICT: REVISE"
+}

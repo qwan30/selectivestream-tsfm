@@ -1,0 +1,3 @@
+# R15 prefreeze review request
+
+Scope is C006 only. Preserve the original manuscript and R14 lock. Review the corrected local specification, the atom-at-zero derivative, the endpoint-atom witness, and the exact regression script. The verdict must distinguish typed proof of the two readings from closure of the original ambiguous paper sentence.

@@ -1,0 +1,864 @@
+[
+  {
+    "id": "C001",
+    "fidelity": "VERIFIED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C002",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C003",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C004",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C005",
+    "fidelity": "VERIFIED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "ANALYSIS.md"
+  },
+  {
+    "id": "C006",
+    "fidelity": "AMBIGUOUS",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "ANALYSIS.md"
+  },
+  {
+    "id": "C007",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C008",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C009",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C010",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C011",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C012",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C013",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C014",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C015",
+    "fidelity": "VERIFIED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C016",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C017",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C018",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C019",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C020",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C021",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C022",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C023",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C024",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C025",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C026",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c026"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C027",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c027"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C028",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c028"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C029",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c029"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C030",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c030"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C031",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c031"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C032",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c032"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C033",
+    "fidelity": "AMBIGUOUS",
+    "proof": "REFUTED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "REFUTED",
+    "evidence": "CORRECTED_SPEC.md, regression_R5.log",
+    "counterexample_evidence": "../../counterexamples/README.md + regression_R5.log",
+    "original_premises_checked": true
+  },
+  {
+    "id": "C034",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C035",
+    "fidelity": "AMBIGUOUS",
+    "proof": "REFUTED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "REFUTED",
+    "evidence": "CORRECTED_SPEC.md, regression_R5.log",
+    "counterexample_evidence": "../../counterexamples/README.md + regression_R5.log",
+    "original_premises_checked": true
+  },
+  {
+    "id": "C036",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "NOT_REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C037",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "NOT_REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C038",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C039",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c039"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C040",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.single"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C041",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C042",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C043",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C044",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C045",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C046",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C047",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C048",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C049",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C050",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.shift"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C051",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C052",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C053",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C054",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C055",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C056",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C057",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C058",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C059",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C060",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C061",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C062",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C063",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "UNPROVED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "DAG_AUDIT.md"
+  },
+  {
+    "id": "C064",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C065",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "EMPIRICAL.md"
+  },
+  {
+    "id": "C066",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "R5.log, B/R5-grade.log, A/final.md, B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.branches"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  }
+]

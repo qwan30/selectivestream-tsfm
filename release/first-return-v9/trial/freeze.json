@@ -1,0 +1,22 @@
+{
+  "run_id": "plateau-8260417",
+  "executor_session": "cpu-plateau",
+  "protocol": "protocol.md",
+  "analysis": "protocol.md",
+  "rubric": "protocol.md",
+  "lineage": "lineage.tsv",
+  "pilot_receipts": "pilot.jsonl",
+  "expected_attempt_ids": [
+    "positive_control",
+    "negative_control"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "run.py": "9024fcb415040fb7bfff69d85f80f19c087987347899af9fd7e635a4f6f1ed9c",
+    "protocol.md": "ec39f8271966db8d8ed7a729c9eeaf7f5b05596a3ff188421fed70f44d813285",
+    "lineage.tsv": "a5f02b0f9be7dcb9cf91a0f3414a6d9c2c1e03f8e06b707c6c2d316990748781",
+    "pilot.jsonl": "d7ff7c77af3ba69f5b49a5d938ab4a9232a26fb72c846a834cd69208a5747665",
+    "controls.json": "b73a2749cc603e76e7f5c342f203a5f9957fa5efc87afc7703f2e7bce543e05d",
+    "fits.json": "eff4a37f8649a66824808a942f89a07bf769049dc68892783ab84a99d31bb169"
+  }
+}

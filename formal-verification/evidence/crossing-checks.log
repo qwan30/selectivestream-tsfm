@@ -1,0 +1,5 @@
+Exact rational comparisons: 531 binding, 279 nonbinding. All passed.
+Uniform 531 sampled single sign changes, root range 0.07446202824604914 2.9473448429867157
+Gaussian novel 531 sampled single sign changes, root range 0.0660079326504359 2.946385367281944
+Half atom at zero + half uniform (exploratory only) 531 sampled single sign changes, root range 0.004141347818173539 1.1673723591149268
+No inference about unsampled noise levels or laws.

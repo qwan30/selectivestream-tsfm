@@ -1,0 +1,15 @@
+C017 archive/study/amplitude/field/audit_metadata.py a6f3b1b4b44d8eb3ad00fd45fbb01b01aa9fec33d5d47713b45e1481ad706787
+101 "eligible_return_events": 0,
+120 "rows_with_robotshop_deployment_join_key": 0,
+121 "eligible_return_events": 0,
+141 "independently_identifiable_eligible_deployments": 0,
+C022 study 14 missing [] changed []
+C022 trial 12 missing [] changed []
+C022 analysis 11 missing [] changed []
+C022 paper 20 missing ['paper/manuscript.pdf'] changed []
+C020 24 means and SE ranges -0.00035585063473397355 0.00039953017483474596 3.5112224335042735e-05 0.00022797665291593065
+Traceback (most recent call last):
+  File "D:\projects\research-paper-2\formal-verification\revisions\v9r27\secondary.py", line 26, in <module>
+    assert means.shape==(12,2) and means.min()>0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

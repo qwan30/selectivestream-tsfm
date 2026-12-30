@@ -1,0 +1,100 @@
+[
+  {
+    "id": "c5rqd6PZn6",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=c5rqd6PZn6",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "c5rqd6PZn6",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=c5rqd6PZn6",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "pWkrU6raMt",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=pWkrU6raMt",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "pWkrU6raMt",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=pWkrU6raMt",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "q-PbpHD3EOk",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=q-PbpHD3EOk",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "q-PbpHD3EOk",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=q-PbpHD3EOk",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "RZJEkLFlPx",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=RZJEkLFlPx",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "RZJEkLFlPx",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=RZJEkLFlPx",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "uxxFrDwrE7Y",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=uxxFrDwrE7Y",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "uxxFrDwrE7Y",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=uxxFrDwrE7Y",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "vSVLM2j9eie",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=vSVLM2j9eie",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "vSVLM2j9eie",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=vSVLM2j9eie",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "wEc1mgAjU-",
+    "kind": "api",
+    "status": 403,
+    "url": "https://api.openreview.net/notes?id=wEc1mgAjU-",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  },
+  {
+    "id": "wEc1mgAjU-",
+    "kind": "pdf",
+    "status": 403,
+    "url": "https://openreview.net/pdf?id=wEc1mgAjU-",
+    "error": "Response status code does not indicate success: 403 (Forbidden)."
+  }
+]

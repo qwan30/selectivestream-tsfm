@@ -8,10 +8,10 @@ Let \(0\le M\le6\) with at least two distinct positive values in its support. Fi
  d_C=\min(M,c),\qquad d_L=\alpha M,\qquad
  \alpha=\sqrt{\mathbb E d_C^2/\mathbb E M^2}.
 \]
-There is exactly one \(s_*>0\) where their return MAEs agree. Clipping has smaller MAE below \(s_*\) and linear shrinkage has smaller MAE above it. The statement compares these two actions only.
+There is exactly one \(s_*>0\) where their return MAEs agree. Clipping has smaller MAE below \(s_*\) and linear shrinkage has smaller MAE above it. If \(c\ge\operatorname{ess\,sup}M\), then \(\alpha=1\) and the two actions coincide at all noise levels.
 
 \emph{Proof.}
-Write \(r_j=M-d_j\) and let \(\Delta(s)\) denote linear minus clipping MAE. Since \(0<\alpha<1\), the actions differ with positive probability. At \(s=0\) clipping is strictly better by the first inequality in~\eqref{eq:two}, whose proof uses only the common second moment. On the other hand, Cauchy--Schwarz gives
+Write \(r_j=M-d_j\) and define the MAE difference \(\Delta(s)=\mathbb E[|r_L+sN|-|r_C+sN|]\). Since \(0<\alpha<1\), the actions differ with positive probability. At \(s=0\) clipping is strictly better by the first inequality in~\eqref{eq:two} (Appendix~\ref{app:quant}), whose proof uses only the common second moment. On the other hand, Cauchy--Schwarz gives
 \[
  \mathbb E[M d_C]<\sqrt{\mathbb E M^2\,\mathbb E d_C^2}=\mathbb E[M d_L],
  \qquad \mathbb E r_L^2<\mathbb E r_C^2 .
@@ -21,11 +21,38 @@ Strictness follows because clipping is not proportional to \(M\) on its positive
 For \(t\ge0\), let \(q(t)=\Pr(r_L>t)-\Pr(r_C>t)\). The two probabilities are the survival function of \(M\) at \(t/(1-\alpha)\) and \(c+t\), respectively. Thus \(q\) is nonnegative up to \(c(1-\alpha)/\alpha\) and nonpositive thereafter. Put \(J(u)=\int_u^6 q(t)\,dt\). It starts at \(\Delta(0)>0\), decreases weakly and then increases weakly to zero. It must become negative because
 \(\int_0^6 J(u)\,du=(\mathbb E r_L^2-\mathbb E r_C^2)/2<0\).
 
-For \(s>0\), the derivative of \(\mathbb E|t+sN|\) in \(t\) is \(2\Phi(t/s)-1\). Integrating first against the residual survival functions and then exchanging the two bounded integrals gives
+With \(\Phi\) the standard normal CDF and \(s>0\), the derivative of \(\mathbb E|t+sN|\) in \(t\) is \(2\Phi(t/s)-1\). Integrating first against the residual survival functions and then exchanging the two bounded integrals gives
 \[
  \Delta(s)=\int_0^6 q(t)\{2\Phi(t/s)-1\}\,dt
  =\frac{\sqrt{2/\pi}}{s}\int_0^6 J(u)e^{-u^2/(2s^2)}\,du .
 \]
-The last integral tends to the negative integral of \(J\) as \(s\to\infty\), so continuity gives a root. For \(s_2>s_1>0\) the ratio of the exponential weights at \(s_2\) and \(s_1\) increases strictly in \(u>0\). Relative to its value at a sign change of \(J\), this ratio downweights the positive part and upweights the negative part. Hence once the integral is nonpositive it is strictly negative at every larger \(s\). This proves uniqueness. \hfill\(\square\)
+The last integral tends to \(\int_0^6 J(u)\,du<0\) as \(s\to\infty\), so continuity gives a root. For \(s_2>s_1>0\) the ratio of the exponential weights at \(s_2\) and \(s_1\) increases strictly in \(u>0\). Relative to its value at a sign change of \(J\), this ratio downweights the positive part and upweights the negative part. Hence once the integral is nonpositive it is strictly negative at every larger \(s\). This proves uniqueness. \hfill\(\square\)
 
-With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign and the survival comparison need not hold. We treat that case numerically.
+With a single positive magnitude the two rules coincide. With noisy history the residuals can change sign and the survival comparison need not hold.
+
+\paragraph{Extension to Gaussian and other unimodal novel loads.}
+The same unique reversal holds for independent symmetric novel loads with finite first moment and a density positive and nonincreasing on \((0,6)\). Keep \(d_C\) and choose \(\beta\) so that \(\mathbb E\phi(\beta M)=\mathbb E\phi(d_C)\), using~\eqref{eq:novel-risk}. The slope now matches harm directly. It need not match the second moment.
+
+\emph{Proof.} The function \(g(v)=\phi(\sqrt v)\) is strictly increasing and concave on \([0,36]\). Its derivative at \(v>0\) is the average novel density on \([0,\sqrt v]\), which decreases weakly with \(v\). Write \(X=\alpha^2 M^2\) for the second-moment match above and \(Y=d_C^2\). If \(X<Y\), then \(X<Y\le c^2\). If \(X>Y\), then \(X>Y=c^2\). Thus in both cases
+\[
+  g(X)-g(Y)\le g'(c^2)(X-Y).
+\]
+Taking expectations gives \(\mathbb E\phi(\alpha M)\le\mathbb E\phi(d_C)\). Continuity and strict increase give a unique \(\alpha\le\beta<1\). The linear rule therefore still has strictly smaller mean squared residual. At zero noise clipping remains strictly better by the clipped-recall argument, since \(\phi\) is strictly convex and the two actions differ with positive probability. The survival and weight-ratio arguments now apply with \(\beta\) in place of \(\alpha\). \hfill\(\square\)
+
+\paragraph{The optimal action between these limits.}
+Return to uniform novel loads and put \(Q=\mathbb E d_C^2\). For \(s>0\) neither comparator is optimal. The unique optimal step up to null sets satisfies
+\[
+ d_s(m)=a_s\{2\Phi((m-d_s(m))/s)-1\},\qquad
+ \mathbb E d_s(M)^2=Q .
+\]
+Indeed, for fixed \(a_s>0\) this equation minimizes expected absolute loss at \(m\) plus \(d^2/(2a_s)\). The root lies strictly between zero and \(m\) for \(m>0\), increasing continuously from zero to \(m\) as \(a_s\) ranges from zero to infinity. Hence the budget determines a unique multiplier. Integrating the pointwise inequalities proves constrained optimality.
+
+Writing \(w=2a_s\varphi((m-d_s(m))/s)/s\), with \(\varphi\) the standard normal density, implicit differentiation gives \(d_s'=w/(1+w)\). The residual increases with \(m\), so the slope decreases strictly for \(m>0\). The action lies below both \(a_s\) and its tangent at the origin, suggesting a clipped linear approximation. Strict concavity rules out proportionality at two distinct positive magnitudes. Clipping also differs, since it either copies a positive magnitude exactly or assigns the same step to distinct magnitudes.
+
+As \(s\downarrow0\), expected absolute loss converges uniformly to noiseless loss with error at most \(s\mathbb E|N|\). Optimality and the first inequality in~\eqref{eq:two} (Appendix~\ref{app:quant}) give \(d_s\to d_C\) in mean square. As \(s\to\infty\), integrating \(2\Phi(t/s)-1\) from zero to \(r\) gives, uniformly for \(0\le r\le6\),
+\[
+ s(\mathbb E|r+sN|-\mathbb E|sN|)=\varphi(0)r^2+O(s^{-2}).
+\]
+For any matched step \(d\), expansion using \(\mathbb E d^2=Q\) gives
+\(\mathbb E[(M-d)^2-(M-d_L)^2]=\mathbb E(d-d_L)^2/\alpha\).
+Comparing the optimum to \(d_L\) therefore gives \(d_s\to d_L\) in mean square. The reversal compares the two limiting rules at finite noise.

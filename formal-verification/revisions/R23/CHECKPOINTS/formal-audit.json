@@ -1,0 +1,18 @@
+{
+  "revision": "R23",
+  "task_id": "formal-audit",
+  "attempt": 1,
+  "input_hash": "af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a",
+  "command": "lake env lean Audit.lean",
+  "output_hash": "57e6a3ef2e9c3a697257086ca825e86007a105a44aa6c4556dc626fc5f40ae97",
+  "status": "PASS",
+  "new_artifact": true,
+  "blocker_id": null,
+  "verification_command": "lake env lean Audit.lean",
+  "verification_exit_code": 0,
+  "timestamp": "2026-12-28T12:42:18.226516+00:00",
+  "parent_artifacts": [
+    "formal-verification/Audit.lean",
+    "formal-verification/SPEC_LOCK.json"
+  ]
+}

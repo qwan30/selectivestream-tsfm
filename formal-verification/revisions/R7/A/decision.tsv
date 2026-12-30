@@ -1,0 +1,4 @@
+step	exit	decision	command
+source	0	SEALED	Get-Content sign-bound.tex 1–28 manuscript.tex 52–53,65–66 population.tex 47 under release/first-return-v9/paper; Get-FileHash sources and source.md
+pre	0	ACCEPT	Get-Content Next.lean NextAudit.lean map.md B/source.md ../../extension/Decisions.lean first 27; Get-FileHash per A/pre-input.csv
+initial	0	STATIC	Get-Content NextProof.lean grade.py runner.py; rg Mathlib for mul_le_mul_iff_of_pos_left, csInf_le_csInf; initial.csv

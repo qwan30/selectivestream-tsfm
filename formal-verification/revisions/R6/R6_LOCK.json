@@ -1,0 +1,9 @@
+{
+  "files": {
+    "revisions/R6/Full.lean": "1602101f4e246ee5847a34f4d931e6b43e0e9b2e368f36e7387d8d3b6563446a",
+    "revisions/R6/SPEC_LOCK.json": "58d5ccffc11cf2b9eccf83b80251b7c2df60079d7c6326475e69256e3b5349de",
+    "revisions/R6/execute.py": "623dc88f4f5c3624dc03a877192ecf6265954785c9d400119d339861d4017a8b",
+    "revisions/R6/grade.py": "5c1cb88a21e4911e7de14409acd496d9aa342d2f8babea27900b37c7d0d43342"
+  },
+  "version": 1
+}

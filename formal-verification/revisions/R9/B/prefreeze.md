@@ -1,0 +1,8 @@
+# R9 prefreeze B
+ACCEPT GaussianCost.C056 in Local.lean with LocalAudit.lean and map.md at the digests below. ACCEPT A/source.md interpretations of C056 and the separate earlier conditional/budget claims. This approval covers C056 only.
+The loss is the actual Gaussian integral for all signed r and positive fixed s. k is exactly the density at zero of sN. Integrating the even tent (|r|−|u|)₊ over [−6,6] for |r|≤6 gives area r², and the Gaussian weight on the tent lies between exp(−r²/(2s²)) and 1. The sandwich at 0 is equality. The punctured filter is two-sided and the |r| pullback atTop is nontrivial and includes both large signs. No restriction to |r|≤6 occurs in either limit. The tail statement uses uncentered loss, correctly avoiding an erroneous offset by loss s 0. Pairing ±z also gives loss(s,r)−|r| = E[(|sN|−|r|)₊] and dominated convergence applies since |sN| is integrable. No s=0 claim or allocation ranking promised. Require exact type, Gaussian integrability and transitive allowed axioms. No proof inspected or built.
+6439D21BF0601236CC83E5D9E1BA68523BA42F600FE44E0FD19B4D1D766EF506 D:\projects\research-paper-2\formal-verification\revisions\R9\Local.lean
+B7664C49BD19D55F7CB420A0A09FA65A344E1E94368B93EAB14B28B73F0E3F52 D:\projects\research-paper-2\formal-verification\revisions\R9\LocalAudit.lean
+746550A1BF50FB907E1AE164A04D6839115CFC94D36A0E1F88912032484D0241 D:\projects\research-paper-2\formal-verification\revisions\R9\map.md
+A3CCC2C639D3809ED2C2D003AEA6C6A01C030B54AB8E3126C37B6D06DFD5A2F4 D:\projects\research-paper-2\formal-verification\revisions\R9\A\source.md
+55330A1AC5351A021A99EA0E748F862F13381A803266DFBC3626AB1DD231EDBB D:\projects\research-paper-2\formal-verification\revisions\R9\B\source.md

@@ -1,0 +1,25 @@
+{
+  "cwd": "C:\\Users\\NITRO\\AppData\\Local\\Temp\\referee-v9-nq9arkf_",
+  "pdf_sha256": "e2b100d99359c867e859733896deda051a06d882a67835246c8391233bfdfc19",
+  "zip_sha256": "0fcda6c749385663c9965c2c358b9436a584d5d133cfb637e96f478ec0988ca9",
+  "pages": 12,
+  "files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ],
+  "included_extracts": [
+    "README.md",
+    "trial/protocol.md",
+    "trial/run.py",
+    "trial/results.json",
+    "trial/audit.json",
+    "analysis/population.py",
+    "analysis/decisions.py",
+    "analysis/check.py",
+    "analysis/adaptation.py",
+    "analysis/adaptation.json",
+    "analysis/decisions.json",
+    "archive/study/clipping/RESOLUTION.md"
+  ],
+  "extra_files": []
+}

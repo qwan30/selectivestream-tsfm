@@ -1,0 +1,25 @@
+{
+  "revision": "R23",
+  "parent_revision": "R22",
+  "inventory_basis": [
+    "formal-verification/revisions/R22/HANDOFF.md",
+    "formal-verification/revisions/R22/SPEC_LOCK.json",
+    "formal-verification/revisions/R14/registry.json",
+    "formal-verification/revisions/R21/CONSISTENCY_MANIFEST.md"
+  ],
+  "measured": {
+    "r22_files": ["HANDOFF.md", "SPEC_LOCK.json"],
+    "r14_registry_rows": 66,
+    "r21_reported_kernel_verified_or_closed": 26,
+    "r21_reported_kernel_verified_open": ["C006"],
+    "r21_reported_refuted": ["C033", "C035"],
+    "r21_reported_blocked_review_axis_rows": 39,
+    "formal_audit_command": "lake env lean Audit.lean",
+    "formal_audit_exit_code": 0,
+    "formal_audit_claims": ["C026", "C027", "C028", "C029", "C030", "C031", "C032"]
+  },
+  "inferred": [
+    "R22 is immutable because R23 records it as a parent revision and does not overwrite its files.",
+    "External blockers cannot be resolved by a local rerun without new authenticated sources or data."
+  ]
+}

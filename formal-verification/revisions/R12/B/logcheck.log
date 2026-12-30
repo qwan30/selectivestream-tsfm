@@ -1,0 +1,5 @@
+dev03 684cb80e685134cff1810a2ee9f1b2dc40f03664bed9ef7d68560cfe54d53849 runner d1b2c970a663c11f9483b803b6b2c845dede2814486c19a80ad8b4ac9549529c offset e1d094f67a66bfc4e906de7008215d8c3f593220c61abc8b0b6ef6f434947d13
+A/prefreeze.md 804c2f305634eadec9f9bbb5c29e0a8e7d92f9f78b5467b7ac1dc84351136c2f
+Combined.lean 1967173046f4801c92d71157d3c087185573a9ab01a99bf5887b0733c7af2685 13 imports 30 exact targets ['shape', 'symmRisk', 'ratio', 'root', 'single', 'shift', 'c026', 'c027', 'c028', 'c029', 'c030', 'c031', 'c032', 'c039', 'branches', 'full', 'signBound', 'mix', 'bins', 'minimax', 'pairExample', 'pairOptimal', 'gaussianCost', 'posterior', 'constrained', 'endpoints', 'clipped', 'capped', 'quant', 'gaussianOffset']
+clean.log a5582155acfdea197eb28aa06f7d130520ede81b0a4e2e311e1855cad15a1ea8 43 files, 4 successful commands, 30 permitted axiom reports, 24 integrity controls, 2 axiom controls
+B/grade.log e8f7a86c91b38411cc1681e104400e5c196a6f40600440c055abf6d11a3a35f5 43 files, 4 successful commands, 30 permitted axiom reports, 24 integrity controls, 2 axiom controls

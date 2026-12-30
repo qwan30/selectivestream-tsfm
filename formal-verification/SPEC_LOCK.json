@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "mode": "frozen Prop fallback",
+  "permitted": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "Spec/Claims.lean": "948f15a7e3b2f92a7241749c1b42bd5cfcf95dafe76d790aa125e950dbe7991a",
+    "Audit.lean": "a373c1d7831ec7383f358e5422096a7f12c82c0b0d22b8d173849f44fe5883a4",
+    "Challenge.lean": "0eb0d32b4edeb5b7098537d355975fdbb35152128be157b1562dea9b9c61610b",
+    "lean-toolchain": "f28855f24b5253d7e8949f38027066a06cdde238520086d421ba7ad24c27a691",
+    "lakefile.toml": "2fc4fdabdaec3e2a6333a6563aa53c712dee5bb962177c2878b0703ebe6ee03b",
+    "lake-manifest.json": "63b5849438cea8dd95a0ac77f506c4a0caa9dca9682d7754770599ef7634c11a",
+    "scripts/check.py": "2d05128426c8393051d4c24dce65755e1677e4a41dca588d973d68ebe73e2838",
+    "evidence/protocol.txt": "0439e803c8c87d6d6c05c3ba4c93e3f9d5edd3bd487507b04484278af4f03264",
+    "evidence/inputs.json": "9a982a3a24349c1adfe564f636c3f1b846cb0c8507a06a16e90e421143bb5a9f"
+  },
+  "claims": {
+    "C026": [
+      "Paper.TwoPoint",
+      "Proof.c026"
+    ],
+    "C027": [
+      "Paper.Regret",
+      "Proof.c027"
+    ],
+    "C028": [
+      "Paper.StabilityPoint",
+      "Proof.c028"
+    ],
+    "C029": [
+      "Paper.HalfCap",
+      "Proof.c029"
+    ],
+    "C030": [
+      "Paper.Anchor",
+      "Proof.c030"
+    ],
+    "C031": [
+      "Paper.UniformAlgebra",
+      "Proof.c031"
+    ],
+    "C032": [
+      "Paper.Weight",
+      "Proof.c032"
+    ]
+  }
+}

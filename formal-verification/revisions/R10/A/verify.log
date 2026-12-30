@@ -1,0 +1,18 @@
+R10_LOCK.json 5 000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282
+SPEC_LOCK.json 14 4a21b8b7ae0f1a202e9fe33cf545c45e2e4f2f58ce8c893c1a8fdbf067bc02de
+../R9/R9_LOCK.json 4 1cba9b56293256937343f253e02815aad1a83ba44e5659d0e015a5e0b66b6b5c
+../R9/SPEC_LOCK.json 13 2e3a3fc2277e0e77ee49584ff2559de8de29635ba9d93027a1f9b1ee5b949e38
+../R8/R8_LOCK.json 5 96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e
+../R8/SPEC_LOCK.json 12 79a5a5c2d8d0cb9d874e79c77b104328e96aafde61f2ff51a53c2503b2e30e35
+../R7/SPEC_LOCK.json 11 37ac0945956e1133d33740fce8167ab12fb11497cd5ca33602a5e9934ab2cc77
+../R6/R6_LOCK.json 4 9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989
+../R6/SPEC_LOCK.json 7 58d5ccffc11cf2b9eccf83b80251b7c2df60079d7c6326475e69256e3b5349de
+../v9r27/R5_LOCK.json 10 ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103
+../v9r27/SPEC_LOCK.json 29 fff55ba1ca8b52faaea9823ef40554c6a04ae40ee033e492bc6935b47961e587
+../v9r27/PARTIAL_LOCK.json 4 2800a5b62348d6186029bd3c95a7fec42c0972311011504bfbb441b2734af99e
+../R6 89 prior checks
+../v9r27 182 prior checks
+Combined.lean windows bytes 2215 07313d5903374abb84a6a589020488c1636a6a3ca48271aaf5dd7d0723a951df
+declarations ['shape', 'symmRisk', 'ratio', 'root', 'single', 'shift', 'c026', 'c027', 'c028', 'c029', 'c030', 'c031', 'c032', 'c039', 'branches', 'full', 'signBound', 'mix', 'bins', 'minimax', 'pairExample', 'pairOptimal', 'gaussianCost', 'posterior', 'constrained', 'endpoints', 'clipped', 'capped']
+dev02 source matches locked proof 284765959e7a7766d14e26496e638fd3590f998553b7438c067d32149d180a0e
+restored runner 80dd4b13ffd2317baaa76afdca8c616a3ef9380dcfa8abd29746e99635c2dc35

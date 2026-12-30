@@ -1,0 +1,17 @@
+# R10 · Reviewer A · locked static assessment
+
+R10_LOCK 000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282
+SPEC_LOCK 4a21b8b7ae0f1a202e9fe33cf545c45e2e4f2f58ce8c893c1a8fdbf067bc02de
+RiskProof.lean fb3b0f705dcb3cea49590281115d7d6895f7b1fd5eb65ddf05d84949d540e536
+
+ACCEPT static design and correspondence for the grouping in map.md. I agree with B/prefreeze.md. This is a pre-grading review, pending two clean logs and final cross-review.
+
+* posterior includes the legacy interior derivative condition and the complete interval criterion. Separate strict and non-strict half-lines give the correct one-sided derivatives even at posterior atoms. Dominated slopes, supporting lines and the singleton case agree with the manuscript.
+* constrained uses posterior and the continuous conditional CDF to equate the sides a.s. Integrability of prices follows from continuity on the action box. Integrability of actual conditional risks is supplied. The same nonnegative price multiplier and candidate equality in the budget imply weak optimality. This covers C063 only as an implication for supplied laws and conditions. It does not construct a conditional kernel or verify 6.09242.
+* endpoints proves an attained right edge of the zero set using coercivity. The continuous clipped price approaches full cost even for unbounded integrable M by domination by |M|. Intermediate values give a strictly positive cap and its supporting slope must be positive. Full action is optimal when affordable. For C042 include the zero-budget optimality argument of clipped as well.
+* clipped supplies the integral price formula and C003. Taking the affordable branch first handles zero full price. Zero total competitor cost forces pointwise zero price a.s. and bounds the signed competitor above by the right edge. For positive binding cost, use gain ≤ min(M,d) and the support at min(M,c), reversing slope order when multiplying by a nonpositive difference. Integrable signed competitors are appropriate under genuine finite expected price via |d|≤φ(d)+2 E|U| for measurable d.
+* capped is also required for C003. If M≥B≥|d|, gain against either M or B is d even for negative competitors. The returned action is integrable by the truncated target. This covers B=0 and leaves extra randomness unrestricted.
+
+I verified all entries in twelve lock maps, prior R6 and R5 manifests, and source reconstruction via PYTHONUTF8=1 py -3.12 -B A/verify.py, exit 0. Eleven audit inputs produce 2215 CRLF bytes and Combined SHA 07313d5903374abb84a6a589020488c1636a6a3ca48271aaf5dd7d0723a951df. The locked grader stages R9 plus Risk, expects 38 files, 28 typed examples and 28 axiom queries in Combined, 19 mutation rejections plus two forbidden axiom controls, and four successful commands. The local typed fallback, toolchain and shared dependency cache remain trusted. A ran no Lean builds.
+
+Recovery. The original runner SHA 80dd4b13ffd2317baaa76afdca8c616a3ef9380dcfa8abd29746e99635c2dc35 matches the spec. The locked files independently regenerate dev02.lean SHA 284765959e7a7766d14e26496e638fd3590f998553b7438c067d32149d180a0e. The restored receipt verifies “LOCK_MATCH: 14 files”. dev01 exited 1 with sorryAx in the development diagnostics. dev02 exited 0 with allowed axioms. Neither earns acceptance. The transient runner digest and failed accidental invocations are reported in RECOVERY.md, without separate local transcripts available to A. The locked grader and reconstructed audit exclude Quant.

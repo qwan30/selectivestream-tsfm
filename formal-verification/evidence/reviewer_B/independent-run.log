@@ -1,0 +1,3 @@
+command=py -3.12 -B independent.py .
+clean_root=C:\Users\NITRO\AppData\Local\Temp\first-return-review-B-ed3333381a6244ad9bfafb29d45ee185
+exit_code=0

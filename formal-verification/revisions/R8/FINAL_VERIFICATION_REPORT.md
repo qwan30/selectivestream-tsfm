@@ -1,0 +1,11 @@
+# SelectiveStream v9 · R7–R8
+
+**18 claim đã đóng, tăng 9 so với baseline. Tổng thể vẫn INCONCLUSIVE.** Hai reviewer cùng chấp nhận sáu dòng mới C001, C002, C014, C052, C060 và C061. Trước đó R5 đã đóng C040, C050 và R6 đóng C005 đầy đủ. [Bảng 66 dòng](CLAIM_TRACEABILITY.csv) gồm 18 KERNEL_VERIFIED/CLOSED, 2 REFUTED theo cách đọc không hạn chế, 9 UNPROVED và 37 NOT_APPLICABLE. Các dòng có chồng lấn. 48 dòng chưa đóng không đồng nghĩa với 48 lỗi.
+
+[Phạm vi và lập luận](ANALYSIS.md) · [Đồ thị](dependencies.dot) · [Bảng tóm tắt](CLAIM_REGISTRY.md) · [Chạy lại](README.md)
+
+C001 chứng minh cận và đạt cận theo dấu trong miền của bài. C002 cho hai chính sách có cùng chi phí và gain khác nhau. C061 chứng minh tối ưu của chính sách biết độ lớn trong ví dụ hai điểm. C014 áp dụng cho việc chọn giữa hai quy tắc trước mẫu đánh giá mới. C052 bảo toàn thứ tự và các nghiệm cực tiểu. C060 chỉ kết luận yếu cho phân hoạch hữu hạn lồng nhau. Các chứng chỉ kiểm tra kết luận theo mô hình ghi trong đặc tả. Không suy thêm về dữ liệu thực từ những phép giảm mô hình này.
+
+[Khóa](R8_LOCK.json) có SHA-256 96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e, bao gồm proof R7 lẫn R8. [Chính](clean.log) và [độc lập](B/grade.log) đều thoát 0, qua 22 khai báo gồm 18 claim và 4 bổ đề, 13 thử sửa byte và hai đối chứng tiên đề. Chỉ propext, Classical.choice và Quot.sound được phép. [A](A/final.md) và [B](B/final.md) xác nhận cùng revision. Lean 4.19.0 không có comparator yêu cầu. Dùng kiểm tra kiểu theo Prop đã khóa và axiom bắc cầu với cache tin cậy. Không có kernel độc lập thứ hai. [Schema](schema.log) chỉ kiểm tra cấu trúc. Hai reviewer dùng GPT-6.3 Astra Medium, phiên chính không có công cụ đổi hay xác nhận model. [Nhật ký R7](../R7/decision.tsv) và [R8](decision.tsv) ghi cả các lần thử lỗi.
+
+C003, C004, C006, C007, C015, C042, C044, C056, C063 chưa đóng tại R8. C006 giữ AMBIGUOUS_SPEC, phân tích mở rộng chọn mật độ cục bộ và cho nguyên tử tại 0, ±6, ngoài khoảng. [Phát hiện cũ](../R6/FINAL_VERIFICATION_REPORT.md) và [kiểm tra số liệu](../v9r27/EMPIRICAL.md) vẫn áp dụng, kể cả 6 bảng và 12/12 quyết định Holm, sai số hai cận p, giới hạn cận tin cậy và provenance. Giữ nguyên phản ví dụ C033/C035 và [đề xuất sửa](../v9r27/CORRECTED_SPEC.md) chờ biên tập. Không thay dữ liệu, manuscript, protocol hay khóa trước.

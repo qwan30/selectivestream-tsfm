@@ -1,0 +1,10 @@
+{
+  "files": {
+    "revisions/R10/RECOVERY.md": "ada22885daa3533bdcf32dc99faf97c0fc5b7e9c18c9b1721e8425aaeb0d3309",
+    "revisions/R10/RiskProof.lean": "fb3b0f705dcb3cea49590281115d7d6895f7b1fd5eb65ddf05d84949d540e536",
+    "revisions/R10/SPEC_LOCK.json": "4a21b8b7ae0f1a202e9fe33cf545c45e2e4f2f58ce8c893c1a8fdbf067bc02de",
+    "revisions/R10/grade.py": "c4f3ec2d70f4ce6b315b9e2baf58f457744b72d3ea6263020efe696e8f989df6",
+    "revisions/R9/R9_LOCK.json": "1cba9b56293256937343f253e02815aad1a83ba44e5659d0e015a5e0b66b6b5c"
+  },
+  "version": 1
+}

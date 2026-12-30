@@ -1,0 +1,13 @@
+step	command_or_review	exit	log	sha256	decision
+manual	independent reviewer B	NA	B0.md	2181FD37AD5513FBF00C0B4C7E0D28DE32AA6B379C39F6E9F7C440C341176F5D	see verdict in review
+manual	independent reviewer B	NA	prefreeze.md	B5A4A9AA39FA94E4645DB46CD3C510EBD7EAE15F5A4E21D119D251B1557BC81D	see verdict in review
+manual	independent reviewer B	NA	shift-prefreeze.md	376248C0D0541ADBA48E6B02864B6C70370D08F7F4F8451DF964F9FBD77A8B16	see verdict in review
+manual	independent reviewer B	NA	cross.md	146B78056191D20032B2F04E64D7D1819BFE502355C33948834328CB06A9E69B	see verdict in review
+manual	independent reviewer B	NA	steps-prefreeze.md	5910697E942B0A2CD75C15E41E62DF1C560D504BD1561B0672F953B2AA9319C5	see verdict in review
+initial	py -3.12 scripts/check.py af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a	1	scripts.log	ED8AFE60DB6AC169E31F378C44390E625B428481B888B641F229D8B3C8B2E3C8	inconclusive or blocked, details in cross.md
+initial	py -3.12 extension/check.py 040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8	2	extension.log	1D5BE4B91628037F3B8D2ECBB266AD0D42B261278F2066585DC8B22586515520	inconclusive or blocked, details in cross.md
+initial	py -3.12 crossing/check_v2.py cd6c6a669ea8677af949c1b9fc35d712d6b31c645f57c8b3eb2dab95a77bd935	2	crossing.log	C8E9DEE6A05B170C6AF53EEE2F363F9C5D2E21ACE7DF76D8D26DB0D608360F73	inconclusive or blocked, details in cross.md
+initial	lake comparator --paranoid	1	comparator.log	0598D3603A56C1C553BB2D207F490B12644CFED1823CE90B2BFFA383B2E6CF6D	inconclusive or blocked, details in cross.md
+initial	py -3.12 ../../formal-verification/revisions/v9r27/B/statistics.py	0	statistics.log	BDA948B4712BE50561D0496F9318992D52791BD918A4F43DA3E2EC2E0CB2769F	superseded by R5
+review	py -3.12 -B ../../formal-verification/revisions/v9r27/B/probes.py	0	probes.log	637E6DDA0BC8650FF29D2FCF7475F365E5E72220201DEA71341E27F02B220271	keep, see cross.md
+review	py -3.12 -B ../../formal-verification/revisions/v9r27/B/statistics_R5.py	0	statistics_R5.log	E0146475707290C1327506575314F8F8814172A88963F69E13EB8A0EA26590FB	keep, see cross.md

@@ -1,0 +1,3 @@
+source	0	READ	Get-Content v9 crossing.tex symmetric-novel.tex and extension/Crossing.lean; Select-String manuscript.tex; Import-Csv CLAIM_TRACEABILITY.csv; Get-FileHash per source.csv
+prefreeze	0	ACCEPT_TARGET	Get-Content per pre-input.csv and Get-FileHash; py -3.12 -B compare C006 and localLoad bodies, one difference in restriction of density equality
+static	0	STATIC_ONLY	Get-Content LoadProof.lean LoadAudit.lean ANALYSIS.md B/prefreeze.md dev02.log; Get-FileHash per static.csv

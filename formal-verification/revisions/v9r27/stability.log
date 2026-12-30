@@ -1,0 +1,21 @@
+anchor 040132c7ba2755042ed26dd50960a741e4e07f8ba8a9a756e419fe01b375f3e8 solution dd570ff646943aebe56b4416aa15fdb79ddd7d8b04df58b973796c699a313d20
+('lake', 'build') 0 stdout ✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✔ [756/759] Built Solution
+ℹ [758/759] Built Audit
+info: .\.\.\.\Audit.lean:3:0: 'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:5:0: 'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:7:0: 'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:9:0: 'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:11:0: 'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:13:0: 'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:15:0: 'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+ stderr 

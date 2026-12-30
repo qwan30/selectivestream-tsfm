@@ -1,0 +1,12 @@
+Replay tooling verification
+timestamp: 2026-12-30T01:42:56.077532Z
+changes:
+  - formatted replay.py and snapshot.py without changing replay semantics
+  - added exact transient r23-resumed Gemini input/prompt paths to derived allowlist
+  - added policy test for the new transient path
+checks:
+  - Ruff: PASS
+  - unit tests: PASS 6/6
+  - scripts/replay.py: PASS, input hashes True, original files unchanged True
+  - scripts/finish.py: PASS, input hashes True, PDF parity True, original files unchanged True
+  - scripts/snapshot.py: PASS, 134 locked digests, zero deviations

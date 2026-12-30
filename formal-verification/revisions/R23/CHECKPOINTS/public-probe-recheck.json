@@ -1,0 +1,41 @@
+{
+  "task_id": "public-probe-recheck",
+  "attempt": 1,
+  "input_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "command": "Independent GitHub commit, recursive tree, review archive, and holdout model probe",
+  "output_hash": "181856b9de645a64c0087b16d6b01f47c813e685",
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_ids": ["EXT-REVIEW-PROVENANCE", "EXT-HOLDOUT-LABELS"],
+  "evidence": {
+    "commit": {
+      "sha": "181856b9de645a64c0087b16d6b01f47c813e685",
+      "message": "feat: initial SelectiveStream TSFM research codebase, benchmarks, study results, and TMLR artifacts",
+      "verification_verified": false,
+      "verification_reason": "unsigned",
+      "signer": null
+    },
+    "tree": {"entries": 7371, "truncated": false, "blobs": 6456},
+    "review_archive": {
+      "regular_repo_blobs": true,
+      "same_family_review": true,
+      "external_submission_or_cross_vendor_approval": false,
+      "disposition": "Publicly reproducible self-authored review records do not authenticate venue provenance or an independent human reviewer."
+    },
+    "holdout": {
+      "sealed_files": [
+        "data/episodes/sealed_heldout/robotshop/inputs.jsonl",
+        "data/episodes/sealed_heldout/robotshop/targets.csv",
+        "data/episodes/sealed_heldout/synthetic/inputs.jsonl",
+        "data/episodes/sealed_heldout/synthetic/targets.csv"
+      ],
+      "target_sizes_bytes": {"robotshop": 9041, "synthetic": 75260},
+      "adapter": "evaluation/predict.py",
+      "weight_extensions_found": {".pt": 0, ".pth": 0, ".ckpt": 0, ".safetensors": 0, ".bin": 0, ".onnx": 0},
+      "frozen_checkpoint_or_factory": false,
+      "deployment_labels": false,
+      "disposition": "No compatible checkpoint, frozen scorer factory, deployment labels, or qualifying fresh score receipt was found."
+    }
+  },
+  "next_action": "Keep both external blockers open and resume only after authenticated provenance or qualifying holdout/reviewer evidence is supplied."
+}

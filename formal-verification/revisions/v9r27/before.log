@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\projects\research-paper-2\formal-verification\revisions\v9r27\run.py", line 29, in <module>
+    if len(sys.argv)>1: verify()
+                        ^^^^^^^^
+  File "D:\projects\research-paper-2\formal-verification\revisions\v9r27\run.py", line 14, in verify
+    assert [x['ID'] for x in rows]==[f'C{i:03}' for i in range(1,67)]
+            ~^^^^^^
+KeyError: 'ID'

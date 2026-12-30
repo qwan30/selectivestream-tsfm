@@ -1,0 +1,54 @@
+('lean', '--version') exit 0
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+
+
+('lake', '--version') exit 0
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+
+
+('lake', 'build') exit 0
+✔ [753/759] Built Spec.Claims
+ℹ [754/759] Built Challenge
+info: .\.\.\.\Challenge.lean:2:0: Paper.TwoPoint : Prop
+info: .\.\.\.\Challenge.lean:3:0: Paper.Regret : Prop
+info: .\.\.\.\Challenge.lean:4:0: Paper.StabilityPoint : Prop
+info: .\.\.\.\Challenge.lean:5:0: Paper.HalfCap : Prop
+info: .\.\.\.\Challenge.lean:6:0: Paper.Anchor : Prop
+info: .\.\.\.\Challenge.lean:7:0: Paper.UniformAlgebra : Prop
+info: .\.\.\.\Challenge.lean:8:0: Paper.Weight : Prop
+✔ [756/759] Built Solution
+ℹ [758/759] Built Audit
+info: .\.\.\.\Audit.lean:3:0: 'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:5:0: 'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:7:0: 'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:9:0: 'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:11:0: 'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:13:0: 'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\Audit.lean:15:0: 'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+
+('lake', 'env', 'lean', 'Audit.lean') exit 0
+'Proof.c026' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c027' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c029' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c030' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Proof.c032' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+REJECT Challenge.lean
+REJECT Spec/Claims.lean
+('lake', 'env', 'lean', 'Bad.lean') exit 3221225477
+
+
+Traceback (most recent call last):
+  File "C:\Users\NITRO\AppData\Local\Temp\B27-861619\scripts\check.py", line 58, in <module>
+    bad=run(base,'lake','env','lean','Bad.lean')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\NITRO\AppData\Local\Temp\B27-861619\scripts\check.py", line 25, in run
+    r.check_returncode()
+  File "C:\Users\NITRO\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '('lake', 'env', 'lean', 'Bad.lean')' returned non-zero exit status 3221225477.

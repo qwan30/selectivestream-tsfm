@@ -1,0 +1,9 @@
+snapshot 39 mismatch []
+members 295 checked by receipt 293 mismatch [] unlisted ['analysis-audit.json', 'analysis-receipt.json']
+archive 234 disagree with package.py source 0 []
+manifest direct equality True
+trial/run.py archive path tokens 0
+study/run.py archive path tokens 0
+final-blind-gemini-r1 pdf match True zip match True extracts 23
+final-blind-openai-r1 pdf match True zip match True extracts 23
+Masks and timestamps cannot be authenticated by local file equality.

@@ -1,0 +1,1 @@
+Full C056 only, preserving prior inputs and gates. Pinned R8 as predecessor. No credit for numerical observations. Exact LocalAudit and regression including prior proofs, negative controls, both clean runs, cross-review required.

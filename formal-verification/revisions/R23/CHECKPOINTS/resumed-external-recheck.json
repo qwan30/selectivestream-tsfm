@@ -1,0 +1,56 @@
+{
+  "task_id": "resumed-external-recheck",
+  "attempt": 1,
+  "timestamp": "2026-12-29T10:08:54.206561+00:00",
+  "status": "BLOCKED_EXTERNAL",
+  "blocker_ids": [
+    "EXT-REVIEW-PROVENANCE",
+    "EXT-HOLDOUT-LABELS",
+    "ENV-FINAL-BLIND-AUTH"
+  ],
+  "evidence": {
+    "github_releases": {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/releases",
+      "status": 200,
+      "items": 0
+    },
+    "github_tags": {
+      "url": "https://api.github.com/repos/qwan30/selectivestream-tsfm/tags",
+      "status": 200,
+      "items": 0
+    },
+    "github_latest_commit": {
+      "sha": "181856b9de645a64c0087b16d6b01f47c813e685",
+      "verified": false,
+      "reason": "unsigned"
+    },
+    "github_parent_commit": {
+      "sha": "ee0a281",
+      "verified": true,
+      "tree_scope": "LICENSE only"
+    },
+    "huggingface_selectivestream": {
+      "url": "https://huggingface.co/api/models?search=selectivestream",
+      "status": 200,
+      "items": 0
+    },
+    "huggingface_base_model": {
+      "url": "https://huggingface.co/amazon/chronos-2",
+      "status": "public_base_model_only"
+    },
+    "zenodo": {
+      "url": "https://zenodo.org/api/records/25198528",
+      "status": 200,
+      "type": "preprint",
+      "review_receipt": false
+    },
+    "openreview": {
+      "url": "https://api.openreview.net/notes?id=q-PbpHD3EOk",
+      "status": 403
+    },
+    "crossref_exact_title": false,
+    "openalex_status": 429
+  },
+  "disposition": "No qualifying authenticated review, compatible checkpoint/factory, deployment labels, or fresh holdout score receipt surfaced.",
+  "next_action": "Keep the three external blockers open and resume only when external evidence changes."
+}

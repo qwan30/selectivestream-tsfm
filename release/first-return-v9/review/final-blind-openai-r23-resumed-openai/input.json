@@ -1,0 +1,37 @@
+{
+  "cwd": "C:\\Users\\NITRO\\AppData\\Local\\Temp\\referee-v9-x58nwvy4",
+  "pdf_sha256": "89f3440cb1f979907df13c1dfbe9d5ebc0c2617bf75a3f82267b707c6207d67a",
+  "zip_sha256": "20d14302cdfa9cf37ac79f8ce6bd60789bbfc82ca6dd063325eecd106dcee313",
+  "pages": 15,
+  "files": [
+    "manuscript.pdf",
+    "supplement.zip"
+  ],
+  "included_extracts": [
+    "README.md",
+    "claim-evidence-matrix.tsv",
+    "trial/protocol.md",
+    "trial/run.py",
+    "trial/audit.py",
+    "trial/results.json",
+    "trial/audit.json",
+    "study/protocol.md",
+    "study/run.py",
+    "study/audit.py",
+    "study/figure_sensitivity.py",
+    "study/results.json",
+    "study/audit.json",
+    "analysis/population.py",
+    "analysis/decisions.py",
+    "analysis/check.py",
+    "analysis/optimal_rule.py",
+    "analysis/figure_optimal.py",
+    "analysis/adaptation.py",
+    "analysis/adaptation.json",
+    "analysis/decisions.json",
+    "analysis/optimal_rule.json",
+    "archive/study/clipping/RESOLUTION.md"
+  ],
+  "extra_files": [],
+  "analysis_receipt_sha256": "ea72dc2d9462c853889637a40c16bd810564ecd2a52bfa0cb50dd2bf7dad44b2"
+}

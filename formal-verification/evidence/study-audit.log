@@ -1,0 +1,5 @@
+('audit.py',) exit=0
+stdout
+PASS audit sens-9410723: passed_holm=12/12
+
+stderr

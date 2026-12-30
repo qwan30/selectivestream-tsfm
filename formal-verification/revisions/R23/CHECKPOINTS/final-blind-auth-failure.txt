@@ -1,0 +1,6 @@
+command: py -3.12 review/run_final_blind.py --round r23 --only gemini
+cwd: release/first-return-v9
+exit_code: 1
+result: environment authentication failure
+stderr: agy authentication timed out after waiting 60s; no authorization code supplied
+interpretation: reviewer execution was unavailable because the external auth token was not valid in this environment; this is not manuscript evidence

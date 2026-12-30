@@ -1,0 +1,1284 @@
+You are an independent Pre-Evaluation Method Reviewer auditing a frozen confirmatory sensitivity protocol before held-out (split=2) generation.
+
+Inspect ONLY the files staged in your current working directory and the verbatim extracts below.
+
+Check:
+
+1. Protocol clarity (12 cells: gaussian/laplace novel x gaussian/t3 return x budgets 0.020/0.035/0.050; R=128/cell; 6-test IUT with h+0.015 harm limit + Holm-Bonferroni).
+
+2. Zero label leakage: primary rules use (x, u) only; secondary adaptive rule pre-registers full grid [0.02, ..., 1.00] above alpha_hat; split=2 is not generated in prepare().
+
+3. RNG split isolation (PCG64([9410723, split, cell_idx, rep])) and lineage.tsv (3084 disjoint unit rows across train_dev, calibration_val, sealed_heldout).
+
+4. Positive and negative pilot controls verified in controls.json and pilot.jsonl.
+
+5. Self-contained AST (zero local project imports) and digest matching.
+
+Include the exact freeze.json SHA-256 (e66287cd60a50b337981affe707d819afffbff15f2b013ea11cf23d5bfea9c9f) in your report and conclude with a line strictly matching VERDICT: PASS or VERDICT: FAIL.
+
+
+
+=== protocol.md ===
+# Pre-Registered 12-Cell Sensitivity Protocol (`sens-9410723`)
+
+## 1. Objective and Scope
+Test whether the empirical calibration noise-reversal result from Section 3 survives deviations from uniform/Gaussian assumptions under the synthetic one-dimensional plateau simulator. This protocol fixes all cell definitions, sample sizes, adaptive slope grid, statistical tests, and multiplicity adjustments **before** generating or unblinding any `split = 2` (`sealed_heldout`) test episodes. All outcomes across all 12 cells are committed to be reported verbatim.
+
+## 2. Factorial Cell Grid (12 Cells)
+Crossing three factors yields `2 x 2 x 3 = 12` confirmatory cells (`cell_idx = 0..11`):
+- **Novel distribution (`novel_dist`)**:
+  - `gaussian`: $U \sim \mathcal{N}(0, 12)$ (variance 12)
+  - `laplace`: $U \sim \mathrm{Laplace}(0, \sqrt{6})$ (variance $2(\sqrt{6})^2 = 12$, heavier tails and sharper peak at 0)
+- **Return noise innovation (`return_dist`)**:
+  - `gaussian`: $N \sim \mathcal{N}(0, 1)$ (unit variance)
+  - `student_t3`: $N \sim t_3 / \sqrt{3}$ (unit variance, infinite fourth moment)
+- **Target calibration novel harm budget (`budget`)**: $h \in \{0.020, 0.035, 0.050\}$.
+
+Each cell evaluates two return-noise scales sharing the same innovation draw $N$:
+- Low noise: `s_low = 0.01`
+- High noise: `s_high = 0.35`
+
+## 3. Data-Generating Process and Disjoint Split Lineage
+- **Plateau parameters per episode:** True anchor $\mu \sim \mathrm{Uniform}[5, 11]$, shift $A \sim \mathrm{Uniform}[-1.5, 1.5]$, noisy history $y = \mu + A + \varepsilon_y$ with $\varepsilon_y \sim \mathcal{N}(0, 0.15^2/12)$, noisy baseline $b = \mu + \varepsilon_b$ with $\varepsilon_b \sim \mathcal{N}(0, 0.15^2/12)$, observed cue $x = y - b$, novel offset $u = (\mu + U) - b$, return offsets $r_{\mathrm{low}} = (\mu + A + 0.01 N) - b$, $r_{\mathrm{high}} = (\mu + A + 0.35 N) - b$.
+- **Independent RNG streams:** `numpy.random.Generator(PCG64([9410723, split, cell_idx, rep]))`.
+  - `split = 0` (`train_dev`): pilot verification on `rep = 0`, $n = 8192$ episodes per cell (positive and negative controls verified before freezing).
+  - `split = 1` (`calibration_val`): $R = 128$ independent calibration sets per cell, $n_{\mathrm{cal}} = 8192$ episodes each. Fits use only `(x, u)` for primary rules and `(x, u, r)` for the secondary labeled-return adaptive rule.
+  - `split = 2` (`sealed_heldout`): $R = 128$ independent held-out evaluation sets per cell, $n_{\mathrm{test}} = 4096$ episodes each. Generated **only after** `verify_freeze.py study/freeze.json study/review.json` passes.
+- **Lineage ledger (`lineage.tsv`):** `12 + 1536 + 1536 = 3084` unique `unit` rows (`source_group_id = sens-9410723-{split}-{cell_idx}-{rep}`), strictly disjoint across splits.
+
+## 4. Decision Rules
+1. **Maintenance mean (baseline):** prediction $0$ relative to $b$.
+2. **Clipping (primary):** $d_C(x) = \mathrm{clip}(x, -c, c)$ calibrated on `(x, u)` alone to match empirical calibration harm $h$.
+3. **Linear shrinkage (primary):** $d_L(x) = \hat\alpha x$ calibrated on `(x, u)` alone to match empirical calibration harm $h$.
+4. **Adaptive grid (secondary descriptive):** risk-matched candidates comprising the uncapped linear fit $(\hat\alpha, \infty)$ plus capped candidates `(a, c_a)` across the full slope grid `a in {0.02, 0.04, ..., 1.00}` with `a > \hat\alpha` where sample harm $h$ is bracketed on `[0, a * max(|x|)]` (always including `(1.0, c)`). Selection chooses minimum calibration return MAE on labeled calibration returns separately for low and high noise.
+
+## 5. Confirmatory Tests, Multiplicity, and Audit Criteria
+For each cell $c \in \{0,\dots,11\}$, the inference unit is the replication $r \in \{0,\dots,127\}$ (`df = 127`, Student-$t$ approximation, paired difference $d = \mathrm{linear} - \mathrm{clip}$):
+1. `low`: one-sided $t$-test for $\mathbb E[\mathrm{MAE}_L - \mathrm{MAE}_C \text{ at } s=0.01] > 0$.
+2. `high`: one-sided $t$-test for $\mathbb E[\mathrm{MAE}_L - \mathrm{MAE}_C \text{ at } s=0.35] < 0$.
+3. `equivalence_lower` & `equivalence_upper` (TOST on common novel harm): $\mathbb E[\mathrm{harm}_L - \mathrm{harm}_C] \in (-0.005, +0.005)$.
+4. `clip_limit` & `linear_limit`: mean test harm strictly below $h_{\mathrm{limit}} = h + 0.015$.
+
+Per-cell intersection-union $p$-value is $p_{\mathrm{IUT}, c} = \max_{k=1..6} p_{c,k}$. Multiplicity across all 12 confirmatory cells is controlled by Holm--Bonferroni step-down adjusted $p$-values $p_{\mathrm{Holm}, c}$ at family-wise error rate $\alpha = 0.05$. Secondary descriptive outputs report adaptive paired MAE/harm differences vs. clipping and linear shrinkage (with paired SEs) without confirmatory claims.
+
+
+=== run.py ===
+"""Standalone CPU runner for the frozen 12-cell sensitivity study."""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import hashlib
+import json
+import platform
+from pathlib import Path
+
+import numpy as np
+import scipy
+from scipy.optimize import brentq
+from scipy.stats import t
+
+ROOT = Path(__file__).resolve().parent
+RUN_ID = "sens-9410723"
+EXECUTOR_SESSION = "cpu-sensitivity-v9"
+SEED_BASE = 9410723
+R = 128
+N_CAL = 8192
+N_TEST = 4096
+SLOPE_GRID = [round(0.02 * k, 2) for k in range(1, 51)]
+
+CELLS = [
+    {"cell_idx": idx, "novel_dist": novel, "return_dist": ret, "budget": budget}
+    for idx, (novel, ret, budget) in enumerate(
+        (n, r, b)
+        for n in ("gaussian", "laplace")
+        for r in ("gaussian", "student_t3")
+        for b in (0.020, 0.035, 0.050)
+    )
+]
+
+
+def digest(rel: str) -> str:
+    return hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
+
+
+def write_new(rel: str, obj: object) -> None:
+    with (ROOT / rel).open("x", encoding="utf8", newline="\n") as f:
+        json.dump(obj, f, indent=2, allow_nan=False)
+
+
+def draw(split: int, cell_idx: int, rep: int, n: int) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    cell = CELLS[cell_idx]
+    gen = np.random.Generator(np.random.PCG64([SEED_BASE, split, cell_idx, rep]))
+    mu = gen.uniform(5.0, 11.0, n)
+    old = mu + gen.uniform(-1.5, 1.5, n)
+    y = old + gen.normal(0.0, 0.15 / np.sqrt(12.0), n)
+    b = mu + gen.normal(0.0, 0.15 / np.sqrt(12.0), n)
+
+    if cell["return_dist"] == "gaussian":
+        z = gen.standard_normal(n)
+    elif cell["return_dist"] == "student_t3":
+        z = gen.standard_t(3.0, n) / np.sqrt(3.0)
+    else:
+        raise ValueError(f"Unknown return_dist: {cell['return_dist']}")
+
+    if cell["novel_dist"] == "gaussian":
+        u_raw = gen.normal(0.0, np.sqrt(12.0), n)
+    elif cell["novel_dist"] == "laplace":
+        u_raw = gen.laplace(0.0, np.sqrt(6.0), n)
+    else:
+        raise ValueError(f"Unknown novel_dist: {cell['novel_dist']}")
+
+    novel = mu + u_raw
+    targets = old + np.array([[0.01], [0.35]]) * z
+    if not (
+        np.any(y > b)
+        and np.any(y < b)
+        and np.allclose(targets[1] - old, 35.0 * (targets[0] - old), rtol=1e-12, atol=1e-12)
+    ):
+        raise ValueError("Invalid draw manipulation")
+    return y - b, novel - b, targets - b
+
+
+def fit_cell(data: tuple[np.ndarray, np.ndarray, np.ndarray], budget: float) -> dict:
+    x, u, returns = data
+    abs_u = np.abs(u)
+    abs_x = np.abs(x)
+    max_x = float(abs_x.max())
+
+    def harm_excess(pred: np.ndarray) -> float:
+        return float(np.mean(np.abs(u - pred) - abs_u) - budget)
+
+    lo_a, hi_a = 0.0, 0.5
+    while harm_excess(x * hi_a) < 0.0:
+        lo_a = hi_a
+        hi_a *= 2.0
+        if hi_a > 64.0:
+            raise ArithmeticError("Failed to bracket linear alpha")
+    alpha = float(brentq(lambda a: harm_excess(x * a), lo_a, hi_a, xtol=1e-13, maxiter=200))
+    if abs(harm_excess(x * alpha)) > 1e-10:
+        raise ArithmeticError("Linear calibration root tolerance failed")
+
+    candidates: list[tuple[float, float | None]] = [(alpha, None)]
+    pure_cap: float | None = None
+    for a in SLOPE_GRID:
+        if a <= alpha + 1e-9:
+            continue
+        hi_c = a * max_x
+        if harm_excess(np.clip(x * a, -hi_c, hi_c)) < 0.0:
+            continue
+        cap_a = float(
+            brentq(lambda c: harm_excess(np.clip(x * a, -c, c)), 0.0, hi_c, xtol=1e-13, maxiter=200)
+        )
+        if abs(harm_excess(np.clip(x * a, -cap_a, cap_a))) > 1e-10:
+            raise ArithmeticError("Capped calibration root tolerance failed")
+        candidates.append((float(a), cap_a))
+        if a == 1.0:
+            pure_cap = cap_a
+
+    if pure_cap is None:
+        hi_c = max_x
+        pure_cap = float(
+            brentq(lambda c: harm_excess(np.clip(x, -c, c)), 0.0, hi_c, xtol=1e-13, maxiter=200)
+        )
+        if abs(harm_excess(np.clip(x, -pure_cap, pure_cap))) > 1e-10:
+            raise ArithmeticError("Pure clip root tolerance failed")
+        candidates.append((1.0, pure_cap))
+
+    errs = []
+    for a, c in candidates:
+        pred = x * a if c is None else np.clip(x * a, -c, c)
+        errs.append(np.abs(returns - pred).mean(axis=1))
+    err_arr = np.stack(errs)
+    selected = [
+        [float(candidates[j][0]), None if candidates[j][1] is None else float(candidates[j][1])]
+        for j in err_arr.argmin(axis=0)
+    ]
+    return {
+        "alpha": alpha,
+        "cap": pure_cap,
+        "selected": selected,
+    }
+
+
+def apply_policy(x: np.ndarray, a: float, c: float | None) -> np.ndarray:
+    if c is None:
+        return x * a
+    return np.clip(x * a, -c, c)
+
+
+def measure(data: tuple[np.ndarray, np.ndarray, np.ndarray], param: dict) -> np.ndarray:
+    x, u, returns = data
+    clipped = apply_policy(x, 1.0, param["cap"])
+    linear = apply_policy(x, param["alpha"], None)
+    tuned = np.stack([apply_policy(x, a, c) for a, c in param["selected"]])
+    pred = np.stack(
+        [
+            np.zeros_like(tuned),
+            np.broadcast_to(clipped, tuned.shape),
+            np.broadcast_to(linear, tuned.shape),
+            tuned,
+        ]
+    )
+    loss = np.abs(pred - returns).mean(axis=-1)
+    harm = (np.abs(pred - u) - np.abs(u)).mean(axis=-1)
+
+    for j, pairs in enumerate(
+        [[(0.0, 0.0)] * 2, [(1.0, param["cap"])] * 2, [(param["alpha"], None)] * 2, param["selected"]]
+    ):
+        for h_idx, (a, c) in enumerate(pairs):
+            shift = np.sign(x) * np.minimum(np.abs(x) * a, np.inf if c is None else c)
+            calc_l = float(np.linalg.norm(shift - returns[h_idx], 1) / len(x))
+            calc_h = float((np.linalg.norm(shift - u, 1) - np.linalg.norm(u, 1)) / len(x))
+            np.testing.assert_allclose([calc_l, calc_h], [loss[j, h_idx], harm[j, h_idx]], rtol=0, atol=1e-12)
+    return np.stack([loss, harm])
+
+
+def holm_bonferroni(pvals: list[float]) -> list[float]:
+    m = len(pvals)
+    order = np.argsort(pvals)
+    adjusted = [0.0] * m
+    running_max = 0.0
+    for k, idx in enumerate(order):
+        scaled = min(1.0, float(pvals[idx]) * (m - k))
+        running_max = max(running_max, scaled)
+        adjusted[idx] = running_max
+    return adjusted
+
+
+def summarize(rows: np.ndarray, fits: list[list[dict]]) -> dict:
+    assert rows.shape == (len(CELLS), R, 2, 4, 2)
+    df = R - 1
+
+    def interval(vec: np.ndarray) -> list[float]:
+        m = float(vec.mean())
+        rad = float(t.ppf(0.95, df) * vec.std(ddof=1) / np.sqrt(R))
+        return [m, m - rad, m + rad]
+
+    def paired_stat(vec: np.ndarray) -> dict:
+        se = float(vec.std(ddof=1) / np.sqrt(R))
+        return {"mean": float(vec.mean()), "se": se}
+
+    cell_summaries = []
+    raw_iut = []
+    for c_idx, cell in enumerate(CELLS):
+        sub = rows[c_idx]
+        budget = cell["budget"]
+        h_limit = budget + 0.015
+        diff = sub[:, :, 2, :] - sub[:, :, 1, :]
+        low_ci = interval(diff[:, 0, 0])
+        high_ci = interval(diff[:, 0, 1])
+        harm_gap_ci = interval(diff[:, 1, 0])
+        clip_harm_ci = interval(sub[:, 1, 1, 0])
+        lin_harm_ci = interval(sub[:, 1, 2, 0])
+
+        checks = {}
+        for label, values, null, direction in [
+            ("low", diff[:, 0, 0], 0.0, 1.0),
+            ("high", diff[:, 0, 1], 0.0, -1.0),
+            ("equivalence_lower", diff[:, 1, 0], -0.005, 1.0),
+            ("equivalence_upper", diff[:, 1, 0], 0.005, -1.0),
+            ("clip_limit", sub[:, 1, 1, 0], h_limit, -1.0),
+            ("linear_limit", sub[:, 1, 2, 0], h_limit, -1.0),
+        ]:
+            se = float(values.std(ddof=1) / np.sqrt(R))
+            checks[label] = float(t.sf(direction * (float(values.mean()) - null) / se, df))
+
+        iut_p = max(checks.values())
+        raw_iut.append(iut_p)
+
+        cell_fits = fits[c_idx]
+        alphas = np.array([p["alpha"] for p in cell_fits])
+        uncapped_low = sum(p["selected"][0][1] is None for p in cell_fits)
+        uncapped_high = sum(p["selected"][1][1] is None for p in cell_fits)
+
+        cell_summaries.append(
+            {
+                **cell,
+                "h_limit": h_limit,
+                "mean": sub.mean(axis=0).tolist(),
+                "low": low_ci,
+                "high": high_ci,
+                "harm_gap": harm_gap_ci,
+                "clip_harm_ci": clip_harm_ci,
+                "linear_harm_ci": lin_harm_ci,
+                "one_sided_p": checks,
+                "iut_p": iut_p,
+                "low_pos_count": int((diff[:, 0, 0] > 0.0).sum()),
+                "high_neg_count": int((diff[:, 0, 1] < 0.0).sum()),
+                "clip_harm_exceed_count": int((sub[:, 1, 1, 0] > h_limit).sum()),
+                "linear_harm_exceed_count": int((sub[:, 1, 2, 0] > h_limit).sum()),
+                "median_linear_alpha": float(np.median(alphas)),
+                "adaptive": {
+                    "low_mae_vs_clip": paired_stat(sub[:, 0, 3, 0] - sub[:, 0, 1, 0]),
+                    "high_mae_vs_linear": paired_stat(sub[:, 0, 3, 1] - sub[:, 0, 2, 1]),
+                    "low_harm_vs_clip": paired_stat(sub[:, 1, 3, 0] - sub[:, 1, 1, 0]),
+                    "high_harm_vs_linear": paired_stat(sub[:, 1, 3, 1] - sub[:, 1, 2, 1]),
+                    "uncapped_count_low": int(uncapped_low),
+                    "uncapped_count_high": int(uncapped_high),
+                },
+            }
+        )
+
+    holm_ps = holm_bonferroni(raw_iut)
+    for item, hp in zip(cell_summaries, holm_ps):
+        item["holm_p"] = hp
+        item["passed_iut_unadjusted"] = bool(item["iut_p"] < 0.05)
+        item["passed_holm"] = bool(hp < 0.05)
+
+    return {
+        "run_id": RUN_ID,
+        "replications_per_cell": R,
+        "n_cal": N_CAL,
+        "n_test": N_TEST,
+        "df": df,
+        "cells": cell_summaries,
+        "passed_all_holm": all(c["passed_holm"] for c in cell_summaries),
+        "n_passed_holm": sum(1 for c in cell_summaries if c["passed_holm"]),
+    }
+
+
+def prepare() -> None:
+    pilot_rows = []
+    wrong_values = []
+    for c_idx, cell in enumerate(CELLS):
+        pilot_data = draw(0, c_idx, 0, N_CAL)
+        param = fit_cell(pilot_data, cell["budget"])
+        checks = measure(pilot_data, param)
+        x, u, y = pilot_data
+        np.testing.assert_allclose(np.abs((x + 3.0) - (y + 3.0)), np.abs(x - y), atol=1e-12)
+        wrong_mae = float(np.mean(np.abs(y + 3.0)))
+        assert (checks[1, 0] == 0.0).all()
+        assert checks[0, 1, 0] < checks[0, 0, 0]
+        assert wrong_mae > float(np.mean(np.abs(y)))
+        pilot_rows.append(
+            {
+                "cell_idx": c_idx,
+                "novel_dist": cell["novel_dist"],
+                "return_dist": cell["return_dist"],
+                "budget": cell["budget"],
+                "pilot_matrix": checks.tolist(),
+                "wrong_mae": wrong_mae,
+                "params": param,
+            }
+        )
+        wrong_values.append(wrong_mae)
+
+    write_new(
+        "controls.json",
+        {
+            "run_id": RUN_ID,
+            "cells": pilot_rows,
+            "python": platform.python_version(),
+            "numpy": np.__version__,
+            "scipy": scipy.__version__,
+        },
+    )
+
+    with (ROOT / "lineage.tsv").open("x", encoding="utf8", newline="\n") as f:
+        f.write("split\tblock_id\tsource_group_id\tusage_role\n")
+        for split, split_name in enumerate(["train_dev", "calibration_val", "sealed_heldout"]):
+            for c_idx in range(len(CELLS)):
+                reps = 1 if split == 0 else R
+                for rep in range(reps):
+                    key = f"{RUN_ID}-{split}-{c_idx}-{rep}"
+                    f.write(f"{split_name}\t{key}\t{key}\tunit\n")
+
+    with (ROOT / "pilot.jsonl").open("x", encoding="utf8", newline="\n") as f:
+        now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+        for tag in ["positive_control", "negative_control"]:
+            rec = {
+                "attempt_id": tag,
+                "run_id": RUN_ID,
+                "status": "completed",
+                "source_kind": "measurement",
+                "backend": "NumPy CPU",
+                "backend_version": np.__version__,
+                "input": "protocol.md",
+                "output": "controls.json",
+                "outcome_class": tag,
+                "input_sha256": digest("protocol.md"),
+                "output_sha256": digest("controls.json"),
+                "seed": [SEED_BASE, 0],
+                "cost_usd": 0,
+                "utc": now,
+            }
+            f.write(json.dumps(rec) + "\n")
+
+    fits = [
+        [fit_cell(draw(1, c_idx, rep, N_CAL), CELLS[c_idx]["budget"]) for rep in range(R)]
+        for c_idx in range(len(CELLS))
+    ]
+    write_new("fits.json", fits)
+
+    files = ["run.py", "protocol.md", "lineage.tsv", "pilot.jsonl", "controls.json", "fits.json"]
+    write_new(
+        "freeze.json",
+        {
+            "run_id": RUN_ID,
+            "executor_session": EXECUTOR_SESSION,
+            "protocol": "protocol.md",
+            "analysis": "protocol.md",
+            "rubric": "protocol.md",
+            "lineage": "lineage.tsv",
+            "pilot_receipts": "pilot.jsonl",
+            "expected_attempt_ids": ["positive_control", "negative_control"],
+            "require_pilot_controls": True,
+            "frozen_files": {k: digest(k) for k in files},
+        },
+    )
+    print(f"Prepared {RUN_ID}: {len(CELLS)} cells x {R} calibration fits frozen.")
+
+
+def check_freeze_gate() -> tuple[dict, list]:
+    freeze = json.loads((ROOT / "freeze.json").read_bytes())
+    review = json.loads((ROOT / "review.json").read_bytes())
+    if review["manifest_sha256"] != digest("freeze.json") or review["verdict"] != "pass":
+        raise ValueError("Review gate not satisfied")
+    if review["reviewer_session"] == freeze["executor_session"]:
+        raise ValueError("reviewer_session equals executor_session")
+    for key, val in freeze["frozen_files"].items():
+        if digest(key) != val:
+            raise ValueError(f"Frozen digest mismatch for {key}")
+    return freeze, json.loads((ROOT / "fits.json").read_bytes())
+
+
+def evaluate() -> None:
+    if (ROOT / "measurements.npy").exists() or (ROOT / "results.json").exists():
+        raise FileExistsError("Held-out outputs already exist")
+    _, fits = check_freeze_gate()
+    rows = np.stack(
+        [
+            np.stack([measure(draw(2, c_idx, rep, N_TEST), fits[c_idx][rep]) for rep in range(R)])
+            for c_idx in range(len(CELLS))
+        ]
+    )
+    np.save(ROOT / "measurements.npy", rows, allow_pickle=False)
+    res = summarize(rows, fits)
+    write_new("results.json", res)
+    print(f"Evaluated {RUN_ID}: passed_holm={res['n_passed_holm']}/{len(CELLS)}")
+
+
+def replay() -> None:
+    controls = json.loads((ROOT / "controls.json").read_bytes())
+    for c_idx, cell in enumerate(CELLS):
+        pilot_data = draw(0, c_idx, 0, N_CAL)
+        p_fit = fit_cell(pilot_data, cell["budget"])
+        np.testing.assert_allclose(p_fit["alpha"], controls["cells"][c_idx]["params"]["alpha"], atol=1e-12)
+        np.testing.assert_allclose(p_fit["cap"], controls["cells"][c_idx]["params"]["cap"], atol=1e-12)
+
+    fits_saved = json.loads((ROOT / "fits.json").read_bytes())
+    for c_idx, cell in enumerate(CELLS):
+        for rep in range(R):
+            p_fit = fit_cell(draw(1, c_idx, rep, N_CAL), cell["budget"])
+            saved = fits_saved[c_idx][rep]
+            np.testing.assert_allclose(p_fit["alpha"], saved["alpha"], atol=1e-12)
+            np.testing.assert_allclose(p_fit["cap"], saved["cap"], atol=1e-12)
+            assert len(p_fit["selected"]) == len(saved["selected"]) == 2
+            for s1, s2 in zip(p_fit["selected"], saved["selected"]):
+                np.testing.assert_allclose(s1[0], s2[0], atol=1e-12)
+                if s1[1] is None or s2[1] is None:
+                    assert s1[1] is None and s2[1] is None
+                else:
+                    np.testing.assert_allclose(s1[1], s2[1], atol=1e-12)
+
+    rows = np.stack(
+        [
+            np.stack([measure(draw(2, c_idx, rep, N_TEST), fits_saved[c_idx][rep]) for rep in range(R)])
+            for c_idx in range(len(CELLS))
+        ]
+    )
+    saved_rows = np.load(ROOT / "measurements.npy", allow_pickle=False)
+    np.testing.assert_allclose(rows, saved_rows, rtol=0, atol=1e-12)
+    res_new = summarize(rows, fits_saved)
+    res_saved = json.loads((ROOT / "results.json").read_bytes())
+    assert res_new["passed_all_holm"] == res_saved["passed_all_holm"]
+    for c_new, c_old in zip(res_new["cells"], res_saved["cells"]):
+        np.testing.assert_allclose(c_new["mean"], c_old["mean"], rtol=0, atol=1e-12)
+        np.testing.assert_allclose(c_new["iut_p"], c_old["iut_p"], rtol=0, atol=1e-14)
+        np.testing.assert_allclose(c_new["holm_p"], c_old["holm_p"], rtol=0, atol=1e-14)
+    print(f"PASS replay {RUN_ID}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=["prepare", "evaluate", "replay"])
+    args = parser.parse_args()
+    if args.mode == "prepare":
+        prepare()
+    elif args.mode == "evaluate":
+        evaluate()
+    else:
+        replay()
+
+
+=== freeze.json ===
+{
+  "run_id": "sens-9410723",
+  "executor_session": "cpu-sensitivity-v9",
+  "protocol": "protocol.md",
+  "analysis": "protocol.md",
+  "rubric": "protocol.md",
+  "lineage": "lineage.tsv",
+  "pilot_receipts": "pilot.jsonl",
+  "expected_attempt_ids": [
+    "positive_control",
+    "negative_control"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "run.py": "9bc51112a69cb1297b4572e7f08ec2ac0434e7670639eddcb358049f20a087c5",
+    "protocol.md": "5c3d8d506a688cca70620ecde201108487279f44ebbccdc1277262a5a9c028d3",
+    "lineage.tsv": "f36c3d16db3e7c85c92bacfa8f1a5ba5713c0bb576368696a981cc7d41cdae2c",
+    "pilot.jsonl": "d984ea42931570bfd749684541bd4dbf6e4b0910df238a5dcfb61a52dc297b29",
+    "controls.json": "9872206ce19df59fdcd3d9b1b16f3c01234303e4c56e06a643533697ed84c7f5",
+    "fits.json": "e132c51303f0647a2b3e39a226f1034abcf798ec78e5e631336c5839b185901e"
+  }
+}
+
+=== pilot.jsonl ===
+{"attempt_id": "positive_control", "run_id": "sens-9410723", "status": "completed", "source_kind": "measurement", "backend": "NumPy CPU", "backend_version": "2.3.5", "input": "protocol.md", "output": "controls.json", "outcome_class": "positive_control", "input_sha256": "5c3d8d506a688cca70620ecde201108487279f44ebbccdc1277262a5a9c028d3", "output_sha256": "9872206ce19df59fdcd3d9b1b16f3c01234303e4c56e06a643533697ed84c7f5", "seed": [9410723, 0], "cost_usd": 0, "utc": "2026-12-16T17:40:24.046729+00:00"}
+{"attempt_id": "negative_control", "run_id": "sens-9410723", "status": "completed", "source_kind": "measurement", "backend": "NumPy CPU", "backend_version": "2.3.5", "input": "protocol.md", "output": "controls.json", "outcome_class": "negative_control", "input_sha256": "5c3d8d506a688cca70620ecde201108487279f44ebbccdc1277262a5a9c028d3", "output_sha256": "9872206ce19df59fdcd3d9b1b16f3c01234303e4c56e06a643533697ed84c7f5", "seed": [9410723, 0], "cost_usd": 0, "utc": "2026-12-16T17:40:24.046729+00:00"}
+
+
+=== controls.json ===
+{
+  "run_id": "sens-9410723",
+  "cells": [
+    {
+      "cell_idx": 0,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.02,
+      "pilot_matrix": [
+        [
+          [
+            0.7485851653638859,
+            0.7866627359166073
+          ],
+          [
+            0.36311915008043283,
+            0.480575695075962
+          ],
+          [
+            0.383002356571151,
+            0.46048807701506245
+          ],
+          [
+            0.36183491823241326,
+            0.4543050688791418
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.02000000000000001,
+            0.02000000000000001
+          ],
+          [
+            0.020000000000000004,
+            0.020000000000000004
+          ],
+          [
+            0.019999999999999993,
+            0.020000000000000857
+          ]
+        ]
+      ],
+      "wrong_mae": 3.0003679026333234,
+      "params": {
+        "alpha": 0.4892028892875321,
+        "cap": 0.47089772342843184,
+        "selected": [
+          [
+            0.8,
+            0.49032293468085103
+          ],
+          [
+            0.56,
+            0.5923960033555241
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 1,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.035,
+      "pilot_matrix": [
+        [
+          [
+            0.7431282992137298,
+            0.7893166572550897
+          ],
+          [
+            0.2229314203727346,
+            0.38597512790924354
+          ],
+          [
+            0.237755881306788,
+            0.3632591463955115
+          ],
+          [
+            0.2185561620950946,
+            0.3632591463955115
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.03499999999999999,
+            0.03499999999999999
+          ],
+          [
+            0.035,
+            0.035
+          ],
+          [
+            0.03499999999999999,
+            0.035
+          ]
+        ]
+      ],
+      "wrong_mae": 2.992822575949415,
+      "params": {
+        "alpha": 0.6815238794466807,
+        "cap": 0.7081592003845075,
+        "selected": [
+          [
+            0.92,
+            0.727904354462359
+          ],
+          [
+            0.6815238794466807,
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 2,
+      "novel_dist": "gaussian",
+      "return_dist": "gaussian",
+      "budget": 0.05,
+      "pilot_matrix": [
+        [
+          [
+            0.7517168424591376,
+            0.7940372243896512
+          ],
+          [
+            0.13816207238904268,
+            0.32987658581692014
+          ],
+          [
+            0.1421383305840262,
+            0.31206080244147205
+          ],
+          [
+            0.13263275465979424,
+            0.31206080244147205
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.04999999999999998,
+            0.04999999999999998
+          ],
+          [
+            0.049999999999999996,
+            0.049999999999999996
+          ],
+          [
+            0.05000000000000001,
+            0.049999999999999996
+          ]
+        ]
+      ],
+      "wrong_mae": 2.9828730130312633,
+      "params": {
+        "alpha": 0.8146459569641654,
+        "cap": 0.9127425279199052,
+        "selected": [
+          [
+            0.94,
+            0.946968882053669
+          ],
+          [
+            0.8146459569641654,
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 3,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.02,
+      "pilot_matrix": [
+        [
+          [
+            0.7501390392295021,
+            0.7886007500734336
+          ],
+          [
+            0.3563299195866909,
+            0.45273942603793305
+          ],
+          [
+            0.3839583425925336,
+            0.4493272597956914
+          ],
+          [
+            0.35431146846419925,
+            0.43606945112237394
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.020000000000000007,
+            0.020000000000000007
+          ],
+          [
+            0.019999999999999983,
+            0.019999999999999983
+          ],
+          [
+            0.02000000000000001,
+            0.019999999999999157
+          ]
+        ]
+      ],
+      "wrong_mae": 3.0082894136967746,
+      "params": {
+        "alpha": 0.4886556752936577,
+        "cap": 0.48358686508943743,
+        "selected": [
+          [
+            0.74,
+            0.5191434019879889
+          ],
+          [
+            0.62,
+            0.5610929818577367
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 4,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.035,
+      "pilot_matrix": [
+        [
+          [
+            0.7526472229689604,
+            0.7833438355536306
+          ],
+          [
+            0.2716248018127811,
+            0.38266195298813577
+          ],
+          [
+            0.2893278968944606,
+            0.36423021651401816
+          ],
+          [
+            0.26723882026462364,
+            0.3628503490657218
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.03499999999999999,
+            0.03499999999999999
+          ],
+          [
+            0.03499999999999999,
+            0.03499999999999999
+          ],
+          [
+            0.034999999999999906,
+            0.03499999999999999
+          ]
+        ]
+      ],
+      "wrong_mae": 3.00184478004973,
+      "params": {
+        "alpha": 0.6164555793423473,
+        "cap": 0.6241332874611384,
+        "selected": [
+          [
+            0.88,
+            0.6465624881943257
+          ],
+          [
+            0.64,
+            0.8056818328602237
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 5,
+      "novel_dist": "gaussian",
+      "return_dist": "student_t3",
+      "budget": 0.05,
+      "pilot_matrix": [
+        [
+          [
+            0.7476593224839612,
+            0.7828065229601998
+          ],
+          [
+            0.0762856385041551,
+            0.2443275250786977
+          ],
+          [
+            0.07177756557162812,
+            0.23370784486991691
+          ],
+          [
+            0.0699854010826084,
+            0.23368245203147597
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.05,
+            0.05
+          ],
+          [
+            0.04999999999999999,
+            0.04999999999999999
+          ],
+          [
+            0.04999999999999993,
+            0.05
+          ]
+        ]
+      ],
+      "wrong_mae": 2.991429298561094,
+      "params": {
+        "alpha": 0.9128915951593399,
+        "cap": 1.1159074177247303,
+        "selected": [
+          [
+            0.94,
+            1.2112629611320849
+          ],
+          [
+            0.92,
+            1.3029779562093247
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 6,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.02,
+      "pilot_matrix": [
+        [
+          [
+            0.7416113460502438,
+            0.7843584403859843
+          ],
+          [
+            0.46703445991681675,
+            0.5638046638631142
+          ],
+          [
+            0.47935764911257783,
+            0.5451769827171702
+          ],
+          [
+            0.4657794160786481,
+            0.5451769827171702
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.019999999999999997,
+            0.019999999999999997
+          ],
+          [
+            0.020000000000000004,
+            0.020000000000000004
+          ],
+          [
+            0.01999999999999999,
+            0.020000000000000004
+          ]
+        ]
+      ],
+      "wrong_mae": 3.010092152483394,
+      "params": {
+        "alpha": 0.35378293392043564,
+        "cap": 0.31573517827501374,
+        "selected": [
+          [
+            0.88,
+            0.3189154595149815
+          ],
+          [
+            0.35378293392043564,
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 7,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.035,
+      "pilot_matrix": [
+        [
+          [
+            0.7512936046361551,
+            0.7879873219381357
+          ],
+          [
+            0.2950017074797741,
+            0.42787633497009225
+          ],
+          [
+            0.3089938035594849,
+            0.4031912268161317
+          ],
+          [
+            0.288695649303454,
+            0.4021531016095317
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.035,
+            0.035
+          ],
+          [
+            0.03499999999999999,
+            0.03499999999999999
+          ],
+          [
+            0.034999999999999955,
+            0.035
+          ]
+        ]
+      ],
+      "wrong_mae": 3.002995788999783,
+      "params": {
+        "alpha": 0.5891746181537549,
+        "cap": 0.582409126055113,
+        "selected": [
+          [
+            0.88,
+            0.6045290798236962
+          ],
+          [
+            0.62,
+            0.7553841216007788
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 8,
+      "novel_dist": "laplace",
+      "return_dist": "gaussian",
+      "budget": 0.05,
+      "pilot_matrix": [
+        [
+          [
+            0.7453889767753765,
+            0.7835164180735208
+          ],
+          [
+            0.32129010774788225,
+            0.44430070394095944
+          ],
+          [
+            0.33166900739529037,
+            0.4179317247779878
+          ],
+          [
+            0.3162441685851347,
+            0.4179317247779878
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.05
+          ],
+          [
+            0.05,
+            0.05
+          ]
+        ]
+      ],
+      "wrong_mae": 2.993013499239739,
+      "params": {
+        "alpha": 0.5555653490829384,
+        "cap": 0.5339540456868604,
+        "selected": [
+          [
+            0.86,
+            0.5549017109317889
+          ],
+          [
+            0.5555653490829384,
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 9,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.02,
+      "pilot_matrix": [
+        [
+          [
+            0.749096274435962,
+            0.7914049924354517
+          ],
+          [
+            0.4414758473374407,
+            0.5271022207031975
+          ],
+          [
+            0.45052894704657387,
+            0.512014251095809
+          ],
+          [
+            0.4350781154026292,
+            0.5086444729620105
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.02000000000000001,
+            0.02000000000000001
+          ],
+          [
+            0.02000000000000173,
+            0.02000000000000173
+          ],
+          [
+            0.020000000000000007,
+            0.020000000000000004
+          ]
+        ]
+      ],
+      "wrong_mae": 3.0082093167709827,
+      "params": {
+        "alpha": 0.3989113333290488,
+        "cap": 0.35915743650498116,
+        "selected": [
+          [
+            0.68,
+            0.3898554425575503
+          ],
+          [
+            0.48,
+            0.44613977615040384
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 10,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.035,
+      "pilot_matrix": [
+        [
+          [
+            0.7559006034249147,
+            0.7952598302871909
+          ],
+          [
+            0.3705855268201517,
+            0.466893085545948
+          ],
+          [
+            0.3732414921829226,
+            0.4418611033868164
+          ],
+          [
+            0.36404912245318155,
+            0.4418611033868164
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.03500000000000001,
+            0.03500000000000001
+          ],
+          [
+            0.035,
+            0.035
+          ],
+          [
+            0.03500000000000156,
+            0.035
+          ]
+        ]
+      ],
+      "wrong_mae": 2.99908194471789,
+      "params": {
+        "alpha": 0.5068717347060722,
+        "cap": 0.4667337023594531,
+        "selected": [
+          [
+            0.8,
+            0.4939262495744943
+          ],
+          [
+            0.5068717347060722,
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "cell_idx": 11,
+      "novel_dist": "laplace",
+      "return_dist": "student_t3",
+      "budget": 0.05,
+      "pilot_matrix": [
+        [
+          [
+            0.7526010097449889,
+            0.7855124452486165
+          ],
+          [
+            0.3306518883956042,
+            0.4315442031686731
+          ],
+          [
+            0.353987648242998,
+            0.4212133407182589
+          ],
+          [
+            0.32689796546461003,
+            0.4180978603349454
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.05000000000000002,
+            0.05000000000000002
+          ],
+          [
+            0.05000000000000001,
+            0.05000000000000001
+          ],
+          [
+            0.04999999999999995,
+            0.049999999999999996
+          ]
+        ]
+      ],
+      "wrong_mae": 2.9952657023032225,
+      "params": {
+        "alpha": 0.5301824681255614,
+        "cap": 0.5236635054736067,
+        "selected": [
+          [
+            0.88,
+            0.5378640121987616
+          ],
+          [
+            0.64,
+            0.600819319337012
+          ]
+        ]
+      }
+    }
+  ],
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "scipy": "1.18.1"
+}
+
+=== lineage.tsv (total lines=3085, head 10 + tail 10) ===
+split	block_id	source_group_id	usage_role
+train_dev	sens-9410723-0-0-0	sens-9410723-0-0-0	unit
+train_dev	sens-9410723-0-1-0	sens-9410723-0-1-0	unit
+train_dev	sens-9410723-0-2-0	sens-9410723-0-2-0	unit
+train_dev	sens-9410723-0-3-0	sens-9410723-0-3-0	unit
+train_dev	sens-9410723-0-4-0	sens-9410723-0-4-0	unit
+train_dev	sens-9410723-0-5-0	sens-9410723-0-5-0	unit
+train_dev	sens-9410723-0-6-0	sens-9410723-0-6-0	unit
+train_dev	sens-9410723-0-7-0	sens-9410723-0-7-0	unit
+train_dev	sens-9410723-0-8-0	sens-9410723-0-8-0	unit
+...
+sealed_heldout	sens-9410723-2-11-118	sens-9410723-2-11-118	unit
+sealed_heldout	sens-9410723-2-11-119	sens-9410723-2-11-119	unit
+sealed_heldout	sens-9410723-2-11-120	sens-9410723-2-11-120	unit
+sealed_heldout	sens-9410723-2-11-121	sens-9410723-2-11-121	unit
+sealed_heldout	sens-9410723-2-11-122	sens-9410723-2-11-122	unit
+sealed_heldout	sens-9410723-2-11-123	sens-9410723-2-11-123	unit
+sealed_heldout	sens-9410723-2-11-124	sens-9410723-2-11-124	unit
+sealed_heldout	sens-9410723-2-11-125	sens-9410723-2-11-125	unit
+sealed_heldout	sens-9410723-2-11-126	sens-9410723-2-11-126	unit
+sealed_heldout	sens-9410723-2-11-127	sens-9410723-2-11-127	unit

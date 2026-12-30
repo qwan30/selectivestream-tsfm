@@ -1,0 +1,13 @@
+Fresh OpenAI blind-review attempt
+
+Command
+`py -3.12 review/run_final_blind.py --round r23-openai --only openai`
+
+Measured result
+- Staging succeeded for the current PDF and supplement.
+- The configured Codex backend failed before review generation with HTTP 401 `token_revoked`.
+- Error reported that the access token could not be refreshed because the refresh token was revoked.
+- No reviewer verdict or approval was produced.
+
+Disposition
+ENV-FINAL-BLIND-AUTH remains OPEN. Repeated local retries cannot create a valid OAuth session.

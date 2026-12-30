@@ -1,0 +1,36 @@
+before	py -3.12 revisions/v9r27/run.py check	1	be91f707d1775e5730b3da15b66ce8b4eaf2a03ddce526c3bcc027d259a0f9de	inspect
+baseline	py -3.12 revisions/v9r27/run.py check	0	93a486c68fb6f47864ba8b0a0049b4f752550de927230cef5c07253400d4fa04	ran
+comparator	lake comparator --paranoid	1	0191ecde4e90476e76c3270bce2cd6a0948cd882317eece2b8c7f7a6372944b0	inspect
+tables	py -3.12 -B scripts/tables.py	0	99bfca2eec790a8991e77c559460f640aadddbe0eadf47609116225796417b1f	ran
+metrics	py -3.12 -B scripts/metrics.py	0	ac194dc7b13524366cf28a6ffc7f3b4a5b92c999c7260c10720d11a809680f3f	ran
+base	py -3.12 scripts/check.py af8933678f64d78082736e0b615b2b1fafbe9ec6bc16a487fcc4cc15c4a1289a	1	2f21c8841b6ace1f1550d6f6cf96baab759cc403f493e2d5c3f16f389238590c	inspect
+freeze	spec_lock.py create . (paths in SPEC_LOCK.json)	0	0A5C424415C43D88437BA51F74DFBE73F06F4D61EDBCD5A741480683FF5FDA0A	retain
+regression	py -3.12 -B revisions/v9r27/regression.py	0	48e5bfe43b576d126d66932f1153a9dda3e5505e316000e400ab5ccb16bfd9bd	ran
+partial	spec_lock.py create . (paths in PARTIAL_LOCK.json)	0	23671B9EF4F4A91F44172B6882B4B269F58B0BD00D74039A04768C435899D56B	retain
+regression_R5	py -3.12 -B revisions/v9r27/regression_R5.py	0	40b4545e3ea188935cd8d1d9b483496ce72f999e91bce5d08e4778eeeb97505f	ran
+steps-dev	lake env lean revisions/v9r27/StepsDev.lean	1	7da5946ff4f7bb0e113af3e191390bbed15d421db4f44ac7fe2e6033b6711ba5	inspect
+R5freeze	spec_lock.py create . (paths in R5_LOCK.json)	0	87753248362B0B7AF5E2B5F5D313854F15373CDDE086EF84725D74C777AC64F3	retain
+optimized	py -3.12 -O -B revisions/v9r27/grade_R5.py ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103	1	620679b51864af47138449cab35128eda3d6cf508758667a1c403387c92a4b6e	inspect
+lineage	py -3.12 -B revisions/v9r27/lineage.py	0	7202e4d96515c9252a7accb0407b545eae5ac1523de8cf191cff9ef1fbd1f014	ran
+secondary	py -3.12 -B revisions/v9r27/secondary.py	1	8b57595e6c59d52dcb15d9e475f6a01e2d550aeb26f52d643df7cffd55fff054	inspect
+paired	py -3.12 -B revisions/v9r27/paired.py	0	4c1b9bd26b82c055c919fba783e43d4e23f3d134036f5329b5b35d0ac6adf021	ran
+references	py -3.12 -B revisions/v9r27/references.py	0	e75e82a705973bef436ff58543e92a8a9ee240efcd75c2c077e201dd6e3976ce	ran
+field	py -3.12 -B revisions/v9r27/field.py	0	5f0e4641e4c1d3bae2fbb4535c5651e8de562ecc476f627159e8d6d3f8f20766	ran
+abstracts	py -3.12 -B revisions/v9r27/abstracts.py	0	153e07696ab29b11ccd92c1da4b7ad156e25296da7a4b1899b866216aeaee727	ran
+passages	py -3.12 -B revisions/v9r27/passages.py	0	65199968ef258e4b57da27e7ceb84516db3531a95e6e68c126bf82e107b85d59	ran
+R5	py -3.12 -B -u revisions/v9r27/grade_R5.py 	0		inspect
+R5-log-receipt	py -3.12 -B -u revisions/v9r27/grade_R5.py ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103	0	07526FF8A9BA028B3397B8348F5E35A6CFB7337E5B073D0B751A86D0FC525E90	R5.log replaces incomplete watch hash record
+quadrature	py -3.12 -B revisions/v9r27/quadrature.py	0	5db8a7b5fbb8ea5a024e7a82fb6058846b2a4c1df86070eab8ca46ea77f8202e	ran
+preflight	py -3.12 -B revisions/v9r27/publish.py --preflight	0	03c5abb18b68d322a9775f90a36fe6c3378d2f707d6069e1423bee69633fc7dd	ran
+skilltest	py -3.12 -B C:/Users/NITRO/.codex/skills/lean-paper-audit/scripts/self_test.py	0	5e7abc8ba664f20d9d33bd27e525dacd39054df88b69e0773f8f8eeb007a2758	ran
+R5lock	py -3.12 -B C:/Users/NITRO/.codex/skills/lean-paper-audit/scripts/spec_lock.py verify . revisions/v9r27/R5_LOCK.json --expected-digest ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103	0	ecacbb3fab9517fd87a4fa17a1f91d58f823e16a3e6ee5bb35295b7743068839	ran
+versions	py -3.12 --version	0	6a5d9f6462ca5dfc6788cfd216ba579fffd7875776ab9d9b35659be78858f73a	ran
+lean	lean --version	0	ac45440c370c2409c4fda2e1693aa1f1354989a0bcf1563ee3133bb006806400	ran
+lake	lake --version	0	dc1f8f58960933047871f7df82c5de73ea0f705617e101b7dd9413a418a2195d	ran
+provenance	py -3.12 -B revisions/v9r27/provenance.py	0	d2ac0cd3c1f79c43cf971e9f2c7fcc0f7b536714373b837ccbc55c70b18ac014	ran
+extracts	py -3.12 -B revisions/v9r27/extracts.py	0	b3272d35607ddeb543447edb5c83113ab36ce0745c648c151b6da35e9a10d362	ran
+publish	py -3.12 -B revisions/v9r27/publish.py 5191835d43a1b3164a112f3b5ee03f01633a1556d1c08c51c131a4f39a756157 d604e9b348a8ead5cfc0aff1a5d8ba14913a8f77f2d853f4fe0ed38bb46db3c3	0	a29b0649dc29337063f8e322e15c3c1bdd25cb29f02001c5b6c42b3f90d39535	ran
+report_gate	py -3.12 -B C:/Users/NITRO/.codex/skills/lean-paper-audit/scripts/report_gate.py revisions/v9r27/registry.json revisions/v9r27/report.json	0	c1589e8a46ccf1fac69a43716f9aaf1cf348991160317a87be896e3ffcafba67	ran
+after	py -3.12 -B revisions/v9r27/run.py check	0	93a486c68fb6f47864ba8b0a0049b4f752550de927230cef5c07253400d4fa04	ran
+workflow	node C:/Users/NITRO/.gemini/scripts/toy-cart.mjs --record-outcome --workflow research --verdict inconclusive --iterations 5 --reverts 0	0	38251c6136a34c2a630c0020976542323f0865b839473ae837615a64fa8a1dfb	ran
+finish	py -3.12 -B revisions/v9r27/finish.py	0	533e2939caf9bce6bf6f795924d6a09b3337645b58039bb99e1e0d7d126dc5f8	ran

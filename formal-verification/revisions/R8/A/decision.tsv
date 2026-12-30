@@ -1,0 +1,7 @@
+step	exit	decision	command
+source	0	SEALED	Get-Content sign-bound.tex 30–46 symmetric-novel.tex 34–38; Get-FileHash source.md and both TeX inputs
+pre	0	ACCEPT	Get-Content Pair.lean PairAudit.lean map.md B/source.md ../../extension/Decisions.lean 27–40; Get-FileHash per pre-input.csv
+initial	0	STATIC	Get-Content PairProof.lean runner.py grade.py; rg Mathlib MeasureTheory toMeasurable_ae_eq, indicator_of_not_mem, integral_indicator; Select-String dev01.log; initial.csv later.csv
+locked	0	STATIC	PYTHONUTF8=1 py -3.12 A/verify.py; A/verify.log
+main	0	REVIEW	PYTHONUTF8=1 py -3.12 -B A/checklog.py clean.log decision.tsv; A/main.log
+replay	0	REVIEW	PYTHONUTF8=1 py -3.12 -B A/checklog.py B/grade.log B/replay.tsv; A/replay.log

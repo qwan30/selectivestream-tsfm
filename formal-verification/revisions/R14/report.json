@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "C001",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.signBound"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C002",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.pairExample"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C003",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/clean.log, ../R12/../R11/../R10/B/grade.log, ../R12/../R11/../R10/A/final.md, ../R12/../R11/../R10/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.clipped",
+      "Proof.capped"
+    ],
+    "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+    "review_A": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/A/final.md"
+    },
+    "review_B": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/B/final.md"
+    }
+  },
+  {
+    "id": "C004",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/clean.log, ../R12/../R11/../R10/B/grade.log, ../R12/../R11/../R10/A/final.md, ../R12/../R11/../R10/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.posterior"
+    ],
+    "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+    "review_A": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/A/final.md"
+    },
+    "review_B": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/B/final.md"
+    }
+  },
+  {
+    "id": "C005",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.full"
+    ],
+    "revision": "9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989",
+    "review_A": {
+      "revision": "9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/A/final.md"
+    },
+    "review_B": {
+      "revision": "9246e6edefa6b0f8cf13a9041128633b084be8e1de5a265936b10aaa9d187989",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/B/final.md"
+    }
+  },
+  {
+    "id": "C006",
+    "fidelity": "AMBIGUOUS",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "INVALID_STEP",
+    "empirical": "INCONCLUSIVE",
+    "review": "OPEN",
+    "overall": "PARTIAL",
+    "evidence": "clean.log, B/grade.log, A/final.md, B/final.md",
+    "material_findings_open": 1,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.unimodal",
+      "Proof.globalLoad"
+    ],
+    "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+    "review_A": {
+      "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+      "disposition": "ACCEPT_TYPED_VARIANTS_ONLY",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+      "disposition": "ACCEPT_TYPED_VARIANTS_ONLY",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C007",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "clean.log, B/grade.log, A/final.md, B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.optimum"
+    ],
+    "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+    "review_A": {
+      "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+      "disposition": "CLOSED",
+      "evidence": "A/final.md"
+    },
+    "review_B": {
+      "revision": "1e8f9b8970c876d53f4431540062d42801840aad4dea15346c76065948596db7",
+      "disposition": "CLOSED",
+      "evidence": "B/final.md"
+    }
+  },
+  {
+    "id": "C008",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C009",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C010",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C011",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C012",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C013",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C014",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.minimax"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C015",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/clean.log, ../R12/../R11/B/grade.log, ../R12/../R11/A/final.md, ../R12/../R11/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.quant"
+    ],
+    "revision": "f8e2c4de2d920691ea076158186ba009b847cf4c1fcd13d55fc7ca74906595b5",
+    "review_A": {
+      "revision": "f8e2c4de2d920691ea076158186ba009b847cf4c1fcd13d55fc7ca74906595b5",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/A/final.md"
+    },
+    "review_B": {
+      "revision": "f8e2c4de2d920691ea076158186ba009b847cf4c1fcd13d55fc7ca74906595b5",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/B/final.md"
+    }
+  },
+  {
+    "id": "C016",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C017",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C018",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C019",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C020",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C021",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C022",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C023",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C024",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C025",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C026",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c026"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C027",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c027"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C028",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c028"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C029",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c029"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C030",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c030"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C031",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c031"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C032",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c032"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C033",
+    "fidelity": "AMBIGUOUS",
+    "proof": "REFUTED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "REFUTED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/CORRECTED_SPEC.md, ../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/regression_R5.log",
+    "counterexample_evidence": "../../counterexamples/README.md + ../v9r27/regression_R5.log",
+    "original_premises_checked": true
+  },
+  {
+    "id": "C034",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C035",
+    "fidelity": "AMBIGUOUS",
+    "proof": "REFUTED",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "REFUTED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/CORRECTED_SPEC.md, ../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/regression_R5.log",
+    "counterexample_evidence": "../../counterexamples/README.md + ../v9r27/regression_R5.log",
+    "original_premises_checked": true
+  },
+  {
+    "id": "C036",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "NOT_REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C037",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "NOT_REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C038",
+    "fidelity": "AMBIGUOUS",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C039",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.c039"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C040",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.single"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C041",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C042",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/clean.log, ../R12/../R11/../R10/B/grade.log, ../R12/../R11/../R10/A/final.md, ../R12/../R11/../R10/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.endpoints",
+      "Proof.clipped"
+    ],
+    "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+    "review_A": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/A/final.md"
+    },
+    "review_B": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/B/final.md"
+    }
+  },
+  {
+    "id": "C043",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C044",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/clean.log, ../R12/B/grade.log, ../R12/A/final.md, ../R12/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.gaussianOffset"
+    ],
+    "revision": "f9168c7f6bef138048d16da9d548a1909d22ea7049a442e63197f177b641f6ca",
+    "review_A": {
+      "revision": "f9168c7f6bef138048d16da9d548a1909d22ea7049a442e63197f177b641f6ca",
+      "disposition": "CLOSED",
+      "evidence": "../R12/A/final.md"
+    },
+    "review_B": {
+      "revision": "f9168c7f6bef138048d16da9d548a1909d22ea7049a442e63197f177b641f6ca",
+      "disposition": "CLOSED",
+      "evidence": "../R12/B/final.md"
+    }
+  },
+  {
+    "id": "C045",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C046",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C047",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C048",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C049",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C050",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.shift"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  },
+  {
+    "id": "C051",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C052",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.mix"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C053",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C054",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C055",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C056",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/clean.log, ../R12/../R11/../R10/../R9/B/grade.log, ../R12/../R11/../R10/../R9/A/final.md, ../R12/../R11/../R10/../R9/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.gaussianCost"
+    ],
+    "revision": "1cba9b56293256937343f253e02815aad1a83ba44e5659d0e015a5e0b66b6b5c",
+    "review_A": {
+      "revision": "1cba9b56293256937343f253e02815aad1a83ba44e5659d0e015a5e0b66b6b5c",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/A/final.md"
+    },
+    "review_B": {
+      "revision": "1cba9b56293256937343f253e02815aad1a83ba44e5659d0e015a5e0b66b6b5c",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/B/final.md"
+    }
+  },
+  {
+    "id": "C057",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "INCONCLUSIVE",
+    "review": "BLOCKED",
+    "overall": "BLOCKED",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C058",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C059",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C060",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.bins"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C061",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/clean.log, ../R12/../R11/../R10/../R9/../R8/B/grade.log, ../R12/../R11/../R10/../R9/../R8/A/final.md, ../R12/../R11/../R10/../R9/../R8/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.pairOptimal"
+    ],
+    "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+    "review_A": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/A/final.md"
+    },
+    "review_B": {
+      "revision": "96b146b87688e459b494dde3d650b46473bfa29902cfe35b421127473e6f041e",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/B/final.md"
+    }
+  },
+  {
+    "id": "C062",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "REPRODUCED",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C063",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/clean.log, ../R12/../R11/../R10/B/grade.log, ../R12/../R11/../R10/A/final.md, ../R12/../R11/../R10/B/final.md",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.constrained"
+    ],
+    "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+    "review_A": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/A/final.md"
+    },
+    "review_B": {
+      "revision": "000b9450903892d5d5bb4f14b4d7d868715180562b8f0d5535512318739b5282",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/B/final.md"
+    }
+  },
+  {
+    "id": "C064",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C065",
+    "fidelity": "NOT_REVIEWED",
+    "proof": "NOT_APPLICABLE",
+    "original_argument": "NOT_CHECKED",
+    "empirical": "PARTIAL",
+    "review": "BLOCKED",
+    "overall": "PARTIAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/EMPIRICAL.md"
+  },
+  {
+    "id": "C066",
+    "fidelity": "VERIFIED",
+    "proof": "KERNEL_VERIFIED",
+    "original_argument": "ALTERNATIVE_PROOF",
+    "empirical": "INCONCLUSIVE",
+    "review": "CLOSED",
+    "overall": "VERIFIED_FORMAL",
+    "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/clean.log, ../R12/../R11/../R10/../R9/../R8/../R6/B/grade.log, ../R12/../R11/../R10/../R9/../R8/../R6/A/final.md, ../R12/../R11/../R10/../R9/../R8/../R6/B/final.md",
+    "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+    "material_findings_open": 0,
+    "assurance": "TRUSTED_TYPED_FALLBACK",
+    "axiom_audit": "PASS",
+    "lock_match": true,
+    "declarations": [
+      "Proof.branches"
+    ],
+    "review_A": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/A/final.md"
+    },
+    "review_B": {
+      "revision": "ef084800007a33a99836e4dd01e3317147de03871f23dd8d54d232c304db5103",
+      "disposition": "CLOSED",
+      "evidence": "../R12/../R11/../R10/../R9/../R8/../R6/../v9r27/B/final.md"
+    }
+  }
+]

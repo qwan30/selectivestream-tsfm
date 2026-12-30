@@ -1,0 +1,9 @@
+step	decision	evidence
+1	reject initial proof	evidence/build.log
+2	keep explicit positive denominator steps	evidence/build2.log
+3	discard contaminated fixture comparison	evidence/invalid-fixture-run.log
+4	keep isolated sampler comparison	evidence/metrics.log
+5	keep independent clean rebuild	evidence/reviewer_B/lean-final.log
+6	keep zero rejection and table checks	evidence/tables.log
+7	keep expected stability proof	evidence/stability.log
+8	keep C066 only, C005 remains unproved	evidence/branches.log

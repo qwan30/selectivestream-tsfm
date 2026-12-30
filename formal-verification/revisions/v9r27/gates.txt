@@ -1,0 +1,5 @@
+C005 Candidate.C005 Proof.full FullAudit.lean
+C040 Revision.C040 Proof.single SingleAudit.lean
+C050 Revision.C050 Proof.shift ShiftAudit.lean
+Allowed propext Classical.choice Quot.sound
+Only exact typed examples and matching transitive axiom records in clean builds. No substitution. Incomplete targets receive no proof credit. Retain pinned cache and old V2 checker with parent locks. Hash statement, imported definitions and grading modules before/after. Negative controls must fail for the expected reason. No closure without two reviews of same revision. Historical repairs counted conservatively as four (algebra, analysis, stability, branches). One combined repair round remains. No edits to original inputs. Use evidence/protocol.txt.

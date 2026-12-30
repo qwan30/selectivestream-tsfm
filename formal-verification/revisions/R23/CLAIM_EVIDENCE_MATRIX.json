@@ -1,0 +1,1176 @@
+{
+  "revision": "R23",
+  "parent_revision": "R22",
+  "source_registry": "../R14/registry.json",
+  "claim_count": 66,
+  "source_registry_sha256": "f8c7ea28403542e08ab2f211dffa8184448e2de8edadd5dfac7c12b6398c5121",
+  "source_traceability_sha256": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+  "scope_note": "Local independent batch review supports bounded wording for the explicitly listed rows. Theorem, provenance, and scope-revision rows remain OPEN or BLOCKED_EXTERNAL.",
+  "allowed_statuses": [
+    "BLOCKED_EXTERNAL",
+    "EMPIRICALLY_REPRODUCED",
+    "KERNEL_VERIFIED",
+    "NOT_TESTABLE",
+    "OPEN",
+    "REFUTED",
+    "SCOPED_OUT",
+    "SUPPORTED_WITHIN_OBSERVED_SCOPE"
+  ],
+  "claims": [
+    {
+      "claim_id": "C001",
+      "claim_text": "Sign-only recall gain obeys G <= sqrt(12h), attained for 0 <= h <= 1/3 when sign(A) known and |A| >= 2 a.s.",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 2 sign-bound.tex L1–16"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C002",
+      "claim_text": "Two-point magnitude source M in {0.1, 2} yields gain 0.1 for sign-only vs (0.1 + sqrt(1.19))/2 ~= 0.5954 for magnitude-aware rule at h = 0.05",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 2 sign-bound.tex L30–46"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C003",
+      "claim_text": "Under symmetric continuous novel load and noiseless known-sign return, clipped recall d*(M)=min(M,c) maximizes ABA gain under E[phi(d)] <= h",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 2 symmetric-novel.tex L1–18"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C004",
+      "claim_text": "With noisy historical summary X and known sign, risk-penalized oracle satisfies 2 F_{M|X}(d)-1 + lambda(2 F_U(d)-1) = 0 at interior optimum",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 2 symmetric-novel.tex L40–54"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C005",
+      "claim_text": "Under exact M in [0,6] (>=2 positive support values), uniform [-6,6] novel load, binding cap 0 < c < ess sup M, and Gaussian return noise sN, ranking of d_C and d_L reverses at unique s_* > 0",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "Section 2.1 crossing.tex L5–11"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C006",
+      "claim_text": "Symmetric-unimodal/Gaussian unique-reversal extension is explicitly scoped out of current v9",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "0062a08ab84006792c87b9cb69430dd53d47246fc24723b620c0f25155be1dee",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "Archived extension excluded from current v9",
+      "status": "SCOPED_OUT",
+      "external_dependency": [],
+      "manuscript_locations": [],
+      "allowed_wording": "Do not claim the Gaussian or unimodal extension in current v9",
+      "forbidden_wording": "Gaussian or symmetric-unimodal extension proved or generalized"
+    },
+    {
+      "claim_id": "C007",
+      "claim_text": "At finite noise s > 0, unique budget-constrained optimum d_s(m) is strictly concave in m > 0 and converges in L^2 to d_C as s->0 and d_L as s->inf",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "Section 2.1 crossing.tex L45–62"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C008",
+      "claim_text": "Under unknown-center noisy plateau simulator (R=256, n_cal=8192, n_test=4096), empirical harm-matched calibration reverses ranking: lin-clip MAE is +0.01887 [0.01770, 0.02004] at s=0.01 and -0.02044 [-0.02125, -0.01963] at s=0.35; harm gap -0.00016 in (-0.005, 0.005); both harms < 0.05 (IUT p=1.206e-61)",
+      "evidence_type": "confirmatory_experiment",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 3 empirical-results.tex L1–1"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C009",
+      "claim_text": "Exploratory 10-noise sweep (R=128, seed 9112856) shows lin-clip crossing between SD 0.10 and 0.13; return-labeled grid selection achieves lowest observed MAE across columns (0.3772 at SD 0.35)",
+      "evidence_type": "exploratory_simulation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 3.1 empirical-results.tex L35–35"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C010",
+      "claim_text": "Replacing noisy anchor b with known center 8 strictly improves MAE and harm by Jensen; unknown-center b + alpha x_b cancels part of anchor noise vs restricted b + alpha x",
+      "evidence_type": "exploratory_population",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 4.1 population.tex L8–8"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C011",
+      "claim_text": "Known-center noisy-history population reversal occurs across budgets (clipping wins at h=0.010; linear wins at h>=0.020); a=0.82 cannot attain h=0.050",
+      "evidence_type": "exploratory_population",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 4.2 population.tex L35–35"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C012",
+      "claim_text": "Nested magnitude binning reduces MAE monotonically with bin count; 4 steps (0.15169, 0.45108, 0.73471, 0.96672) beat clipping but lose to linear shrinkage; 60-cut restricted grid achieves best 0.27032 at cut 0.675",
+      "evidence_type": "exploratory_population",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 4.2 population.tex L47–47"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C013",
+      "claim_text": "Halving target amplitudes raises restricted clipping/linear MAEs to 0.24534 and 0.22404 and raises harm to 0.07000 if novel signal also halves",
+      "evidence_type": "exploratory_population",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 4.2 population.tex L63–64"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C014",
+      "claim_text": "Novel-only labeled data yield identical training laws on opposite sides of crossing s_*, imposing minimax expected regret >= g_- g_+ / (g_- + g_+) > 0; separate labeled novel/return groups identify conditional means under overlap and matching prefix laws",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 5 manuscript.tex L65–66"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C015",
+      "claim_text": "Under noiseless uniform M on [0,L] and Uniform[-6,6] novel load, K-step quantization regret satisfies G*-G >= E[(d-min(M,c))^2]/(2c) >= c^2/(24 L K^2) and tight O(1/K) rate c^2/(32 L K)",
+      "evidence_type": "theorem",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "Appendix C manuscript.tex L159–171"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C016",
+      "claim_text": "In v8 frozen trial secondary arm (slopes 0.75..1.00), 249/256 high-noise selections hit floor 0.75 while unconstrained linear slope had median 0.640 (<0.75 in 250/256 fits)",
+      "evidence_type": "confirmatory_experiment",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Appendix D manuscript.tex L184–187"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C017",
+      "claim_text": "BizITObs RobotShop archived logs contain zero eligible events joining a pre-KPI cue to independently labeled returning or novel outcomes",
+      "evidence_type": "limitation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Appendix A manuscript.tex L159–171"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C018",
+      "claim_text": "v9 sensitivity study: calibrated low- vs high-noise clipping-vs-shrinkage reversal across Gaussian and Laplace novel loads under Gaussian return noise (6/6 cells pass Holm p <= 5.47e-22)",
+      "evidence_type": "confirmatory_experiment",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 3.2 sensitivity-results.tex L6–6"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C019",
+      "claim_text": "v9 sensitivity study: calibrated low- vs high-noise reversal persists under heavy-tailed standardized Student-t (df=3) return noise across budgets 0.020, 0.035, 0.050 (6/6 cells pass Holm p <= 3.02e-11)",
+      "evidence_type": "confirmatory_experiment",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 3.2 sensitivity-results.tex L1–4"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C020",
+      "claim_text": "v9 sensitivity study: secondary return-labeled adaptive grid (slopes 0.02..1.00) reduces high-noise MAE vs linear (-0.00692 and -0.00661 at h=0.020 t3) while showing +0.00002 to +0.00040 harm drift",
+      "evidence_type": "exploratory_simulation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Section 3.2 sensitivity-results.tex L28–28"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C021",
+      "claim_text": "AI assistance & cross-vendor separation: execution separated from Phase 1/3/4 auditors across 3 model families with fresh threadIds and blind prompts without prior scores",
+      "evidence_type": "process_governance",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Governance claim-evidence-matrix.tsv row 21"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C022",
+      "claim_text": "Supplement representation parity: reviewers receive complete code extracts and local CPU replay rebuilds all tables/figures from frozen scripts",
+      "evidence_type": "reproducibility_gate",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Governance claim-evidence-matrix.tsv row 22"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C023",
+      "claim_text": "Archive provenance: earlier quantization/resolution study omitted linear shrinkage; archived verbatim under archive/ and excluded from confirmatory comparison",
+      "evidence_type": "provenance_disclosure",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Governance claim-evidence-matrix.tsv row 23"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C024",
+      "claim_text": "Deterministic numerical consistency vs independent mathematical/statistical validity: check.py, audit.py, and verify_* run deterministically, separate from human/cross-vendor proof review",
+      "evidence_type": "verification_boundary",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Governance claim-evidence-matrix.tsv row 24"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C025",
+      "claim_text": "Blocker-based Stopping Rule & null/negative disclosure: zero primary INCONCLUSIVE claims, 100% negative/null sensitivity reporting, no 7/10 score chasing",
+      "evidence_type": "process_governance",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "Governance claim-evidence-matrix.tsv row 25"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C026",
+      "claim_text": "Two-point conditional gain ≤ .1, equal on [.1,2]",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "sign-bound.tex L30–46"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C027",
+      "claim_text": "Positive harmonic regret floor",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L65–66"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C028",
+      "claim_text": "Penalized pointwise loss gap ≥ squared distance / (2c)",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L159–171"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C029",
+      "claim_text": "Half-cap pointwise L1 penalty bound",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L175–182"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C030",
+      "claim_text": "Expand the unsaturated unknown-anchor forecast",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "population.tex L10–10"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C031",
+      "claim_text": "Simplify the integrated uniform polynomial",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "sign-bound.tex L18–23"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C032",
+      "claim_text": "Positive rescaling plus a rule-independent constant",
+      "evidence_type": "algebra",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L52–53"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C033",
+      "claim_text": "Both primary fits always in adaptive grid",
+      "evidence_type": "algorithm",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "REFUTED",
+      "scope": "registered scope",
+      "status": "REFUTED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "empirical-results.tex L23–23"
+      ],
+      "allowed_wording": "refuted under the recorded reading",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C034",
+      "claim_text": "λ≈6 prices empirical plateau harm",
+      "evidence_type": "interpretation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "empirical-results.tex L1–1"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C035",
+      "claim_text": "Strict improvement for arbitrary measurable shift",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "REFUTED",
+      "scope": "registered scope",
+      "status": "REFUTED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "population.tex L8–8"
+      ],
+      "allowed_wording": "refuted under the recorded reading",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C036",
+      "claim_text": "Laplace reduces every matched margin if read universally",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "sensitivity-results.tex L1–4"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C037",
+      "claim_text": "Literal Holm maximum ≤ 3.02e−11",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "sensitivity-results.tex L6–6"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C038",
+      "claim_text": "Expected harm guarantee",
+      "evidence_type": "statistical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "empirical-results.tex L3–3"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C039",
+      "claim_text": "E[|M−d|−|M−C|] ≥ E[(d−C)²]/(2c)",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "crossing.tex L33–34"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C040",
+      "claim_text": "Single-magnitude coincidence",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "crossing.tex L31–31"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C041",
+      "claim_text": "Possible failure of survival order",
+      "evidence_type": "interpretation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "crossing.tex L31–31"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C042",
+      "claim_text": "Interior cap existence and endpoint rules",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "symmetric-novel.tex L1–18"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C043",
+      "claim_text": "Identification from separate groups",
+      "evidence_type": "assumption",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "manuscript.tex L57–63"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C044",
+      "claim_text": "Conditional Gaussian offset and variance",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "numerics.tex L6–6"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C045",
+      "claim_text": "Tail truncation approximation",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "numerics.tex L14–16"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C046",
+      "claim_text": "64 refit dispersion",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "numerics.tex L20–21"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C047",
+      "claim_text": "Sampled vs integrated harm dispersion",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "numerics.tex L23–24"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C048",
+      "claim_text": "Optimal-rule crossing and numerical precision",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "crossing.tex L63–66"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C049",
+      "claim_text": "Two quantizer lower bounds at K=2",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L173–173"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C050",
+      "claim_text": "Translation equivariance",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "empirical.tex L8–9"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C051",
+      "claim_text": "IUT and one-sided t assumptions",
+      "evidence_type": "statistical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "empirical.tex L11–12"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C052",
+      "claim_text": "Mixture optimization equivalence",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "manuscript.tex L52–53"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C053",
+      "claim_text": "External validity boundary",
+      "evidence_type": "interpretation",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L36–36"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C054",
+      "claim_text": "Prior work descriptions",
+      "evidence_type": "literature",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L38–39"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C055",
+      "claim_text": "Quantization and risk control comparisons",
+      "evidence_type": "literature",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L41–41"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C056",
+      "claim_text": "Local quadratic loss description",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "manuscript.tex L32–32"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C057",
+      "claim_text": "Pairing and shared noise law",
+      "evidence_type": "assumption",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "empirical.tex L5–6"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C058",
+      "claim_text": "Parameter values and mixture shift",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "population.tex L26–26"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C059",
+      "claim_text": "Cut search and optimum",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "population.tex L60–61"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C060",
+      "claim_text": "Nested partitions cannot worsen optimum",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "population.tex L47–47"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C061",
+      "claim_text": "Attained two-point optimum",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "symmetric-novel.tex L34–38"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C062",
+      "claim_text": "Sign oracle numerical value",
+      "evidence_type": "numerical",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 frozen simulator/local artifact scope",
+      "status": "SUPPORTED_WITHIN_OBSERVED_SCOPE",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "sign-bound.tex L25–28"
+      ],
+      "allowed_wording": "supported within the recorded frozen simulator or local artifact scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated",
+      "review_evidence": "formal-verification/revisions/R23/CHECKPOINTS/claim-batch-C034-C065.md"
+    },
+    {
+      "claim_id": "C063",
+      "claim_text": "Constrained posterior optimality",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "UNPROVED",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "numerics.tex L8–12"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C064",
+      "claim_text": "Historical freeze chronology",
+      "evidence_type": "provenance",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "empirical.tex L11–12"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C065",
+      "claim_text": "Independent artifact validation",
+      "evidence_type": "provenance",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "NOT_APPLICABLE",
+      "scope": "R23 inherited scope",
+      "status": "OPEN",
+      "external_dependency": [
+        "claim-level review"
+      ],
+      "manuscript_locations": [
+        "manuscript.tex L74–82"
+      ],
+      "allowed_wording": "open pending claim-level review",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "C066",
+      "claim_text": "Binding gives 0<α<1, equal action energy, strictly lower clipping MAE at zero and strictly smaller linear residual energy. Nonbinding gives α=1 and identical actions and risks.",
+      "evidence_type": "mathematics",
+      "evidence_path": "formal-verification/CLAIM_TRACEABILITY.csv",
+      "source_hash": "68cbbf272648325e6a2607adc760b78771fbfaa49a770de566694a6f46150c71",
+      "test_or_proof": "KERNEL_VERIFIED",
+      "scope": "registered scope",
+      "status": "KERNEL_VERIFIED",
+      "external_dependency": [],
+      "manuscript_locations": [
+        "§2.1 crossing.tex L3–19"
+      ],
+      "allowed_wording": "kernel-verified within the recorded scope",
+      "forbidden_wording": "universally verified, broadly generalizes, or deployment validated"
+    },
+    {
+      "claim_id": "WHOLE-PAPER",
+      "claim_text": "Whole paper release validity depends on all claim, provenance, and external-validity gates.",
+      "evidence_type": "aggregate audit",
+      "evidence_path": "formal-verification/revisions/R22/HANDOFF.md",
+      "source_hash": "53ba6b9a228cde38caf1374ee5621586b569cc2de0f16340eee34661e8ef3a6b",
+      "test_or_proof": "R22 handoff",
+      "scope": "whole paper",
+      "status": "BLOCKED_EXTERNAL",
+      "external_dependency": [
+        "EXT-REVIEW-PROVENANCE",
+        "EXT-HOLDOUT-LABELS"
+      ],
+      "manuscript_locations": [],
+      "allowed_wording": "whole-paper claims remain blocked until all listed external gates close",
+      "forbidden_wording": "submission-ready, fully validated, deployment validated"
+    }
+  ]
+}

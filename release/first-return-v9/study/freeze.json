@@ -1,0 +1,22 @@
+{
+  "run_id": "sens-9410723",
+  "executor_session": "cpu-sensitivity-v9",
+  "protocol": "protocol.md",
+  "analysis": "protocol.md",
+  "rubric": "protocol.md",
+  "lineage": "lineage.tsv",
+  "pilot_receipts": "pilot.jsonl",
+  "expected_attempt_ids": [
+    "positive_control",
+    "negative_control"
+  ],
+  "require_pilot_controls": true,
+  "frozen_files": {
+    "run.py": "9bc51112a69cb1297b4572e7f08ec2ac0434e7670639eddcb358049f20a087c5",
+    "protocol.md": "5c3d8d506a688cca70620ecde201108487279f44ebbccdc1277262a5a9c028d3",
+    "lineage.tsv": "f36c3d16db3e7c85c92bacfa8f1a5ba5713c0bb576368696a981cc7d41cdae2c",
+    "pilot.jsonl": "d984ea42931570bfd749684541bd4dbf6e4b0910df238a5dcfb61a52dc297b29",
+    "controls.json": "9872206ce19df59fdcd3d9b1b16f3c01234303e4c56e06a643533697ed84c7f5",
+    "fits.json": "e132c51303f0647a2b3e39a226f1034abcf798ec78e5e631336c5839b185901e"
+  }
+}

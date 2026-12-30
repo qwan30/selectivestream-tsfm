@@ -1,0 +1,127 @@
+ProbabilityTheory.integrable_pow_of_mem_interior_integrableExpSet.{u_1} {Ω : Type u_1} {m : MeasurableSpace Ω}
+  {X : Ω → ℝ} {μ : Measure Ω} (h : 0 ∈ interior (integrableExpSet X μ)) (n : ℕ) : Integrable (fun ω => X ω ^ n) μ
+ProbabilityTheory.mgf_gaussianReal.{u_1} {Ω : Type u_1} {mΩ : MeasurableSpace Ω} {p : Measure Ω} {μ : ℝ} {v : NNReal}
+  {X : Ω → ℝ} (hX : Measure.map X p = gaussianReal μ v) (t : ℝ) : mgf X p t = Real.exp (μ * t + ↑v * t ^ 2 / 2)
+MeasureTheory.integral_undef.{u_1, u_5} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {f : α → G} (h : ¬Integrable f μ) : ∫ (a : α), f a ∂μ = 0
+MeasureTheory.integral_map.{u_1, u_5, u_7} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {β : Type u_7} [MeasurableSpace β] {φ : α → β} (hφ : AEMeasurable φ μ)
+  {f : β → G} (hfm : AEStronglyMeasurable f (Measure.map φ μ)) : ∫ (y : β), f y ∂Measure.map φ μ = ∫ (x : α), f (φ x) ∂μ
+ProbabilityTheory.gaussianReal_map_const_mul {μ : ℝ} {v : NNReal} (c : ℝ) :
+  Measure.map (fun x => c * x) (gaussianReal μ v) = gaussianReal (c * μ) (⟨c ^ 2, ⋯⟩ * v)
+ProbabilityTheory.integral_gaussianReal_eq_integral_smul.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {μ : ℝ} {v : NNReal} {f : ℝ → E} (hv : v ≠ 0) :
+  ∫ (x : ℝ), f x ∂gaussianReal μ v = ∫ (x : ℝ), gaussianPDFReal μ v x • f x
+MeasureTheory.integral_integral_swap.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3} [MeasurableSpace α]
+  [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν] [NormedSpace ℝ E] [SFinite μ]
+  ⦃f : α → β → E⦄ (hf : Integrable (Function.uncurry f) (μ.prod ν)) :
+  ∫ (x : α), ∫ (y : β), f x y ∂ν ∂μ = ∫ (y : β), ∫ (x : α), f x y ∂μ ∂ν
+MeasureTheory.Integrable.integral_prod_left.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3}
+  [MeasurableSpace α] [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν]
+  [NormedSpace ℝ E] ⦃f : α × β → E⦄ (hf : Integrable f (μ.prod ν)) : Integrable (fun x => ∫ (y : β), f (x, y) ∂ν) μ
+MeasureTheory.Integrable.integral_prod_right.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3}
+  [MeasurableSpace α] [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν]
+  [NormedSpace ℝ E] [SFinite μ] ⦃f : α × β → E⦄ (hf : Integrable f (μ.prod ν)) :
+  Integrable (fun y => ∫ (x : α), f (x, y) ∂μ) ν
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:13:7: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  @Integrable ?m.3 ?m.4 ?m.9 ?m.79 ?m.80
+has type
+  (?m.79 → ?m.3) → autoParam (Measure ?m.79) _auto✝ → Prop
+MeasureTheory.Measure.quasiMeasurePreserving_fst.{u_1, u_2} {α : Type u_1} {β : Type u_2} [MeasurableSpace α]
+  [MeasurableSpace β] {μ : Measure α} {ν : Measure β} : Measure.QuasiMeasurePreserving Prod.fst (μ.prod ν) μ
+AEMeasurable.fst.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {γ : Type u_3} [MeasurableSpace α] [MeasurableSpace β]
+  [MeasurableSpace γ] {μ : Measure α} {ν : Measure β} {f : α → γ} (hf : AEMeasurable f μ) :
+  AEMeasurable (fun z => f z.1) (μ.prod ν)
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:16:7: error: unknown identifier 'MeasureTheory.ae_prod_of_ae_fst'
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:17:7: error: unknown identifier 'MeasureTheory.ae_prod_of_ae_snd'
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:18:7: error: unknown identifier 'MeasureTheory.integral_lt_integral_of_continuousOn_of_le_of_exists_lt'
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:19:7: error: unknown identifier 'setIntegral_lt_integral_of_continuousOn_of_le_of_exists_lt'
+MeasureTheory.integral_pos_of_integrable_nonneg_nonzero.{u_1} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α}
+  [TopologicalSpace α] [μ.IsOpenPosMeasure] {f : α → ℝ} {x : α} (f_cont : Continuous f) (f_int : Integrable f μ)
+  (f_nonneg : 0 ≤ f) (f_x : f x ≠ 0) : 0 < ∫ (x : α), f x ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:21:7: error: unknown identifier 'integral_pos_of_continuousOn'
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:22:7: error: unknown identifier 'integral_pos_of_mem_support_of_nonneg_ae'
+MeasureTheory.continuous_of_dominated.{u_1, u_5, u_6} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {m : MeasurableSpace α} {μ : Measure α} {X : Type u_6} [TopologicalSpace X]
+  [FirstCountableTopology X] {F : X → α → G} {bound : α → ℝ} (hF_meas : ∀ (x : X), AEStronglyMeasurable (F x) μ)
+  (h_bound : ∀ (x : X), ∀ᵐ (a : α) ∂μ, ‖F x a‖ ≤ bound a) (bound_integrable : Integrable bound μ)
+  (h_cont : ∀ᵐ (a : α) ∂μ, Continuous fun x => F x a) : Continuous fun x => ∫ (a : α), F x a ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:24:7: error: unknown identifier 'continuous_of_dominated_of_continuousOn'
+MeasureTheory.tendsto_integral_of_dominated_convergence.{u_1, u_3} {α : Type u_1} {G : Type u_3} [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {m : MeasurableSpace α} {μ : Measure α} {F : ℕ → α → G} {f : α → G} (bound : α → ℝ)
+  (F_measurable : ∀ (n : ℕ), AEStronglyMeasurable (F n) μ) (bound_integrable : Integrable bound μ)
+  (h_bound : ∀ (n : ℕ), ∀ᵐ (a : α) ∂μ, ‖F n a‖ ≤ bound a)
+  (h_lim : ∀ᵐ (a : α) ∂μ, Tendsto (fun n => F n a) atTop (nhds (f a))) :
+  Tendsto (fun n => ∫ (a : α), F n a ∂μ) atTop (nhds (∫ (a : α), f a ∂μ))
+Filter.tendsto_pow_atTop.{u_1} {α : Type u_1} [Semiring α] [PartialOrder α] [IsOrderedRing α] {n : ℕ} (hn : n ≠ 0) :
+  Tendsto (fun x => x ^ n) atTop atTop
+Tendsto.div_atTop
+  tendsto_const_nhds : Tendsto ?m.505 ?m.503 atTop → Tendsto (fun x => ?m.506 / ?m.505 x) ?m.503 (nhds 0)
+MeasureTheory.setIntegral_eq_integral_of_forall_compl_eq_zero.{u_1, u_3} {X : Type u_1} {E : Type u_3}
+  {mX : MeasurableSpace X} [NormedAddCommGroup E] [NormedSpace ℝ E] {f : X → E} {s : Set X} {μ : Measure X}
+  (h : ∀ x ∉ s, f x = 0) : ∫ (x : X) in s, f x ∂μ = ∫ (x : X), f x ∂μ
+MeasureTheory.setIntegral_congr_set.{u_1, u_3} {X : Type u_1} {E : Type u_3} {mX : MeasurableSpace X}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {f : X → E} {s t : Set X} {μ : Measure X} (hst : s =ᶠ[ae μ] t) :
+  ∫ (x : X) in s, f x ∂μ = ∫ (x : X) in t, f x ∂μ
+intervalIntegral.integral_of_le.{u_3} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] {a b : ℝ} {f : ℝ → E}
+  {μ : Measure ℝ} (h : a ≤ b) : ∫ (x : ℝ) in a..b, f x ∂μ = ∫ (x : ℝ) in Ioc a b, f x ∂μ
+MeasureTheory.integral_Icc_eq_integral_Ioc.{u_1, u_3} {X : Type u_1} {E : Type u_3} {mX : MeasurableSpace X}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {f : X → E} {μ : Measure X} [PartialOrder X] {x y : X} [NoAtoms μ] :
+  ∫ (t : X) in Icc x y, f t ∂μ = ∫ (t : X) in Ioc x y, f t ∂μ
+intervalIntegral.integral_add_adjacent_intervals.{u_3} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {a b c : ℝ} {f : ℝ → E} {μ : Measure ℝ} (hab : IntervalIntegrable f μ a b) (hbc : IntervalIntegrable f μ b c) :
+  ∫ (x : ℝ) in a..b, f x ∂μ + ∫ (x : ℝ) in b..c, f x ∂μ = ∫ (x : ℝ) in a..c, f x ∂μ
+integral_id {a b : ℝ} : ∫ (x : ℝ) in a..b, x = (b ^ 2 - a ^ 2) / 2
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:34:7: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  intervalIntegral
+has type
+  (ℝ → ?m.1505) → ℝ → ℝ → Measure ℝ → ?m.1505
+intervalIntegral.integral_comp_neg.{u_3} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] {a b : ℝ} (f : ℝ → E) :
+  ∫ (x : ℝ) in a..b, f (-x) = ∫ (x : ℝ) in -b..-a, f x
+intervalIntegral.integral_const.{u_3} {E : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] {a b : ℝ}
+  [CompleteSpace E] (c : E) : ∫ (x : ℝ) in a..b, c = (b - a) • c
+MeasureTheory.integral_const_mul.{u_1, u_6} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α} {L : Type u_6}
+  [RCLike L] (r : L) (f : α → L) : ∫ (a : α), r * f a ∂μ = r * ∫ (a : α), f a ∂μ
+MeasureTheory.integral_eq_zero_iff_of_nonneg_ae.{u_1} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α} {f : α → ℝ}
+  (hf : 0 ≤ᶠ[ae μ] f) (hfi : Integrable f μ) : ∫ (x : α), f x ∂μ = 0 ↔ f =ᶠ[ae μ] 0
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:39:7: error: unknown identifier 'integral_strict_mono_of_integrable'
+MeasureTheory.integral_mono_ae.{u_1, u_2} {α : Type u_1} {E : Type u_2} [NormedAddCommGroup E] [hE : CompleteSpace E]
+  [NormedSpace ℝ E] {m : MeasurableSpace α} {μ : Measure α} [PartialOrder E] [IsOrderedAddMonoid E] [OrderedSMul ℝ E]
+  [OrderClosedTopology E] {f g : α → E} (hf : Integrable f μ) (hg : Integrable g μ) (h : f ≤ᶠ[ae μ] g) :
+  ∫ (x : α), f x ∂μ ≤ ∫ (x : α), g x ∂μ
+MeasureTheory.integral_sub.{u_1, u_5} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {f g : α → G} (hf : Integrable f μ) (hg : Integrable g μ) :
+  ∫ (a : α), f a - g a ∂μ = ∫ (a : α), f a ∂μ - ∫ (a : α), g a ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:42:7: error: unknown identifier 'MeasureTheory.integral_comp_neg'
+Continuous.integrableOn_Icc.{u_1, u_3} {X : Type u_1} {E : Type u_3} [MeasurableSpace X] [TopologicalSpace X]
+  [NormedAddCommGroup E] {f : X → E} {μ : Measure X} [OpensMeasurableSpace X] {a b : X} [IsFiniteMeasureOnCompacts μ]
+  [Preorder X] [CompactIccSpace X] [T2Space X] (hf : Continuous f) : IntegrableOn f (Icc a b) μ
+MeasureTheory.integral_congr_ae.{u_1, u_5} {α : Type u_1} {G : Type u_5} [NormedAddCommGroup G] [NormedSpace ℝ G]
+  {m : MeasurableSpace α} {μ : Measure α} {f g : α → G} (h : f =ᶠ[ae μ] g) : ∫ (a : α), f a ∂μ = ∫ (a : α), g a ∂μ
+MeasureTheory.integral_integral.{u_1, u_2, u_3} {α : Type u_1} {β : Type u_2} {E : Type u_3} [MeasurableSpace α]
+  [MeasurableSpace β] {μ : Measure α} {ν : Measure β} [NormedAddCommGroup E] [SFinite ν] [NormedSpace ℝ E] [SFinite μ]
+  {f : α → β → E} (hf : Integrable (Function.uncurry f) (μ.prod ν)) :
+  ∫ (x : α), ∫ (y : β), f x y ∂ν ∂μ = ∫ (z : α × β), f z.1 z.2 ∂μ.prod ν
+MeasureTheory.integral_pos_iff_support_of_nonneg_ae.{u_1} {α : Type u_1} {m : MeasurableSpace α} {μ : Measure α}
+  {f : α → ℝ} (hf : 0 ≤ᶠ[ae μ] f) (hfi : Integrable f μ) : 0 < ∫ (x : α), f x ∂μ ↔ 0 < μ (Function.support f)
+intervalIntegral.integral_pos {f : ℝ → ℝ} {a b : ℝ} (hab : a < b) (hfc : ContinuousOn f (Icc a b))
+  (hle : ∀ x ∈ Ioc a b, 0 ≤ f x) (hlt : ∃ c ∈ Icc a b, 0 < f c) : 0 < ∫ (x : ℝ) in a..b, f x
+intervalIntegral.integral_lt_integral_of_continuousOn_of_le_of_exists_lt {f g : ℝ → ℝ} {a b : ℝ} (hab : a < b)
+  (hfc : ContinuousOn f (Icc a b)) (hgc : ContinuousOn g (Icc a b)) (hle : ∀ x ∈ Ioc a b, f x ≤ g x)
+  (hlt : ∃ c ∈ Icc a b, f c < g c) : ∫ (x : ℝ) in a..b, f x < ∫ (x : ℝ) in a..b, g x
+intervalIntegral.integral_mono_on {f g : ℝ → ℝ} {a b : ℝ} {μ : Measure ℝ} (hab : a ≤ b)
+  (hf : IntervalIntegrable f μ a b) (hg : IntervalIntegrable g μ a b) (h : ∀ x ∈ Icc a b, f x ≤ g x) :
+  ∫ (u : ℝ) in a..b, f u ∂μ ≤ ∫ (u : ℝ) in a..b, g u ∂μ
+integral_withDensity_eq_integral_toReal_smul.{u_1, u_3} {X : Type u_1} {E : Type u_3} [MeasurableSpace X]
+  {μ : Measure X} [NormedAddCommGroup E] [NormedSpace ℝ E] {f : X → ENNReal} (f_meas : Measurable f)
+  (hf_lt_top : ∀ᵐ (x : X) ∂μ, f x < ⊤) (g : X → E) : ∫ (x : X), g x ∂μ.withDensity f = ∫ (x : X), (f x).toReal • g x ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:51:7: error: unknown identifier 'integral_eq_setIntegral'
+MeasureTheory.Integrable.mono'.{u_1, u_2} {α : Type u_1} {β : Type u_2} {m : MeasurableSpace α} {μ : Measure α}
+  [NormedAddCommGroup β] {f : α → β} {g : α → ℝ} (hg : Integrable g μ) (hf : AEStronglyMeasurable f μ)
+  (h : ∀ᵐ (a : α) ∂μ, ‖f a‖ ≤ g a) : Integrable f μ
+MeasureTheory.ae_restrict_mem.{u_2} {α : Type u_2} {m0 : MeasurableSpace α} {μ : Measure α} {s : Set α}
+  (hs : MeasurableSet s) : ∀ᵐ (x : α) ∂μ.restrict s, x ∈ s
+sub_nonneg.{u} {α : Type u} [AddGroup α] [LE α] [AddRightMono α] {a b : α} : 0 ≤ a - b ↔ b ≤ a
+Real.sqrt_mul {x : ℝ} (hx : 0 ≤ x) (y : ℝ) : √(x * y) = √x * √y
+NNReal.coe_mk (a : ℝ) (ha : 0 ≤ a) : ↑⟨a, ha⟩ = a
+D:\projects\research-paper-2\formal-verification\revisions\R6\Probe.lean:57:7: error: unknown identifier 'Proof.full'

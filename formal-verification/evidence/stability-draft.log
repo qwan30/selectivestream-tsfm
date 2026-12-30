@@ -1,0 +1,33 @@
+.lake/CheckStability.lean:50:4: error: simp made no progress
+.lake/CheckStability.lean:62:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : Ω), ((fun ω => |M ω - C ω|) + fun x => C x ^ 2 / (2 * c)) a + (d a - C a) ^ 2 / (2 * c) ∂μ
+case intro.intro
+Ω : Type
+inst : MeasurableSpace Ω
+μ : Measure Ω
+prob : IsProbabilityMeasure μ
+M d : Ω → ℝ
+c : ℝ
+hM : AEMeasurable M μ
+hd : AEMeasurable d μ
+hm : ∀ᵐ (ω : Ω) ∂μ, 0 ≤ M ω ∧ M ω ≤ 6
+ha : ∀ᵐ (ω : Ω) ∂μ, 0 ≤ d ω ∧ d ω ≤ 6
+hc : 0 < c
+hc6 : c ≤ 6
+budget : ∫ (ω : Ω), d ω ^ 2 ∂μ ≤ ∫ (ω : Ω), min (M ω) c ^ 2 ∂μ
+C : Ω → ℝ := fun ω => min (M ω) c
+measurableC : AEMeasurable C μ
+bc : ∀ᵐ (ω : Ω) ∂μ, 0 ≤ C ω ∧ C ω ≤ 6
+iM : Integrable M μ
+id' : Integrable d μ
+id2 : Integrable (fun ω => d ω ^ 2) μ
+iC : Integrable C μ
+iC2 : Integrable (fun ω => C ω ^ 2) μ
+ig : Integrable (fun ω => (d ω - C ω) ^ 2) μ
+il : Integrable (fun ω => |M ω - C ω|) μ
+ir : Integrable (fun ω => |M ω - d ω|) μ
+point : ∀ᵐ (ω : Ω) ∂μ, |M ω - C ω| + C ω ^ 2 / (2 * c) + (d ω - C ω) ^ 2 / (2 * c) ≤ |M ω - d ω| + d ω ^ 2 / (2 * c)
+result :
+  ∫ (x : Ω), |M x - C x| + C x ^ 2 / (2 * c) + (d x - C x) ^ 2 / (2 * c) ∂μ ≤
+    ∫ (x : Ω), |M x - d x| + d x ^ 2 / (2 * c) ∂μ
+⊢ (∫ (ω : Ω), (d ω - min (M ω) c) ^ 2 ∂μ) / (2 * c) ≤ ∫ (ω : Ω), |M ω - d ω| - |M ω - min (M ω) c| ∂μ

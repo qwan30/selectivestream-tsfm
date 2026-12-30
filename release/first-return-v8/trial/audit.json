@@ -1,0 +1,16 @@
+{
+  "replications": 256,
+  "calibration_per_fit": 8192,
+  "test_per_fit": 4096,
+  "measurements_sha256": "61aeeab26a01dd76c3880f0e991b2b7e4e8efc9d5966c4d87dc9f48fbd7af522",
+  "one_sided_p": {
+    "low": 1.15466687460917e-75,
+    "high": 2.3325218011947914e-116,
+    "equivalence_lower": 1.393937269917552e-77,
+    "equivalence_upper": 6.911301184187145e-83,
+    "clip_limit": 1.2060802618923937e-61,
+    "linear_limit": 1.876935793004565e-62
+  },
+  "intersection_union_p": 1.2060802618923937e-61,
+  "passed": true
+}

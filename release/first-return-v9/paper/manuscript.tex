@@ -1,0 +1,170 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{booktabs,graphicx,amsmath,amssymb}
+\usepackage{xurl}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{
+  pdftitle={When does shrinkage beat clipping? A scalar model of first-return forecasting},
+  hidelinks
+}
+\raggedbottom
+\setlength{\parskip}{0.5pc plus 2pt minus 1pt}
+\DeclareMathSizes{10}{10}{7.5}{7.2}
+\DeclareMathSizes{9}{9}{7.3}{7.2}
+\DeclareMathSizes{8}{8}{7.2}{7.2}
+
+\title{When does shrinkage beat clipping?\\A scalar model of first-return forecasting}
+\author{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a scalar forecast made before observing whether a cue signals a returning load or a novel one. The objective is to minimize mean absolute error (MAE) on returns under a budget on mean excess MAE on novel loads. With known signed amplitude, uniform novel loads and Gaussian noise on returns alone, we prove that the ranking of clipping and proportional shrinkage reverses exactly once as noise increases. This requires a binding cap and at least two distinct positive magnitudes in the support. \input{resolution-abstract}
+\end{abstract}
+
+\section{The first forecast after maintenance}
+Suppose a predictor can move a baseline forecast toward a remembered value. Should it copy small deviations exactly and cap large ones, or shrink every deviation by the same fraction? We compare these allocations at a fixed expected cost when the memory is irrelevant. The unit of analysis is a scalar correction to an existing prediction.
+
+A workload tag illustrates the decision. Two services undergo the same maintenance procedure after different historical workloads. At the end of maintenance their recent telemetry is identical. A previously observed tag is announced before the first new observation. If the old load returns, a forecast can benefit from recalling its historical amplitude. If the tag is reused for a new load, the same correction can increase error. We call these paths ABA and ABC. A denotes the old load, B the maintenance period and C a new load.
+
+Gaussian noise makes expected absolute loss locally quadratic near zero, while large errors still cost nearly their absolute size. Clipping copies small amplitudes and limits large corrections. Linear shrinkage reserves more of the budget for large amplitudes. Which allocation helps depends on how sharply the return loss penalizes errors near zero.
+
+We prove a unique change in ranking as Gaussian return noise grows for uniform novel loads. The crossing separates two familiar rules. For a quadratic cost and positive finite noise we also derive the optimal intermediate rule and its limits. This distinction matters when learning a correction from data: a risk-budgeted rule can appear safely calibrated on novel outcomes while inverting its return accuracy as return-regime noise shifts, and novel outcomes identify its cost without identifying which shrinkage shape predicts returns better.
+
+All results are theoretical or simulated in a one-dimensional scalar model. An audit of the archived BizITObs field logs found zero eligible events because no timely cue could be joined to an independently labeled return or novel event (Appendix~\ref{app:field}). We use two complementary models. Section~\ref{sec:empirical} varies return noise while estimating both the center and the policy from samples. Section~\ref{sec:population} holds noise fixed and varies the information available to the decision rule.
+
+\paragraph{Related decisions.}
+Online forecasters adapt to drift using fast and slow updates \citep{fsnet}, ensembles \citep{onenet}, a pool of forecasters \citep{cep} or separate experts for recurring and emerging patterns \citep{dyname}. Memory and retrieval can reuse related histories \citep{memcast,saraf}. These approaches typically evaluate one observed trajectory. A paired simulator lets us hold the history and forecast fixed and separately measure the cost of a misleading cue. The target is a one-step decision before feedback.
+
+The finite-action case (Appendix~\ref{app:quant}) connects this decision to scalar quantization. Here the information retained about a load affects both return error and a budget on another outcome. Section~\ref{sec:empirical} estimates harm from samples. Section~\ref{sec:population} integrates a specified law. Neither provides the distribution-free selection guarantees studied in Learn-then-Test procedures \citep{altt} or conditional risk control \citep{adaptivecrc}.
+
+\section{Allocating a fixed budget under absolute loss}
+\input{sign-bound}
+\input{symmetric-novel}
+
+\input{crossing}
+
+\input{empirical}
+\input{population}
+
+\section{Interpretation and limitations}
+For a misleading-cue probability \(p\) independent of the prefix, minimizing expected absolute loss over both branches is equivalent to minimizing return MAE plus \(\lambda\) times novel harm, with \(\lambda=p/(1-p)\) for \(0\le p<1\). The baseline loss is constant across rules. A multiplier chosen to meet a budget gives an equivalent weight, not an estimate of cue reliability.
+
+Clipping spends the budget on accurately copying small shifts. Linear shrinkage spends more on large shifts. When noise makes small discrepancies hard to distinguish, the second allocation can reduce return error. This ranking reversed even with empirical calibration. A continuous input alone is no guarantee of low error. In Section~\ref{sec:population} four optimized steps beat clipping with continuous input but lose to linear shrinkage.
+
+\paragraph{What labels identify.}
+For a fixed forecast \(f(X)\) and baseline \(b(X)\), let \(J\) record whether an observed outcome \(Y\) is novel or returning. On representative labeled data, estimate
+\[
+ H(f)=\mathbb E[|Y-f(X)|-|Y-b(X)|\mid J=\mathrm{novel}],\qquad
+ R(f)=\mathbb E[|Y-f(X)|\mid J=\mathrm{return}].
+\]
+Each mean uses its own subset. The two predictions are computed from the same pre-outcome features, so no event needs two observed futures. These conditional means match the paired estimands when the two groups have the same prefix law as the simulator and the respective outcome laws agree. If the mix of prefixes differs, direct averages describe the observed groups. Transport to a common mix requires overlap and a justified adjustment for selection. The forecasts must not change the outcomes being scored.
+
+\paragraph{A limit without return labels (minimax regret bound).}
+Suppose the learner observes histories and labeled novel outcomes alone. Take two models from Section~\ref{sec:crossing} on opposite sides of the crossing. Their training data have identical laws, so any selector chooses clipping with the same probability \(q\) in both. Let the absolute gaps in return MAE be \(g_-\) and \(g_+\), respectively. Expected regrets relative to the better of the two rules are \((1-q)g_-\) and \(qg_+\). The larger is at least \(g_-g_+/(g_-+g_+)>0\), whatever the sample size. A noise model or additional return data are needed to resolve the choice.
+
+\paragraph{Scope limitations.}
+All theoretical and experimental conclusions are scoped to a one-dimensional scalar forecast making a single pre-feedback correction under synthetic plateau or periodic-signal laws. Our simulation assumes a timely informative tag; our audit of the BizITObs field logs found zero eligible events (Appendix~\ref{app:field}). Even with labels, sampled costs can be noisy. Using one novel observation per case in place of integration raised the SD of a fixed clipping cost estimate from 0.00051 to 0.00648 (Appendix~\ref{app:numerics}). Section~\ref{sec:empirical} includes refitting in its uncertainty calculation. Neither calculation provides distribution-free selection or cost guarantees under distribution shift.
+
+\paragraph{Future work.}
+Empirical deployment would require production telemetry logging pre-KPI cues alongside independently labeled returning and novel outcomes, distribution-free finite-sample risk control across regime shifts (cf.~\citealp{altt,adaptivecrc}), and extensions to multivariate and multi-step trajectories.
+
+\section*{Reproducibility and use}
+The supplement contains local protocols, fitted parameters, split records, arrays and CPU replay code. The archive retains an earlier quantization study that omitted linear shrinkage; its test scores do not enter the comparison here. AI systems assisted implementation, code verification, literature search, drafting and pre-submission critique across distinct model families under blind prompts isolated from execution; deterministic verification scripts and claim--evidence traceability checks (Appendix~\ref{app:claims}) validate every artifact independently.
+\clearpage
+\begingroup\small
+\raggedright
+\emergencystretch=1.5em
+\begin{thebibliography}{24}
+\setlength{\itemsep}{3pt}
+\interlinepenalty=10000
+
+\bibitem[Blot et al.(2025)]{adaptivecrc}
+V.~Blot, A.~N. Angelopoulos, M.~Jordan, and N.~J.-B. Brunel.
+\emph{Automatically Adaptive Conformal Risk Control}.
+In \emph{Proceedings of the 28th International Conference on Artificial Intelligence and Statistics}, 2025.
+\url{https://proceedings.mlr.press/v258/blot25a.html}
+
+\bibitem[Hong et al.(2026)]{dyname}
+S.~Hong, S.~Chae, S.~Kim, S.~Jang, and H.~Yu.
+\emph{Dynamic Multi-period Experts for Online Time Series Forecasting}.
+arXiv preprint arXiv:2603.09062v1, 2026.
+\url{https://arxiv.org/abs/2603.09062v1}
+
+\bibitem[Lakens(2017)]{lakens}
+D.~Lakens.
+\emph{Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses}.
+\emph{Social Psychological and Personality Science}, 8(4):355--362, 2017.
+\url{https://doi.org/10.1177/1948550617697177}
+
+\bibitem[Pham et al.(2023)]{fsnet}
+Q.~Pham, C.~Liu, D.~Sahoo, and S.~C.~H. Hoi.
+\emph{Learning Fast and Slow for Online Time Series Forecasting}.
+arXiv preprint arXiv:2202.11672v2, 2023.
+\url{https://arxiv.org/abs/2202.11672v2}
+
+\bibitem[Tao et al.(2026)]{memcast}
+X.~Tao, M.~Cheng, Z.~Guo, S.~Yu, Y.~Liu, Q.~Liu, and S.~Wang.
+\emph{MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning}.
+In \emph{Proceedings of the 43rd International Conference on Machine Learning}, 2026.
+\url{https://proceedings.mlr.press/v306/tao26a.html}
+
+\bibitem[Zecchin et al.(2025)]{altt}
+M.~Zecchin, S.~Park, and O.~Simeone.
+\emph{Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection}.
+In \emph{Proceedings of the 42nd International Conference on Machine Learning}, 2025.
+\url{https://proceedings.mlr.press/v267/zecchin25a.html}
+
+\bibitem[Zhan et al.(2026)]{cep}
+T.~Zhan, M.~Jin, Y.~He, Y.~Liang, and S.~Pan.
+\emph{Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting}.
+arXiv preprint arXiv:2506.14790v3, version dated 2026.
+\url{https://arxiv.org/abs/2506.14790v3}
+
+\bibitem[Zhang et al.(2023)]{onenet}
+Y.-F. Zhang, Q.~Wen, X.~Wang, W.~Chen, L.~Sun, Z.~Zhang, L.~Wang, R.~Jin, and T.~Tan.
+\emph{OneNet: Enhancing Time Series Forecasting Models under Concept Drift by Online Ensembling}.
+In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.
+\url{https://arxiv.org/abs/2309.12659}
+
+\bibitem[Zhou et al.(2026)]{saraf}
+S.~Zhou, H.~Sch\"oner, Z.~Wu, E.~Fouch\'e, I.~A.~G. Wilson, and S.~Wang.
+\emph{Stationarity-Aware Retrieval-Augmented Time Series Forecasting}.
+arXiv preprint arXiv:2606.04135v1, 2026.
+\url{https://arxiv.org/abs/2606.04135v1}
+
+\end{thebibliography}
+\endgroup
+\clearpage
+
+\appendix
+\section{Field eligibility and scope}\label{app:field}
+A previous design listed 91 RobotShop application episodes alongside synthetic tasks. That effort stopped before the required joint scoring. The count describes planned episodes. To assess eligibility for the present question we inspected KPI matrices, alerts and event logs in the archived BizITObs revision. We found no way to join a cue observed before the KPI to a deployment and an independently labeled old or novel load. Zero events qualified. No field outcomes enter our comparison.
+\input{numerics}
+\section{How many steps approximate the noiseless optimum?}\label{app:quant}
+\paragraph{A lower bound for quantized actions.}
+Return to the noiseless case of Section 2, with known baseline and \(U\) uniform on \([-6,6]\). Suppose \(M\) is uniform on \([0,L]\), \(L\leq6\), with binding cap \(0<c<L\). Let \(d\in[0,6]\) denote a correction magnitude in the known direction. Any feasible rule using at most \(K\ge1\) fixed magnitudes satisfies
+\begin{equation}
+ G^*-G \ \geq\ \frac{\mathbb E[(d-\min(M,c))^2]}{2c}
+ \ \geq\ \frac{c^2}{24LK^2}.
+ \label{eq:two}
+\end{equation}
+\emph{Proof.} For fixed \(M\), \(M-|M-d|-d^2/(2c)\) is \(1/c\)-strongly concave and maximized at \(d^*=\min(M,c)\). Its loss from using \(d\) is at least \((d-d^*)^2/(2c)\). Feasibility gives \(\mathbb E d^2\leq\mathbb E (d^*)^2\), proving the first inequality; notice this step holds for any \(0\le M\le 6\) and \(0\le d\le 6\) (used in the quadratic-cost stability lemma of Section~\ref{sec:crossing}). On \([0,c]\), assigning each magnitude to the nearest available step minimizes squared error, even allowing randomization. The resulting intervals have lengths \(u_i\) summing to \(c\), including zeros for unused steps. Their midpoints minimize the integrated squared error, giving at least \(\sum_i u_i^3/12\ge c^3/(12K^2)\) by convexity. Multiply by \(1/L\), discard the nonnegative error above \(c\) and divide by \(2c\). \hfill\(\square\)
+
+For \(L=1.5\) and \(h=0.035\), the budget equation \(c^2-2c^3/(3L)=12h\) gives \(c\simeq0.8101\), so Eq.~\eqref{eq:two} gives a two-step lower bound of 0.00456 MAE units and the sharper \(O(1/K)\) rate below gives 0.00684 MAE units at \(K=2\). With only two possible magnitudes, two steps can instead implement the oracle exactly. Equation~\eqref{eq:two} concerns the idealized problem. The posterior calculations in Section~\ref{sec:population} use noisy observations, so the bound does not apply there.
+
+\paragraph{The noiseless rate.}
+In fact the best feasible \(K\)-step regret for this uniform source has order \(1/K\). For \(M\le c/2\), the penalized loss relative to \(d^*=M\) is
+\[
+ |M-d|+(d^2-M^2)/(2c)\ \ge\ |M-d|/2 .
+\]
+On an interval of length \(u\), the best constant has integrated absolute error \(u^2/4\). Applying the same nearest-step argument on \([0,c/2]\) gives \(G^*-G\ge c^2/(32LK)\). Conversely, for \(K\ge2\), round \(d^*\) down to the grid \(0,c/(K-1),\ldots,c\). This preserves feasibility and loses at most \(c/(K-1)\) pointwise. Noise smooths the absolute loss, so this lower bound need not apply to the noisy problem.
+\section{A diagnostic on a restricted slope grid}\label{app:grid}
+In Section~\ref{sec:empirical} we also recorded a secondary policy to ask how much a modest reduction in the slope of clipping could help. This grid was locked before evaluation. It tests only slopes \(a=0.75,0.80,\ldots,1\). We calibrated a separate cap for each feasible slope by matching empirical harm and selected the smallest calibration return MAE, breaking ties toward smaller slopes. Unlike the primary policies, this selection uses labeled returns for each noise condition.
+
+Low- and high-noise return MAEs were 0.24761 and 0.38450, respectively. Mean harms were 0.03510 and 0.03489. The following diagnostics were calculated after evaluation. At high noise 249 of 256 selections hit the lower endpoint of 0.75. The unconstrained linear fit had median slope 0.640 and fell below 0.75 in 250 fits. The grid thus omitted most fitted linear slopes. Its high-noise result cannot establish a disadvantage of capped shrinkage relative to linear shrinkage. We did not expand the grid after seeing test results.
+\section{Claim--evidence summary}\label{app:claims}
+\input{claim-table}
+\end{document}

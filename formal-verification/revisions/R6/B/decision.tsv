@@ -1,0 +1,2 @@
+command	exit	log	sha256
+py -3.12 -P -B revisions/R6/B/verify.py	0	verify.log	E5E81E6C8DCC84E6F9DFB9906FD5DB2007BD5965FD0234ED6B5DD39FD5CF85A6

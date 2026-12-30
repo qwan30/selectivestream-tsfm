@@ -1,0 +1,19 @@
+{
+  "task_id": "openreview-browser-challenge",
+  "attempt": 1,
+  "input_hash": "https://openreview.net/forum?id=q-PbpHD3EOk",
+  "command": "Browser navigation to OpenReview forum page",
+  "output_hash": null,
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_id": "EXT-REVIEW-PROVENANCE",
+  "evidence": {
+    "requested_url": "https://openreview.net/forum?id=q-PbpHD3EOk",
+    "observed_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3Dq-PbpHD3EOk",
+    "page_title": "Verifying your browser | OpenReview",
+    "visible_text": "Complete the check below to continue to OpenReview",
+    "signin_option": true,
+    "disposition": "Browser surface also requires OpenReview verification. No CAPTCHA or credential bypass was attempted."
+  },
+  "next_action": "Provide an authenticated export or independent reviewer receipt."
+}

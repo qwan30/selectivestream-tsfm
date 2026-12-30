@@ -1,0 +1,9 @@
+round	phase	reviewer	model_id	session_id	outcome	findings_applied	evidence_gate
+p1-00	Phase 1	Anthropic	claude-opus-5-5-high	ef70b093-56a7-408f-a3e3-843c13a9cba2	NO_BLOCKERS	Logged scale/optimal-rule/a=0.82/scope items in AG01..AG06	audit/00-blind-opus-v8.md
+p1-01	Phase 1	Anthropic	claude-opus-5-5-high	b3a0a338-8317-4e09-9f43-6d8eac89ab87	NO_BLOCKERS	Applied ED-1..ED-5 in crossing.tex & Eq.(4)/O(1/K) in Appendix C	audit/01-math.md
+p1-02	Phase 1	Anthropic	claude-opus-5-5-high	0e8f584e-cc80-4b1c-bdfd-f1aa9ef2ed2c	NO_BLOCKERS	Applied S10/S14/S16/S20 disclosures in empirical-results.tex & numerics.tex	audit/02-statistics.md
+p1-03	Phase 1	Google	gemini-4-neon-high	d32ea6cc-dbba-4507-b344-0fd5aba83cbc	NO_BLOCKERS	Applied S-01..S-06 across Abstract, Sec 1, Sec 2, Tables 3-5, Fig 1, Sec 5	audit/03-scope.md
+p1-04	Phase 1	OpenAI	gpt-6.1-sol	01a27fe0-9714-7d30-97f7-ac33ea24685b	SUCCESS	Added 3-family separation, full script extracts in blind.py, C21-C25 rows, blocker stopping rule	audit/04-ai-bias.md
+p2-build	Phase 2	Deterministic	Python/Tectonic/PyMuPDF	local-p2	PASS	Ran all 7 analysis/*.py (max_delta=7.351e-12), fixed optimal-rule legend/fonts (min_font_pt=7.1731 >= 7.0), verified 14p PDF	analysis/check.py + visual PNG inspect
+p3-freeze	Phase 3	OpenAI	gpt-6.1-sol	01a27ff1-9eab-7240-9bec-c959a9320b0c	VERDICT: PASS	Pre-evaluation review of study/freeze.json (e66287cd60a5...); PASS freeze sens-9410723 prior to split=2	verify_freeze.py + review/method-study.md
+p3-eval	Phase 3	Deterministic	Python/Tectonic/PyMuPDF	local-p3	PASS	Evaluated 12x128 held-out cells (12/12 Holm <= 3.02e-11), audit.py PASS, replay PASS, 16p PDF (12 main, min 7.17pt)	study/audit.py + study/run.py replay

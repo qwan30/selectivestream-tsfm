@@ -1,0 +1,12 @@
+30 MAEs and all cross references in PDF OK
+All three review hashes OK
+01-opus Claude Opus 5.5 (High) SUCCESS f30817b0 fe88c0129389
+['**Overall: 4/10. Not ready for TMLR submission.** I checked the maths and found no errors. Nearly every reported number recon']
+01-gemini Gemini 4 Neon (High) SUCCESS b14f46a8 fe88c0129389
+['**Score:** **4.5 / 10**  ']
+ZIP valid 271 files
+Frozen method, trials and all archive hashes OK
+Replay OK
+Missing references []
+V7 v8 and report-v2 available True 22343
+PASS final audit. 11 rounds plus separate method review, links verified, both release checks passed.

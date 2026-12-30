@@ -1,0 +1,5 @@
+dev02 284765959e7a7766d14e26496e638fd3590f998553b7438c067d32149d180a0e runner 80dd4b13ffd2317baaa76afdca8c616a3ef9380dcfa8abd29746e99635c2dc35 risk fb3b0f705dcb3cea49590281115d7d6895f7b1fd5eb65ddf05d84949d540e536
+A/locked.md 43b77ee2087a0c65d92073e115314733246e40ea47ec5f214e52a35beb7644bc
+Combined.lean 07313d5903374abb84a6a589020488c1636a6a3ca48271aaf5dd7d0723a951df 11 imports 28 exact targets ['shape', 'symmRisk', 'ratio', 'root', 'single', 'shift', 'c026', 'c027', 'c028', 'c029', 'c030', 'c031', 'c032', 'c039', 'branches', 'full', 'signBound', 'mix', 'bins', 'minimax', 'pairExample', 'pairOptimal', 'gaussianCost', 'posterior', 'constrained', 'endpoints', 'clipped', 'capped']
+clean.log 6cfb4bbbb241a077b68db9f3c89e731df0874f852b29181483f5ffaab24e6929 38 files, 4 successful commands, 28 permitted axiom reports, 19 integrity controls, 2 axiom controls
+B/grade.log 76fcbeb70e5eb38021814e7d15fbd5f41d53f17de7390932aa7cdb4b15022cd5 38 files, 4 successful commands, 28 permitted axiom reports, 19 integrity controls, 2 axiom controls

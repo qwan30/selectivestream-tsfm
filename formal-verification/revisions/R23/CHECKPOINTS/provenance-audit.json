@@ -1,0 +1,17 @@
+{
+  "revision": "R23",
+  "task_id": "provenance-audit",
+  "attempt": 1,
+  "input_hash": "4726f1bc7aed6a5df66076afec302a32c6bf86f3b382dcd83d57ae7620560833",
+  "command": "inspect provenance and source access",
+  "output_hash": "c43a11c6ab6e14f9e04db220b1c9d601221475613ebc8a7e76a760470392248c",
+  "status": "BLOCKED_EXTERNAL",
+  "new_artifact": true,
+  "blocker_id": "EXT-OPENREVIEW-403",
+  "verification_command": "inspect provenance and source access",
+  "verification_exit_code": null,
+  "timestamp": "2026-12-28T12:42:18.266263+00:00",
+  "parent_artifacts": [
+    "R22/HANDOFF.md"
+  ]
+}

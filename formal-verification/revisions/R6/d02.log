@@ -1,0 +1,30 @@
+D:\projects\research-paper-2\formal-verification\revisions\R6\d02.lean:433:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  ∫ (a : ℝ), ((fun z => |r + s * z|) + fun z => |r - s * z|) a / 2 - |s * a| ∂N
+r : ℝ
+hr : 0 ≤ r
+s : ℝ
+i : Integrable (fun z => s * z) N
+ip : Integrable (fun z => |r + s * z|) N
+im : Integrable (fun z => |r - s * z|) N
+sym : ∫ (z : ℝ), |r - s * z| ∂N = ∫ (z : ℝ), |r + s * z| ∂N
+e : ∫ (z : ℝ), (|r + s * z| + |r - s * z|) / 2 - |s * z| ∂N = ∫ (z : ℝ), tent r (s * z) ∂N
+⊢ ∫ (z : ℝ), |r + s * z| ∂N = ∫ (z : ℝ), |s * z| ∂N + ∫ (z : ℝ), tent r (s * z) ∂N
+D:\projects\research-paper-2\formal-verification\revisions\R6\d02.lean:443:28: error: unknown identifier 'probReal_univ'
+D:\projects\research-paper-2\formal-verification\revisions\R6\d02.lean:444:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  μ.real univ • ∫ (z : ℝ), |s * z| ∂N + ∫ (a : Ω), ∫ (y : ℝ), tent (M a - D a) (s * y) ∂N ∂μ
+Ω : Type
+inst✝¹ : MeasurableSpace Ω
+μ : Measure Ω
+inst✝ : IsProbabilityMeasure μ
+M D : Ω → ℝ
+hx : good μ fun ω => M ω - D ω
+s : ℝ
+hi : Integrable (Function.uncurry fun ω u => tent (M ω - D ω) (s * u)) (μ.prod N)
+ic : Integrable (fun x => ∫ (z : ℝ), |s * z| ∂N) μ
+e :
+  ∫ (a : Ω), ∫ (z : ℝ), |s * z| ∂N + ∫ (y : ℝ), tent (M a - D a) (s * y) ∂N ∂μ =
+    μ.real univ • ∫ (z : ℝ), |s * z| ∂N + ∫ (a : Ω), ∫ (y : ℝ), tent (M a - D a) (s * y) ∂N ∂μ
+⊢ ∫ (ω : Ω), ∫ (z : ℝ), |M ω - D ω + s * z| ∂gaussianReal 0 1 ∂μ =
+    ∫ (z : ℝ), |s * z| ∂N + ∫ (x : Ω), ∫ (y : ℝ), tent (M x - D x) (s * y) ∂N ∂μ
+D:\projects\research-paper-2\formal-verification\revisions\R6\d02.lean:449:28: error: unknown identifier 'Proof.full'
+D:\projects\research-paper-2\formal-verification\revisions\R6\d02.lean:450:14: error: unknown constant 'Proof.full'

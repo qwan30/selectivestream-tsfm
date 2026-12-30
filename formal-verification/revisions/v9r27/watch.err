@@ -1,0 +1,16 @@
+Get-FileHash : The term 'Get-FileHash' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At D:\projects\research-paper-2\formal-verification\revisions\v9r27\watch.ps1:6 char:8
++ $hash=(Get-FileHash $r/R5_LOCK.json).Hash.ToLower()
++        ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-FileHash:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Get-FileHash : The term 'Get-FileHash' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At D:\projects\research-paper-2\formal-verification\revisions\v9r27\watch.ps1:7 char:53
++ ... `tpy -3.12 -B -u $r/grade_R5.py $hash`t$code`t$((Get-FileHash $r/R5.l ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-FileHash:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

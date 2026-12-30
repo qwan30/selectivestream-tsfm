@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "revision": "R23",
+  "parent_revision": "R22",
+  "mode": "coordination layer; prior revisions immutable",
+  "files": {
+    "HANDOFF.md": "53ba6b9a228cde38caf1374ee5621586b569cc2de0f16340eee34661e8ef3a6b"
+  },
+  "status": "INCONCLUSIVE",
+  "release_policy": "Do not mark ready_for_submission while registered external blockers remain open."
+}
